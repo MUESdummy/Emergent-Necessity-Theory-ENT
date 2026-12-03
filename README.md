@@ -1,6 +1,6 @@
-## Update correction check
+## Update correction check *
 
-**2026-12-03 08:53:28 UTC (11:53:28 Riyadh, UTC+03:00).** The [K84 threshold and SERI correction paper](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) documents a duplicated inequality in §4.6 and an earlier use of symbolic drift compatible with persistent structure. It separates threshold necessity from sufficiency and the signed AI entropy score from behavioral failure. [Evidence and exact results](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json) · [Complete comparison data](docs/data/ENT_AI_Proxy_Grid_2026-12-03.jsonl.gz) · [Verification script](scripts/verify_ent_proxy_audit.py).
+**2026-12-03 08:53:28 UTC (11:53:28, UTC+03:00).** The [K84 threshold and SERI correction paper](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) documents a duplicated inequality in §4.6 and an earlier use of symbolic drift compatible with persistent structure. It separates threshold necessity from sufficiency and the signed AI entropy score from behavioral failure. [Evidence and exact results](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json) · [Complete comparison data](docs/data/ENT_AI_Proxy_Grid_2026-12-03.jsonl.gz) · [Verification script](scripts/verify_ent_proxy_audit.py).
 
 > **Documentary errata — 2 October 2026:** Read the [source-specific errata and reproducibility notes](docs/ENT_Documentary_Errata_2026-10-02.md) alongside the simulation and implementation claims below.
 >
