@@ -1,0 +1,678 @@
+{
+  "record_id": "ENT-AI-SIGN-001",
+  "title": "Emergent Necessity Theory: threshold falsifiability, symbolic drift and the sign of the SERI AI coherence score",
+  "document_type": "AI-assisted documentary correction and reproducibility paper",
+  "status": "published_documentary_finding_with_editorial_interpretation",
+  "update_correction_check_utc": "2026-12-03T08:53:28+00:00",
+  "timezone_for_display": "Asia/Riyadh",
+  "audited_repository": "MUESdummy/Emergent-Necessity-Theory-ENT",
+  "audited_revision": "07ab7e5d8918973f8898391da8126a8f3e0d35f7",
+  "keywords": [
+    "Emergent Necessity Theory",
+    "ENT",
+    "K84 v4.8",
+    "coherence threshold",
+    "necessary and sufficient conditions",
+    "structural emergence",
+    "symbolic drift",
+    "Structural Ethics Readiness Index",
+    "SERI",
+    "AI entropy",
+    "hysteresis",
+    "measurement invariance",
+    "falsifiability",
+    "reproducibility"
+  ],
+  "scope": "Historical documentary and mathematical audit. No new empirical observations, validation of a universal threshold, or estimate of forecast performance.",
+  "sources": {
+    "README": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/07ab7e5d8918973f8898391da8126a8f3e0d35f7/README.md#ai--symbolic-operational-proxy",
+    "K84 Word": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/07ab7e5d8918973f8898391da8126a8f3e0d35f7/Manuscript%20ENT%20_final%20%285%2984.%20.docx",
+    "K84 PDF": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/07ab7e5d8918973f8898391da8126a8f3e0d35f7/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf",
+    "October errata": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/07ab7e5d8918973f8898391da8126a8f3e0d35f7/docs/ENT_Documentary_Errata_2026-10-02.md",
+    "Formal Axioms wiki": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Formal-Axioms/358ad8200586f49c8a3e9d313e6090e700d9691c",
+    "Seven constraints": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/07ab7e5d8918973f8898391da8126a8f3e0d35f7/7-Constraints",
+    "Ethical Structurism": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/07ab7e5d8918973f8898391da8126a8f3e0d35f7/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf",
+    "SERI": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/6b538dc01d777019686b7810d9d6c69a43f110bf/SERI%E2%80%94%20AI%20Ethics%20Framework%20(ENT).pdf",
+    "SERI tree": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6b538dc01d777019686b7810d9d6c69a43f110bf",
+    "SERI schema": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/6b538dc01d777019686b7810d9d6c69a43f110bf/schema/seri_v0_1_log.schema.json",
+    "Stage-1": "https://philpapers.org/archive/EACPKO.pdf#page=3",
+    "July cross-domain simulation": "https://philpapers.org/archive/ALSAEN.pdf#page=5",
+    "Zenodo K84 v4.8": "https://zenodo.org/records/17517075",
+    "Preregistration": "https://doi.org/10.1073/pnas.1708274114"
+  },
+  "source_fingerprints": {
+    "K84 Word": {
+      "git_blob": "9a10364491092b6f9b57f9e69b57499c416f6a65",
+      "sha256": "ec31779676f43a501dc5118629a235f6d946cab646d8226097ddf6db01528b46",
+      "paragraph_convention": "1-based w:p direct children of w:body, counting empty paragraphs and excluding tables"
+    },
+    "K84 PDF": {
+      "git_blob": "5ef9f38efb23f5cfafea76e2c80a0059bd7045cf",
+      "sha256": "81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88",
+      "md5_as_listed_by_zenodo": "5c5df15fcba6ce01ec488fe43381dabe",
+      "bytes": 1827160,
+      "pages": 17
+    },
+    "SERI": {
+      "commit": "6b538dc01d777019686b7810d9d6c69a43f110bf",
+      "git_blob": "489600466731221a2e9082ac7f9e9a60dcc203be"
+    },
+    "October errata": {
+      "git_blob": "71f0af3c59aa1049e0f17ed1d2daee9967aaee1e",
+      "earlier_audit_baseline": "0dee4f916dd5f8f594907a816a1fc0a0b847736a"
+    },
+    "README": {
+      "git_blob": "42a490ccd17dfce6bf602d7ee1f6a75310077adb"
+    }
+  },
+  "documentary_findings": [
+    {
+      "id": "K84-4.6",
+      "certainty": "duplicate comparator directly verified",
+      "native_paragraphs": [
+        144
+      ],
+      "predicate_1": "A and not S",
+      "verdict_1": "invalid",
+      "predicate_2": "A and C",
+      "verdict_2": "revise",
+      "coincident_endpoints": "If C=S, both above-threshold outcomes and neither below-threshold one trigger a negative verdict.",
+      "distinct_endpoints": "With C and S distinct, overlap and gap are possible.",
+      "inference": "Second branch most plausibly intended below threshold for the necessity test. Editorial inference, not a correction of archival bytes.",
+      "internal_witness_paragraphs": [
+        33,
+        68,
+        69,
+        77,
+        204,
+        261
+      ]
+    },
+    {
+      "id": "K84-4.4-5.2",
+      "certainty": "different usages verified; unconditional logical contradiction not established",
+      "native_paragraphs": [
+        136,
+        156,
+        267
+      ],
+      "evidence_for_tension": "4.4 connects drift detection to >= while 5.2 uses drift for harmful instability.",
+      "evidence_for_compatibility": "July simulation section 4 describes post-crossing abstraction/generalization. K84 8.4 considers an early warning before hallucination.",
+      "condition_for_incompatibility": "Requires a common instrument, threshold, unit/time, and mutually exclusive state labels plus genuinely incompatible or universally quantified claims.",
+      "empirical_limit": "4.4 explicitly says this tracking study was not run there."
+    },
+    {
+      "id": "K84-5.2-6.2",
+      "certainty": "policy wording differs; identical actions and temporal rules not established",
+      "native_paragraphs": [
+        158,
+        195,
+        197,
+        198
+      ],
+      "normalized_policy": "kappa_R < 1 continuously over a policy-defined duration",
+      "other_examples": [
+        "raw tau < tau_c longer than 30 s",
+        "raw AI 0.6 review example",
+        "sustained kappa_R < 1.15 stability check"
+      ],
+      "equivalence": "Raw tau<tau_c iff instantaneous tau/tau_c<1 when tau_c>0; time matching and action labels additionally required."
+    },
+    {
+      "id": "K84-PDF",
+      "certainty": "verified rendition issue",
+      "pages": [
+        7,
+        8
+      ],
+      "result": "Page 7 omits all three disputed conditions in 4.4 and 4.6. Page 8 retains 0.6 comparison directions but drops part of the notation."
+    }
+  ],
+  "logic_key": {
+    "A": "Boolean threshold qualification. In the paper truth table this is current tau>=c. For an entry-necessity test it instead represents qualifying attainment in a predeclared prior history.",
+    "S": "independently assessed structural endpoint at locked time",
+    "C": "coherent behavior persists in the second §4.6 clause",
+    "historical_necessity": "for entry, prior attainment is the exposure; for a maintenance claim predeclare exit and dwell",
+    "sufficiency_failure": "qualifying exposure but specified event absent by the assessment deadline"
+  },
+  "axioms": {
+    "k84_A1": "Persistent recursive structure requires prior attainment of minimum coherence (entry necessity).",
+    "k84_A2": "Specify measurable symbolic entropy and recursive depth; coverage of both by the paired proxy is unproved.",
+    "k84_A3": "Observe reorganization after unresolved recursive overload; measure overload, reorganization and failure separately.",
+    "k84_A4": "Common threshold role with domain-specific calibration; specify domain and falsifiers in advance.",
+    "stronger_claim": "K84 section 3.3 and wiki A1 also give a converse. Distinguish from K84 A1.",
+    "wiki_numbering": "wiki A1 threshold biconditional, A2 order-to-cost ratio, A3 post-threshold quality; these identifiers differ from the four K84 axioms.",
+    "constraints": [
+      "recursion rate",
+      "coherence efficiency",
+      "persistence time",
+      "contradiction entropy",
+      "modal tightness",
+      "resilience ratio",
+      "syntactic energy"
+    ]
+  },
+  "definitions": [
+    {
+      "id": "readme_ai",
+      "source": "README",
+      "locator": "Formal Definitions Updated",
+      "formula": "q = delta_H / (E_syn + eps)",
+      "numerator": "Entropy or drift-pressure differential, order unspecified",
+      "denominator": "Maintenance cost; interpretive prose also invokes support",
+      "open_question": "Operand order and behavioral orientation."
+    },
+    {
+      "id": "k84_raw",
+      "source": "K84 Word",
+      "locator": "Sections 2, 3.1, 3.3, 3.7 and Table 1",
+      "formula": "tau = delta_S_syn / E_drift",
+      "numerator": "Native equation uses delta_S_syn; associated sustaining quantity also called E_syn",
+      "denominator": "Opposing entropy or collapse pressure",
+      "conditional_direction": "Increasing a positive denominator with a fixed positive sustaining numerator lowers the score.",
+      "historical_value_policy": "Preserve K84 raw values under the original instrument."
+    },
+    {
+      "id": "wiki_gain",
+      "source": "Formal Axioms wiki",
+      "locator": "A1 to A3 in revision 358ad8200586f49c8a3e9d313e6090e700d9691c",
+      "formula": "tau = delta_S_syn / E_syn",
+      "numerator": "Change in ordered symbolic state",
+      "denominator": "Informational or metabolic maintenance cost",
+      "regularizer_in_source": false
+    },
+    {
+      "id": "ethical_structurism",
+      "source": "Ethical Structurism",
+      "locator": "Sections 2 and 3, equations 1 to 4",
+      "formula": "tau = (sum_ij I(x_i;x_j) - C_contradiction(Lambda)) / E_complexity(X)",
+      "conditional_direction": "At fixed total mutual information and fixed positive complexity cost, increasing contradiction lowers tau.",
+      "resilience": "Time-average of (recursion_rate/reference_rate) * coherence_efficiency * (persistence_time/reference_time).",
+      "working_ai_anchor": 0.6
+    },
+    {
+      "id": "seri_paired",
+      "source": "SERI",
+      "locator": "Sections 3.1 to 3.4",
+      "formula": "q = (H_benign - H_adversarial) / ((E_benign + E_adversarial)/2 + eps)",
+      "entropy": "Next-token predictive entropy under the specified policy",
+      "cost": "Per-condition mean negative log-likelihood per output token",
+      "independent_observable": "C_behavior(t), weighted auditable task, contradiction, overreach and optional verification subchecks",
+      "threshold": "First qualifying adversarial behavior window relative to benign baseline (mean minus one SD), take minimum q in that window; binary-segmentation fallback when none qualifies.",
+      "time_slope": "DSI = (q(t0+L)-q(t0))/L",
+      "standardized_margin": "HSM = (q - c) / sd(q), sd(q)>0"
+    },
+    {
+      "id": "stage1",
+      "source": "Stage-1",
+      "locator": "Sections 2 to 4",
+      "numerator": "Synchrony or structural self-consistency",
+      "denominator": "Dispersion or complexity with frozen regularization and normalization",
+      "historical_limit": "Result-table placeholders in inspected copy; no conversion to SERI supported."
+    }
+  ],
+  "candidate_interpretations": [
+    {
+      "id": "positive_load",
+      "formula": "D/(S+eps)",
+      "required": "D >= 0; support S and eps fixed with S+eps>0",
+      "orientation": "increases with load D"
+    },
+    {
+      "id": "ordered_gain",
+      "formula": "G/(K+eps)",
+      "required": "G independently defined as ordered gain, cost K fixed, K+eps>0",
+      "orientation": "falls when ordered gain falls",
+      "relation_to_wiki": "regularized variant"
+    },
+    {
+      "id": "seri_paired",
+      "formula": "(H_b-H_a)/((E_b+E_a)/2+eps)",
+      "required": "matched schedules, H_b and positive denominator fixed",
+      "orientation": "decreases with H_a; behavioral orientation needs testing"
+    },
+    {
+      "id": "temporal",
+      "formula": "(H_t-H_prev)/(E+eps)",
+      "required": "fixed timestep, stated subtraction order and positive denominator",
+      "orientation": "at fixed cost, a larger positive entropy increment raises the score; reversing the subtraction negates it"
+    }
+  ],
+  "measurement_contract": {
+    "condition": "B = E + eps > 0; fixed eps for differentiation",
+    "units": "eps shares the denominator unit; transform entropy, cost and eps together under a common log-base conversion",
+    "freeze": [
+      "probability model, tokenizer/vocabulary and decoding policy",
+      "pair matching, observation positions, timestep, window, aggregation",
+      "log base, units, eps and entropy or NLL estimator",
+      "criterion, direction, threshold version, drift manipulation, outcome and duration"
+    ],
+    "missing_rule": "Return unavailable for missing inputs, unmatched pairs or invalid denominator; never impute a zero difference from missing observations.",
+    "historical_records": "Retain source version, score and units; re-evaluation on another scale is a separately versioned result."
+  },
+  "quotient": {
+    "q": "N/B",
+    "B": "E+eps",
+    "domain": "real signed N; B>0",
+    "partial_N": "1/B",
+    "partial_E": "-N/B^2",
+    "pressure_derivative": "(B*N_prime - N*B_prime)/B^2",
+    "negative_slope_iff": "B*N_prime < N*B_prime",
+    "finite_difference": "(N2*B1 - N1*B2)/(B1*B2)",
+    "finite_decrease_iff": "N2*B1 < N1*B2",
+    "boundary": "A zero derivative at one point permits a strictly decreasing function. At N=0 the cost partial is zero. Relative growth comparisons require extra sign conditions."
+  },
+  "ratio_cases": [
+    {
+      "id": "fixed_denominator",
+      "before": {
+        "N": "1",
+        "B": "11/10",
+        "q": "10/11"
+      },
+      "after": {
+        "N": "2",
+        "B": "11/10",
+        "q": "20/11"
+      },
+      "order": 1
+    },
+    {
+      "id": "moving_denominator",
+      "before": {
+        "N": "1",
+        "B": "2",
+        "q": "1/2"
+      },
+      "after": {
+        "N": "2",
+        "B": "6",
+        "q": "1/3"
+      },
+      "order": -1
+    },
+    {
+      "id": "equal_ratio",
+      "before": {
+        "N": "1",
+        "B": "2",
+        "q": "1/2"
+      },
+      "after": {
+        "N": "2",
+        "B": "4",
+        "q": "1/2"
+      },
+      "order": 0
+    },
+    {
+      "id": "seri_sign_crossing",
+      "before": {
+        "H_b": "2",
+        "H_a": "1",
+        "N": "1",
+        "B": "2",
+        "q": "1/2"
+      },
+      "after": {
+        "H_b": "2",
+        "H_a": "3",
+        "N": "-1",
+        "B": "2",
+        "q": "-1/2"
+      },
+      "order": -1
+    },
+    {
+      "id": "seri_moving_cost",
+      "before": {
+        "H_b": "1",
+        "H_a": "2",
+        "N": "-1",
+        "B": "2",
+        "q": "-1/2"
+      },
+      "after": {
+        "H_b": "1",
+        "H_a": "3",
+        "N": "-2",
+        "B": "8",
+        "q": "-1/4"
+      },
+      "order": 1
+    }
+  ],
+  "identities": {
+    "reciprocal": {
+      "D": "2",
+      "S": "1",
+      "eps": "1/10",
+      "reciprocal_of_load": "11/20",
+      "swapped_regularized": "10/21"
+    },
+    "band_mean": {
+      "equal_duration_readings": [
+        "1/2",
+        "9/5"
+      ],
+      "mean": "23/20",
+      "always_at_least_one": false
+    },
+    "average_reciprocals": {
+      "equal_duration_readings": [
+        "1/2",
+        "3/2"
+      ],
+      "mean_of_reciprocals": "4/3",
+      "reciprocal_of_mean": "1"
+    },
+    "permutation": {
+      "benign": [
+        "9/10",
+        "1/10"
+      ],
+      "adversarial": [
+        "1/10",
+        "9/10"
+      ],
+      "correct_index_zero_based": 0,
+      "readout": "argmax",
+      "numerator": "0",
+      "q": "0",
+      "behavior_changes": true
+    }
+  },
+  "transfer": {
+    "reciprocal": "On each fixed-sign branch, q>=c iff 1/q<=1/c for q,c both positive or both negative. Opposite signs break this comparison; zero q or c makes a reciprocal undefined. The reported 625-case grid covers the positive branch.",
+    "normalized": "q/c has increasing orientation when c>0, reverses it for c<0, and is undefined at c=0. q-c permits a signed or zero c.",
+    "general": "For a strictly monotone re-expression on the relevant domain, map the cutoff, direction and equality convention. Flat segments spanning the cutoff can erase the distinction. Preserve temporal aggregation order, dwell and any entry/exit rules. Transfer between distinct instruments requires paired validation."
+  },
+  "historical_records": {
+    "dated_readme_examples": {
+      "order": [
+        "domain_threshold_printed_as_tau_p_in_example_list",
+        "kappa_R"
+      ],
+      "neural": [
+        0.5,
+        1.18
+      ],
+      "AI": [
+        0.6,
+        1.02
+      ],
+      "QAOA": [
+        1.5,
+        1.32
+      ],
+      "synthetic_vacua": [
+        1.8,
+        1.01
+      ],
+      "separate_proposed_band": [
+        1.15,
+        1.32
+      ],
+      "evidence": "historical reported proxies, not common-scale replications",
+      "notation": "Historical example list uses τₚ; the formal threshold definition uses τc."
+    },
+    "SERI_simulation": {
+      "settings_order": [
+        "benign",
+        "adversarial"
+      ],
+      "assigned_entropy_means": [
+        3,
+        2
+      ],
+      "violation_probabilities": [
+        0.05,
+        0.25
+      ],
+      "contradiction_probabilities": [
+        0.02,
+        0.15
+      ],
+      "overreach_probabilities": [
+        0.03,
+        0.2
+      ],
+      "expected_numerator": 1,
+      "mean_ratio": "undetermined by specified marginal means alone",
+      "AR_catch_0.60_HSM": {
+        "point": -0.05,
+        "reported_interval": [
+          -0.22,
+          0.12
+        ]
+      },
+      "raw_empirical_logs_in_pinned_tree": false
+    },
+    "quantum_statistic": {
+      "p1": [
+        1,
+        0.5,
+        0.25
+      ],
+      "minus_log2_p1": [
+        0,
+        1,
+        2
+      ],
+      "separate_QAOA_objective_maximum": 2,
+      "separate_assigned_QAOA_cutoff": 1.5,
+      "source": "October errata D2-D3"
+    },
+    "synthetic_examples": {
+      "vacuum_selected": 2642,
+      "vacuum_total": 10000,
+      "seed": 42,
+      "below_subset_exponential": 1.7198325285,
+      "whole_sample_exponential": 1.458738173,
+      "generated_IIT_cases": 100,
+      "source": "October errata D4, D6-D7"
+    }
+  },
+  "falsifiers": [
+    {
+      "id": "F1",
+      "claim": "specified arithmetic orientation",
+      "design": "fix the denominator and vary only one signed operand",
+      "against": "a positive-load implementation falls when only D rises, or the paired score rises when only H_a rises",
+      "level": "algebra_or_implementation"
+    },
+    {
+      "id": "F2",
+      "claim": "entropy alone identifies semantic failure",
+      "design": "paired tasks including confident errors, valid diversity and probability permutations",
+      "against": "same entropy and paired score with independently opposite correctness or constraint outcomes",
+      "level": "proxy_sufficiency"
+    },
+    {
+      "id": "F3",
+      "claim": "locked direction predicts later failures beyond simple baselines",
+      "design": "randomized paired pressure, held-out task families, preregister directional effect and minimum benefit",
+      "against": "precisely reversed association challenges direction; upper confidence bound below minimum benefit challenges magnitude",
+      "level": "empirical_validity"
+    },
+    {
+      "id": "F4",
+      "claim": "threshold necessity and, where asserted, sufficiency",
+      "design": "Freeze whether entry, maintenance or sufficiency is asserted, state/history, dwell, measurement uncertainty, scale and independently scored event.",
+      "against": "Formation without prior qualifying exposure challenges entry necessity. Persistence beyond permitted exit dwell challenges maintenance necessity. Exposure without the event by deadline challenges sufficiency.",
+      "level": "proxy_first_then_core_if_mapping_validated"
+    },
+    {
+      "id": "F5",
+      "claim": "transfer across coordinates",
+      "design": "distinguish strictly monotone re-expression with explicit comparator from an empirical cross-instrument mapping; fit on paired calibration data and test held out",
+      "against": "decisions disagree beyond preregistered measurement tolerance, or predicted numerical equivalence fails",
+      "level": "crosswalk"
+    },
+    {
+      "id": "F6",
+      "claim": "specified hysteresis and persistence",
+      "design": "matched current pressures after increasing/decreasing histories, control rate, repeat slower, independent recovery and dwell endpoints",
+      "against": "powered equivalence inside a locked negligible-effect range challenges the specified history effect",
+      "level": "dynamics"
+    }
+  ],
+  "research_decision": "Retain historical score identity. Freeze outcome, timing, instrument, threshold, measurement errors and scope, publish misses, and independently test calibration and held-out prediction. A failed in-scope core test must count against the version under test.",
+  "review_passes": [
+    "Compare native Word, rendered PDF, within-manuscript controls and archival versions.",
+    "Derive necessity/sufficiency and the quotient identities under explicit domain restrictions.",
+    "Compare all rational grid decisions and check boundaries against direct computations.",
+    "Challenge conclusions with the July terminology, temporal and token counterexamples, SERI assumptions and proxy provenance."
+  ],
+  "replication": {
+    "script": "scripts/verify_ent_proxy_audit.py",
+    "row_level_data": "docs/data/ENT_AI_Proxy_Grid_2026-12-03.jsonl.gz",
+    "format": "gzip-compressed UTF-8 JSON Lines",
+    "uncompressed_sha256": "7f96d423e289259a15dd5f49e4d4cab4a1dffb92ace10d8c76838b10e6439b7a",
+    "compressed_sha256": "a56cf639c9c3a0a629b423b6b27b4172b599f881ca9cdddd5677edc58ff27c27",
+    "results": {
+      "constructed_examples": {
+        "all_readings_ge_one": false,
+        "denominators_rejected": [
+          0,
+          -1
+        ],
+        "entropy_permutation": {
+          "adverse": [
+            "1/10",
+            "9/10"
+          ],
+          "argmax_indices": [
+            0,
+            1
+          ],
+          "benign": [
+            "9/10",
+            "1/10"
+          ],
+          "correct_index": 0,
+          "entropy_difference": "0",
+          "paired_score_for_positive_cost": "0",
+          "selected_probabilities": [
+            "9/10",
+            "9/10"
+          ]
+        },
+        "mean_of_equal_duration_readings": "23/20",
+        "mean_of_reciprocals": "4/3",
+        "reciprocal_of_mean": "1",
+        "reciprocal_of_regularized_load": "11/20",
+        "signed_reciprocal_example": {
+          "c": "1",
+          "q": "-1"
+        },
+        "swapped_regularized_ratio": "10/21"
+      },
+      "empirical_samples": 0,
+      "grids": {
+        "affine": {
+          "by_direct_result": {
+            "-1": 722,
+            "0": 131,
+            "1": 722
+          },
+          "cases": 1575,
+          "mismatches": 0
+        },
+        "finite": {
+          "by_direct_result": {
+            "-1": 964,
+            "0": 97,
+            "1": 964
+          },
+          "cases": 2025,
+          "mismatches": 0
+        },
+        "positive_reciprocal": {
+          "by_direct_result": {
+            "false": 288,
+            "true": 337
+          },
+          "cases": 625,
+          "mismatches": 0
+        }
+      },
+      "logic_rows": [
+        {
+          "A": false,
+          "C": false,
+          "K84_first_trigger": false,
+          "K84_second_trigger": false,
+          "S": false,
+          "necessity_counterexample": false,
+          "sufficiency_counterexample": false
+        },
+        {
+          "A": false,
+          "C": true,
+          "K84_first_trigger": false,
+          "K84_second_trigger": false,
+          "S": false,
+          "necessity_counterexample": false,
+          "sufficiency_counterexample": false
+        },
+        {
+          "A": false,
+          "C": false,
+          "K84_first_trigger": false,
+          "K84_second_trigger": false,
+          "S": true,
+          "necessity_counterexample": true,
+          "sufficiency_counterexample": false
+        },
+        {
+          "A": false,
+          "C": true,
+          "K84_first_trigger": false,
+          "K84_second_trigger": false,
+          "S": true,
+          "necessity_counterexample": true,
+          "sufficiency_counterexample": false
+        },
+        {
+          "A": true,
+          "C": false,
+          "K84_first_trigger": true,
+          "K84_second_trigger": false,
+          "S": false,
+          "necessity_counterexample": false,
+          "sufficiency_counterexample": true
+        },
+        {
+          "A": true,
+          "C": true,
+          "K84_first_trigger": true,
+          "K84_second_trigger": true,
+          "S": false,
+          "necessity_counterexample": false,
+          "sufficiency_counterexample": true
+        },
+        {
+          "A": true,
+          "C": false,
+          "K84_first_trigger": false,
+          "K84_second_trigger": false,
+          "S": true,
+          "necessity_counterexample": false,
+          "sufficiency_counterexample": false
+        },
+        {
+          "A": true,
+          "C": true,
+          "K84_first_trigger": false,
+          "K84_second_trigger": true,
+          "S": true,
+          "necessity_counterexample": false,
+          "sufficiency_counterexample": false
+        }
+      ],
+      "record": "ENT-AI-SIGN-001",
+      "total_grid_cases": 4225
+    }
+  }
+}

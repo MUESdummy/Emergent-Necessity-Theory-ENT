@@ -1,3 +1,7 @@
+## Update correction check
+
+**2026-12-03 08:53:28 UTC (11:53:28 Riyadh, UTC+03:00).** The [K84 threshold and SERI correction paper](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) documents a duplicated inequality in §4.6 and an earlier use of symbolic drift compatible with persistent structure. It separates threshold necessity from sufficiency and the signed AI entropy score from behavioral failure. [Evidence and exact results](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json) · [Complete comparison data](docs/data/ENT_AI_Proxy_Grid_2026-12-03.jsonl.gz) · [Verification script](scripts/verify_ent_proxy_audit.py).
+
 > **Documentary errata — 2 October 2026:** Read the [source-specific errata and reproducibility notes](docs/ENT_Documentary_Errata_2026-10-02.md) alongside the simulation and implementation claims below.
 >
 > This supplement does not replace ENT's axioms, seven-constraint architecture, Structurism, domain scope or operational definitions. Existing manuscripts and executable files are preserved unchanged by this documentary update.
@@ -71,7 +75,9 @@ Where:
 - ΔH(t) = entropy or drift-pressure differential
 - Esyn(t) = syntactic energy / symbolic maintenance cost
 - ε = stabilizing constant to prevent division instability
-- lower τ̂AI indicates higher drift pressure relative to symbolic support
+- the sign depends on the definition of ΔH and which costs are held fixed
+
+In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial next-token entropy. The denominator is the mean per-token cost of the two conditions plus ε. With benign entropy and this denominator fixed, increasing adversarial entropy lowers the score. A model can become consistently wrong at the same entropy. Behavioral interpretation and any SERI cutoff require independent calibration. The historical AI value 0.6 belongs to its original instrument. [Measurement definitions, source evidence and falsifiers](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md).
 
 ### Hysteresis-corrected resilience
 
