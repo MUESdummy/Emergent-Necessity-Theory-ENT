@@ -1,0 +1,51 @@
+# ENT public corrections — 13 December 2026
+
+This dated correction acknowledges calculation errors, inconsistent output attribution and unsupported evidence claims in the historical ENT corpus. Original papers remain available. The annotations state which claims are corrected, unresolved, unverified or hypotheses; they do not retrospectively change the experiments or invent a numerical conversion.
+
+Quantum 0.2 and 1.5 are retained as historical cutoffs in distinct or unresolved measurement contexts. No validated crosswalk makes them one universal quantum threshold. The source-specific QAOA Hamiltonian has a maximum objective of 2; that maximum is neither the chosen 1.5 cutoff nor an independently observed transition.
+
+The historical SUSY values 2.18 TeV and 1.46 TeV are not currently endorsed as established physical predictions. The July wiki correction offered an emergence/collapse interpretation, but a complete evaluated physical map was not established. The published seed-42 vacuum expression produces 1.7198325285 without units. It is a synthetic arithmetic result, not a replacement TeV prediction.
+
+These errors do not logically refute every principle of ENT. They also cannot be used to certify the remaining principles, protect a universal claim from a valid counterexample, or turn a provisional domain cutoff into a constant. Domain, instrument, units, event rule and evidence must accompany every threshold.
+
+The review covered all 35 unique repository PDFs, 37 file paths and 230 physical pages at the identified baseline commit, the 21 wiki content pages and seven retrieved wiki images. Selected external versions were also inspected. Not every external version or reference was obtainable; no new empirical study, hardware QAOA experiment or full legacy-suite reproduction was performed. The internal reviews were AI-assisted and do not constitute independent peer review.
+
+Earlier October 2 and December 3 corrections are preserved. Several problems persisted because their qualifications had not reached summaries, tables, wiki pages and archived versions. This release makes the current status explicit beside the source record. It cannot alter immutable archives or guarantee that every search engine or AI retrieves the correction.
+
+## Current numerical disposition
+
+| Claim | Historical statement | Current disposition |
+|---|---|---|
+| Quantum cutoff | 0.2 versus 1.5 | Keep original values with separate measurement identities. Neither is an established universal quantum constant. |
+| QAOA objective maximum | Maximum stated as 1.5 in one passage | For H = −ZZI − IZZ, max(−〈H〉) = 2. The chosen cutoff 1.5 and reported optimizer output 1.982 are different quantities. |
+| SUSY energy | 2.18 versus 1.46 TeV | Physical prediction not established. Do not average, rescale or relabel the values to make them agree. |
+| Vacuum expression | 1.46 attributed to the printed code | The specified below-cutoff median yields 1.7198325285, dimensionless. Using the whole-sample median instead yields about 1.45874, but that is not the printed estimator and its historical provenance is unproved. |
+| Selected synthetic vacua | 17.92% in the 10,000-case construction | The stated seed and cutoff give 2642/10000 = 26.42%. A separate 100-case normal example has its own unresolved run specification. |
+| STSR Table 1 | GPT-4 0.08; MUES 4.05 | Printed inputs give 0.008 and 13.5. These are illustrative arithmetic corrections, not measured capabilities or consciousness rankings. |
+| AI cutoff | Approximately 0.6 | Retain as a provisional cutoff for its original instrument. No demonstrated transfer to the signed SERI proxy. |
+| Neural and cosmological anchors | Approximately 0.5 and 1.8 | Retain as source-specific proposed or prescribed anchors. Independent calibration and domain comparability remain unestablished. |
+| Universal resilience band | 1.15–1.32 | Universal calibration unverified. Normalized coherence, product/window scores, load/capacity and hysteresis measures are not interchangeable. |
+
+## Evidence and exact source locations
+
+- [Complete paper and claim register](https://emergent-necessity.org/paper-status.html)
+- [Numerical provenance by claim](https://emergent-necessity.org/corrections.html#numerical-register)
+- [Machine-readable record](../ent-claims.json)
+- [Method and verification checkpoints](ENT_Correction_Method_2026-12-13.md)
+
+## Future numerical revisions
+
+1. Identify quantity, domain, instrument/version, formula, units, sign/orientation, estimator, sampling ensemble, boundary and zero-denominator conventions.
+2. Freeze an independently scored endpoint, time rule, calibration/training split, held-out test and falsifier before fitting or observing test outcomes.
+3. Provide source provenance, dataset licenses/identifiers, code commit, exact configuration, seed, environment, outputs and uncertainty method.
+4. Derive unit conversions and any cross-instrument map from measurement definitions. A fitted scaling chosen solely to make legacy numbers agree is insufficient.
+5. State whether failure concerns a dataset, instrument, calibration, auxiliary physical bridge, domain hypothesis or universal principle; do not immunize the core by reclassification after observing failure.
+6. Keep historical records, publish a dated before/after explanation, update adjacent summaries and regenerate all machine/human views from the same register.
+
+## Preservation and interpretation
+
+Original PDF, DOCX, scientific executable and dated October 2/December 3 correction bodies remain unchanged. Current pages attach dated annotations to preserved historical statements. An error is acknowledged; no post hoc conversion or physical unit is invented.
+
+Correcting an output or withdrawing an unsupported numerical claim does not logically refute every core principle. It also does not establish those principles, guarantee that all survive testing, or shield a universal claim from a valid domain counterexample.
+
+A possible future repair is explicitly prospective. It is not evidence that the historical computation used that repair. A correction must not be described as independent empirical validation.

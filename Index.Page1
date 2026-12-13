@@ -86,6 +86,7 @@
 </head>
 
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
 
   <!-- HEADER -->
   <header>
@@ -123,7 +124,7 @@
       <ul>
         <li><strong>I(xᵢ; xⱼ)</strong> = Mutual information between subsystems</li>
         <li><strong>E(X)</strong> = Entropy of the global system</li>
-        <li><strong>τ<sub>c</sub></strong> = Critical threshold value (typically τ = 1.5 in test systems)</li>
+        <li><strong>τ<sub>c</sub></strong> = Critical threshold value (typically τ = 1.5 <small>(historical value; <a href="https://emergent-necessity.org/corrections.html">source-specific current status</a>)</small> in test systems)</li>
       </ul>
       <p>When τ &ge; τ<sub>c</sub>, organized structure emerges as a necessity — not probability.</p>
     </section>

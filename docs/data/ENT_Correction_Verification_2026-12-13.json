@@ -1,0 +1,156 @@
+{
+  "release_id": "ENT-public-corrections-2026-12-13",
+  "assessment_date": "2026-12-13",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5"
+  },
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "name": "Historical source bytes preserved",
+      "status": "pass",
+      "evidence": "47 PDF, DOCX, scientific/script and prior correction files match baseline hashes."
+    },
+    {
+      "checkpoint": 2,
+      "name": "Corpus manifest completeness",
+      "status": "pass",
+      "evidence": "35 unique PDFs, 37 paths, 230 recorded physical pages; manifest and source files agree. Reading is a recorded human/AI review activity, not inferred from hashes."
+    },
+    {
+      "checkpoint": 3,
+      "name": "Source and finding references resolve",
+      "status": "pass",
+      "evidence": "143 source-specific findings and 24 numerical entries have unique IDs and valid references."
+    },
+    {
+      "checkpoint": 4,
+      "name": "Unestablished quantities remain explicit",
+      "status": "pass",
+      "evidence": "No universal quantum cutoff or physical SUSY energy is silently substituted; null means not established, not a numeric value."
+    },
+    {
+      "checkpoint": 5,
+      "name": "Published synthetic vacuum arithmetic",
+      "status": "pass",
+      "evidence": {
+        "selected": 2642,
+        "N": 10000,
+        "percent": 26.42,
+        "below_subset_median": 1.2577730810618657,
+        "dimensionless_output": 1.719832528507609,
+        "alternative_whole_sample_output_not_source_estimator": 1.4587381730020261,
+        "finite_sample_mean": 1.5757735924677574,
+        "finite_sample_SD_ddof0": 1.0390926875770037,
+        "biased_moment_skewness": 9.223020408116035
+      }
+    },
+    {
+      "checkpoint": 6,
+      "name": "Hamiltonian and claimed-state consistency",
+      "status": "pass",
+      "evidence": {
+        "spectrum": [
+          -2.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          2.0
+        ],
+        "maximum_objective": 2,
+        "objective_on_reported_011_110_support": 0,
+        "percentage_1_982_of_2": 99.1,
+        "interpretation": "Exact finite-matrix arithmetic; no optimizer run, hardware execution or entanglement certification."
+      }
+    },
+    {
+      "checkpoint": 7,
+      "name": "STSR table arithmetic",
+      "status": "pass",
+      "evidence": {
+        "GPT4_from_printed_inputs": 0.008,
+        "MUES_from_printed_inputs": 13.5,
+        "scope": "Illustrative calculations only, not measured performance or consciousness."
+      }
+    },
+    {
+      "checkpoint": 8,
+      "name": "Gaussian derivative and boundary convention",
+      "status": "pass",
+      "evidence": {
+        "analytical_trough_locations": [
+          2.401923788646684,
+          7.598076211353316
+        ],
+        "whole_grid_max_error": 0.01706008870250217,
+        "max_error_excluding_two_points_per_end": 3.958302695794558e-05,
+        "scope": "Prescribed mathematical profile, not a measured gravity estimate."
+      }
+    },
+    {
+      "checkpoint": 9,
+      "name": "Counterexamples to overbroad mathematical claims",
+      "status": "pass",
+      "evidence": {
+        "fixed_epsilon_scaling": {
+          "original": "1",
+          "actual_scaled": "4/3",
+          "claimed_scaled": "1"
+        },
+        "TCH": {
+          "kappa": [
+            3.0,
+            2.0
+          ],
+          "H": [
+            2.0,
+            3.0
+          ],
+          "stress": [
+            8.0,
+            3.0
+          ]
+        },
+        "CCH": {
+          "alpha": 1,
+          "kappa_function": "kappa(tau)=tau",
+          "abs_entropy_modulation": 1,
+          "tau_dot": 0.5,
+          "time_from_1_6_to_1_8": 0.4
+        },
+        "scope": "Counterexamples to stated unrestricted claims; no silently repaired dynamics."
+      }
+    },
+    {
+      "checkpoint": 10,
+      "name": "Quantum entropy expression and endpoint identity",
+      "status": "pass",
+      "evidence": {
+        "source_elementwise_log_expression": 1.3862943611198906,
+        "spectral_pure_state_entropy": -0.0,
+        "terminal_ratio_identity": "tau_last/tau_last=1 whenever tau_last is finite and nonzero; not independent threshold estimation."
+      }
+    },
+    {
+      "checkpoint": 11,
+      "name": "Generated human and machine views agree",
+      "status": "pass",
+      "evidence": "The same register regenerates all four committed human-readable views without a byte difference."
+    },
+    {
+      "checkpoint": 12,
+      "name": "Public links, anchors and privacy boundary",
+      "status": "pass",
+      "evidence": "All local links/anchors in current site views resolve. Generated release files contain no private file IDs, scratch paths, signed token URLs or tool citation IDs."
+    }
+  ],
+  "limitations": [
+    "These 12 checkpoints verify this documentary correction and the explicitly identified mathematics; they do not certify all ENT principles.",
+    "The legacy repository Python workflow already failed at the baseline Quantum_validation.py syntax error; no historical executable or workflow is silently repaired or disabled.",
+    "Independent empirical calibration and external peer review remain separate tasks."
+  ]
+}

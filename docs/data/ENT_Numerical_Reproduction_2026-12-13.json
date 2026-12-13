@@ -1,0 +1,36 @@
+{
+  "audit_date_local": "2026-12-13",
+  "timezone": "Asia/Riyadh",
+  "source_commit": "4e407b3604951132ee28a0901b5ae71bacea87ad",
+  "source_blob": "7362511a7cc5eff283f855850d852572d7b7ec82",
+  "execution_scope": "Source-exact eight-statement NumPy vacuum block plus independent Hamiltonian matrix calculation; no full legacy Qiskit run, no quantum hardware, no experimental data",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "sample_size": 10000,
+  "selected_count": 2642,
+  "selected_percent": 26.419999999999998,
+  "below_subset_median": 1.2577730810618657,
+  "whole_sample_median": 1.422428203039242,
+  "published_formula_output_dimensionless": 1.719832528507609,
+  "alternative_whole_median_output_dimensionless": 1.4587381730020261,
+  "H_eigenvalues": [
+    -2.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    2.0,
+    2.0
+  ],
+  "objective_maximum": 2.0,
+  "objective_maximum_witness": "|000>, an unentangled computational basis state",
+  "ln2_population_reference": 0.6931471805599453,
+  "numeric_comparison_only": {
+    "quantum_cutoff_ratio": 7.5,
+    "energy_difference_TeV": 0.7200000000000002,
+    "2.18_relative_to_1.46_percent_larger": 49.315068493150704
+  },
+  "interpretation": "No empirically validated common quantum cutoff or physical SUSY energy is inferred."
+}
