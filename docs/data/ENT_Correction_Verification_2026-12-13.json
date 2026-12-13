@@ -43,7 +43,8 @@
         "alternative_whole_sample_output_not_source_estimator": 1.4587381730020261,
         "finite_sample_mean": 1.5757735924677574,
         "finite_sample_SD_ddof0": 1.0390926875770037,
-        "biased_moment_skewness": 9.223020408116035
+        "biased_moment_skewness": 9.223020408116035,
+        "register_consistency": "Calculated results match the published summary, ENT-SYN-001, ENT-SYN-002, ENT-VAC-001 and archived reproduction record."
       }
     },
     {

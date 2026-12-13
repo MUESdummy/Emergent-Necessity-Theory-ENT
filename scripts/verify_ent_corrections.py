@@ -40,6 +40,7 @@ passed('Corpus manifest completeness', '35 unique PDFs, 37 paths, 230 recorded p
 finding_ids = [f['finding_id'] for f in D['findings']]
 paper_ids = [p['paper_id'] for p in D['papers']]
 claim_ids = [c['claim_id'] for c in D['numerical_claims']['claims']]
+claim_by_id = {c['claim_id']: c for c in D['numerical_claims']['claims']}
 assert len(set(finding_ids)) == len(finding_ids)
 assert len(set(claim_ids)) == len(claim_ids)
 for f in D['findings']:
@@ -71,7 +72,15 @@ assert math.isclose(float(tau.mean()),1.5757735924677574,rel_tol=1e-12)
 assert math.isclose(float(tau.std(ddof=0)),1.0390926875770037,rel_tol=1e-12)
 skew = float(np.mean((tau-tau.mean())**3)/tau.std(ddof=0)**3)
 assert math.isclose(skew,9.22302040811604,rel_tol=1e-12)
-passed('Published synthetic vacuum arithmetic', {'selected':2642,'N':10000,'percent':26.42,'below_subset_median':float(np.median(tau[~selected])),'dimensionless_output':v,'alternative_whole_sample_output_not_source_estimator':float(np.exp(1.8-np.median(tau))),'finite_sample_mean':float(tau.mean()),'finite_sample_SD_ddof0':float(tau.std()),'biased_moment_skewness':skew})
+alternative = float(np.exp(1.8-np.median(tau)))
+percent = float(selected.mean()*100)
+assert math.isclose(D['summary']['reproduced_vacuum_expression']['value'],v,rel_tol=1e-12), 'Summary disagrees with reproduced expression'
+for claim_id, calculated in [('ENT-SYN-001',v),('ENT-SYN-002',alternative),('ENT-VAC-001',percent)]:
+    assert math.isclose(claim_by_id[claim_id]['audit_reproduced_value'],calculated,rel_tol=1e-12), claim_id+' disagrees with its reproduction'
+archived_reproduction=json.loads((ROOT/'docs/data/ENT_Numerical_Reproduction_2026-12-13.json').read_text())
+for key,calculated in [('published_formula_output_dimensionless',v),('alternative_whole_median_output_dimensionless',alternative),('selected_percent',percent)]:
+    assert math.isclose(archived_reproduction[key],calculated,rel_tol=1e-12), key+' disagrees with archived reproduction'
+passed('Published synthetic vacuum arithmetic', {'selected':2642,'N':10000,'percent':26.42,'below_subset_median':float(np.median(tau[~selected])),'dimensionless_output':v,'alternative_whole_sample_output_not_source_estimator':alternative,'finite_sample_mean':float(tau.mean()),'finite_sample_SD_ddof0':float(tau.std()),'biased_moment_skewness':skew,'register_consistency':'Calculated results match the published summary, ENT-SYN-001, ENT-SYN-002, ENT-VAC-001 and archived reproduction record.'})
 
 z = np.diag([1.,-1.]); eye = np.eye(2)
 h = -np.kron(np.kron(z,z),eye)-np.kron(np.kron(eye,z),z)
@@ -80,6 +89,10 @@ assert eig.tolist() == [-2.,-2.,0.,0.,0.,0.,2.,2.]
 assert h[3,3] == h[6,6] == 0
 assert -h[0,0] == 2
 assert math.isclose(1.982/2*100,99.1)
+assert claim_by_id['ENT-Q-003']['derived_replacement_value'] == float(-eig.min())
+assert math.isclose(claim_by_id['ENT-Q-005']['audit_derived_value'],math.log(2),rel_tol=1e-12)
+assert archived_reproduction['H_eigenvalues'] == eig.tolist()
+assert archived_reproduction['objective_maximum'] == float(-eig.min())
 passed('Hamiltonian and claimed-state consistency', {'spectrum':eig.tolist(),'maximum_objective':2,'objective_on_reported_011_110_support':0,'percentage_1_982_of_2':99.1,'interpretation':'Exact finite-matrix arithmetic; no optimizer run, hardware execution or entanglement certification.'})
 
 gpt = Fraction(800,100)*Fraction(1,10)*Fraction(1,100)
