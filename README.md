@@ -1,3 +1,15 @@
+## Public correction update — 13 December 2026
+
+The historical papers contain calculation errors, inconsistent numerical output attribution and unsupported validation claims. The [dated correction and justification](docs/ENT_Public_Corrections_2026-12-13.md) identifies them explicitly; [every repository paper has a companion status](https://emergent-necessity.org/paper-status.html). Original PDFs, Word sources and scientific executables remain unchanged.
+
+**Current numerical status:** the quantum cutoffs **0.2 and 1.5** retain their source-specific measurement contexts; no validated conversion or universal quantum constant has been established. The historical **2.18 TeV and 1.46 TeV SUSY predictions are not currently endorsed as established physical predictions**. The printed seed-42 vacuum expression instead reproduces **1.7198325285, dimensionless**; this is not a replacement TeV prediction. The selected synthetic fraction is **26.42%** for that generator and cutoff.
+
+[Human-readable corrections](https://emergent-necessity.org/corrections.html) · [Paper-by-paper findings](https://emergent-necessity.org/paper-status.html) · [Machine-readable claim register](ent-claims.json) · [Method and 12 verification checkpoints](docs/ENT_Correction_Method_2026-12-13.md)
+
+The annotations distinguish confirmed errors, unresolved definitions, unverified evidence and hypotheses. They preserve the previous October 2 and December 3 corrections. They neither certify every core principle nor claim that an output error refutes the whole framework. Future numerical revisions require an identified instrument, independent endpoint, physical units where applicable, held-out validation and an explicit falsifier.
+
+---
+
 ## Update correction check *
 
 **2026-12-03 08:53:28 UTC (11:53:28, UTC+03:00).** The ['K84' threshold and SERI correction paper](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) documents a duplicated inequality in §4.6 and an earlier use of symbolic drift compatible with persistent structure. It separates threshold necessity from sufficiency and the signed AI entropy score from behavioral failure. [Evidence and exact results](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json) · [Complete comparison data](docs/data/ENT_AI_Proxy_Grid_2026-12-03.jsonl.gz) · [Verification script](scripts/verify_ent_proxy_audit.py).
@@ -26,7 +38,9 @@ Emergent Necessity Theory- ENT.v3 (earlier paper) SEE ABOVE.
 
 ** _What’s in the [framework](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a074c078b3c06ae4bcdad7cceebd1956822471c5/7-Constraints):_
 
- •	κR (Resilience Ratio) universal calibration band defined: 1.15 ≤ κR ≤ 1.32
+ •	**Historical claim:** κR (Resilience Ratio) universal calibration band defined: 1.15 ≤ κR ≤ 1.32
+
+> **Update 2026-12-13:** Universal calibration of this band is unverified. Distinct κ definitions cannot be pooled. [Evidence and required validation](https://emergent-necessity.org/paper-status.html#WEB-006).
 
  •	Updated τ(t) coherence function with normalized syntactic entropy costs
 
@@ -35,15 +49,23 @@ Emergent Necessity Theory- ENT.v3 (earlier paper) SEE ABOVE.
 
 ** Heaviside Collapse Operator (Θ) applied to Structural Consciousness Quotient (SCQ)
 
-** Quantum, Neural, AI, and Cosmological Simulations support domain-specific emergence thresholds:
+**Historical simulation-summary claim (qualified 2026-12-13):** Quantum, Neural, AI, and Cosmological Simulations support domain-specific emergence thresholds:
 
 	•	QAOA: τₚ = 1.5, κR = 1.32
 
+> **Update 2026-12-13:** 1.5 is a prescribed cutoff in the code Hamiltonian setup; 1.982 is a reported optimizer output and 2 is its exact objective maximum. These are distinct quantities; neither optimizer/hardware replication nor an empirical critical point was established. Other papers using 1.5 do not thereby share this code definition. [Source-specific quantum corrections](https://emergent-necessity.org/corrections.html#ENT-Q-001).
+
 	•	EEG Recovery: τₚ = 0.5, κR = 1.18
+
+> **Update 2026-12-13:** These remain historical proposed anchors. The inspected neural script can use generated fallback data; that does not establish an HCP recovery measurement or independent threshold calibration. [Documentary evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
 
 	•	LLM Symbolic Drift: τₚ = 0.6, κR = 1.02
 
+> **Update 2026-12-13:** The AI cutoff is provisional and belongs to its original information/contradiction-cost instrument. It is not transferred to the signed SERI proxy. [Definition and calibration limits](https://emergent-necessity.org/paper-status.html#EXT-E01).
+
 	•	String Vacua Stability: τₚ = 1.8, κR = 1.01
+
+> **Update 2026-12-13:** 1.8 is a chosen selection cutoff in the reproduced synthetic construction. Selection is 26.42%; no measured physical vacua distribution or SUSY energy follows from that selection. [Numerical provenance](https://emergent-necessity.org/corrections.html).
 
 
 
@@ -53,7 +75,9 @@ Emergent Necessity Theory- ENT.v3 (earlier paper) SEE ABOVE.
 
 ### Core coherence threshold
 
-ENT treats structural emergence as threshold-dependent: a system becomes structurally stable when its normalized coherence signal crosses a domain-calibrated critical threshold.
+**Historical wording:** ENT treats structural emergence as threshold-dependent: a system becomes structurally stable when its normalized coherence signal crosses a domain-calibrated critical threshold.
+
+**Update 2026-12-13:** A threshold crossing is a proposed condition whose necessity or sufficiency must be specified and tested against independently measured persistence. Prior crossing, instantaneous state and continued maintenance are different claims. [Source-specific scope](https://emergent-necessity.org/paper-status.html#WEB-004).
 
 κR(t) = τ(t) / τc
 
@@ -61,8 +85,10 @@ Where:
 
 - τ(t) = domain-calibrated coherence signal
 - τc = critical coherence threshold
-- κR(t) > 1 = above-threshold structural stability
-- κR(t) < 1 = sub-threshold drift or fragility
+- κR(t) > 1 = above the specified positive threshold
+- κR(t) < 1 = below that threshold
+
+**Update 2026-12-13:** These inequalities locate the score relative to a positive cutoff. The earlier labels “structural stability” and “drift or fragility” require independent outcome evidence. Zero or negative cutoffs need separate conventions; division and inequality direction cannot be assumed.
 
 ### AI / symbolic operational proxy
 
@@ -79,11 +105,11 @@ Where:
 
 In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial next-token entropy. The denominator is the mean per-token cost of the two conditions plus ε. With benign entropy and this denominator fixed, increasing adversarial entropy lowers the score. A model can become consistently wrong at the same entropy. Behavioral interpretation and any SERI cutoff require independent calibration. The historical AI value 0.6 belongs to its original instrument. [Measurement definitions, source evidence and falsifiers](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md).
 
-### Hysteresis-corrected resilience
+### Window-averaged resilience (historically called hysteresis-corrected)
 
 κR_eff(t) = (1 / Δ) ∫[t−Δ, t] κinst(u) du
 
-This captures whether stability persists across a time window rather than appearing only as a single-point measurement.
+**Update 2026-12-13:** This expression averages the score over a window. A high average does not establish continuous threshold residence or a hysteresis loop. Each of those needs its own definition and test. [Measurement distinctions](https://emergent-necessity.org/paper-status.html#WEB-005).
 
 ### Omega Duality Reference
 
@@ -91,7 +117,7 @@ This captures whether stability persists across a time window rather than appear
 
 Ωout = complementary constraint-space that cannot be fully represented from within the system, but may still govern stability, failure modes, and transitions.
 
-Omega Duality is best treated as a structural reference concept, not an independent postulate: it follows from applying coherence thresholds to observer-bound systems.
+**Historical interpretation:** Omega Duality is treated as a structural reference concept. **Update 2026-12-13:** Its claim to follow from the threshold framework needs a defined state space and derivation; retain it as a conceptual proposal where those are absent. See the [paper-specific qualifications](https://emergent-necessity.org/paper-status.html).
 
 
 
@@ -106,7 +132,7 @@ Omega Duality is best treated as a structural reference concept, not an independ
 
 ## [**> Full ENT wiki here <**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki#-welcome-to-the-ent-wiki)
 
-While ENT provides experimentally testable thresholds, broader adoption faces challenges common to cross-disciplinary frameworks: institutional barriers between physics/neuroscience/AI communities, funding mechanisms favoring established paradigms, and technical hurdles in coordinating validation across domains. ENT's technology-ready predictions offer concrete pathways to overcome these through more collaborative and public verification.
+**Update 2026-12-13:** ENT proposes testable, domain-specific measurements. Current limitations include missing calibration and run records, source-definition differences, and confirmed calculation or output-attribution errors documented in the [correction register](https://emergent-necessity.org/paper-status.html). Independent verification is required before describing predictions as technology-ready or empirically established. The previous institutional-barrier discussion does not explain away these evidential issues.
 
 * [Emergent Necessity Theory: Framework of Scientific Pragmatism for Structural Coherence Across Neural, Symbolic, and Physical Domains 'Latest Manuscript v4.8'](https://doi.org/10.5281/zenodo.17517075)
 
@@ -154,26 +180,30 @@ _Again, visit the [SERI Repo here](https://github.com/MUESdummy/SERI-ENT-Structu
 
 # Emergent Necessity Theory (ENT) Simulations
 
-This repository contains Python validation scripts for the theoretical framework presented in:
+This repository preserves historical Python scripts described as validation scripts for the theoretical framework presented in:
 
 **A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics**
 
 ## Simulation Files
 
 1. [`quantum_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Quantum_validation.py) 
-   - Validates Theorem 3 (κ<sub>R</sub> threshold) using IBM-Q Lima qubit decoherence
+   - **Historical claim:** validates Theorem 3 using IBM-Q Lima qubit decoherence.
+   - **Update 2026-12-13:** the inspected source has a syntax error, constructs an Aer simulation from backend properties, and does not establish a hardware validation. Its population statistic and direction require the [October 2 correction](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
 2. [`protein_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/protein_validation.py)
-   - Computes biological ∇N (Eq 5) for Chignolin folding (PDB 5AWL)
+   - **Historical description:** computes biological ∇N for Chignolin folding (PDB 5AWL).
+   - **Update 2026-12-13:** the inspected calculation uses a constructed potential/FRET example; independent measured folding validation is unverified. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
 3. [`neural_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Neural_validation.py)
-   - Analyzes HCP resting-state data for τ-complexity (Eq 1)
+   - **Historical description:** analyzes HCP resting-state data for τ-complexity.
+   - **Update 2026-12-13:** the source prints a fallback notice and substitutes Gaussian data when loading fails; a generated run is not HCP empirical evidence. The negative-KL label also needs the source-specific correction. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
 4. [`iit_correlation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/27dc786a2ea3d61a4ed9ff6e2ca339b45874c8d8/Simulationa/iit_correlation.py)
-   - Generates κ<sub>R</sub> ∝ Φ correlation plot (Eq 7)
+   - **Historical description:** generates a κ<sub>R</sub>–Φ correlation plot.
+   - **Update 2026-12-13:** the inspected 100 cases are constructed synthetic data. A high correlation does not establish independent IIT or awareness validation. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
     
 
 ## Installation
@@ -202,7 +232,7 @@ extended pages adds:
 - ✅ Example predictions and cross-domain relevance  
 - ✅ A rigorous FAQ section  
 - ✅ Reflections for human, symbolic, and ethical contemplation (without prescription)  
-- ✅ Verified references from ENT’s theoretical papers and simulation protocols
+- Historical reference collection; identified citation errors and unresolved artifact links are recorded in the [current paper register](https://emergent-necessity.org/paper-status.html).
 
 > ENT is not a product, belief, or ideology.  
 > It is a testable model that asks:  

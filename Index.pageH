@@ -8,6 +8,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
   <header>
     <h1>Emergent Necessity Theory</h1>
     <p>A universal threshold model for the emergence of structure</p>
@@ -35,7 +36,7 @@
       <ul>
         <li><strong>I(xᵢ; xⱼ)</strong>: Mutual information between subsystems</li>
         <li><strong>E(X)</strong>: Entropy of the global system</li>
-        <li><strong>τ<sub>c</sub></strong>: Critical threshold value (e.g., τ ≈ 1.5)</li>
+        <li><strong>τ<sub>c</sub></strong>: Critical threshold value (e.g., τ ≈ 1.5 <small>(historical value; <a href="https://emergent-necessity.org/corrections.html">source-specific current status</a>)</small>)</li>
       </ul>
       <p>When τ &ge; τ<sub>c</sub>, organized structure emerges as a necessity.</p>
     </section>
@@ -66,6 +67,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
   <header>
     <h1>ENT for Everyone</h1>
     <nav>
@@ -130,6 +132,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
   <header>
     <h1>ENT: Core Theory</h1>
     <nav>
@@ -152,7 +155,7 @@
         <li><strong>E(X)</strong> = Total system entropy</li>
       </ul>
       <p>
-        If τ ≥ τ<sub>c</sub> (universal threshold, often 1.5 in models), phase transition occurs: new order is unavoidable.
+        If τ ≥ τ<sub>c</sub> (universal threshold, often 1.5 <small>(historical value; <a href="https://emergent-necessity.org/corrections.html">source-specific current status</a>)</small> in models), phase transition occurs: new order is unavoidable.
       </p>
     </section>
     <section>
@@ -189,6 +192,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
   <header>
     <h1>Simulations: Test ENT</h1>
     <nav>
@@ -239,6 +243,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
   <header>
     <h1>Contribute to ENT</h1>
     <nav>
@@ -277,6 +282,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
   <header>
     <h1>ENT Resources</h1>
     <nav>
