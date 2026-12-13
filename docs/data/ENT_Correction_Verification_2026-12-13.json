@@ -145,7 +145,7 @@
       "checkpoint": 12,
       "name": "Public links, anchors and privacy boundary",
       "status": "pass",
-      "evidence": "All local links/anchors in current site views resolve. Generated release files contain no private file IDs, scratch paths, signed token URLs or tool citation IDs."
+      "evidence": "All local links/anchors resolve and table headers have explicit scope attributes. Generated release files contain no private file IDs, scratch paths, signed token URLs or tool citation IDs."
     }
   ],
   "limitations": [

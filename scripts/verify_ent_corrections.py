@@ -120,6 +120,7 @@ class Links(HTMLParser):
         super().__init__(); self.links=[]; self.ids=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag=='th': assert a.get('scope') in ['col','row','colgroup','rowgroup'], 'Table headers need an explicit scope'
         if 'id' in a: self.ids.append(a['id'])
         if tag=='a' and 'href' in a:self.links.append(a['href'])
 
@@ -140,7 +141,7 @@ release_files=generated+['ent-claims.json','docs/ENT_Correction_Method_2026-12-1
 for n in release_files:
     t=(ROOT/n).read_text()
     assert not re.search(r'libfile_|/workspace/|[?&]token=|turn\d+(?:search|view)',t),n
-passed('Public links, anchors and privacy boundary', 'All local links/anchors in current site views resolve. Generated release files contain no private file IDs, scratch paths, signed token URLs or tool citation IDs.')
+passed('Public links, anchors and privacy boundary', 'All local links/anchors resolve and table headers have explicit scope attributes. Generated release files contain no private file IDs, scratch paths, signed token URLs or tool citation IDs.')
 
 result={'release_id':D['release_id'],'assessment_date':D['assessment_date'],'environment':{'python':platform.python_version(),'numpy':np.__version__},'checkpoints':checks,'limitations':['These 12 checkpoints verify this documentary correction and the explicitly identified mathematics; they do not certify all ENT principles.','The legacy repository Python workflow already failed at the baseline Quantum_validation.py syntax error; no historical executable or workflow is silently repaired or disabled.','Independent empirical calibration and external peer review remain separate tasks.']}
 out=ROOT/'docs/data/ENT_Correction_Verification_2026-12-13.json'

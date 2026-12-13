@@ -49,7 +49,7 @@ The executable report is [ENT_Correction_Verification_2026-12-13.json](data/ENT_
 | 9 | Explicit counterexamples check regularizer scaling, TCH stress monotonicity and CCH corridor invariance. |
 | 10 | Spectral entropy is compared with the erroneous elementwise expression; terminal normalization is identified as an identity. |
 | 11 | The same JSON register regenerates the committed human-readable correction pages and documents exactly. |
-| 12 | Local site links and anchors resolve; public artifacts exclude private file IDs, scratch paths, signed token URLs and tool-specific citation identifiers. |
+| 12 | Local site links and anchors resolve and table headers declare scope; public artifacts exclude private file IDs, scratch paths, signed token URLs and tool-specific citation identifiers. |
 
 The recorded environment is Python 3.12 and NumPy 2.3.5. The isolated reproductions do not execute the legacy Qiskit stack, use quantum hardware, estimate a new quantum threshold or derive a SUSY mass. Finite-sample vacuum dispersion must not be described as the generator's population standard deviation: the specified denominator distribution admits a divergent second moment.
 
