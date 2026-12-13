@@ -22,7 +22,7 @@ def paragraphs(items):
     return '\n'.join('<p>' + E(x) + '</p>' for x in items)
 
 def table_html():
-    return '<div class="table-wrap"><table><thead><tr><th>Claim</th><th>Historical statement</th><th>Current disposition</th></tr></thead><tbody>' + ''.join('<tr>' + ''.join('<td>' + E(x) + '</td>' for x in row) + '</tr>' for row in TABLE) + '</tbody></table></div>'
+    return '<div class="table-wrap"><table><thead><tr><th scope="col">Claim</th><th scope="col">Historical statement</th><th scope="col">Current disposition</th></tr></thead><tbody>' + ''.join('<tr>' + ''.join('<td>' + E(x) + '</td>' for x in row) + '</tr>' for row in TABLE) + '</tbody></table></div>'
 
 def page(title, name, body):
     description = 'Dated, source-specific ENT corrections with preserved papers, numerical provenance, evidence status and limits.'
@@ -89,7 +89,7 @@ def main():
     body += numerical_html()
     (ROOT / 'corrections.html').write_text(page('ENT corrections and numerical claim status — 13 December 2026', 'corrections.html', body))
 
-    paper_body = intro_html + '<h2>Coverage and paper index</h2><p>The original PDFs are preserved. Each link below has a companion status. Finding counts are documentary review entries; they are not counts of independently falsified principles.</p><div class="table-wrap"><table><thead><tr><th>Historical paper</th><th>Pages</th><th>Companion status</th></tr></thead><tbody>'
+    paper_body = intro_html + '<h2>Coverage and paper index</h2><p>The original PDFs are preserved. Each link below has a companion status. Finding counts are documentary review entries; they are not counts of independently falsified principles.</p><div class="table-wrap"><table><thead><tr><th scope="col">Historical paper</th><th scope="col">Pages</th><th scope="col">Companion status</th></tr></thead><tbody>'
     md = ['# ENT paper and claim status — 13 December 2026', '', *[x + '\n' for x in INTRO], '## Every repository paper', '']
     for p in DATA['papers']:
         links = '<br>'.join(f'<a href="{E(u, quote=True)}">{E(n)}</a>' for n,u in zip(p['paths'], p['source_urls']))

@@ -19,6 +19,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install recorded numerical dependency
-        run: python -m pip install --only-binary=:all: numpy==2.3.5
+        run: >-
+          python -m pip install --only-binary=:all: numpy==2.3.5
       - name: Verify source preservation, numerical checks and generated views
         run: python scripts/verify_ent_corrections.py
