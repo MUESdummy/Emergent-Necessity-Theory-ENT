@@ -86,7 +86,7 @@
 </head>
 
 <body>
-<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page — correction update 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page · 16 December 2026 · Quantum integrity pause. <a href="https://doi.org/10.5281/zenodo.17517075">Read K84 v4.8 on Zenodo</a>. Prior correction of 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
 
   <!-- HEADER -->
   <header>
@@ -132,7 +132,7 @@
     <section id="simulations">
       <h2>Simulation Results</h2>
       <p>
-        Simulations show how ENT predicts phase transitions, quantum stability, vacuum selection, and symbolic integration.
+        <del>Simulations show how ENT predicts phase transitions, quantum stability, vacuum selection, and symbolic integration.</del> The quantum validation claim is paused. Predictive value requires independent tests.
         Here’s a sample plot:
       </p>
 
@@ -148,7 +148,8 @@
     <section id="resources">
       <h2>Resources & Links</h2>
       <ul>
-        <li><a href="https://zenodo.org/records/15939045" target="_blank">Primary Zenodo Paper (2025)</a></li>
+        <li><del><a href="https://zenodo.org/records/15939045" target="_blank" rel="noopener">Archived Unity v3 manuscript</a></del><br>
+        <strong><a href="https://doi.org/10.5281/zenodo.17517075">Current ENT manuscript · K84 v4.8 on Zenodo</a></strong></li>
         <li><a href="https://github.com/muesdummy/Emergent-Necessity-Theory-ENT-" target="_blank">GitHub Repository</a></li>
         <li><a href="accessible.html">ENT for Everyone</a></li>
         <li><a href="theory.html">Mathematical Framework</a></li>

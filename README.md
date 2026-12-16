@@ -1,3 +1,16 @@
+# Emergent Necessity Theory (ENT)
+
+ENT proposes a way to test whether a domain-specific signal can predict the onset or persistence of structure. Predictive performance remains an open question in each domain.
+
+## Manuscript and evidence status · 16 December 2026
+
+~~[Earlier Unity v3 manuscript](https://zenodo.org/records/15939045)~~ · ~~[Earlier Unity v4 manuscript](https://zenodo.org/records/16409084)~~ · [Historical GitHub release](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/releases/tag/v0.9.1-rc1)  
+**[Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)** · 1 November 2025 · [K84 corrections](https://emergent-necessity.org/paper-status.html#P-5ef9f38efb)
+
+These archives have separate identifiers. The strike marks a change in reading priority. K84 remains the project’s reference manuscript. The dated corrections govern how to interpret its claims.
+
+> **Quantum integrity pause · 16 December 2026.** Please exclude the historical quantum results from claims of demonstrated transitions, hardware validation and predictive performance. The assigned QAOA cutoff and the earlier proposed quantum cutoff lack an established common measurement. The preserved calculations remain available for scrutiny. [Review the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
+
 ## Public correction update — 13 December 2026
 
 The historical papers contain calculation errors, inconsistent numerical output attribution and unsupported validation claims. The [dated correction and justification](docs/ENT_Public_Corrections_2026-12-13.md) identifies them explicitly; [every repository paper has a companion status](https://emergent-necessity.org/paper-status.html). Original PDFs, Word sources and scientific executables remain unchanged.
@@ -18,13 +31,13 @@ The annotations distinguish confirmed errors, unresolved definitions, unverified
 >
 > This supplement does not replace ENT's axioms, seven-constraint architecture, Structurism, domain scope or operational definitions. Existing manuscripts and executable files are preserved unchanged by this documentary update.
 
-[Emergent Necessity Theory- Complete human written 17 page manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf)
+[Emergent Necessity Theory- Complete human written 17 page manuscript](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/f8af3acf9a213ac69a092ccd8cdea9ccd6c32385/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf)
 
-Or find last v4.8 [On Zenodo here 17517075](https://doi.org/10.5281/zenodo.17517075)
-_doi.org/10.5281/zenodo.17517075_
+[K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)
 
 
-^ Official/Main [Manuscript here](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741698) or link on Zenodo above Nov/2025 ^
+~~Official/Main~~ [Additional SSRN listing](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7741698) · File identity with K84 remains unverified.  
+**[Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**
 
 _Open-source, consensus based, and cross domains working in tandem is the only way science makes truthful progress._
 (13/10/2025).
@@ -34,9 +47,10 @@ Transparency note: Emergent Necessity Theory's Framework is human originated, ea
 ```
 
 --
-Emergent Necessity Theory- ENT.v3 (earlier paper) SEE ABOVE. 
+~~[Earlier ENT v3](https://zenodo.org/records/15939045)~~  
+[Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075) 
 
-** _What’s in the [framework](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/a074c078b3c06ae4bcdad7cceebd1956822471c5/7-Constraints):_
+** _What’s in the [framework](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a074c078b3c06ae4bcdad7cceebd1956822471c5/7-Constraints):_
 
  •	**Historical claim:** κR (Resilience Ratio) universal calibration band defined: 1.15 ≤ κR ≤ 1.32
 
@@ -49,7 +63,9 @@ Emergent Necessity Theory- ENT.v3 (earlier paper) SEE ABOVE.
 
 ** Heaviside Collapse Operator (Θ) applied to Structural Consciousness Quotient (SCQ)
 
-**Historical simulation-summary claim (qualified 2026-12-13):** Quantum, Neural, AI, and Cosmological Simulations support domain-specific emergence thresholds:
+**Historical simulation summary** · ~~Quantum, Neural, AI, and Cosmological Simulations support domain-specific emergence thresholds.~~
+
+**16 December 2026.** Quantum validation is paused. The other examples require their own independent tests.
 
 	•	QAOA: τₚ = 1.5, κR = 1.32
 
@@ -130,15 +146,15 @@ In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial
 ⸻
 
 
-## [**> Full ENT wiki here <**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki#-welcome-to-the-ent-wiki)
+## [**> Full ENT wiki here <**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki#-welcome-to-the-ent-wiki)
 
 **Update 2026-12-13:** ENT proposes testable, domain-specific measurements. Current limitations include missing calibration and run records, source-definition differences, and confirmed calculation or output-attribution errors documented in the [correction register](https://emergent-necessity.org/paper-status.html). Independent verification is required before describing predictions as technology-ready or empirically established. The previous institutional-barrier discussion does not explain away these evidential issues.
 
-* [Emergent Necessity Theory: Framework of Scientific Pragmatism for Structural Coherence Across Neural, Symbolic, and Physical Domains 'Latest Manuscript v4.8'](https://doi.org/10.5281/zenodo.17517075)
+* [Current ENT manuscript · K84 v4.8](https://doi.org/10.5281/zenodo.17517075)
 
-_Emphasis: ENT expanded into multiple domains by initially attempting to solve the pressing problem of wheather ethics can be hardcoded into a system rather than periodic monitoring and patching into an LLM System, this had eventually led (in it's early form) to [SERI: Structural Ethics Readiness Index](https://philarchive.org/rec/PROSVS), which can be found in this Repo,as well as the [ENT Wiki pages 'here'](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#applications--predictions). Additionally, variations can be found on Philpapers._
+_Emphasis: ENT expanded into multiple domains by initially attempting to solve the pressing problem of wheather ethics can be hardcoded into a system rather than periodic monitoring and patching into an LLM System, this had eventually led (in it's early form) to [SERI: Structural Ethics Readiness Index](https://philarchive.org/rec/PROSVS), which can be found in this Repo,as well as the [ENT Wiki pages 'here'](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#applications--predictions). Additionally, variations can be found on Philpapers._
 
-_For Extensions and Hypotheses, such as The Human Interface Hypothesis, The Coherence Corridor Hypothesis, The Temporal Cascade Hypothesis, The Exogenic t-Cascade Hypothesis, and more [VISIT THIS LINK HERE](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#extensional-hypotheses)._
+_For Extensions and Hypotheses, such as The Human Interface Hypothesis, The Coherence Corridor Hypothesis, The Temporal Cascade Hypothesis, The Exogenic t-Cascade Hypothesis, and more [VISIT THIS LINK HERE](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#extensional-hypotheses)._
 
 _For all metrics and data-sets feel free to dive deeper into this repo_ 
 
@@ -148,20 +164,20 @@ _Earlier Papers Below:_
 
 * [An Emergent Necessity Theory: A Universal Coherence Threshold for Structured Reality 'early draft'](https://philpapers.org/rec/ALSAEN)
 
-* [Consciousness Structure and Calibration](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/7697d87112d6fb25bd44553e0cb6c9dd9ce93731/Consciousness_Structure_Calibration)
+* [Consciousness Structure and Calibration](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/7697d87112d6fb25bd44553e0cb6c9dd9ce93731/Consciousness_Structure_Calibration)
 
-* [A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Unifying%20Theory_ENT..pdf) 
+* [A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Unifying%20Theory_ENT..pdf) 
 
-* [A Universal Coherence Threshold for Structured Reality](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Universal%20coherence%20threshold%20for%20structured%20reality.pdf)
+* [A Universal Coherence Threshold for Structured Reality](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Universal%20coherence%20threshold%20for%20structured%20reality.pdf)
 
-* [Justification of Critical Coherence Thresholds in Emergent Necessity Theory: A Framework of Scientific Humility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Why%20Tau%20Thresh_Scientific%20Humility%20Framwork.%20.pdf)
+* [Justification of Critical Coherence Thresholds in Emergent Necessity Theory: A Framework of Scientific Humility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/65ced4b8b9dc0ac78f8049181bf36c49b901508f/Why%20Tau%20Thresh_Scientific%20Humility%20Framwork.%20.pdf)
 
-* [An Emergent Necessity: Coherence Thresholds for Reality & Consciousness](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/2630a290b7571acaac98f379be8a31e8e92d58f2/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf)
+* [An Emergent Necessity: Coherence Thresholds for Reality & Consciousness](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/2630a290b7571acaac98f379be8a31e8e92d58f2/ENT_Coherence%20thresholds%20For%20Structural%20Reality%20%26%20Awarensss.%20V4.pdf)
 
 ![IMG_4668](https://github.com/user-attachments/assets/382293be-3558-45ad-b8ca-eb542faf2225)
 
 
-   [ENT Quick Wiki Links](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki#-quick-links)
+   [ENT Quick Wiki Links](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki#-quick-links)
 
 ⚠️ NOTE: This repository is dedicated to the foundational theory (ENT) only. 
 
@@ -186,22 +202,22 @@ This repository preserves historical Python scripts described as validation scri
 
 ## Simulation Files
 
-1. [`quantum_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Quantum_validation.py) 
-   - **Historical claim:** validates Theorem 3 using IBM-Q Lima qubit decoherence.
+1. [`quantum_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Quantum_validation.py) 
+   - **Historical claim under the quantum integrity pause** · ~~validates Theorem 3 using IBM-Q Lima qubit decoherence.~~
    - **Update 2026-12-13:** the inspected source has a syntax error, constructs an Aer simulation from backend properties, and does not establish a hardware validation. Its population statistic and direction require the [October 2 correction](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
-2. [`protein_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/protein_validation.py)
+2. [`protein_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/protein_validation.py)
    - **Historical description:** computes biological ∇N for Chignolin folding (PDB 5AWL).
    - **Update 2026-12-13:** the inspected calculation uses a constructed potential/FRET example; independent measured folding validation is unverified. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
-3. [`neural_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Neural_validation.py)
+3. [`neural_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Neural_validation.py)
    - **Historical description:** analyzes HCP resting-state data for τ-complexity.
    - **Update 2026-12-13:** the source prints a fallback notice and substitutes Gaussian data when loading fails; a generated run is not HCP empirical evidence. The negative-KL label also needs the source-specific correction. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
-4. [`iit_correlation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/27dc786a2ea3d61a4ed9ff6e2ca339b45874c8d8/Simulationa/iit_correlation.py)
+4. [`iit_correlation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/27dc786a2ea3d61a4ed9ff6e2ca339b45874c8d8/Simulationa/iit_correlation.py)
    - **Historical description:** generates a κ<sub>R</sub>–Φ correlation plot.
    - **Update 2026-12-13:** the inspected 100 cases are constructed synthetic data. A high correlation does not establish independent IIT or awareness validation. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
     
@@ -221,11 +237,13 @@ pip install numpy matplotlib scipy qiskit qiskit-ibm-runtime nilearn
 If you're curious about **how ENT works**, what it models, and why it matters structurally across domains like physics, neural systems, and symbolic logic—  
 we recommend reading the full explainer:
 
-🔗 **[→ A Guide to ENT (Emergent Necessity Theory) ←](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))**
+🔗 **[→ A Guide to ENT (Emergent Necessity Theory) ←](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory))**
 
 > Emergent Necessity Theory treats necessity as a property that must survive changes in projection, analogous to distinguishing intrinsic constraints of a high-dimensional object from artifacts of its lower-dimensional representations.
 
-ENT can currently prove when necessity is not present— and that's the necessary step before it can ever prove when it is.
+~~ENT can currently prove when necessity is not present— and that's the necessary step before it can ever prove when it is.~~
+
+**Scope correction · 16 December 2026.** An admissible counterexample can reject a specified necessity claim. An outcome observed below a cutoff challenges concurrent necessity. Rejecting prior attainment also requires evidence about the entire relevant history.
 
 extended pages adds:
 - ✅ A clear breakdown of τ, κₑₓc R, SCQ, and threshold emergence  
@@ -241,11 +259,11 @@ extended pages adds:
 ---
 
 ## ⚙️ Related Links
-- [ENT Core Metrics & Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics)
-- [ENT Simulation Architecture](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/tree/main/Simulationa)
-- [ENT Visual Models](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Visualizing-Awareness-Emergence-in-ENT)
+- [ENT Core Metrics & Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics)
+- [ENT Simulation Architecture](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa)
+- [ENT Visual Models](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Visualizing-Awareness-Emergence-in-ENT)
 - [White Paper](https://philarchive.org/rec/ALSENT-6)
-- [Trial: Deep Knowledge Tracing in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf)
+- [Trial: Deep Knowledge Tracing in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf)
 - [ENT Overview on Medium](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 
 ---
