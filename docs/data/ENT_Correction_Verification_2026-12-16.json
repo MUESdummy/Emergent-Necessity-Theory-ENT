@@ -140,7 +140,7 @@
       "checkpoint": 11,
       "name": "Generated human and machine views agree",
       "status": "pass",
-      "evidence": "The same register regenerates all five committed human-readable views without a byte difference."
+      "evidence": "The checked registers regenerate all seven committed human-readable views without a byte difference."
     },
     {
       "checkpoint": 12,
@@ -170,7 +170,7 @@
       "checkpoint": 16,
       "name": "Appendix evidence consistency",
       "status": "pass",
-      "evidence": "15 test cases, source and output hashes, local Markdown links and archived diagnostics checked. All 143 earlier findings preserved. Eight additional mathematical checks, two new K84 findings and the amended ratio comparison verified. Rerun the two SciPy scripts separately for earlier numerical experiments."
+      "evidence": "15 test cases, source and output hashes, local Markdown links and archived diagnostics checked. All 143 earlier findings preserved. Eight additional mathematical checks, two new K84 findings and the amended ratio comparison verified. Rechecked 43 simulation and paper paths, 10 numerical groups and 19 archive guides. Rerun the two SciPy scripts separately for earlier numerical experiments."
     }
   ],
   "limitations": [

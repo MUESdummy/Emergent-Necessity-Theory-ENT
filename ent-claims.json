@@ -261,6 +261,13 @@
       "visual_pages_inspected": [
         2,
         3
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-e620015e2a",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#AESEAM"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#ai"
       ]
     },
     {
@@ -294,7 +301,10 @@
       "visual_pages_inspected": [
         2,
         3
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-f3957cb84b",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-24d4c3f3c3",
@@ -327,6 +337,14 @@
       "visual_pages_inspected": [
         2,
         3
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-24d4c3f3c3",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSENT-4",
+        "https://emergent-necessity.org/archive-guide.html#ALSENT-5"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#stsr"
       ]
     },
     {
@@ -355,7 +373,10 @@
       ],
       "visual_pages_inspected": [
         2
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-e4c776661a",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-bbd06dff68",
@@ -389,6 +410,13 @@
       "visual_pages_inspected": [
         3,
         4
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-bbd06dff68",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#EACPKO"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#cross_domain"
       ]
     },
     {
@@ -424,6 +452,13 @@
       "visual_pages_inspected": [
         2,
         3
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-1a7b198dce",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#PAOQVJ"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#ai"
       ]
     },
     {
@@ -464,6 +499,12 @@
       "visual_pages_inspected": [
         2,
         3
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-07893136ce",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#vacuum",
+        "https://emergent-necessity.org/simulations.html#qaoa"
       ]
     },
     {
@@ -534,7 +575,10 @@
         44,
         45
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-f0cc4af282",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-244b6056d1",
@@ -569,7 +613,12 @@
       "visual_pages_inspected": [
         1,
         2
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-244b6056d1",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSECT"
+      ],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-b736ed8ee6",
@@ -597,7 +646,14 @@
         3,
         4
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-b736ed8ee6",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSENT-3"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#cross_domain"
+      ]
     },
     {
       "paper_id": "P-a4b334f65b",
@@ -628,6 +684,11 @@
       "visual_pages_inspected": [
         3,
         4
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-a4b334f65b",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#ai"
       ]
     },
     {
@@ -669,7 +730,12 @@
       "visual_pages_inspected": [
         8,
         9
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-69c90829ce",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSAEN"
+      ],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-afb7157d5e",
@@ -695,7 +761,10 @@
         2,
         3
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-afb7157d5e",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-328ae9f7ad",
@@ -727,7 +796,10 @@
       "visual_pages_inspected": [
         1,
         2
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-328ae9f7ad",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-6838ff0483",
@@ -776,6 +848,13 @@
         5,
         11,
         12
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-6838ff0483",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSENT-6"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#cross_domain"
       ]
     },
     {
@@ -836,6 +915,13 @@
         6,
         7,
         13
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-5ef9f38efb",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ENTOBC"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#gravity"
       ]
     },
     {
@@ -868,7 +954,12 @@
         1,
         2,
         3
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-d78ae1775f",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSENT-2"
+      ],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-eb94b4df96",
@@ -901,6 +992,13 @@
       "visual_pages_inspected": [
         2,
         5
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-eb94b4df96",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#TZAVWJ"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#extensions"
       ]
     },
     {
@@ -931,7 +1029,10 @@
       "visual_pages_inspected": [
         1,
         2
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-03f56cd9f0",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-ea72670265",
@@ -973,7 +1074,10 @@
       "visual_pages_inspected": [
         2,
         4
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-ea72670265",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-43c6a14856",
@@ -999,7 +1103,10 @@
         3,
         4
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-43c6a14856",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-56f1a6b579",
@@ -1030,7 +1137,12 @@
         6,
         7
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-56f1a6b579",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#TITCKS"
+      ],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-d89c8bb88b",
@@ -1064,7 +1176,12 @@
       "visual_pages_inspected": [
         3,
         4
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-d89c8bb88b",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#TITCKS"
+      ],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-548b8f6bf3",
@@ -1096,6 +1213,11 @@
         1,
         2,
         3
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-548b8f6bf3",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#operational"
       ]
     },
     {
@@ -1121,7 +1243,12 @@
         1,
         2
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-5f207db53f",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#tsz"
+      ]
     },
     {
       "paper_id": "P-ba68965324",
@@ -1159,6 +1286,13 @@
       "visual_pages_inspected": [
         1,
         2
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-ba68965324",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSJOC"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#justification"
       ]
     },
     {
@@ -1188,7 +1322,12 @@
         3,
         4
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-c4fa1b1098",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#xtc"
+      ]
     },
     {
       "paper_id": "P-849c6155cb",
@@ -1220,6 +1359,11 @@
       "visual_pages_inspected": [
         2,
         4
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-849c6155cb",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#extensions"
       ]
     },
     {
@@ -1263,6 +1407,13 @@
         4,
         5,
         10
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-97bc6088e3",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSTTC"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#extensions"
       ]
     },
     {
@@ -1296,6 +1447,13 @@
       "visual_pages_inspected": [
         1,
         2
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-62b160f7b8",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ENTASA"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#products"
       ]
     },
     {
@@ -1329,6 +1487,13 @@
       ],
       "visual_pages_inspected": [
         2
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-e0964455ba",
+      "related_archive_guide_urls": [
+        "https://emergent-necessity.org/archive-guide.html#ALSENT"
+      ],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#vacuum"
       ]
     },
     {
@@ -1358,7 +1523,12 @@
         3,
         4
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-4acdb38418",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#extensions"
+      ]
     },
     {
       "paper_id": "P-a66120f4d2",
@@ -1382,7 +1552,10 @@
         2,
         3
       ],
-      "visual_pages_inspected": []
+      "visual_pages_inspected": [],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-a66120f4d2",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     },
     {
       "paper_id": "P-438c5741d5",
@@ -1414,6 +1587,11 @@
       "visual_pages_inspected": [
         2,
         3
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-438c5741d5",
+      "related_archive_guide_urls": [],
+      "related_result_urls": [
+        "https://emergent-necessity.org/simulations.html#ai"
       ]
     },
     {
@@ -1444,7 +1622,10 @@
       "visual_pages_inspected": [
         1,
         2
-      ]
+      ],
+      "current_correction_url": "https://emergent-necessity.org/paper-status.html#P-33a74b1de7",
+      "related_archive_guide_urls": [],
+      "related_result_urls": []
     }
   ],
   "external_versions": [
@@ -5609,5 +5790,15 @@
         ]
       }
     ]
+  },
+  "simulation_results": {
+    "review_date": "2026-12-16",
+    "html": "https://emergent-necessity.org/simulations.html",
+    "json": "https://emergent-necessity.org/Simulationa/results.json",
+    "scope": "The eight archived Simulationa sources, selected related results and a source index for the repository PDFs. Checks are arithmetic, analytical or synthetic. No new empirical validation.",
+    "archive_guide": "https://emergent-necessity.org/archive-guide.html",
+    "archive_json": "https://emergent-necessity.org/archive-links.json",
+    "independent_empirical_validation": false,
+    "thresholds_changed": false
   }
 }

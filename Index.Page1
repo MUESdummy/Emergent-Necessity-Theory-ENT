@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="The official website for Emergent Necessity Theory (ENT), a universal threshold model for the emergence of structure across domains." />
+  <meta name="description" content="Historical ENT page. Consult the current manuscript and corrected simulation results before using the original values." />
   <title>Emergent Necessity Theory (ENT)</title>
 
   <!-- Styles (You can link an external CSS file later) -->
@@ -86,7 +86,7 @@
 </head>
 
 <body>
-<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page · 16 December 2026 · Quantum integrity pause. <a href="https://doi.org/10.5281/zenodo.17517075">Read K84 v4.8 on Zenodo</a>. Prior correction of 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>.</aside>
+<aside style="padding:1rem;border-left:4px solid #b86b00;background:#fff8eb;color:#222"><strong>Historical page · 16 December 2026 · Quantum integrity pause. <a href="https://doi.org/10.5281/zenodo.17517075">Read K84 v4.8 on Zenodo</a>. Prior correction of 13 December 2026.</strong> Numerical cutoffs and validation statements on this legacy page require the <a href="https://emergent-necessity.org/corrections.html">current source-specific correction</a>. Quantum 0.2 and 1.5 have no established common calibration; 2.18/1.46 TeV are not established SUSY predictions. <a href="https://emergent-necessity.org/paper-status.html">Paper status and justification</a>. <a href="https://emergent-necessity.org/simulations.html">Checked simulation results</a> · <a href="https://emergent-necessity.org/archive-guide.html">Paper and archive guide</a>.</aside>
 
   <!-- HEADER -->
   <header>

@@ -1,4 +1,6 @@
 > **Update 2026-12-13 — current claim status:** This document's historical minimality and necessary-emergence claims require qualification. The displayed tests do not establish a minimal independent seven-dimensional basis. Its stated invariance requirement also limits the current observable to structural tightening within a specified representation; invariant necessity remains unestablished. The original account is retained below, with this dated current status. [Explanation, evidence and possible future validation](https://emergent-necessity.org/paper-status.html#WEB-007).
+>
+> **Related ENT results · 16 December 2026.** [Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
 
 # Emergent Necessity Theory  
 ## Emergent Dimensionality, Constraint Closure, and the Limits of Necessity Detection

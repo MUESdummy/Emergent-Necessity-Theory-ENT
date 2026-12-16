@@ -4,6 +4,12 @@ ENT proposes a way to test whether a domain-specific signal can predict the onse
 
 K84 §2 treats its four axioms as provisional hypotheses. The original mathematics, thresholds and failure rules remain on record. A confirmed counterexample counts against every proposition that entails the failed claim. The same axiom number can mean different things in different sources. [Compare A1–A4](docs/integrity-2026-12-16/axioms.md) · [When do the scales agree?](docs/integrity-2026-12-16/axiom_tests.md)
 
+**Simulation results · 16 December 2026**
+
+[Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
+
+The [Simulationa evidence record](Simulationa/README.md) separates calculations, unavailable runs and empirical claims. Preserve the original inputs when comparing values.
+
 ## Manuscript and evidence status · 16 December 2026
 
 ~~[Earlier Unity v3 manuscript](https://zenodo.org/records/15939045)~~ · ~~[Earlier Unity v4 manuscript](https://zenodo.org/records/16409084)~~ · [Historical GitHub release](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/releases/tag/v0.9.1-rc1)  
@@ -168,6 +174,8 @@ _For all metrics and data-sets feel free to dive deeper into this repo_
 
 _Earlier Papers Below:_
 
+For archived versions, compare the [source and correction index](https://emergent-necessity.org/archive-guide.html) before quoting a numerical claim. [K84 v4.8](https://doi.org/10.5281/zenodo.17517075) is the project’s current reading choice.
+
 * [An Emergent Necessity Theory: A Universal Coherence Threshold for Structured Reality 'early draft'](https://philpapers.org/rec/ALSAEN)
 
 * [Consciousness Structure and Calibration](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/7697d87112d6fb25bd44553e0cb6c9dd9ce93731/Consciousness_Structure_Calibration)
@@ -208,27 +216,37 @@ This repository preserves historical Python scripts described as validation scri
 
 ## Simulation Files
 
+[Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
+
+The archive retains original executables, including known execution errors. For the checked arithmetic run `python Simulationa/check_results.py` from the repository root with Python 3.12 and NumPy 2.3.5. The scripts and results below have different evidentiary limits.
+
 1. [`quantum_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Quantum_validation.py) 
+   - **16 December 2026.** No verified hardware result. Historical quantum evidence remains paused. [Result and source](https://emergent-necessity.org/simulations.html#quantum)
    - **Historical claim under the quantum integrity pause** · ~~validates Theorem 3 using IBM-Q Lima qubit decoherence.~~
    - **Update 2026-12-13:** the inspected source has a syntax error, constructs an Aer simulation from backend properties, and does not establish a hardware validation. Its population statistic and direction require the [October 2 correction](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
 2. [`protein_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/protein_validation.py)
+   - **16 December 2026.** No crossing above 1.2 in 5,000 synthetic samples. A first event time is undefined. [Result and source](https://emergent-necessity.org/simulations.html#protein)
    - **Historical description:** computes biological ∇N for Chignolin folding (PDB 5AWL).
    - **Update 2026-12-13:** the inspected calculation uses a constructed potential/FRET example; independent measured folding validation is unverified. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
 3. [`neural_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Neural_validation.py)
+   - **16 December 2026.** The original raw statistic is nonpositive on valid correlation matrices. It cannot produce the reported positive crossing. [Result and source](https://emergent-necessity.org/simulations.html#neural)
    - **Historical description:** analyzes HCP resting-state data for τ-complexity.
    - **Update 2026-12-13:** the source prints a fallback notice and substitutes Gaussian data when loading fails; a generated run is not HCP empirical evidence. The negative-KL label also needs the source-specific correction. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
    
 
 4. [`iit_correlation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/27dc786a2ea3d61a4ed9ff6e2ca339b45874c8d8/Simulationa/iit_correlation.py)
+   - **16 December 2026.** The reported relationship is generated from a prescribed formula. There are 100 synthetic pairs. [Result and source](https://emergent-necessity.org/simulations.html#iit)
    - **Historical description:** generates a κ<sub>R</sub>–Φ correlation plot.
    - **Update 2026-12-13:** the inspected 100 cases are constructed synthetic data. A high correlation does not establish independent IIT or awareness validation. [Evidence](docs/ENT_Documentary_Errata_2026-10-02.md).
     
 
 ## Installation
+
+**Historical setup.** These commands alone cannot reproduce every source run. Use the [current checks and limits](https://emergent-necessity.org/simulations.html) first.
 ```bash
 pip install numpy matplotlib scipy qiskit qiskit-ibm-runtime nilearn
 
@@ -268,7 +286,8 @@ extended pages adds:
 - [ENT Core Metrics & Thresholds](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics)
 - [ENT Simulation Architecture](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa)
 - [ENT Visual Models](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Visualizing-Awareness-Emergence-in-ENT)
-- [White Paper](https://philarchive.org/rec/ALSENT-6)
+- ~~[White Paper](https://philarchive.org/rec/ALSENT-6)~~
+  - **Corrected link label · 16 December 2026.** [Earlier ENT manuscript on PhilArchive](https://philarchive.org/rec/ALSENT-6) · [Archive notes](https://emergent-necessity.org/archive-guide.html) · [Repository White Paper](docs/ENT_White_Paper.pdf) · [White Paper evidence status](https://emergent-necessity.org/paper-status.html#P-33a74b1de7)
 - [Historical trial design · Deep Knowledge Tracing in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf)
   - **16 December 2026.** Original run package unrecovered. [Evidence and proposed new test](docs/integrity-2026-12-16/recover/ENT_Run_Recovery_2026-12-16.md).
 - [ENT Overview on Medium](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)

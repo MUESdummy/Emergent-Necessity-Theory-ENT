@@ -1,4 +1,4 @@
-"""Render human-readable correction views from ent-claims.json (standard library only).
+"""Render human-readable correction views from ent-claims.json and companion registers (standard library only).
 
 Run from any directory. Generated files must be committed with the register.
 This script changes documentation only; it does not fit or recalibrate ENT.
@@ -26,19 +26,25 @@ def table_html():
 
 def page(title, name, body):
     description = 'ENT K84 v4.8, its provisional axioms, source-specific corrections and quantum integrity pause. Universal thresholds and predictive gain remain unestablished.'
+    companion = {'simulations.html': 'Simulationa/results.json', 'archive-guide.html': 'archive-links.json'}.get(name)
+    if name == 'simulations.html':
+        description = 'Checked simulation results, reproducible arithmetic and limits on empirical claims for Emergent Necessity Theory.'
+    if name == 'archive-guide.html':
+        description = 'PhilArchive and PhilPapers records linked to source-specific ENT corrections and the project reading copy on Zenodo.'
+    alternate = f'<link rel="alternate" type="application/json" href="{SITE}/{companion}" title="{E(title)}">' if companion else ''
     schema = {'@context': 'https://schema.org', '@type': 'TechArticle', 'headline': title,
-              'datePublished': '2026-12-13', 'dateModified': DATE, 'url': SITE + '/' + name,
+              'datePublished': '2026-12-16' if companion else '2026-12-13', 'dateModified': DATE, 'url': SITE + '/' + name,
               'isPartOf': {'@type': 'WebSite', 'name': 'Emergent Necessity Theory', 'url': SITE + '/'},
               'description': description, 'about': {'@type':'ScholarlyArticle', 'identifier': K['doi'], 'url': K['url'], 'version': K['version']}, 'citation': [C['details'], Q['review_url']]}
     schema_text = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(description)}">
-<link rel="canonical" href="{SITE}/{name}"><link rel="alternate" type="application/json" href="{SITE}/ent-claims.json" title="ENT claim-status register">
+{alternate}<link rel="canonical" href="{SITE}/{name}"><link rel="alternate" type="application/json" href="{SITE}/ent-claims.json" title="ENT claim-status register">
 <script type="application/ld+json">{schema_text}</script>
 <style>
 body{{font:17px/1.65 system-ui,sans-serif;color:#1e293b;background:#fff;margin:0}}header{{background:#102b46;color:#fff;padding:1.5rem max(1rem,calc((100vw - 1080px)/2))}}header a{{color:#d5f3ff}}nav{{display:flex;gap:1.25rem;flex-wrap:wrap}}main{{max-width:1080px;margin:auto;padding:1.5rem}}h1{{line-height:1.2}}h2,h3{{line-height:1.3}}a{{color:#005b94;overflow-wrap:anywhere}}a:focus-visible{{outline:3px solid #d88b00;outline-offset:3px}}.notice{{border-left:5px solid #b86b00;background:#fff8eb;padding:1rem}}.claim,.paper{{border-top:1px solid #cbd5e1;padding-top:1rem;margin-top:2rem;scroll-margin-top:1rem}}.badge{{font-size:.9rem;background:#eef2f6;padding:.2rem .5rem}}.table-wrap{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.94rem}}th,td{{border:1px solid #cbd5e1;padding:.65rem;vertical-align:top;text-align:left}}th{{background:#eef4f8}}code{{white-space:normal;overflow-wrap:anywhere}}footer{{padding:1.5rem;background:#f1f5f9}}small{{font-size:.88rem}}dt{{font-weight:650;margin-top:.75rem}}dd{{margin-left:0}}blockquote{{margin-left:0;padding-left:1rem;border-left:3px solid #cbd5e1}}li{{margin:.35rem 0}}
-</style></head><body><header><h1>{E(title)}</h1><nav><a href="./">ENT home</a><a href="corrections.html">Current corrections</a><a href="paper-status.html">Every paper and finding</a><a href="ent-claims.json">Machine-readable register</a></nav></header><main>{body}</main><footer>Assessment: {DATE}, Asia/Riyadh. Historical sources and current status are separate. <a href="{REPO}">Repository and revision history</a>.</footer></body></html>'''
+</style></head><body><header><h1>{E(title)}</h1><nav><a href="./">ENT home</a><a href="corrections.html">Current corrections</a><a href="paper-status.html">Every paper and finding</a><a href="simulations.html">Simulation results</a><a href="archive-guide.html">Archive guide</a><a href="ent-claims.json">Machine-readable register</a></nav></header><main>{body}</main><footer>Assessment: {DATE}, Asia/Riyadh. Historical sources and current status are separate. <a href="{REPO}">Repository and revision history</a>.</footer></body></html>'''
 
 def locations_html(f):
     locations = []
@@ -104,6 +110,8 @@ READ = f'<a href="{K["url"]}">K84 v{K["version"]} on Zenodo</a>'
 NOTICE = f'''Earlier reading · {ARCHIVE_MD}  
 **[Current manuscript · K84 v{K["version"]} on Zenodo]({K["url"]})**
 
+[Simulation results]({SITE}/simulations.html) · [Archive guide]({SITE}/archive-guide.html) · [Machine-readable results]({SITE}/Simulationa/results.json)
+
 **Quantum integrity pause · {Q["effective_from"]}.** {Q["scope"]} No replacement threshold has been assigned. [Analysis and reopening conditions]({Q["review_url"]}).
 
 K84 treats its axioms as provisional hypotheses. The methodology tests domain-specific predictions. A confirmed failure applies to every proposition that entails the failed claim. The original thresholds and falsifiers stay on record. [Compare the axioms]({C["details"]}) · [Decisions and tests]({A["decision_record"]}) · [Previous register]({DATA["previous_release"]["url"]}).
@@ -131,7 +139,58 @@ def axiom_views():
     (ROOT/'docs/integrity-2026-12-16/axioms.md').write_text('\n'.join(md))
     return body + '</details></section>'
 
+def simulation_views():
+    sim = json.loads((ROOT/'Simulationa/results.json').read_text())
+    arc = json.loads((ROOT/'archive-links.json').read_text())
+    intro = (f'<p>Earlier reading · {ARCHIVE_HTML}<br><strong>Project reading copy · {READ}</strong></p>'
+             '<p>Apply corrections only where the claim, definition and inputs match. '
+             '<a href="corrections.html#mathematical-review">Mathematical review</a> · '
+             '<a href="corrections.html#quantum-integrity-pause">Quantum integrity pause</a> · '
+             '<a href="corrections.html#axiom-continuity">Axioms and tests</a></p>')
+    body = intro + ('<section class="notice"><h2>What the checks establish</h2><p>' + E(sim['scope']) + '</p>'
+             '<p>The protein run had zero crossings. The IIT pairs were generated with a built-in relationship. '
+             'The neural score has a sign constraint. The quantum script does not parse. '
+             'The original thresholds remain visible. No replacement quantum threshold or physical energy has been established.</p>'
+             '<p><a href="Simulationa/results.json">Results and source hashes in JSON</a> · '
+             f'<a href="{REPO}/tree/main/Simulationa">Source directory</a> · '
+             '<a href="#reproduction">Reproduce the checks</a></p></section>')
+    for label, group in [('The eight archived files', sim['records']), ('Related calculations and papers', sim['related'])]:
+        body += f'<h2>{label}</h2><p>' + ' · '.join(f'<a href="#{s["id"]}">{E(s["title"])}</a>' for s in group) + '</p>'
+        for s in group:
+            body += (f'<section class="paper" id="{s["id"]}"><h3>{E(s["title"])}</h3>'
+                     f'<p>{E(s["interpretation"])}</p><p>Review · ' +
+                     ' · '.join(f'<a href="{E(u)}">{E(u.split("#")[1])}</a>' for u in s['review_urls']) +
+                     '</p><p>Original sources · ' +
+                     ' · '.join(f'<a href="{E(v["source_url"])}">{E(v["path"])}</a>' for v in s['sources']) + '</p></section>')
+    body += ('<section id="reproduction"><h2>Reproduce the numerical checks</h2>'
+             f'<p>From the <a href="{REPO}">repository</a> root, run <code>python Simulationa/check_results.py</code> with Python 3.12 and NumPy 2.3.5. '
+             'The checker verifies source hashes, review links and selected arithmetic. It does not run the archived scripts against hardware or substitute synthetic observations for missing data.</p>'
+             '<p>In these results a missing event time is written as <code>null</code>. A measured zero would mean an event at the initial sample.</p></section>')
+    (ROOT/'simulations.html').write_text(page('ENT simulation results and corrections', 'simulations.html', body))
+    body = intro + ('<section class="notice"><h2>How to read the archive</h2>'
+             f'<p>{E(arc["scope"])}</p><p>The earlier unified manuscript, <a href="#ALSENT-6">ALSENT-6</a>, differs from the '
+             '<a href="paper-status.html#P-33a74b1de7">repository White Paper</a>. '
+             'A later reading choice does not supply missing data or change an earlier prediction.</p>'
+             '<p><a href="archive-links.json">Download the archive links in JSON</a> · '
+             '<a href="paper-status.html">All 35 distinct repository PDFs and their reviews</a></p></section>'
+             '<h2>PhilArchive and PhilPapers</h2><p>' +
+             ' · '.join(f'<a href="#{s["id"]}">{s["id"]}</a>' for s in arc['entries']) + '</p>')
+    for s in arc['entries']:
+        body += (f'<section class="paper" id="{s["id"]}"><h3>{s["id"]} · {E(s["title"])}</h3>'
+                 f'<p><a href="{E(s["archive_url"])}">Original {E(s["title_basis"])}</a> · '
+                 f'<a href="{E(s["correction_url"])}">Related review or companion source</a></p>')
+        if s.get('archive_text_url'):
+            body += f'<p>PDF heading · <a href="{E(s["archive_text_url"])}">{E(s["archive_text_title"])}</a></p>'
+        body += f'<p>{E(s["note"])}</p>'
+        if s['related_paper_ids']:
+            body += '<p>Related repository reviews · ' + ' · '.join(
+                f'<a href="paper-status.html#{p}">{p}</a>' for p in s['related_paper_ids']) + '</p>'
+        body += '</section>'
+    (ROOT/'archive-guide.html').write_text(page('ENT archive guide and paper corrections', 'archive-guide.html', body))
+
+
 def main():
+    simulation_views()
     (ROOT / 'docs').mkdir(exist_ok=True)
     intro_html = f'''<p>Earlier reading · {ARCHIVE_HTML}<br><strong>Current manuscript · {READ}</strong> · 1 November 2025</p>
 <section class="notice" id="quantum-integrity-pause"><h2>Quantum integrity pause · {Q['effective_from']}</h2>
@@ -157,6 +216,9 @@ def main():
         paper_body += f'<section class="paper" id="{p["paper_id"]}"><h2>{E(p["paths"][0])}</h2><p>{E(p["current_status"])}</p><p>Baseline review recorded all {p["physical_pages"]} physical pages. SHA256: <code>{p["sha256"]}</code>. Git blob: <code>{p["git_blob"]}</code>.</p><p>Findings: '
         paper_body += ' · '.join(f'<a href="#{x}">{x}</a>' for x in p['finding_ids']) or 'No separate finding recorded; this is not a validity certificate.'
         paper_body += '</p>'
+        for title, urls in [('Simulation results', p['related_result_urls']), ('Related archive records', p['related_archive_guide_urls'])]:
+            if urls:
+                paper_body += f'<p>{title} · ' + ' · '.join(f'<a href="{E(u)}">{E(u.split("#")[-1])}</a>' for u in urls) + '</p>'
         if p['numerical_claim_ids']:
             paper_body += '<p>Related numerical entries: ' + ' · '.join(f'<a href="corrections.html#{x}">{x}</a>' for x in p['numerical_claim_ids']) + '</p>'
         paper_body += '</section>'

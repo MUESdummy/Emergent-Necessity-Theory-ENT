@@ -5,6 +5,8 @@
 Earlier reading · ~~[Unity V3](https://zenodo.org/records/15939045)~~ · ~~[Unity v4](https://zenodo.org/records/16409084)~~  
 **[Current manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**
 
+[Simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
+
 **Quantum integrity pause · 2026-12-16.** Historical quantum results are excluded from claims of observed phase transitions, empirical calibration, hardware validation and predictive performance. This also applies to cross-domain conclusions that count them as confirming evidence. No replacement threshold has been assigned. [Analysis and reopening conditions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/quantum/quantum_review.md).
 
 K84 treats its axioms as provisional hypotheses. The methodology tests domain-specific predictions. A confirmed failure applies to every proposition that entails the failed claim. The original thresholds and falsifiers stay on record. [Compare the axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axioms.md) · [Decisions and tests](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/README.md) · [Previous register](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json).

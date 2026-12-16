@@ -1,0 +1,236 @@
+{
+  "review_date": "2026-12-16",
+  "scope": "Publicly indexed PhilArchive and PhilPapers records and PDF excerpts. This index points to related project reviews. It does not certify file identity, current archive versions, live link availability, completeness or changes to external records. Apply a correction only to the same statement, inputs and definitions. Line breaks in titles are normalized.",
+  "project_reading_copy": "https://doi.org/10.5281/zenodo.17517075",
+  "review_url": "https://emergent-necessity.org/corrections.html#mathematical-review",
+  "entry_count": 19,
+  "entries": [
+    {
+      "id": "ALSENT",
+      "archive_url": "https://philarchive.org/rec/ALSENT",
+      "title": "An Emergent Necessity: A Universal Coherence Threshold for Structured Reality",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-e0964455ba"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#P-e0964455ba",
+      "note": "Check the 2.18 TeV scale and gravity units. ALSENT and ALSENT-6 are separate archive identifiers.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSENT"
+    },
+    {
+      "id": "ALSENT-2",
+      "archive_url": "https://philarchive.org/archive/ALSENT-2",
+      "title": "ENT: Addressing Time Materialization, Necessity, and Hierarchical Structure",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-d78ae1775f"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EXT-P01",
+      "note": "Review the physical units in the phase 2.1 analysis.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSENT-2"
+    },
+    {
+      "id": "ALSENT-3",
+      "archive_url": "https://philarchive.org/archive/ALSENT-3",
+      "title": "Emergent Necessity Theory: A Cross-Domain Simulation of Structural Coherence Thresholds",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-b736ed8ee6"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EMP-034",
+      "note": "The simulated curves cannot establish empirical cutoffs.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSENT-3"
+    },
+    {
+      "id": "ALSENT-4",
+      "archive_url": "https://philpapers.org/rec/ALSENT-4",
+      "title": "ENT: Structural Thresholds and Symbolic Recursion in Consciousness Emergence",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-24d4c3f3c3"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EMP-007",
+      "note": "The indexed PDF heading differs from the record title. For matching Eq. 4 inputs, the corrected values are 0.008 for GPT-4 and 13.5 for MUES AEFL.",
+      "archive_text_url": "https://philarchive.org/archive/ALSENT-4",
+      "archive_text_title": "Emergent Necessity Theory: A Framework for Structural Coherence and Consciousness Thresholds",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSENT-4"
+    },
+    {
+      "id": "ALSENT-5",
+      "archive_url": "https://philarchive.org/archive/ALSENT-5",
+      "title": "Emergent Necessity Theory — Structural Thresholds and Symbolic Recursion in Consciousness Emergence",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-24d4c3f3c3"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EMP-007",
+      "note": "The same Table 1 inputs give 0.008 and 13.5 under Eq. 4. Do not count the two records as independent replications.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSENT-5"
+    },
+    {
+      "id": "ALSENT-6",
+      "archive_url": "https://philarchive.org/rec/ALSENT-6",
+      "title": "Emergent Necessity Theory: Structural Coherence Thresholds Across Neural, Symbolic, and Physical Domains",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-6838ff0483"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#FORMAL-UNITY-02",
+      "note": "Earlier unified manuscript. The quantum criterion 0.2 and QAOA cutoff 1.5 lack a calibrated conversion. Cite the repository White Paper and K84 separately.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSENT-6"
+    },
+    {
+      "id": "ALSAEN",
+      "archive_url": "https://philarchive.org/archive/ALSAENv4",
+      "title": "Emergent Necessity Theory: A Universal Coherence Threshold for Structured Reality",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-69c90829ce"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EMP-036",
+      "note": "The link identifies v4. Compare each constituent separately with the repository compilation. The first heading alone does not establish equivalent contents.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSAEN"
+    },
+    {
+      "id": "ALSECT",
+      "archive_url": "https://philarchive.org/archive/ALSECT",
+      "title": "Emergent Necessity Theory: Coherence Thresholds for Structured Reality & Consciousness",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-244b6056d1"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EMP-030",
+      "note": "The information ratio and QAOA objective require separate operational definitions.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSECT"
+    },
+    {
+      "id": "ALSJOC",
+      "archive_url": "https://philarchive.org/rec/ALSJOC",
+      "title": "Justification of Critical Coherence Thresholds in Emergent Necessity Theory: A Framework of Scientific Humility",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-ba68965324"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#P-ba68965324",
+      "note": "Check the proposed 0.2 quantum cutoff and its assumptions before comparing it to the QAOA score.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSJOC"
+    },
+    {
+      "id": "ALSTTC",
+      "archive_url": "https://philarchive.org/archive/ALSTTC",
+      "title": "The Temporal Cascade Hypothesis: A Falsifiable Collapse Model within Emergent Necessity Theory",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-97bc6088e3"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EXT-T01",
+      "note": "Check the counterexample to sustained-overload monotonicity against the exact equations in the cited version.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ALSTTC"
+    },
+    {
+      "id": "AESEAM",
+      "archive_url": "https://philpapers.org/archive/AESEAM.pdf",
+      "title": "Ethical Structurism: A Falsifiable Framework for Symbolic Accountability in AI Systems",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-e620015e2a"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#P-e620015e2a",
+      "note": "Do not transfer a working AI threshold to SERI without independent calibration.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#AESEAM"
+    },
+    {
+      "id": "ENTASA",
+      "archive_url": "https://philarchive.org/rec/ENTASA",
+      "title": "A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics.",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-62b160f7b8"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#FORMAL-UNIFYING-01",
+      "note": "Check the sign and domain of the negative KL expression before interpreting positive scores.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ENTASA"
+    },
+    {
+      "id": "ENTOBC",
+      "archive_url": "https://philpapers.org/rec/ENTOBC",
+      "title": "Emergent Necessity Theory (ENT): A framework of scientific pragmatism for structural coherence across systems.",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-5ef9f38efb"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#P-5ef9f38efb",
+      "note": "Abstract overlap only. The title differs from K84. Do not attribute K84 equations, data or figures to this record without direct verification.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#ENTOBC"
+    },
+    {
+      "id": "EACPKO",
+      "archive_url": "https://philarchive.org/archive/EACPKO",
+      "title": "ENT Stage-1: A Cross-Domain, Falsifiable Coherence Ratio Validated on All Eligible Datasets",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-bbd06dff68"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EMP-016",
+      "note": "Check for populated outcome tables before describing the protocol as validated.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#EACPKO"
+    },
+    {
+      "id": "TCCPUY",
+      "archive_url": "https://philarchive.org/rec/TCCPUY",
+      "title": "The Coherence Corridor Hypothesis in ENT: A Probable Window for Structural Awareness",
+      "title_basis": "indexed record",
+      "related_paper_ids": [],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#WEB-014",
+      "note": "External review only. The proposed corridor lacks a demonstrated invariance result.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#TCCPUY"
+    },
+    {
+      "id": "PAOQVJ",
+      "archive_url": "https://philarchive.org/rec/PAOQVJ",
+      "title": "Practical Applicability of Emergent Necessity Theory (ENT): A Coherence-Threshold Framework for Cross-Domain Science",
+      "title_basis": "indexed record",
+      "related_paper_ids": [
+        "P-1a7b198dce"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#FORMAL-PRACTICAL-01",
+      "note": "Check the scale transformation when epsilon is held fixed.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#PAOQVJ"
+    },
+    {
+      "id": "TITCKS",
+      "archive_url": "https://philarchive.org/archive/TITCKS",
+      "title": "The Interface Threshold Hypothesis for Human Experience — A Complex Systems Extension of Emergent Necessity Theory",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-56f1a6b579",
+        "P-d89c8bb88b"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EXT-H01",
+      "note": "Two related repository copies. Verify the version and any attribution of peer review separately.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#TITCKS"
+    },
+    {
+      "id": "PROSVS",
+      "archive_url": "https://philarchive.org/archive/PROSVS",
+      "title": "SERI v0.1: Structural Ethics Readiness Index for LLM Systems",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [],
+      "correction_url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f9342dcf82b81d8399c69a0d46bde14ac9507724",
+      "note": "SERI companion. Synthetic demonstrations do not show performance on independent model failures.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#PROSVS"
+    },
+    {
+      "id": "TZAVWJ",
+      "archive_url": "https://philarchive.org/archive/TZAVWJ",
+      "title": "Tau–Stress Zones: A Complete ENT-Consistent, Falsifiable Environmental–Neurodynamics Hypothesis",
+      "title_basis": "indexed PDF heading",
+      "related_paper_ids": [
+        "P-eb94b4df96"
+      ],
+      "correction_url": "https://emergent-necessity.org/paper-status.html#EXT-Z01",
+      "note": "Check the frequency bands and scoring rule before comparing variant results.",
+      "guide_url": "https://emergent-necessity.org/archive-guide.html#TZAVWJ"
+    }
+  ]
+}

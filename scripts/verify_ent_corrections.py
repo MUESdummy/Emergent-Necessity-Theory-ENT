@@ -122,12 +122,12 @@ e=np.linalg.eigvalsh(rho); spectral=float(-np.sum(e[e>0]*np.log(e[e>0])))
 assert math.isclose(elementwise,2*math.log(2)) and spectral == 0
 passed('Quantum entropy expression and endpoint identity', {'source_elementwise_log_expression':elementwise,'spectral_pure_state_entropy':spectral,'terminal_ratio_identity':'tau_last/tau_last=1 whenever tau_last is finite and nonzero; not independent threshold estimation.'})
 
-generated=['corrections.html','paper-status.html','docs/ENT_Public_Corrections_2026-12-13.md','docs/ENT_Paper_Status_2026-12-13.md']
+generated=['simulations.html','archive-guide.html','corrections.html','paper-status.html','docs/ENT_Public_Corrections_2026-12-13.md','docs/ENT_Paper_Status_2026-12-13.md']
 generated.append('docs/integrity-2026-12-16/axioms.md')
 before={n:(ROOT/n).read_bytes() for n in generated}
 subprocess.run([sys.executable,str(ROOT/'scripts/build_ent_corrections.py')],check=True)
 assert all((ROOT/n).read_bytes()==v for n,v in before.items())
-passed('Generated human and machine views agree', 'The same register regenerates all five committed human-readable views without a byte difference.')
+passed('Generated human and machine views agree', 'The checked registers regenerate all seven committed human-readable views without a byte difference.')
 
 class Links(HTMLParser):
     def __init__(self):
@@ -138,7 +138,7 @@ class Links(HTMLParser):
         if 'id' in a: self.ids.append(a['id'])
         if tag=='a' and 'href' in a:self.links.append(a['href'])
 
-htmls={n:Links() for n in ['index.html','corrections.html','paper-status.html']}
+htmls={n:Links() for n in ['index.html','corrections.html','paper-status.html','simulations.html','archive-guide.html']}
 for n,p in htmls.items():
     p.feed((ROOT/n).read_text());assert len(set(p.ids))==len(p.ids),n
 for n,p in htmls.items():
@@ -151,7 +151,7 @@ for n,p in htmls.items():
         assert target.exists(),(n,link)
         if u.fragment and target.name in htmls:
             assert u.fragment in htmls[target.name].ids,(n,link)
-release_files=generated+['ent-claims.json','docs/ENT_Correction_Method_2026-12-13.md']
+release_files=generated+['archive-links.json','Simulationa/README.md','Simulationa/results.json','Simulationa/check_results.py','ent-claims.json','docs/ENT_Correction_Method_2026-12-13.md']
 A = ROOT / 'docs/integrity-2026-12-16'
 release_files += [str(item.relative_to(ROOT)) for item in A.rglob('*') if item.suffix in ('.md','.py','.csv','.json')]
 for n in release_files:
@@ -174,7 +174,9 @@ for fname, parsed in htmls.items():
         assert old['is_current_manuscript'] is False
         assert '<del><a href="'+old['url']+'"' in text
         assert '~~[' in (ROOT/'README.md').read_text().split(old['url'])[0].splitlines()[-1]
-    if fname!='index.html':
+    if fname in ['simulations.html','archive-guide.html']:
+        assert 'corrections.html#quantum-integrity-pause' in parsed.links
+    elif fname!='index.html':
         assert {'quantum-integrity-pause','axiom-continuity'} <= set(parsed.ids)
         assert C['details'] in parsed.links and Q['review_url'] in parsed.links
 assert all(f['status_date'] in ['2026-12-13','2026-12-16'] for f in D['findings'])
@@ -254,7 +256,27 @@ assert results['vacuum']['selected'] == 2642
 rows = {item['id']:item for item in review['items']}
 assert abs(results['vacuum']['population_fraction'] - rows['ENT-MATH-05']['population']['selection_probability_approx']) < 1e-12
 assert abs(results['gravity_numerical_quotient'] / rows['ENT-MATH-01']['grid_quotient_unmapped'] - 1) < 1e-10
-passed('Appendix evidence consistency', '15 test cases, source and output hashes, local Markdown links and archived diagnostics checked. All 143 earlier findings preserved. Eight additional mathematical checks, two new K84 findings and the amended ratio comparison verified. Rerun the two SciPy scripts separately for earlier numerical experiments.')
+sim = json.loads((ROOT/'Simulationa/results.json').read_text())
+arc = json.loads((ROOT/'archive-links.json').read_text())
+assert len(sim['records']) == 8 and len(sim['related']) == 8
+assert {p['paper_id'] for p in sim['paper_index']} == set(paper_ids)
+assert sim['derived_energy_TeV'] is None and sim['changes_to_historical_thresholds'] is False
+assert sim['independent_empirical_validation'] is False and sim['quantum_status'] == 'integrity_pause'
+assert len(arc['entries']) == arc['entry_count'] == 19
+assert arc['project_reading_copy'] == K['url'] == sim['current_reading']
+for item in arc['entries']:
+    assert item['id'] in htmls['archive-guide.html'].ids
+    assert item['archive_url'] in htmls['archive-guide.html'].links
+    assert set(item['related_paper_ids']) <= set(paper_ids)
+for item in sim['records']+sim['related']:
+    assert item['id'] in htmls['simulations.html'].ids
+for name,page in htmls.items():
+    for link in page.links:
+        u=urlsplit(link)
+        if u.hostname=='emergent-necessity.org' and u.fragment and u.path[1:] in htmls:
+            assert u.fragment in htmls[u.path[1:]].ids,(name,link)
+subprocess.run([sys.executable,str(ROOT/'Simulationa/check_results.py')],check=True,stdout=subprocess.PIPE)
+passed('Appendix evidence consistency', '15 test cases, source and output hashes, local Markdown links and archived diagnostics checked. All 143 earlier findings preserved. Eight additional mathematical checks, two new K84 findings and the amended ratio comparison verified. Rechecked 43 simulation and paper paths, 10 numerical groups and 19 archive guides. Rerun the two SciPy scripts separately for earlier numerical experiments.')
 assert len(checks)==16
 result={'release_id':D['release_id'],'assessment_date':D['assessment_date'],'environment':{'python':platform.python_version(),'numpy':np.__version__},'checkpoints':checks,'limitations':['These 16 checkpoints verify this documentary correction and the explicitly identified mathematics; they do not certify all ENT principles.','The legacy repository Python workflow already failed at the baseline Quantum_validation.py syntax error; no historical executable or workflow is silently repaired or disabled.','Independent empirical calibration and external peer review remain separate tasks.']}
 out.parent.mkdir(parents=True,exist_ok=True)
