@@ -1,4 +1,4 @@
-"""Meaningful documentary and mathematical checks for the 2026-12-13 correction.
+"""Meaningful documentary and mathematical checks for the 2026-12-16 documentary update.
 
 Python 3.12 / NumPy 2.3.5 is the recorded reproduction environment.
 These checks do not validate ENT empirically or repair legacy executables.
@@ -98,7 +98,7 @@ passed('Hamiltonian and claimed-state consistency', {'spectrum':eig.tolist(),'ma
 gpt = Fraction(800,100)*Fraction(1,10)*Fraction(1,100)
 mues = Fraction(500,100)*Fraction(9,10)*3
 assert gpt == Fraction(1,125) and mues == Fraction(27,2)
-passed('STSR table arithmetic', {'GPT4_from_printed_inputs':float(gpt),'MUES_from_printed_inputs':float(mues),'scope':'Illustrative calculations only, not measured performance or consciousness.'})
+passed('STSR table arithmetic', {'GPT4_from_printed_inputs':float(gpt),'MUES_from_printed_inputs':float(mues),'scope':'Recomputed from the printed inputs. The claimed empirical anchors have unverified provenance.'})
 
 grid=np.linspace(0,10,1000); sigma=1.5
 gauss=np.exp(-(grid-5)**2/(2*sigma**2))
@@ -123,10 +123,11 @@ assert math.isclose(elementwise,2*math.log(2)) and spectral == 0
 passed('Quantum entropy expression and endpoint identity', {'source_elementwise_log_expression':elementwise,'spectral_pure_state_entropy':spectral,'terminal_ratio_identity':'tau_last/tau_last=1 whenever tau_last is finite and nonzero; not independent threshold estimation.'})
 
 generated=['corrections.html','paper-status.html','docs/ENT_Public_Corrections_2026-12-13.md','docs/ENT_Paper_Status_2026-12-13.md']
+generated.append('docs/integrity-2026-12-16/axioms.md')
 before={n:(ROOT/n).read_bytes() for n in generated}
 subprocess.run([sys.executable,str(ROOT/'scripts/build_ent_corrections.py')],check=True)
 assert all((ROOT/n).read_bytes()==v for n,v in before.items())
-passed('Generated human and machine views agree', 'The same register regenerates all four committed human-readable views without a byte difference.')
+passed('Generated human and machine views agree', 'The same register regenerates all five committed human-readable views without a byte difference.')
 
 class Links(HTMLParser):
     def __init__(self):
@@ -151,13 +152,91 @@ for n,p in htmls.items():
         if u.fragment and target.name in htmls:
             assert u.fragment in htmls[target.name].ids,(n,link)
 release_files=generated+['ent-claims.json','docs/ENT_Correction_Method_2026-12-13.md']
+A = ROOT / 'docs/integrity-2026-12-16'
+release_files += [str(item.relative_to(ROOT)) for item in A.rglob('*') if item.suffix in ('.md','.py','.csv','.json')]
 for n in release_files:
     t=(ROOT/n).read_text()
     assert not re.search(r'libfile_|/workspace/|[?&]token=|turn\d+(?:search|view)',t),n
 passed('Public links, anchors and privacy boundary', 'All local links/anchors resolve and table headers have explicit scope attributes. Generated release files contain no private file IDs, scratch paths, signed token URLs or tool citation IDs.')
 
-result={'release_id':D['release_id'],'assessment_date':D['assessment_date'],'environment':{'python':platform.python_version(),'numpy':np.__version__},'checkpoints':checks,'limitations':['These 12 checkpoints verify this documentary correction and the explicitly identified mathematics; they do not certify all ENT principles.','The legacy repository Python workflow already failed at the baseline Quantum_validation.py syntax error; no historical executable or workflow is silently repaired or disabled.','Independent empirical calibration and external peer review remain separate tasks.']}
-out=ROOT/'docs/data/ENT_Correction_Verification_2026-12-13.json'
+K = D['current_manuscript']
+Q = D['quantum_integrity_pause']
+C = D['axiom_continuity']
+assert K['designation']=='K84' and K['version']=='4.8'
+assert K['url']=='https://doi.org/10.5281/zenodo.17517075'
+assert K['sha256']==next(p['sha256'] for p in D['papers'] if p['paper_id']==K['paper_id'])
+assert K['sha256']=='81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88'
+assert {v['url'].split('/')[-1] for v in K['earlier_reading']}=={'15939045','16409084'}
+for fname, parsed in htmls.items():
+    text=(ROOT/fname).read_text()
+    assert K['url'] in parsed.links
+    for old in K['earlier_reading']:
+        assert old['is_current_manuscript'] is False
+        assert '<del><a href="'+old['url']+'"' in text
+        assert '~~[' in (ROOT/'README.md').read_text().split(old['url'])[0].splitlines()[-1]
+    if fname!='index.html':
+        assert {'quantum-integrity-pause','axiom-continuity'} <= set(parsed.ids)
+        assert C['details'] in parsed.links and Q['review_url'] in parsed.links
+assert all(f['status_date'] in ['2026-12-13','2026-12-16'] for f in D['findings'])
+passed('Current and historical records', 'K84 identity and SHA-256 match. Both earlier links retained and struck through. Notice anchors and dated records present.')
+
+fields=['claim_id', 'quantity', 'source_reported_values', 'units', 'source_role', 'definition', 'sources']
+projection=[{k:x.get(k) for k in fields} for x in D['numerical_claims']['claims']]
+assert hashlib.sha256(json.dumps(projection,sort_keys=True).encode()).hexdigest()=='516f0bd496b492d32fff93a6e0cbdfd3ecc14f52ae2f565f8d994009eb2b8545'
+assert Q['status']=='active' and Q['evidence_eligible'] is False and Q['expires'] is None
+assert Q['replacement_cutoff'] is None and Q['current_calibrated_quantum_cutoff'] is None
+qids={c for c in claim_ids if c.startswith('ENT-Q-')} | {'ENT-PUB-003'}
+assert len(qids)==8 and set(Q['directly_annotated_claim_ids'])==qids
+for qid in qids:
+    c=claim_by_id[qid]
+    assert c['empirical_use']=='integrity_pause' and c['eligible_for_empirical_confirmation'] is False
+    assert c['integrity_notice']==Q['public_notice']
+assert C['historical_cutoffs_changed'] is False and C['universal_claim_confirmed'] is False
+assert [x['id'] for x in C['axioms']]==['K84-A1','K84-A2','K84-A3','K84-A4']
+assert len(C['source_commitments'])==3
+passed('Historical values and failure rules', '24 original entries match the archived projection of names, values, units, roles, definitions and source IDs. Eight quantum entries carry the pause. Four K84 hypotheses and failure-rule comparison remain explicit.')
+
+lo,hi=Fraction(1,10),Fraction(18,10)
+assert (lo+hi)/2==Fraction(95,100)<1
+assert (lo**2+hi**2)/2==Fraction(1625,1000)>1
+assert Fraction(99,50)==Fraction(132,100)*Fraction(3,2)
+assert (Fraction(99,50)-Fraction(3,2))/(2-Fraction(3,2))==Fraction(96,100)
+assert int(np.argmax(np.array([False, False]))) == 0
+assert Fraction(17,8)/(Fraction(2**2,4)+Fraction(1,16))==Fraction(5,8)/(Fraction(1,4)+Fraction(1,16))==2
+assert Fraction(17,8)>2 and Fraction(5,8)<1
+passed('Decision and instrument counterexamples', 'Quadratic re-expression preserves both instantaneous decisions and flips the mean gate. Conditional ratio bound, empty crossing mask and equal-score oscillator pair checked.')
+
+def read(name):
+    return json.loads((A/name).read_text())
+def sha(name):
+    return hashlib.sha256((A/name).read_bytes()).hexdigest()
+matrix=read('falsifiers/falsifier_matrix.json')
+assert len({x['claim_id'] for x in matrix['records']})==len(matrix['records'])==15
+assert matrix['source_sha256']==sha('falsifiers/'+matrix['source_appendix'])
+osc=read('falsifiers/results/oscillator_result.json')
+assert osc['csv_sha256']==sha('falsifiers/results/oscillator_cases.csv')
+assert osc['script_sha256']==sha('falsifiers/oscillator_check.py')
+assert osc['rows']==992 and osc['minimum_errors_increasing_scalar_threshold']==80
+assert osc['minimum_errors_any_deterministic_scalar_classifier']==12
+for item in read('quantum/quantum_sources.json')['files']:
+    assert hashlib.sha256((ROOT/item['file']).read_bytes()).hexdigest()==item['sha256']
+for item in read('recover/ENT_Run_Recovery_2026-12-16.json')['source_files']:
+    b=(ROOT/item['name']).read_bytes()
+    assert hashlib.sha1(b'blob '+str(len(b)).encode()+bytes(1)+b).hexdigest()==item['git_sha1']
+quantum=read('quantum/quantum_results.json')
+assert quantum['new_observations']==0 and quantum['historical_optimizer_recovered'] is False
+cross=next(e for e in quantum['circuit']['selected_angles'] if abs(e['q']-1.5)<1e-10)
+assert abs(cross['contrast']-49/64)<1e-12 and abs(cross['dephased_contrast'])<1e-12
+assert abs(cross['q']-cross['dephased_q'])<1e-12
+out=ROOT/'docs/data/ENT_Correction_Verification_2026-12-16.json'
+for md in A.rglob('*.md'):
+    for u in re.findall(r'\]\(([^)]+)\)',md.read_text()):
+        if not urlsplit(u).scheme and not u.startswith('#'):
+            dest=(md.parent/unquote(urlsplit(u).path)).resolve()
+            assert dest==out or dest.exists(),(md,u)
+passed('Appendix evidence consistency', '15 test cases, source and output hashes, local Markdown links and archived diagnostic results checked. Rerun the two SciPy scripts separately for numerical reproduction.')
+assert len(checks)==16
+result={'release_id':D['release_id'],'assessment_date':D['assessment_date'],'environment':{'python':platform.python_version(),'numpy':np.__version__},'checkpoints':checks,'limitations':['These 16 checkpoints verify this documentary correction and the explicitly identified mathematics; they do not certify all ENT principles.','The legacy repository Python workflow already failed at the baseline Quantum_validation.py syntax error; no historical executable or workflow is silently repaired or disabled.','Independent empirical calibration and external peer review remain separate tasks.']}
 out.parent.mkdir(parents=True,exist_ok=True)
 out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'status':'pass','checkpoints':len(checks),'environment':result['environment'],'report':str(out.relative_to(ROOT))}))

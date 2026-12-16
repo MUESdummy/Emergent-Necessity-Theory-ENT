@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-16",
+  "scope": "Historical claim, adverse observation and conditional disposition. These plans do not assert that every falsifier has occurred.",
+  "source_appendix": "ENT_falsification_and_prediction.md",
+  "source_sha256": "5c436f91c13e6ebd4c19454e083a928cd7252bd86b75216bc6425ede987d797f",
+  "new_empirical_observations": 0,
+  "sources": {
+    "word": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/Manuscript%20ENT%20_final%20%285%2984.%20.docx",
+    "zenodo": "https://doi.org/10.5281/zenodo.17517075",
+    "sign": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md",
+    "register": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json",
+    "wiki": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Formal-Axioms/358ad8200586f49c8a3e9d313e6090e700d9691c",
+    "july": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/ENT_Cross%20Domain%20Simulations.%20V2.%20.pdf",
+    "just": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/Simulationa/Why%20Tau%20Thresh_Scientific%20Humility%20Framwork.%20.pdf",
+    "practical": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/ENT%20Practical%20Application.%20.pdf",
+    "ethics": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf",
+    "stsr": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf",
+    "dkt": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/ENT_DKT.pdf",
+    "stage": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/Cross_domain_ent%20%28last.%29.pdf",
+    "tch": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/The%20Temporal%20Cascade%20Hypothesis%E2%80%94%20ENT.pdf",
+    "interface": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/Human%20Interface%20Hypothesis%E2%80%94%20ENT..pdf",
+    "seven": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/7-Constraints",
+    "dimensions": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ENT_Emergent_Dimensionality_and_Necessity_Audit.md",
+    "ha": "https://arxiv.org/pdf/2004.05252#page=9",
+    "brier": "https://viterbi-web.usc.edu/~shaddin/teaching/cs699fa17/docs/Brier50.pdf",
+    "hoeffding": "https://www.cs.rpi.edu/academics/courses/spring06/random/hoefding.pdf#page=4"
+  },
+  "records": [
+    {
+      "claim_id": "K84_PRIOR",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign"
+      ],
+      "historical_claim": "K84 §2 A1, ¶17. Formation requires prior attainment of minimum coherence.",
+      "adverse_test_or_observation": "F(t) with no qualifying attainment from a justified start or reset through the required history. Specify whether attainment must strictly precede t.",
+      "scope_and_action": "Withdraw the affected deterministic prior-necessity claim if established. A later fall below the cutoff alone leaves this question open."
+    },
+    {
+      "claim_id": "K84_BICONDITIONAL",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign",
+        "wiki"
+      ],
+      "historical_claim": "K84 §3.3 ¶¶68–79 and wiki A1. A biconditional at the same time, if read literally.",
+      "adverse_test_or_observation": "Outcome present below cutoff defeats necessity. Outcome absent at or above cutoff defeats sufficiency. Apply the test separately to the stated endpoint in each source.",
+      "scope_and_action": "Either defeats the matching biconditional. Adding a lag, dwell or second threshold afterward creates a new hypothesis."
+    },
+    {
+      "claim_id": "K84_ENTRY_MAINTENANCE",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign"
+      ],
+      "historical_claim": "K84 §3.6 ¶106, §9 ¶270. Entry below the cutoff is excluded. The conclusion also links below-threshold readings to collapse.",
+      "adverse_test_or_observation": "Formation below cutoff challenges the entry statement. Continued persistence below the cutoff challenges instantaneous maintenance. A timed exit model must be tested against its own deadline.",
+      "scope_and_action": "Preserve both tests. A model that allows different exit and entry paths cannot silently replace a failed instantaneous equivalence."
+    },
+    {
+      "claim_id": "K84_INSTRUMENT",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign"
+      ],
+      "historical_claim": "K84 §2 A2 ¶18. A measurable score depends on symbolic entropy and recursive depth.",
+      "adverse_test_or_observation": "With a fixed deterministic map, identical complete inputs and independently incompatible target values contradict that map. Excessive measurement variation defeats the specified reliability claim.",
+      "scope_and_action": "Specify estimators, sign, units and admissible inputs. A score calculated from its own definition cannot independently prove that it measures the intended construct."
+    },
+    {
+      "claim_id": "K84_OVERLOAD",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign"
+      ],
+      "historical_claim": "K84 §2 A3 ¶19. Accumulated unresolved pressure beyond capacity forces reorganization.",
+      "adverse_test_or_observation": "Sustained overload with no independent reorganization by a prespecified deadline defeats that bounded version. A trajectory that never reorganizes under the assumptions would defeat an unbounded deterministic version.",
+      "scope_and_action": "A finite delay cannot disprove an unlimited eventuality. A deadline or probabilistic hazard is a prospective addition."
+    },
+    {
+      "claim_id": "K84_UNIVERSALITY",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign"
+      ],
+      "historical_claim": "K84 §2 A4 ¶¶20–21 and §§8.3, 9 ¶¶261–265, 270. Domain-specific thresholds have a universal phase-like role.",
+      "adverse_test_or_observation": "An in-scope domain that demonstrably violates the specified universal property under the permitted measurement model. For a claimed minimum step, an adequately precise upper bound below that minimum defeats that step.",
+      "scope_and_action": "Narrow or withdraw the failed universal claim. A single failed proxy defeats just that proxy unless it was obligatory. An unlimited right to invent new scores after observing failures makes the existential claim untestable."
+    },
+    {
+      "claim_id": "K84_HYSTERESIS",
+      "source_keys": [
+        "word",
+        "zenodo",
+        "sign"
+      ],
+      "historical_claim": "K84 §§3.3–3.4, 6.4. Hysteresis is a named falsifier of the asserted phase-like behavior.",
+      "adverse_test_or_observation": "Controlled rising and falling paths, with matched forcing and varied rates, exclude effects larger than a justified minimum. Test memory separately from lag and finite sampling.",
+      "scope_and_action": "Revise the affected hysteresis claim and any conclusion that requires it. Lack of significance alone is inconclusive. Other mechanisms can exhibit a transition without hysteresis."
+    },
+    {
+      "claim_id": "JULY_DOMAIN_TESTS",
+      "source_keys": [
+        "july",
+        "just"
+      ],
+      "historical_claim": "July simulation §6 and Justification §4.1. Named neural, AI and quantum counterexamples.",
+      "adverse_test_or_observation": "The July paper identifies unconsciousness above 0.5, reasoning before threshold, or persisting superposition below 0.2. The Justification paper repeats the neural and quantum tests.",
+      "scope_and_action": "Preserve the source-specific tests. A behavioral response alone cannot settle an awareness claim. The proposed integrity pause covers empirical use of the quantum claims. No conversion to a QAOA score follows."
+    },
+    {
+      "claim_id": "ETHICS_AI",
+      "source_keys": [
+        "ethics"
+      ],
+      "historical_claim": "Ethical Structurism pp. 2–3. A provisional AI score near 0.6 together with sustained effective resilience above one signals persistence.",
+      "adverse_test_or_observation": "Check absence of threshold behavior, absence of independent persistence despite the joint trigger, and inflation by artifacts. An incremental forecast comparison is a separate prospective test.",
+      "scope_and_action": "Test the conjunction on its original instrument. Separate a precautionary review policy from predictions of correctness, safety or agency."
+    },
+    {
+      "claim_id": "STSR_GATE",
+      "source_keys": [
+        "stsr"
+      ],
+      "historical_claim": "STSR §§2–3 and Table 1. The gate is tied to a stronger claim about consciousness.",
+      "adverse_test_or_observation": "A gated quantity falls to zero by construction. It cannot test the same gate as an empirical law.",
+      "scope_and_action": "Retain the defined computation. The consciousness claim lacks a separately established endpoint. Table arithmetic and empirical provenance need separate decisions."
+    },
+    {
+      "claim_id": "DKT_ENDPOINT",
+      "source_keys": [
+        "dkt"
+      ],
+      "historical_claim": "DKT §§2.1, 4. Awareness-like behavior is defined through threshold and stability, then proposed as observable below threshold.",
+      "adverse_test_or_observation": "A below-threshold positive is excluded by that definition. Independent outcomes could expose a failure. A better entropy-only baseline challenges the forecasting comparison.",
+      "scope_and_action": "Preserve the original definitional limitation. A blinded external label would be a new test. Do not count an impossible counterexample as support."
+    },
+    {
+      "claim_id": "STAGE1_RULE",
+      "source_keys": [
+        "stage"
+      ],
+      "historical_claim": "Stage-1 §§2, 3.5, 4–6. Reliability, incremental gain, direction and shuffle controls.",
+      "adverse_test_or_observation": "Section 2 specifies failure if all EEG reliability sets fall below 0.50, or all incremental deltas fall below 0.02 with equivalence. Section 6 also discusses individual failures.",
+      "scope_and_action": "Report each task and the aggregate rules separately. Failure of one task is not identical to failure of all tasks. Record controls and estimates. Missing rows leave historical outcomes unverified."
+    },
+    {
+      "claim_id": "TCH_STRESS",
+      "source_keys": [
+        "tch"
+      ],
+      "historical_claim": "Temporal Cascade §4.1 and Appendix B. Sustained overload ensures nondecreasing stress.",
+      "adverse_test_or_observation": "With positive multiplier one and capacity one, loads 3 then 2 give cumulative overload 2 then 3 and stress 8 then 3. Both load ratios meet the margin of one above unity.",
+      "scope_and_action": "Withdraw unconditional monotonicity. The exact condition is that cumulative overload times the squared excess ratio does not decrease. This counterexample alone does not resolve K84 A3."
+    },
+    {
+      "claim_id": "ENT_MINIMALITY",
+      "source_keys": [
+        "seven",
+        "dimensions"
+      ],
+      "historical_claim": "Seven constraints and dimensionality audit §§2–9. Independence, minimality and representation invariance.",
+      "adverse_test_or_observation": "With fixed positive c, τ and τ/c are dependent. A permitted change of representation that reverses the conclusion defeats the stated invariance.",
+      "scope_and_action": "Preserve the research checklist. Declare allowed transformations, target and perturbation law. A finite ablation cannot by itself prove a universal dimension."
+    },
+    {
+      "claim_id": "INTERFACE",
+      "source_keys": [
+        "interface"
+      ],
+      "historical_claim": "Interface hypothesis §§7.1–7.3. Report similarity and interface constraints.",
+      "adverse_test_or_observation": "Independence correction eliminates structure, or cultural exposure predicts similarity better under the specified comparison. Section 7.2 distinguishes weakening evidence. Section 7.3 also treats absence of coupling between stress proxies and distortion as a potential in-principle falsifier.",
+      "scope_and_action": "Count contrary evidence against the interface extension. A broader universal statement also fails if it entails the exact failed proposition in that domain."
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "new_observations": 0,
+  "historical_optimizer_recovered": false,
+  "scope": "Ideal mathematical controls and diagnostic reconstructions only",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "witness": {
+    "extremal_linear_programs": 306,
+    "max_absolute_error": 2.220446049250313e-16,
+    "exact_observable_matrices_verified_numerically": true,
+    "phase_control_quadratures": [
+      0.0,
+      0.9999999999999998
+    ]
+  },
+  "circuit": {
+    "angles_checked": 102,
+    "max_absolute_error": 1.3322676295501878e-15,
+    "selected_angles": [
+      {
+        "b_radians": 0.0,
+        "q": 0.0,
+        "x": 0.9999999999999998,
+        "F_GHZplus": 0.2499999999999999,
+        "contrast": 0.24999999999999994,
+        "dephased_q": 0.0,
+        "dephased_F": 0.12499999999999994,
+        "dephased_contrast": 0.0
+      },
+      {
+        "b_radians": 0.1963495408493621,
+        "q": 1.4142135623730947,
+        "x": 0.9999999999999997,
+        "F_GHZplus": 0.7285533905932734,
+        "contrast": 0.7285533905932735,
+        "dephased_q": 1.4142135623730947,
+        "dephased_F": 0.36427669529663675,
+        "dephased_contrast": 0.0
+      },
+      {
+        "b_radians": 0.39269908169872414,
+        "q": 1.9999999999999996,
+        "x": 0.9999999999999998,
+        "F_GHZplus": 0.9999999999999996,
+        "contrast": 0.9999999999999998,
+        "dephased_q": 1.9999999999999996,
+        "dephased_F": 0.4999999999999998,
+        "dephased_contrast": 0.0
+      },
+      {
+        "b_radians": 0.21201551974537025,
+        "q": 1.4999999999999996,
+        "x": 0.9999999999999999,
+        "F_GHZplus": 0.7656249999999996,
+        "contrast": 0.7656249999999998,
+        "dephased_q": 1.4999999999999996,
+        "dephased_F": 0.3828124999999998,
+        "dephased_contrast": 0.0
+      }
+    ],
+    "score_for_entire_reported_support": 0,
+    "score_for_product_000": 2.0
+  },
+  "single_qubit": {
+    "ideal_excited_state_population_decay_kappa_1p15_time_in_T1": 0.797119257643937,
+    "finite_shot_example": {
+      "shots": 1024,
+      "probability": 1e-06,
+      "zero_count_probability": 0.998976523597583,
+      "expected_implemented_statistic": 0.007093834947947314,
+      "ideal_positive_domain_statistic": 13.815510557964274
+    },
+    "displayed_euler_eigenvalues": [
+      -1633.1282559893996,
+      1634.1282559893993
+    ],
+    "exact_evolution_eigenvalues_same_printed_generator": [
+      0.0012876053039064805,
+      0.9987123946960936
+    ],
+    "printed_transverse_time_ns": 38640
+  }
+}

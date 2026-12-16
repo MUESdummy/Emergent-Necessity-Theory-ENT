@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Riyadh",
+  "scope": "Targeted recovery audit of ENT Stage-1, DKT and STSR at the stated snapshots. Missing evidence in this search cannot establish nonexistence of a private, expired or separately hosted run.",
+  "status": "original_run_packages_unrecovered",
+  "new_data_analyses": 0,
+  "source_files": [
+    {
+      "name": "Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf",
+      "git_sha1": "24d4c3f3c3a5c8b720d6aaf428b0a3d67dd92227",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf"
+    },
+    {
+      "name": "Consciousness_Structure_Calibration/ent_calibration_metrics_part2.pdf",
+      "git_sha1": "e4c776661af13d8d5d73632c8571885a9e25b65e",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/Consciousness_Structure_Calibration/ent_calibration_metrics_part2.pdf"
+    },
+    {
+      "name": "Cross_domain_ent (last.).pdf",
+      "git_sha1": "bbd06dff68ee339665ae0a38724bc28b0466a594",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/Cross_domain_ent%20%28last.%29.pdf"
+    },
+    {
+      "name": "ENT_DKT.pdf",
+      "git_sha1": "a4b334f65bf300751cb4f2470adfc049e2ed9429",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ENT_DKT.pdf"
+    },
+    {
+      "name": "ENT— Complete Manuscript. K84.  .pdf",
+      "git_sha1": "5ef9f38efb23f5cfafea76e2c80a0059bd7045cf",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf"
+    }
+  ],
+  "public_github": {
+    "repositories": [
+      {
+        "name": "Emergent-Necessity-Theory-ENT",
+        "commit": "499fb9ca4dc4a6ab699ea36a23d05e51ec12fead",
+        "tree_complete": true,
+        "files": 77,
+        "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead"
+      },
+      {
+        "name": "Necessity-App-v1.0-Tigris-Sun",
+        "commit": "2d0d86e480b74020e0108720e3fe4f476b91b46b",
+        "tree_complete": true,
+        "files": 580,
+        "url": "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/tree/2d0d86e480b74020e0108720e3fe4f476b91b46b"
+      },
+      {
+        "name": "SERI-ENT-Structural-Ethics",
+        "commit": "f9342dcf82b81d8399c69a0d46bde14ac9507724",
+        "tree_complete": true,
+        "files": 6,
+        "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f9342dcf82b81d8399c69a0d46bde14ac9507724"
+      },
+      {
+        "name": "Mues-Engine",
+        "commit": "d82d791387e63e27b80e94c2e9fa749bca4b9e79",
+        "tree_complete": true,
+        "files": 7,
+        "url": "https://github.com/MUESdummy/Mues-Engine/tree/d82d791387e63e27b80e94c2e9fa749bca4b9e79"
+      },
+      {
+        "name": "erdosproblems-ENT-Structurism",
+        "commit": "b65f8658bf05a710620ccff41ad37c229c0fe150",
+        "tree_complete": true,
+        "files": 26,
+        "url": "https://github.com/MUESdummy/erdosproblems-ENT-Structurism/tree/b65f8658bf05a710620ccff41ad37c229c0fe150"
+      },
+      {
+        "name": "Meta-Universal-Equality-Scale",
+        "commit": "e62cdf068e8fe2913f7ce418f626ab4337a56397",
+        "tree_complete": true,
+        "files": 25,
+        "url": "https://github.com/MUESdummy/Meta-Universal-Equality-Scale/tree/e62cdf068e8fe2913f7ce418f626ab4337a56397"
+      }
+    ],
+    "scope": "Recursive default-branch file inventories, all ten listed ENT branch tips, selected sources and nine code searches. Code search can omit PDFs and unindexed content. No review of every file in adjacent projects is implied.",
+    "ent_branch_heads": [
+      {
+        "branch": "copilot/create-ssh-keypair-for-deployment",
+        "sha": "0dee4f916dd5f8f594907a816a1fc0a0b847736a",
+        "files": 62,
+        "complete_tree": true
+      },
+      {
+        "branch": "copilot/ent-doc-01-complete-transfer-packet",
+        "sha": "c43ff598ac5167ffad3354b510d156a2e03bfd89",
+        "files": 64,
+        "complete_tree": true
+      },
+      {
+        "branch": "copilot/ent-html-01-r2-approve-separate-html-repair",
+        "sha": "6f72fb005a86785c0cfbdd1998bac15a4b613cc5",
+        "files": 62,
+        "complete_tree": true
+      },
+      {
+        "branch": "copilot/fix-640b14ce-42a8-4d7d-8698-97bfda80a8a8",
+        "sha": "92f14b69379916d7e732f299aa2883de6850ddf1",
+        "files": 47,
+        "complete_tree": true
+      },
+      {
+        "branch": "copilot/fix-29995aad-84b8-4256-bd03-23079eafa8a5",
+        "sha": "92e917dd467d82e25e4f6c6b70319b8f0877b7d7",
+        "files": 44,
+        "complete_tree": true
+      },
+      {
+        "branch": "copilot/generate-ssh-keypair",
+        "sha": "8af1a432ea8f4c94b5c8601bb4368ccb975e3e1a",
+        "files": 63,
+        "complete_tree": true
+      },
+      {
+        "branch": "copilot/pull-emergent-necessity-data",
+        "sha": "ba12dbdf8d9b8dd7b2c486114717014078c5151d",
+        "files": 71,
+        "complete_tree": true
+      },
+      {
+        "branch": "corrections/ent-public-claims-2026-12-13",
+        "sha": "34c6824ef9efb21da8ddcb617d7d238866110412",
+        "files": 77,
+        "complete_tree": true
+      },
+      {
+        "branch": "fix/ent-correction-workflow-yaml",
+        "sha": "30e47238e10c5ee2ad54d891271be813d029166a",
+        "files": 77,
+        "complete_tree": true
+      },
+      {
+        "branch": "main",
+        "sha": "499fb9ca4dc4a6ab699ea36a23d05e51ec12fead",
+        "files": 77,
+        "complete_tree": true
+      }
+    ],
+    "query_hits": [
+      {
+        "term": "AEFL",
+        "hits": [
+          "https://github.com/MUESdummy/Mues-Engine/blob/d82d791387e63e27b80e94c2e9fa749bca4b9e79/README.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/README.md",
+          "https://github.com/MUESdummy/Mues-Engine/blob/d82d791387e63e27b80e94c2e9fa749bca4b9e79/MUES_v11_BOOT_PROMPT.txt",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/public/ent-bundle/core-metrics.txt",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/Consciousness_Structure_Calibration/Core-Metrics",
+          "https://github.com/MUESdummy/Mues-Engine/blob/d82d791387e63e27b80e94c2e9fa749bca4b9e79/index.html",
+          "https://github.com/MUESdummy/Mues-Engine/blob/d82d791387e63e27b80e94c2e9fa749bca4b9e79/launch.html",
+          "https://github.com/MUESdummy/Mues-Engine/blob/d82d791387e63e27b80e94c2e9fa749bca4b9e79/MUES_UI_Improvement_Taskboard.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_Paper_Status_2026-12-13.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json"
+        ]
+      },
+      {
+        "term": "DKT",
+        "hits": [
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/README.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_Paper_Status_2026-12-13.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/public/ent-bundle/manifest.json",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/public/ent-bundle/manifest-2026-12-12.json",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/examples/research/constraints-2026-12-12/continuity/ent_index.csv",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/pnpm-lock.yaml"
+        ]
+      },
+      {
+        "term": "ds004148",
+        "hits": []
+      },
+      {
+        "term": "ds004621",
+        "hits": []
+      },
+      {
+        "term": "STSR",
+        "hits": [
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_Public_Corrections_2026-12-13.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_Correction_Method_2026-12-13.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_Paper_Status_2026-12-13.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/scripts/verify_ent_corrections.py",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/data/ENT_Correction_Verification_2026-12-13.json",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/public/ent-bundle/manifest.json",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/public/ent-bundle/manifest-2026-12-12.json",
+          "https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/blob/2d0d86e480b74020e0108720e3fe4f476b91b46b/examples/research/constraints-2026-12-12/continuity/ent_index.csv"
+        ]
+      },
+      {
+        "term": "perms",
+        "hits": []
+      },
+      {
+        "term": "6874129",
+        "hits": [
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/docs/ENT_Paper_Status_2026-12-13.md",
+          "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json"
+        ]
+      },
+      {
+        "term": "ds003838",
+        "hits": []
+      },
+      {
+        "term": "F1cross",
+        "hits": []
+      }
+    ],
+    "actions_retained_artifacts": 0,
+    "ent_release_public_assets": [
+      {
+        "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/releases/tag/v0.9.1-rc1",
+        "assets": [
+          "Emergent.Necessity.Unity.pdf",
+          "ENT_Structural_Framework.24.07.25.pdf"
+        ]
+      }
+    ],
+    "limits": "Public release filenames checked, no fresh full release PDF inspection claimed. Retention is time-limited. Only named claims and their run provenance were evaluated.",
+    "zip_review": {
+      "url": "https://github.com/MUESdummy/Meta-Universal-Equality-Scale/blob/e62cdf068e8fe2913f7ce418f626ab4337a56397/MUES_GitHub_Repo_Complete.zip",
+      "blob": "41ed3670618295507eb65a96515f800a1b344b54",
+      "bytes": 2114,
+      "sha256": "45cb0053e76a554119fcf1f3d9d357387845340fcf6e66fbd06229ca68f741af",
+      "files": [
+        "README.md",
+        "package.json",
+        "pages/index.tsx",
+        "components/MUESDeployableApp.js",
+        "public/logo.png"
+      ],
+      "finding": "Application scaffold, no AEFL time series recovered."
+    }
+  },
+  "cohorts": {
+    "openneuro": [
+      {
+        "name": "ds004148",
+        "sha": "0c740d838a2c33feeec0b6e514aea323d0e65ca4",
+        "manifest": "https://github.com/OpenNeuroDatasets/ds004148/blob/0c740d838a2c33feeec0b6e514aea323d0e65ca4/participants.tsv",
+        "rows": 60,
+        "distinct_ids": 60,
+        "title": "A test-retest resting and cognitive state EEG dataset"
+      },
+      {
+        "name": "ds003838",
+        "sha": "2b2929557878cbd1278c7ef5281f6f875b74152a",
+        "manifest": "https://github.com/OpenNeuroDatasets/ds003838/blob/2b2929557878cbd1278c7ef5281f6f875b74152a/participants.tsv",
+        "rows": 86,
+        "distinct_ids": 86,
+        "title": "EEG, pupillometry, ECG and photoplethysmography, and behavioral data in the digit span task and rest"
+      },
+      {
+        "name": "ds004621",
+        "sha": "a7b31f7477b26d32980733575b48666cd4fc739a",
+        "manifest": "https://github.com/OpenNeuroDatasets/ds004621/blob/a7b31f7477b26d32980733575b48666cd4fc739a/participants.tsv",
+        "rows": 42,
+        "distinct_ids": 42,
+        "title": "The Nencki-Symfonia EEG/ERP dataset"
+      }
+    ],
+    "other": [
+      {
+        "name": "COG-BCI",
+        "participants": 29,
+        "sessions": 3,
+        "source": "https://zenodo.org/records/6874129",
+        "version": 1,
+        "date": "2022-07-21"
+      },
+      {
+        "name": "M3CV",
+        "participants": 106,
+        "two_sessions": 95,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36206939/"
+      }
+    ],
+    "meaning": "Recruitment or release metadata only. Analyzed ENT sample sizes and exclusions remain unverified."
+  },
+  "bibliography_sources": [
+    {
+      "doi": "10.1038/s41597-022-01607-9",
+      "article": "A test-retest resting, and cognitive state EEG dataset during multiple subject-driven states",
+      "year": 2022,
+      "volume": "9",
+      "named_author": "Yulin Wang",
+      "id": "https://openalex.org/W4295367126"
+    },
+    {
+      "doi": "10.1038/s41597-022-01414-2",
+      "article": "Pupillometry and electroencephalography in the digit span task",
+      "year": 2022,
+      "volume": "9",
+      "named_author": "Yuri G. Pavlov",
+      "id": "https://openalex.org/W4283021064"
+    },
+    {
+      "doi": "10.1093/gigascience/giac015",
+      "article": "The Nencki-Symfonia electroencephalography/event-related potential dataset: Multiple cognitive tasks and resting-state data collected in a sample of healthy adults",
+      "year": 2022,
+      "volume": "11",
+      "named_author": "Patrycja Dzianok",
+      "id": "https://openalex.org/W4220975032"
+    },
+    {
+      "doi": "10.5281/zenodo.6874129",
+      "article": "COG-BCI database: A multi-session and multi-task EEG cognitive dataset for passive brain-computer interfaces",
+      "year": 2022,
+      "volume": null,
+      "named_author": "Marcel F. Hinss",
+      "id": "https://openalex.org/W4393412798"
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2022.119666",
+      "article": "M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge",
+      "year": 2022,
+      "volume": "264",
+      "named_author": "Gan Huang",
+      "id": "https://openalex.org/W4300860283"
+    },
+    {
+      "doi": "10.1038/s41467-025-61945-1",
+      "article": "A dream EEG and mentation database",
+      "year": 2025,
+      "volume": "16",
+      "named_author": "William Wong",
+      "id": "https://openalex.org/W4413115915"
+    },
+    {
+      "doi": "10.1016/j.neunet.2025.107575",
+      "article": "Neuronal correlates of sleep in honey bees",
+      "year": 2025,
+      "volume": "189",
+      "named_author": "Sebastián Moguilner",
+      "id": "https://openalex.org/W4409994603"
+    },
+    {
+      "doi": "10.1242/jeb.244234",
+      "article": "Unruly octopuses are the rule: Octopus vulgaris use multiple and individually variable strategies in an episodic-like memory task",
+      "year": 2022,
+      "volume": "225",
+      "named_author": "Lisa Poncet",
+      "id": "https://openalex.org/W4296714331"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.neuroimage.2010.01.073",
+      "article": "The pairwise phase consistency: A bias-free measure of rhythmic neuronal synchronization",
+      "year": 2010,
+      "volume": "51",
+      "issue": "1",
+      "named_author": "Martin A. Vinck",
+      "id": "https://openalex.org/W2124405419"
+    },
+    {
+      "doi": "https://doi.org/10.1016/j.neuroimage.2011.01.055",
+      "article": "An improved index of phase-synchronization for electrophysiological data in the presence of volume-conduction, noise and sample-size bias",
+      "year": 2011,
+      "volume": "55",
+      "issue": "4",
+      "named_author": "Martin A. Vinck",
+      "id": "https://openalex.org/W1966641148"
+    },
+    {
+      "doi": "https://doi.org/10.3390/e21040381",
+      "article": "Influence of Chronic Obstructive Pulmonary Disease and Moderate-To-Severe Sleep Apnoea in Overnight Cardiac Autonomic Modulation: Time, Frequency and Non-Linear Analyses",
+      "year": 2019,
+      "volume": "21",
+      "issue": "4",
+      "named_author": "Daniel Álvarez",
+      "id": "https://openalex.org/W2938476161"
+    },
+    {
+      "doi": "https://doi.org/10.48550/arxiv.1906.10184",
+      "article": "A free energy principle for a particular physics",
+      "year": 2019,
+      "volume": null,
+      "issue": null,
+      "named_author": "Karl John Friston",
+      "id": "https://openalex.org/W2954626430"
+    }
+  ],
+  "indexed_stage1": "https://philarchive.org/archive/EACPKO",
+  "external_text_scope": "Indexed text inspected. No byte identity claimed for this copy.",
+  "corrections": [
+    {
+      "item": "Stage-1 ref. 7",
+      "finding": "Author and title match arXiv:1906.10184. Entropy volume 21 article 381 is a different work in issue 4. The printed journal locator cannot support that attribution.",
+      "sources": [
+        "https://arxiv.org/abs/1906.10184",
+        "https://www.mdpi.com/1099-4300/21/4/381"
+      ]
+    },
+    {
+      "item": "Stage-1 ref. 10",
+      "finding": "P. Dzianok, replacing printed A. Dzianok.",
+      "sources": [
+        "https://doi.org/10.1093/gigascience/giac015"
+      ]
+    },
+    {
+      "item": "Stage-1 ref. 12",
+      "finding": "G. Huang, replacing printed C. Huang.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/36206939/"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "source": "Stage-1 pp. 2–5",
+      "status": "reported_execution_unverified",
+      "numeric_tables_with_results": 0,
+      "numeric_tables_expected": 6,
+      "gates": {
+        "ICC_min": 0.5,
+        "increment_min": 0.02,
+        "equivalence_margin": 0.02,
+        "permutations": 1000,
+        "bootstraps": 10000
+      },
+      "required": [
+        "timestamped preregistration and versions",
+        "inputs, eligibility and exclusion register",
+        "normalization, offset, units and support conventions",
+        "grouped splits and estimator code",
+        "four core tables, two separately gated REM tables, null distributions and uncertainty"
+      ]
+    },
+    {
+      "source": "DKT pp. 2–4",
+      "status": "synthetic_run_unverified",
+      "table": "explicit placeholders",
+      "histogram": "illustrative counts",
+      "required": [
+        "generator, train and test trajectories, seeds and checkpoints",
+        "signed state updates and positivity conventions",
+        "identical splits, equal tuning and ablation budgets",
+        "original forecasts and held-out event scores"
+      ]
+    },
+    {
+      "source": "STSR pp. 2–3 Table 1",
+      "status": "arithmetic_only_measurement_provenance_unverified",
+      "empirical_anchors_claimed": true,
+      "calculations": [
+        {
+          "name": "GPT-4",
+          "inputs": [
+            800,
+            0.1,
+            0.01
+          ],
+          "reported": 0.08,
+          "recomputed": 0.008
+        },
+        {
+          "name": "MUES AEFL",
+          "inputs": [
+            500,
+            0.9,
+            3
+          ],
+          "reported": 4.05,
+          "recomputed": 13.5
+        }
+      ],
+      "reference_units": [
+        100,
+        1
+      ],
+      "required": [
+        "event identifiers, timestamped logs and rate estimator",
+        "paired variables and mutual information estimator",
+        "persistence definition and censoring",
+        "independent later endpoint and window rules"
+      ]
+    }
+  ],
+  "recovery_policy": "Link a registered analysis to specific inputs, runnable code, environment, exclusions, output hashes, source claims and a concordant replay. A new test receives its own identity and cannot establish historical execution."
+}

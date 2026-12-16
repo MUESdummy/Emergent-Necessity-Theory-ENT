@@ -25,11 +25,11 @@ def table_html():
     return '<div class="table-wrap"><table><thead><tr><th scope="col">Claim</th><th scope="col">Historical statement</th><th scope="col">Current disposition</th></tr></thead><tbody>' + ''.join('<tr>' + ''.join('<td>' + E(x) + '</td>' for x in row) + '</tr>' for row in TABLE) + '</tbody></table></div>'
 
 def page(title, name, body):
-    description = 'Dated, source-specific ENT corrections with preserved papers, numerical provenance, evidence status and limits.'
+    description = 'ENT K84 v4.8, its provisional axioms, source-specific corrections and quantum integrity pause. Universal thresholds and predictive gain remain unestablished.'
     schema = {'@context': 'https://schema.org', '@type': 'TechArticle', 'headline': title,
-              'datePublished': DATE, 'dateModified': DATE, 'url': SITE + '/' + name,
+              'datePublished': '2026-12-13', 'dateModified': DATE, 'url': SITE + '/' + name,
               'isPartOf': {'@type': 'WebSite', 'name': 'Emergent Necessity Theory', 'url': SITE + '/'},
-              'description': description}
+              'description': description, 'about': {'@type':'ScholarlyArticle', 'identifier': K['doi'], 'url': K['url'], 'version': K['version']}, 'citation': [C['details'], Q['review_url']]}
     schema_text = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -54,7 +54,7 @@ def locations_html(f):
     return '<br>'.join(locations)
 
 def finding_html(f):
-    body = f'<article class="claim" id="{f["finding_id"]}"><h3>{E(f["finding_id"] + " — " + f["title"])}</h3><p class="badge">{E(f["classification"])} · {DATE}</p><p>{locations_html(f)}</p><dl>'
+    body = f'<article class="claim" id="{f["finding_id"]}"><h3>{E(f["finding_id"] + " — " + f["title"])}</h3><p class="badge">{E(f["classification"])} · {f["status_date"]}</p><p>{locations_html(f)}</p><dl>'
     for label, key in [('Historical source statement', 'historical_statement_or_source_evidence'), ('Reason for correction or qualification', 'basis'), ('Current annotation', 'current_annotation'), ('Possible future update', 'future_update_rule')]:
         body += '<dt>' + E(label) + '</dt><dd>' + E(f[key]) + '</dd>'
     body += '</dl>'
@@ -80,24 +80,66 @@ def numerical_html():
         out += '</dl><p>Sources: ' + ' · '.join(f'<a href="{E(sources[k]["url"], quote=True)}">{E(k + ": " + sources[k]["title"])}</a>' for k in c['sources']) + '</p></article>'
     return out
 
+K = DATA['current_manuscript']
+Q = DATA['quantum_integrity_pause']
+C = DATA['axiom_continuity']
+A = DATA['review_2026_12_16']
+ARCHIVE_HTML = ' · '.join(f'<del><a href="{v["url"]}">Unity {v["version"]}</a></del>' for v in reversed(K['earlier_reading']))
+ARCHIVE_MD = ' · '.join(f'~~[Unity {v["version"]}]({v["url"]})~~' for v in reversed(K['earlier_reading']))
+READ = f'<a href="{K["url"]}">K84 v{K["version"]} on Zenodo</a>'
+NOTICE = f'''Earlier reading · {ARCHIVE_MD}  
+**[Current manuscript · K84 v{K["version"]} on Zenodo]({K["url"]})**
+
+**Quantum integrity pause · {Q["effective_from"]}.** {Q["scope"]} No replacement threshold has been assigned. [Analysis and reopening conditions]({Q["review_url"]}).
+
+K84 treats its axioms as provisional hypotheses. The methodology tests domain-specific predictions. A confirmed failure applies to every proposition that entails the failed claim. The original thresholds and falsifiers stay on record. [Compare the axioms]({C["details"]}) · [Decisions and tests]({A["decision_record"]}) · [Previous register]({DATA["previous_release"]["url"]}).
+'''
+
+def axiom_views():
+    md = ['# ENT axioms and their testable consequences', '', '16 December 2026 · AI-assisted source comparison', '', NOTICE, C['reference_scope'], '', C['rationale_scope'], '', f'[Native K84]({C["source_native"]}) · [Wiki axioms]({C["source_wiki"]}) · [Wiki foundations]({C["source_foundations"]}) · [Proofs and limits](axiom_tests.md)', '', 'Paragraph numbers follow the [native manuscript convention](falsifiers/ENT_falsification_and_prediction.md).', '']
+    body = f'''<section id="axiom-continuity"><h2>How to read the axioms across versions</h2>
+<p>K84 presents its axioms as provisional hypotheses. ENT proposes tests for forecasting emergence and phase transitions. A universal mechanism and additional forecasting skill each require independent evidence. No historical threshold has been changed.</p>
+<p>{E(C['eligibility_rule'])}</p>
+<p><a href="{C['details']}">Source comparison</a> · <a href="{C['details'].replace('axioms.md','axiom_tests.md')}">Proofs and limits of normalization</a> · <a href="{A['decision_record']}">All decisions and replication files</a></p>
+<details><summary>Compare K84 A1–A4 with the historical wiki</summary><p>{E(C['rationale_scope'])}</p>'''
+    for row in C['axioms']:
+        heading = row['id'] + ' · ' + row['source']
+        md += ['## ' + heading, '']
+        body += '<h3>' + E(heading) + '</h3>'
+        for label, key in [('Proposition','proposition'),('Reason to test','reason_to_test'),('Adverse evidence or limit','adverse_evidence_or_limit'),('Version difference','comparison_with_wiki')]:
+            md += ['**' + label + '**', '', row[key], '']
+            body += '<p><strong>' + label + '</strong> · ' + E(row[key]) + '</p>'
+    md += ['## Original failure rules', '']
+    for item in C['source_commitments']:
+        md += ['**' + item['location'] + '**', '', item['constraint'], '']
+        body += '<p><strong>' + E(item['location']) + '</strong> · ' + E(item['constraint']) + '</p>'
+    md += [C['eligibility_rule'], '', C['scientific_status'], '', '[When can ENT claims be unified?](axiom_tests.md) · [Falsification matrix](falsifiers/falsifier_matrix.json)', '']
+    (ROOT/'docs/integrity-2026-12-16/axioms.md').write_text('\n'.join(md))
+    return body + '</details></section>'
+
 def main():
     (ROOT / 'docs').mkdir(exist_ok=True)
-    intro_html = f'<p class="notice"><strong>Current documentary status — {DATE}.</strong> Source-specific corrections apply alongside the preserved papers. Null physical predictions in the JSON mean not established, never zero.</p>' + paragraphs(INTRO)
+    intro_html = f'''<p>Earlier reading · {ARCHIVE_HTML}<br><strong>Current manuscript · {READ}</strong> · 1 November 2025</p>
+<section class="notice" id="quantum-integrity-pause"><h2>Quantum integrity pause · {Q['effective_from']}</h2>
+<p>{E(Q['scope'])} No replacement threshold has been assigned.</p>
+<p><a href="{Q['review_url']}">Quantum calculations and controls</a> · <a href="{A['evidence_recovery']}">Stage-1, DKT and STSR review</a> · <a href="{DATA['previous_release']['url']}">Previous register</a></p>
+<details><summary>What would reopen a claim?</summary><p>{E(Q['review_policy'])}</p><ol>''' + ''.join('<li>'+E(x)+'</li>' for x in Q['reopening_requirements']) + '</ol></details></section>' + axiom_views()
+    intro_html += f'<p class="notice"><strong>Current documentary status — {DATE}.</strong> Source-specific corrections apply alongside the preserved papers. Null physical predictions in the JSON mean not established, never zero.</p>' + paragraphs(INTRO)
     body = intro_html + '<h2 id="current-values">What to use now</h2>' + table_html()
     body += '<h2 id="method">What a defensible new value requires</h2><ol>' + ''.join('<li>' + E(x) + '</li>' for x in DATA['future_revision_requirements']) + '</ol>'
     body += '<p><a href="paper-status.html">Read the complete per-paper and website finding register</a>, including the source location, exact correction, reasoning and future update rule. <a href="' + REPO + '/blob/main/docs/ENT_Correction_Method_2026-12-13.md">Review method and verification checkpoints</a>.</p>'
     body += numerical_html()
-    (ROOT / 'corrections.html').write_text(page('ENT corrections and numerical claim status — 13 December 2026', 'corrections.html', body))
+    (ROOT / 'corrections.html').write_text(page('ENT corrections and numerical claim status — 16 December 2026', 'corrections.html', body))
 
     paper_body = intro_html + '<h2>Coverage and paper index</h2><p>The original PDFs are preserved. Each link below has a companion status. Finding counts are documentary review entries; they are not counts of independently falsified principles.</p><div class="table-wrap"><table><thead><tr><th scope="col">Historical paper</th><th scope="col">Pages</th><th scope="col">Companion status</th></tr></thead><tbody>'
-    md = ['# ENT paper and claim status — 13 December 2026', '', *[x + '\n' for x in INTRO], '## Every repository paper', '']
+    md = ['# ENT paper and claim status — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], '## Every repository paper', '']
     for p in DATA['papers']:
         links = '<br>'.join(f'<a href="{E(u, quote=True)}">{E(n)}</a>' for n,u in zip(p['paths'], p['source_urls']))
         paper_body += f'<tr><td>{links}</td><td>{p["physical_pages"]}</td><td><a href="#{p["paper_id"]}">Current annotations</a></td></tr>'
         md.append('- ' + ' / '.join(f'[{n}]({u})' for n,u in zip(p['paths'], p['source_urls'])) + f' — {p["physical_pages"]} physical pages. [Dated status]({SITE}/paper-status.html#{p["paper_id"]}).')
     paper_body += '</tbody></table></div>'
     for p in DATA['papers']:
-        paper_body += f'<section class="paper" id="{p["paper_id"]}"><h2>{E(p["paths"][0])}</h2><p>{E(p["current_status"])}</p><p>All {p["physical_pages"]} physical pages read. SHA256: <code>{p["sha256"]}</code>. Git blob: <code>{p["git_blob"]}</code>.</p><p>Findings: '
+        paper_body += f'<section class="paper" id="{p["paper_id"]}"><h2>{E(p["paths"][0])}</h2><p>{E(p["current_status"])}</p><p>Baseline review recorded all {p["physical_pages"]} physical pages. SHA256: <code>{p["sha256"]}</code>. Git blob: <code>{p["git_blob"]}</code>.</p><p>Findings: '
         paper_body += ' · '.join(f'<a href="#{x}">{x}</a>' for x in p['finding_ids']) or 'No separate finding recorded; this is not a validity certificate.'
         paper_body += '</p>'
         if p['numerical_claim_ids']:
@@ -106,18 +148,22 @@ def main():
     paper_body += '<h2 id="external-versions">External versions and access limits</h2>'
     md += ['', '## External versions and limits', '']
     for item in DATA['external_versions']:
+        if item.get('is_current_manuscript') is False:
+            paper_body += f'<p>Archive · <del><a href="{item["url"]}">{E(item["source_id"])}</a></del> · {E(item["review_status"])}<br>Current manuscript · {READ}</p>'
+            md.append(f'- Archive · ~~[{item["source_id"]}]({item["url"]})~~ · {item["review_status"]}  \n  Current manuscript · [K84 v4.8]({K["url"]})')
+            continue
         paper_body += f'<p><a href="{E(item["url"], quote=True)}">{E(item["source_id"])}</a>: {E(item["review_status"])}</p>'
         md.append(f'- [{item["source_id"]}]({item["url"]}): {item["review_status"]}')
     paper_body += '<h2 id="findings">Source-specific findings</h2>'
     md += ['', '## Source-specific findings', '']
     for f in DATA['findings']:
         paper_body += finding_html(f)
-        md += [f'### {f["finding_id"]} — {f["title"]}', '', f'**Status:** {f["classification"]}. **Assessment:** {DATE}.', '', '**Locations:** ' + json.dumps(f['locations'], ensure_ascii=False), '', '**Historical source:** ' + f['historical_statement_or_source_evidence'], '', '**Basis:** ' + f['basis'], '', '**Current annotation:** ' + f['current_annotation'], '', '**Possible future update:** ' + f['future_update_rule'], '']
+        md += [f'### {f["finding_id"]} — {f["title"]}', '', f'**Status:** {f["classification"]}. **Assessment:** {f["status_date"]}.', '', '**Locations:** ' + json.dumps(f['locations'], ensure_ascii=False), '', '**Historical source:** ' + f['historical_statement_or_source_evidence'], '', '**Basis:** ' + f['basis'], '', '**Current annotation:** ' + f['current_annotation'], '', '**Possible future update:** ' + f['future_update_rule'], '']
         if f['external_primary_sources']:
             md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in f['external_primary_sources']), '']
     (ROOT / 'paper-status.html').write_text(page('ENT paper-by-paper corrections and evidence status', 'paper-status.html', paper_body))
     (ROOT / 'docs/ENT_Paper_Status_2026-12-13.md').write_text('\n'.join(md) + '\n')
-    overview = ['# ENT public corrections — 13 December 2026', '', *[x + '\n' for x in INTRO], '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']
+    overview = ['# ENT public corrections — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']
     overview += ['| ' + ' | '.join(row) + ' |' for row in TABLE]
     overview += ['', '## Evidence and exact source locations', '', f'- [Complete paper and claim register]({SITE}/paper-status.html)', f'- [Numerical provenance by claim]({SITE}/corrections.html#numerical-register)', f'- [Machine-readable record](../ent-claims.json)', '- [Method and verification checkpoints](ENT_Correction_Method_2026-12-13.md)', '', '## Future numerical revisions', '']
     overview += [f'{i}. {x}' for i,x in enumerate(DATA['future_revision_requirements'],1)]

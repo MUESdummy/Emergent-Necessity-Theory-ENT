@@ -2,6 +2,8 @@
 
 ENT proposes a way to test whether a domain-specific signal can predict the onset or persistence of structure. Predictive performance remains an open question in each domain.
 
+K84 §2 treats its four axioms as provisional hypotheses. The original mathematics, thresholds and failure rules remain on record. A confirmed counterexample counts against every proposition that entails the failed claim. The same axiom number can mean different things in different sources. [Compare A1–A4](docs/integrity-2026-12-16/axioms.md) · [When do the scales agree?](docs/integrity-2026-12-16/axiom_tests.md)
+
 ## Manuscript and evidence status · 16 December 2026
 
 ~~[Earlier Unity v3 manuscript](https://zenodo.org/records/15939045)~~ · ~~[Earlier Unity v4 manuscript](https://zenodo.org/records/16409084)~~ · [Historical GitHub release](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/releases/tag/v0.9.1-rc1)  
@@ -9,7 +11,9 @@ ENT proposes a way to test whether a domain-specific signal can predict the onse
 
 These archives have separate identifiers. The strike marks a change in reading priority. K84 remains the project’s reference manuscript. The dated corrections govern how to interpret its claims.
 
-> **Quantum integrity pause · 16 December 2026.** Please exclude the historical quantum results from claims of demonstrated transitions, hardware validation and predictive performance. The assigned QAOA cutoff and the earlier proposed quantum cutoff lack an established common measurement. The preserved calculations remain available for scrutiny. [Review the evidence](https://emergent-necessity.org/corrections.html#ENT-Q-001).
+> **Quantum integrity pause · 16 December 2026.** Please exclude the historical quantum results from claims of demonstrated transitions, hardware validation and predictive performance. The assigned QAOA cutoff and the earlier proposed quantum cutoff lack an established common measurement. The preserved calculations remain available for scrutiny. [Review the evidence](https://emergent-necessity.org/corrections.html#quantum-integrity-pause).
+
+[16 December decision and tests](docs/integrity-2026-12-16/README.md) · [Quantum analysis](docs/integrity-2026-12-16/quantum/quantum_review.md) · [15 falsification cases](docs/integrity-2026-12-16/falsifiers/ENT_falsification_and_prediction.md) · [Stage-1, DKT and STSR evidence search](docs/integrity-2026-12-16/recover/ENT_Run_Recovery_2026-12-16.md)
 
 ## Public correction update — 13 December 2026
 
@@ -67,7 +71,7 @@ Transparency note: Emergent Necessity Theory's Framework is human originated, ea
 
 **16 December 2026.** Quantum validation is paused. The other examples require their own independent tests.
 
-	•	QAOA: τₚ = 1.5, κR = 1.32
+- **Historical QAOA example under the integrity pause** · ~~QAOA: τₚ = 1.5, κR = 1.32~~
 
 > **Update 2026-12-13:** 1.5 is a prescribed cutoff in the code Hamiltonian setup; 1.982 is a reported optimizer output and 2 is its exact objective maximum. These are distinct quantities; neither optimizer/hardware replication nor an empirical critical point was established. Other papers using 1.5 do not thereby share this code definition. [Source-specific quantum corrections](https://emergent-necessity.org/corrections.html#ENT-Q-001).
 
@@ -263,7 +267,8 @@ extended pages adds:
 - [ENT Simulation Architecture](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa)
 - [ENT Visual Models](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Visualizing-Awareness-Emergence-in-ENT)
 - [White Paper](https://philarchive.org/rec/ALSENT-6)
-- [Trial: Deep Knowledge Tracing in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf)
+- [Historical trial design · Deep Knowledge Tracing in ENT](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/f671055f56af63522980022354908acd3eedac22/ENT_DKT.pdf)
+  - **16 December 2026.** Original run package unrecovered. [Evidence and proposed new test](docs/integrity-2026-12-16/recover/ENT_Run_Recovery_2026-12-16.md).
 - [ENT Overview on Medium](https://medium.com/@Circa84/emergent-necessity-theory-a-gateway-to-structural-coherence-2f9b3b3451fa)
 
 ---

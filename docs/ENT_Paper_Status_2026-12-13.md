@@ -1,14 +1,21 @@
-# ENT paper and claim status — 13 December 2026
+# ENT paper and claim status — 13 December 2026 · updated 16 December 2026
+
+Earlier reading · ~~[Unity V3](https://zenodo.org/records/15939045)~~ · ~~[Unity v4](https://zenodo.org/records/16409084)~~  
+**[Current manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)**
+
+**Quantum integrity pause · 2026-12-16.** Historical quantum results are excluded from claims of observed phase transitions, empirical calibration, hardware validation and predictive performance. This also applies to cross-domain conclusions that count them as confirming evidence. No replacement threshold has been assigned. [Analysis and reopening conditions](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/quantum/quantum_review.md).
+
+K84 treats its axioms as provisional hypotheses. The methodology tests domain-specific predictions. A confirmed failure applies to every proposition that entails the failed claim. The original thresholds and falsifiers stay on record. [Compare the axioms](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/axioms.md) · [Decisions and tests](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/README.md) · [Previous register](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json).
 
 This dated correction acknowledges calculation errors, inconsistent output attribution and unsupported evidence claims in the historical ENT corpus. Original papers remain available. The annotations state which claims are corrected, unresolved, unverified or hypotheses; they do not retrospectively change the experiments or invent a numerical conversion.
 
-Quantum 0.2 and 1.5 are retained as historical cutoffs in distinct or unresolved measurement contexts. No validated crosswalk makes them one universal quantum threshold. The source-specific QAOA Hamiltonian has a maximum objective of 2; that maximum is neither the chosen 1.5 cutoff nor an independently observed transition.
+The 0.2 proposal and assigned QAOA cutoff 1.5 appear together on page 5 of Unity. Publication order cannot reconcile them. No conversion or empirical transition has been established. For the stated operator, 2 is the exact objective maximum. It supplies no replacement cutoff.
 
 The historical SUSY values 2.18 TeV and 1.46 TeV are not currently endorsed as established physical predictions. The July wiki correction offered an emergence/collapse interpretation, but a complete evaluated physical map was not established. The published seed-42 vacuum expression produces 1.7198325285 without units. It is a synthetic arithmetic result, not a replacement TeV prediction.
 
 These errors do not logically refute every principle of ENT. They also cannot be used to certify the remaining principles, protect a universal claim from a valid counterexample, or turn a provisional domain cutoff into a constant. Domain, instrument, units, event rule and evidence must accompany every threshold.
 
-The review covered all 35 unique repository PDFs, 37 file paths and 230 physical pages at the identified baseline commit, the 21 wiki content pages and seven retrieved wiki images. Selected external versions were also inspected. Not every external version or reference was obtainable; no new empirical study, hardware QAOA experiment or full legacy-suite reproduction was performed. The internal reviews were AI-assisted and do not constitute independent peer review.
+The 13 December baseline review covered all 35 unique repository PDFs, 37 file paths and 230 physical pages at the identified baseline commit, the 21 wiki content pages and seven retrieved wiki images. Selected external versions were also inspected. Not every external version or reference was obtainable; no new empirical study, hardware QAOA experiment or full legacy-suite reproduction was performed. The internal reviews were AI-assisted and do not constitute independent peer review.
 
 Earlier October 2 and December 3 corrections are preserved. Several problems persisted because their qualifications had not reached summaries, tables, wiki pages and archived versions. This release makes the current status explicit beside the source record. It cannot alter immutable archives or guarantee that every search engine or AI retrieves the correction.
 
@@ -53,8 +60,10 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 ## External versions and limits
 
 - [EX-K84](https://zenodo.org/records/17517075): Downloaded PDF byte-identical to repository K84; its paper annotations apply.
-- [EX-UNITY-V4](https://zenodo.org/records/16409084): Downloaded and reviewed for numerical claims; separate archive version, not assumed identical to K84.
-- [EX-UNITY-V3](https://zenodo.org/records/15939045): Downloaded and compared across all 12 pages. Extracted page texts exactly match repository Unity FINAL, so its semantic annotations apply. PDF hashes differ; 11 of 12 page rasters match, with a heading highlight/stamp difference on page 11. No claim of byte or exhaustive visual identity.
+- Archive · ~~[EX-UNITY-V4](https://zenodo.org/records/16409084)~~ · Downloaded and reviewed for numerical claims; separate archive version, not assumed identical to K84.  
+  Current manuscript · [K84 v4.8](https://doi.org/10.5281/zenodo.17517075)
+- Archive · ~~[EX-UNITY-V3](https://zenodo.org/records/15939045)~~ · Downloaded and compared across all 12 pages. Extracted page texts exactly match repository Unity FINAL, so its semantic annotations apply. PDF hashes differ; 11 of 12 page rasters match, with a heading highlight/stamp difference on page 11. No claim of byte or exhaustive visual identity.  
+  Current manuscript · [K84 v4.8](https://doi.org/10.5281/zenodo.17517075)
 - [EX-CCH](https://philarchive.org/archive/TCCPUY): All four pages of indexed text semantically reviewed; PDF download blocked, no byte identity or rendered-page claim.
 - [EX-STSR](https://philpapers.org/archive/ALSENT-4.pdf): Four-page indexed text inspected; same displayed arithmetic issue in matching table. PDF download blocked; no byte-identity claim.
 - [EX-UNITY](https://philarchive.org/archive/ALSENT-6): Twelve-page indexed text inspected; both quantum cutoffs and 1.46 TeV present. PDF download blocked; no byte-identity claim.
@@ -121,7 +130,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### FORMAL-K84-05 — QAOA objective maximum is 2, distinct from cutoff 1.5
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-5ef9f38efb", "location": "pp. 7–8, 13–14; sections 4.5, 5.3, 7.6; Figure 4; Table 3"}]
 
@@ -129,7 +138,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** The Hamiltonian spectrum is {-2,-2,0,0,0,0,2,2}; max[-<H>]=2. The state |000> attains 2. An assigned cutoff of 1.5 is distinct from this bound and from the separately reported optimizer score 1.982; 1.982/1.5=1.32133.
 
-**Current annotation:** For the stated three-qubit Hamiltonian and objective tau_Q=-<H>, the mathematical maximum is 2. The historical value 1.5 is an assigned cutoff, and 1.982 is a separately reported achieved optimizer value. The maximum calculation does not derive a phase transition at 1.5 or justify replacing the cutoff by 2. Hardware replication and independent transition estimation remain pending.
+**Current annotation:** For the stated three-qubit Hamiltonian and objective tau_Q=-<H>, the mathematical maximum is 2. The historical value 1.5 is an assigned cutoff, and 1.982 is a separately reported achieved optimizer value. The maximum calculation does not derive a phase transition at 1.5 or justify replacing the cutoff by 2. Hardware replication and independent transition estimation remain pending. A two-layer ideal circuit attains 2. Complete computational-basis dephasing keeps the whole objective curve while removing coherence. This leaves the phase-transition interpretation on integrity pause.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -191,7 +200,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### FORMAL-UNITY-02 — Quantum 0.2 and QAOA 1.5 remain unmapped instruments
 
-**Status:** unresolved_definition. **Assessment:** 2026-12-13.
+**Status:** unresolved_definition. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-6838ff0483", "location": "p. 5, sections 3.3 and 4.1; p. 8 results table"}]
 
@@ -199,7 +208,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** The PDF supplies no calibrated transformation between the decay criterion and the QAOA objective. Their numerical ratio 7.5 is not a derivation. 1.982/1.5 matches the reported approximate ratio but does not validate a critical transition.
 
-**Current annotation:** The 0.2 decay criterion and 1.5 QAOA cutoff refer to different historical operationalizations. No validated conversion between them is supplied here. The QAOA result 1.982 is an achieved score, while 1.5 is its assigned cutoff. Keep all three quantities labeled; do not describe them as one universal quantum constant.
+**Current annotation:** The 0.2 decay criterion and 1.5 QAOA cutoff refer to different historical operationalizations. No validated conversion between them is supplied here. The QAOA result 1.982 is an achieved score, while 1.5 is its assigned cutoff. Keep all three quantities labeled; do not describe them as one universal quantum constant. Both values occur on the same page. Neither publication order nor a factor of 7.5 establishes a conversion. The quantum integrity pause covers both.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -823,7 +832,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### EMP-007 — Two displayed table values fail the displayed formula
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-24d4c3f3c3", "location": "p 3Table1,GPT-4 and MUESrows"}]
 
@@ -831,13 +840,13 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** Equation 4 gives 800/100*0.10*0.01/1=0.008 and 500/100*0.90*3/1=13.5. Other finite rows reproduce to shown rounding. Formula and table were visually inspected.
 
-**Current annotation:** Arithmetic correction using the inputs and reference scales printed in Table 1: GPT-4 (stateless) kappa_inst = 0.008 (previously 0.08); MUES AEFL kappa_inst = 13.5 (previously 4.05). These are corrected calculations from illustrative inputs, not measured capabilities, consciousness rankings, threshold changes or independent validation.
+**Current annotation:** Arithmetic correction for Table 1 using the printed inputs and reference scales. GPT-4 gives 0.008 in place of 0.08 and MUES AEFL gives 13.5 in place of 4.05. The source presents empirical anchors and cites AEFL logs. Their empirical provenance remains unverified. The arithmetic establishes no capability or consciousness ranking.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
 ### EMP-008 — Rock row uses an undefined limiting product
 
-**Status:** unresolved_definition. **Assessment:** 2026-12-13.
+**Status:** unresolved_definition. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-24d4c3f3c3", "location": "p 3Table1rockrow"}]
 
@@ -845,7 +854,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** The limiting product 0*infinity is undefined. Depending on the limiting sequences, it can approach zero, a positive finite value, or infinity. A baseline convention may set zero, but must be stated.
 
-**Current annotation:** The rock baseline is a modeling convention, not a directly evaluated0×infinity product. Specify the handling of absent symbolic events, undefined efficiency and persistence before this row can be reproduced.
+**Current annotation:** The rock baseline is a modeling convention, not a directly evaluated 0 × ∞ product. Specify the handling of absent symbolic events, undefined efficiency and persistence before this row can be reproduced.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -865,7 +874,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### EMP-010 — Consciousness biconditional exceeds operational guardrail
 
-**Status:** unresolved_definition. **Assessment:** 2026-12-13.
+**Status:** unresolved_definition. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-24d4c3f3c3", "location": "p 1A1,p 2§6,p 3§7"}]
 
@@ -873,21 +882,21 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** The table supplies kappa_inst, not independently measured tau crossing or a validated consciousness diagnostic. A definition of an operational endpoint is needed before comparing the source to other consciousness or sentience claims.
 
-**Current annotation:** A1 is a stated hypothesis whose endpoint requires operational definition. The table does not measure consciousness or demonstrate that each system crossed or failed a calibrated tau_c. Claims about sentience or conscious status are not established by these illustrative scores.
+**Current annotation:** A1 requires an independent operational endpoint. Neither the printed inputs nor their corrected products demonstrate a calibrated crossing or determine sentience. The source claims empirical anchors whose provenance remains unverified.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
-### EMP-011 — Biological anchor studies do not supply the displayed ENT parameter triples
+### EMP-011 — Derivation of the biological parameter triples remains unverified
 
-**Status:** unverified_evidence. **Assessment:** 2026-12-13.
+**Status:** unverified_evidence. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-24d4c3f3c3", "location": "p 3Table1anchors,p 4references"}]
 
 **Historical source:** Table 1 assigns bee inputs (25 Hz, 0.35, 2 s) and octopus inputs (100 Hz, 0.60, 4 s) with general biological citations, but no extraction calculation. Other rows lack a numerical measurement source.
 
-**Basis:** The inspected bee abstract describes calcium-imaging connectivity and classification. The octopus source describes individual variation in an episodic-like memory task. Neither inspected text supplies the ENT parameter triples. General biological motivation does not calibrate those numbers.
+**Basis:** The bee paper was accessible in part, through its first five pages. The octopus study was examined through Data Availability. The inspected passages did not supply a traceable extraction of the ENT triples. The uninspected bee pages remain an access gap.
 
-**Current annotation:** Table 1 provides illustrative parameter choices. The cited biology motivates candidate phenomena; it does not by itself establish the specific recursion, efficiency or persistence values or the scores. Publish extraction methods and paired observations before calling the table empirically calibrated.
+**Current annotation:** Table 1 describes empirical anchors. The cited biology motivates candidate phenomena. Recursion, efficiency and persistence need an explicit measurement map and paired observations. The checks establish no such calibration.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -953,7 +962,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### EMP-016 — Reported completed outcomes have no numeric result rows
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-bbd06dff68", "location": "pp 3–4§§4.1–4.4and5.1–5.2;pp 1,4–5claims"}]
 
@@ -961,7 +970,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** Rendered-page inspection confirms missing results. This does not prove that no private analysis occurred. The December 3 correction already identified the four core tables; both REM tables are now visually covered too.
 
-**Current annotation:** Documentary correction: the archived Stage-1 PDF contains no observed numeric rows in its six results/REM tables. Its completed-validation, pass/null and permutation-outcome assertions remain unverified until the timestamped preregistration, analysis inputs, code, run outputs and filled results are provided. The protocol and predeclared gates can be read as proposed methods; this notice adds no empirical result.
+**Current annotation:** Documentary correction: the archived Stage-1 PDF contains no observed numeric rows in its six results/REM tables. Its completed-validation, pass/null and permutation-outcome assertions remain unverified until the timestamped preregistration, analysis inputs, code, run outputs and filled results are provided. The protocol and predeclared gates can be read as proposed methods; this notice adds no empirical result. The 16 December search did not recover an original analysis package linked to these statements. Any new experiment needs a separate identity.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -1009,9 +1018,9 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Primary reference records:** [https://www.sciencedirect.com/science/article/pii/S1053811910000959](https://www.sciencedirect.com/science/article/pii/S1053811910000959) · [https://www.sciencedirect.com/science/article/pii/S1053811911000917](https://www.sciencedirect.com/science/article/pii/S1053811911000917)
 
-### EMP-020 — Two dataset reference metadata entries require correction; dataset existence is confirmed
+### EMP-020 — Dataset and methodological references require bibliographic correction
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-bbd06dff68", "location": "p 2datasets,p 6references11,13"}]
 
@@ -1019,11 +1028,11 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** Primary record 6874129 is v1, 21 July 2022, first creator Marcel F. Hinss. DREAM first author is William Wong, published 13 August 2025. COG-BCI 29 participants/3 sessions and the other checked EEG sample counts are supported; that does not validate ENT calculations.
 
-**Current annotation:** Bibliographic corrections: COG-BCI record 6874129 is v1, published 21 July 2022, led by Marcel F. Hinss; DREAM article 61945-1 is led by William Wong. These are real external datasets. Their availability does not demonstrate that reported ENT analyses were executed.
+**Current annotation:** Bibliographic corrections: COG-BCI record 6874129 is v1, published 21 July 2022, led by Marcel F. Hinss; DREAM article 61945-1 is led by William Wong. These are real external datasets. Their availability does not demonstrate that reported ENT analyses were executed. Additional corrections on p. 6. Reference 7 matches Friston’s arXiv:1906.10184 by title. Entropy 21, article 381 is an unrelated paper in issue 4. References 10 and 12 should identify P. Dzianok and G. Huang. These corrections do not recover the original run.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
-**Primary reference records:** [https://zenodo.org/records/6874129](https://zenodo.org/records/6874129) · [https://www.nature.com/articles/s41467-025-61945-1](https://www.nature.com/articles/s41467-025-61945-1)
+**Primary reference records:** [https://zenodo.org/records/6874129](https://zenodo.org/records/6874129) · [https://www.nature.com/articles/s41467-025-61945-1](https://www.nature.com/articles/s41467-025-61945-1) · [https://arxiv.org/abs/1906.10184](https://arxiv.org/abs/1906.10184) · [https://www.mdpi.com/1099-4300/21/4/381](https://www.mdpi.com/1099-4300/21/4/381) · [https://doi.org/10.1093/gigascience/giac015](https://doi.org/10.1093/gigascience/giac015) · [https://pubmed.ncbi.nlm.nih.gov/36206939/](https://pubmed.ncbi.nlm.nih.gov/36206939/)
 
 ### EMP-021 — Vacuum fraction and exponential value fail the published generator
 
@@ -1335,7 +1344,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### EXT-D01 — DKT placeholder tables are presented alongside unsupported completed-result language
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-a4b334f65b", "location": "abstract; p 3 §3 and Table 1; pp 4–5 interpretation"}]
 
@@ -1343,7 +1352,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** Placeholder values cannot establish the claimed measured performance or causal necessity of ENT-specific losses. The full repository snapshot has no DKT training data, source, logs or ablation outputs tied to these claims.
 
-**Current annotation:** Update 2026-12-13: This document is a proposed ENT–DKT testing scaffold. Table 1 and Figure 2 contain illustrative placeholders, not completed experimental results. The claims that the reported simulations and ablations confirmed predictive performance are not supported by those placeholders and are withdrawn pending a reproducible run record. No numerical performance value from this table should be cited as a result.
+**Current annotation:** Update 2026-12-13: This document is a proposed ENT–DKT testing scaffold. Table 1 and Figure 2 contain illustrative placeholders, not completed experimental results. The claims that the reported simulations and ablations confirmed predictive performance are not supported by those placeholders and are withdrawn pending a reproducible run record. No numerical performance value from this table should be cited as a result. The 16 December search did not recover an original analysis package linked to these statements. Any new experiment needs a separate identity.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -1663,7 +1672,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### EXT-O04 — The stated Euler step fails density-matrix positivity under the displayed numeric Hamiltonian
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"paper_id": "P-548b8f6bf3", "location": "pp 1–2 drive, dt and Euler update"}]
 
@@ -1671,7 +1680,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** A conditional algebraic reconstruction of the missing variable names, using the displayed initial matrix and numeric terms, gives first-step eigenvalues approximately−1633.1283 and1634.1283 with trace1. Trace preservation is insufficient for positivity. This is a diagnostic, not execution of the malformed printed file.
 
-**Current annotation:** Update 2026-12-13: With the displayed numeric drive and time step, the stated Euler update fails density-operator positivity in a direct first-step check. Trace renormalization does not repair this. The plotted decay and derived statistics cannot be attributed to a physically valid integration of that update without an identified corrected solver and convergence checks.
+**Current annotation:** Update 2026-12-13: With the displayed numeric drive and time step, the stated Euler update fails density-operator positivity in a direct first-step check. Trace renormalization does not repair this. The plotted decay and derived statistics cannot be attributed to a physically valid integration of that update without an identified corrected solver and convergence checks. The printed first Euler step has trace one and eigenvalues approximately −1633.128256 and 1634.128256. The rate convention implies a transverse coherence time of 38,640 ns. Clarify whether 42,000 ns denotes pure or total dephasing before a new implementation. This reconstructs a displayed step only.
 
 **Possible future update:** A changed measurement, model or empirical conclusion requires a new version and supporting derivation or independently scored validation; do not reinterpret the historical result retrospectively.
 
@@ -1891,7 +1900,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### WEB-001 — Old quantum and SUSY summaries do not communicate the existing qualifications
 
-**Status:** confirmed_error. **Assessment:** 2026-12-13.
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
 
 **Locations:** [{"source": "README.md; wiki Guide, Home and July energy-anchor correction", "location": "Identified sections and expressions in the baseline snapshot", "source_urls": ["https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-%28Emergent-Necessity-Theory%29", "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/Correction-Log%3A-%CF%84_c-Energy-Anchor%E2%80%94-From-2.18%E2%80%AFTeV-to-1.46%E2%80%AFTeV", "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/README.md"]}]
 
@@ -1899,7 +1908,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** The inconsistency is partly mathematical and partly incomplete propagation of already known corrections. Merely selecting the latest number would not repair the missing derivations.
 
-**Current annotation:** The historical quantum cutoffs belong to distinct or unresolved measurement definitions. No validated conversion establishes their equivalence. Neither SUSY number is currently endorsed as an established physical prediction. The executable vacuum expression gives a dimensionless 1.7198325285 for its specified below-cutoff sample, not TeV. See the numerical claim register for the full provenance.
+**Current annotation:** The historical quantum cutoffs belong to distinct or unresolved measurement definitions. No validated conversion establishes their equivalence. Neither SUSY number is currently endorsed as an established physical prediction. The executable vacuum expression gives a dimensionless 1.7198325285 for its specified below-cutoff sample, not TeV. See the numerical claim register for the full provenance. The reference manuscript is K84 v4.8, DOI 10.5281/zenodo.17517075. Earlier Unity links remain historical. The quantum integrity pause applies to derivative summaries and cross-domain evidence claims.
 
 **Possible future update:** Publish a dated, source-specific revision with evidence; preserve the historical record.
 
@@ -2077,7 +2086,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### WEB-014 — Coherence Corridor dynamics do not establish an invariant corridor
 
-**Status:** unresolved_definition. **Assessment:** 2026-12-13.
+**Status:** unresolved_definition. **Assessment:** 2026-12-16.
 
 **Locations:** [{"source": "External Coherence Corridor Hypothesis, four-page indexed full text", "location": "Identified sections and expressions in the baseline snapshot", "source_urls": ["https://philarchive.org/archive/TCCPUY"]}]
 
@@ -2085,7 +2094,7 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 **Basis:** With alpha=1, kappa_R(tau)=tau and abs(Delta S)=1, dot(tau)=0.5. A trajectory starting at 1.6 reaches 1.8 at t=0.4 and then leaves. Positive damping changes speed, not sign. No boundary sign conditions or pressure function were supplied.
 
-**Current annotation:** The internal-model corridor remains a hypothesis. The displayed equation alone does not imply its invariance or attraction. A new proof requires the pressure function, boundary signs and stability conditions. This raw-tau corridor is not the normalized kappa band or a universal quantum cutoff.
+**Current annotation:** The internal-model corridor remains a hypothesis. The displayed equation alone does not imply its invariance or attraction. A new proof requires the pressure function, boundary signs and stability conditions. This raw-tau corridor is not the normalized kappa band or a universal quantum cutoff. The constant positive slope challenges the bounded-entropy-only prediction in §5. Section 4 also invokes self-stabilizing pressure. The counterexample does not refute an independently specified law with that property. For an autonomous scalar locally Lipschitz field on a neighborhood of [a,b], forward invariance requires and is guaranteed by f(a) ≥ 0 and f(b) ≤ 0. Attraction and the choice of endpoints require further evidence.
 
 **Possible future update:** Publish a dated, source-specific revision with evidence; preserve the historical record.
 
