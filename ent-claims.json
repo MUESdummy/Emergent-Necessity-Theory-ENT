@@ -798,7 +798,9 @@
         "FORMAL-K84-05",
         "FORMAL-K84-06",
         "FORMAL-K84-07",
-        "FORMAL-K84-08"
+        "FORMAL-K84-08",
+        "FORMAL-K84-09",
+        "FORMAL-K84-10"
       ],
       "numerical_claim_ids": [
         "ENT-Q-002",
@@ -5152,6 +5154,48 @@
       ],
       "status_date": "2026-12-16",
       "future_update_rule": "Publish a dated, source-specific revision with evidence; preserve the historical record."
+    },
+    {
+      "finding_id": "FORMAL-K84-09",
+      "classification": "confirmed_error",
+      "priority": "material",
+      "title": "Gravity labels disagree within K84 Figure 4 and the surrounding text",
+      "locations": [
+        {
+          "paper_id": "P-5ef9f38efb",
+          "location": "pp. 8–9, 13 Fig. 4(c), caption, §7.5, and p. 15 before §9. Native direct body paragraphs 124–125, 167, 239, 241 and 268."
+        }
+      ],
+      "historical_statement_or_source_evidence": "The embedded panel calls 1.27 × 10⁻¹⁹ m² a constraint and 1.13 × 10⁻¹⁹ m² a prediction. The caption calls 1.13 × 10⁻¹⁹ a dimensionless constraint. The native detectability condition in ¶268 uses m². Its expression is missing in the rendered p. 15 sentence.",
+      "basis": "The grid calculation divides an inserted 10⁻¹⁹ by 0.8888344614, yielding about 1.125068889 × 10⁻¹⁹ in its numerical convention. This rounds to the 1.13 coefficient, without reproducing the 1.27 label or supplying detector observations. A prediction and a constraint may differ. The role and units attached to 1.13 conflict here.",
+      "current_annotation": "Retain all labels as historical. No physical limit on χ or claim of detectability follows from this calculation. The separate Phase 2.1 unit conflict remains under EXT-P01.",
+      "external_primary_sources": [
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Manuscript%20ENT%20_final%20%285%2984.%20.docx",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/ENT_Py.Code%20for%20Complete%20Simulations.py#L41-L68"
+      ],
+      "status_date": "2026-12-16",
+      "future_update_rule": "Recover the figure-generation record, define the field and coordinate units and derive the response linking the predicted perturbation to the observed strain. Supply detector data and an uncertainty model before evaluating an observational limit."
+    },
+    {
+      "finding_id": "FORMAL-K84-10",
+      "classification": "confirmed_error",
+      "priority": "material",
+      "title": "The cited correlation statistic cannot produce the reported positive raw neural crossing",
+      "locations": [
+        {
+          "paper_id": "P-5ef9f38efb",
+          "location": "§§4.2 and 5.1, native direct body paragraphs 132 and 152. Neural_validation.py lines 17–44."
+        }
+      ],
+      "historical_statement_or_source_evidence": "K84 attributes a synthetic trajectory rising from about 0.3 to 0.8 through 0.5 to the neural implementation.",
+      "basis": "On a finite d × d correlation matrix with unit diagonal, pⱼ = Σᵢ |Rᵢⱼ|/d ≥ 1/d. Every term of −Σⱼ pⱼ ln(dpⱼ) is nonpositive. This holds for each valid window. The column masses generally do not sum to one.",
+      "current_annotation": "Exclude this raw crossing attribution from evidence for the proposed 0.5 threshold. A ratio of two negative values may be positive. The raw trajectory and a normalized ratio are different quantities.",
+      "external_primary_sources": [
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Manuscript%20ENT%20_final%20%285%2984.%20.docx",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Simulationa/Neural_validation.py#L17-L44"
+      ],
+      "status_date": "2026-12-16",
+      "future_update_rule": "Preserve the original run if recovered. A different normalization, sign or statistic needs distinct provenance and an independent test. No replacement cutoff has been assigned."
     }
   ],
   "future_revision_requirements": [
@@ -5215,6 +5259,16 @@
       "Universal resilience band",
       "1.15–1.32",
       "Universal calibration unverified. Normalized coherence, product/window scores, load/capacity and hysteresis measures are not interchangeable."
+    ],
+    [
+      "K84 Fig. 4(c)",
+      "Constraint and prediction in m², caption dimensionless",
+      "The roles and units conflict. No detector bound is established. See FORMAL-K84-09."
+    ],
+    [
+      "K84 neural trajectory",
+      "Positive raw crossing through 0.5",
+      "Impossible for the cited formula on a valid correlation matrix. See FORMAL-K84-10."
     ]
   ],
   "internal_review_record": {
@@ -5414,5 +5468,146 @@
       "path": "scripts/verify_ent_proxy_audit.py",
       "sha256": "74464579131154e1e6ac1f640ed5f78bcd6cdbd1ef549632db1492742de0118d"
     }
-  ]
+  ],
+  "mathematical_review": {
+    "review_id": "ENT-MATH-2026-12-16-r1",
+    "date": "2026-12-16",
+    "source_revision": "eca3a0769b47d771de25a5f256e2db67ba7818d2",
+    "prior_register": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/ent-claims.json",
+    "related_review": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/mathematical_review.md",
+    "proof_code": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/mathematical_checks.py",
+    "source_sha256": {
+      "ENT— Complete Manuscript. K84.  .pdf": "81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88",
+      "ENT— Phase2.1 (time, materialization, hierarchical Structure).pdf": "00306d954b093038deb7e950e19d3cdba28027a24f23306a5497e0567e4fc97d",
+      "ENT- Simulation—Py.pdf.pdf": "a3055bf894b98c17494a763593591911276d3cbb6dc383b370c394dd90117e94",
+      "ENT_Roadmap.dynamics:p.mapping.pdf": "2fb15ce9aee14f601af6ccce915ce246405186e19ff8acffd1ae8020efb823d2",
+      "ENT Practical Application. .pdf": "b11e2d0fd80582e93a69255d9c6cae61b6c40d3bb0a24dffcd53a2b654e1659c",
+      "Unifying Theory_ENT..pdf": "08a57544be950bc420fb477215aab404b63d730c545f9009cf4d37858f263567",
+      "Consciousness_Structure_Calibration/ENT_STSR_Part1.pdf": "ea7e7c1a99838dd474dad7336b2ae39357cd9f48dca428652aef821623684cdf",
+      "ENT_Unity—FINAL. .pdf": "96107e2ab7585d1e531b929ad1c4c942821230f0812aec96055e32f1fb2e6051",
+      "Emergent Necessity Theory (ENT)- LaTex.pdf": "93e38bc0a9a0816f8859dda038a4c32b50dca6c3111e923c9287cd88c4b743da",
+      "Universal coherence threshold for structured reality.pdf": "77d5d2988c9983a84a262b52607765ef7d7eaeabb76cb1c8285423d67afbf82f",
+      "Simulationa/ENT— operational dynamics. .pdf": "064edc67182c82c7ad3f2c8652d2aacaf9d5028735cfd3d3b3458d7a1d3f1882",
+      "Manuscript ENT _final (5)84. .docx": "ec31779676f43a501dc5118629a235f6d946cab646d8226097ddf6db01528b46",
+      "ENT_Py.Code for Complete Simulations.py": "3411cca26d5d59856847d1e279eac86d1f2631e2d329e303d16e9dfebdeb1507",
+      "Simulationa/Neural_validation.py": "43ee79f7369dd5d1ae3201ef3db1bc9436cd9719cf7e365e481f8882b93aa308"
+    },
+    "preserved_finding_count": 143,
+    "prior_findings_sha256": "39a7498adbdf33409f79a8cb9db30a2a578a5201932899e1dac2db3f04b97774",
+    "changed_thresholds": [],
+    "new_physical_bound": null,
+    "physical_energy_TeV": null,
+    "empirical_confirmation": false,
+    "items": [
+      {
+        "id": "ENT-MATH-01",
+        "topic": "Gravity units and Figure 4",
+        "status": "incompatible_units",
+        "result": "Phase 2.1 compares quantities with different dimensions. K84 Figure 4(c) and its caption disagree about the role and units of the same coefficient. No experimental limit follows.",
+        "finding_ids": [
+          "EXT-P01",
+          "FORMAL-K84-07",
+          "FORMAL-K84-09"
+        ],
+        "historical_panel_only": {
+          "constraint_m2": 1.27e-19,
+          "prediction_m2": 1.13e-19
+        },
+        "historical_caption_only": {
+          "constraint_dimensionless": 1.13e-19
+        },
+        "grid_quotient_unmapped": 1.125068888955864e-19
+      },
+      {
+        "id": "ENT-MATH-02",
+        "topic": "Energy attribution",
+        "status": "physical_calibration_missing",
+        "result": "The seed-42 exponential is 1.7198325285 without units. Neither historical TeV value follows from it.",
+        "finding_ids": [
+          "EMP-021",
+          "FORMAL-ROADMAP-04",
+          "FORMAL-UNIVERSAL-03"
+        ]
+      },
+      {
+        "id": "ENT-MATH-03",
+        "topic": "Regularized ratio",
+        "status": "false_as_stated",
+        "result": "With ε fixed, the proposed scaling law fails in general. Converting ε with the denominator is a separate conditional identity.",
+        "finding_ids": [
+          "FORMAL-PRACTICAL-01"
+        ]
+      },
+      {
+        "id": "ENT-MATH-04",
+        "topic": "KL sign and the neural implementation",
+        "status": "conditional_sign_conflict",
+        "result": "For k₀ > 0, negative KL cannot yield the printed positive ranges. Separately, the neural script cannot yield positive raw τ on valid correlation matrices.",
+        "finding_ids": [
+          "FORMAL-UNIFYING-01",
+          "FORMAL-K84-10"
+        ],
+        "positive_neural_crossing_supported_by_cited_code": false
+      },
+      {
+        "id": "ENT-MATH-05",
+        "topic": "Vacuum statistics",
+        "status": "finite_sample_and_population_distinguished",
+        "result": "The ideal model has a finite mean and infinite variance. The bounded selection indicator has a well-defined probability near 26.3679%. The original fixed sample gives 26.42%.",
+        "finding_ids": [
+          "EMP-021",
+          "EMP-022",
+          "EMP-023"
+        ],
+        "population": {
+          "law": "independent folded normals per the simulation block",
+          "variance": "infinite",
+          "standardized_skewness": "undefined",
+          "selection_probability_approx": 0.2636790165568
+        },
+        "fixed_run": {
+          "selected": 2642,
+          "n": 10000,
+          "seed": 42,
+          "cutoff": 1.8
+        }
+      },
+      {
+        "id": "ENT-MATH-06",
+        "topic": "STSR Part 1, Table 1",
+        "status": "arithmetic_correction",
+        "result": "From the printed inputs GPT-4 gives 0.008 and MUES AEFL gives 13.5. Rounding and one common scale cannot explain both discrepancies. No empirical ranking follows.",
+        "finding_ids": [
+          "EMP-007",
+          "EMP-008"
+        ],
+        "calculated_from_printed_inputs": {
+          "GPT-4": 0.008,
+          "MUES AEFL": 13.5
+        },
+        "empirical_inputs_verified": false
+      },
+      {
+        "id": "ENT-MATH-07",
+        "topic": "Equality of τ formulas",
+        "status": "restricted_counterexample",
+        "result": "For nonzero denominators, the exact equality criterion is N₁D₂ = N₂D₁. Numerators need not match separately. Under the stated pair-counting conventions a single off-diagonal score cannot recover the all-pairs score.",
+        "finding_ids": [
+          "FORMAL-UNITY-01",
+          "FORMAL-LATEX-01",
+          "FORMAL-UNIVERSAL-01"
+        ],
+        "corrects_review_statement": "FORMAL-UNITY-01 numerator equality requirement only"
+      },
+      {
+        "id": "ENT-MATH-08",
+        "topic": "Terminal self-normalization",
+        "status": "identity",
+        "result": "Dividing the final finite nonzero value by itself yields one. Zero gives an undefined ratio. This endpoint provides no independent transition evidence.",
+        "finding_ids": [
+          "EXT-O03"
+        ]
+      }
+    ]
+  }
 }

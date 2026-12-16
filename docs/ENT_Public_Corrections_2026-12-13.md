@@ -32,6 +32,21 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 | AI cutoff | Approximately 0.6 | Retain as a provisional cutoff for its original instrument. No demonstrated transfer to the signed SERI proxy. |
 | Neural and cosmological anchors | Approximately 0.5 and 1.8 | Retain as source-specific proposed or prescribed anchors. Independent calibration and domain comparability remain unestablished. |
 | Universal resilience band | 1.15–1.32 | Universal calibration unverified. Normalized coherence, product/window scores, load/capacity and hysteresis measures are not interchangeable. |
+| K84 Fig. 4(c) | Constraint and prediction in m², caption dimensionless | The roles and units conflict. No detector bound is established. See FORMAL-K84-09. |
+| K84 neural trajectory | Positive raw crossing through 0.5 | Impossible for the cited formula on a valid correlation matrix. See FORMAL-K84-10. |
+
+## Mathematical review · 16 December 2026
+
+[Source equations and proofs](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/mathematical_review.md) · [Reproduce the calculations](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/mathematical_checks.py)
+
+- **Gravity units and Figure 4.** Phase 2.1 compares quantities with different dimensions. K84 Figure 4(c) and its caption disagree about the role and units of the same coefficient. No experimental limit follows.
+- **Energy attribution.** The seed-42 exponential is 1.7198325285 without units. Neither historical TeV value follows from it.
+- **Regularized ratio.** With ε fixed, the proposed scaling law fails in general. Converting ε with the denominator is a separate conditional identity.
+- **KL sign and the neural implementation.** For k₀ > 0, negative KL cannot yield the printed positive ranges. Separately, the neural script cannot yield positive raw τ on valid correlation matrices.
+- **Vacuum statistics.** The ideal model has a finite mean and infinite variance. The bounded selection indicator has a well-defined probability near 26.3679%. The original fixed sample gives 26.42%.
+- **STSR Part 1, Table 1.** From the printed inputs GPT-4 gives 0.008 and MUES AEFL gives 13.5. Rounding and one common scale cannot explain both discrepancies. No empirical ranking follows.
+- **Equality of τ formulas.** For nonzero denominators, the exact equality criterion is N₁D₂ = N₂D₁. Numerators need not match separately. Under the stated pair-counting conventions a single off-diagonal score cannot recover the all-pairs score.
+- **Terminal self-normalization.** Dividing the final finite nonzero value by itself yields one. Zero gives an undefined ratio. This endpoint provides no independent transition evidence.
 
 ## Evidence and exact source locations
 

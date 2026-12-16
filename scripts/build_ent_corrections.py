@@ -53,8 +53,22 @@ def locations_html(f):
                 locations.append('Source links: ' + ' · '.join(f'<a href="{E(u, quote=True)}">{E(u)}</a>' for u in l['source_urls']))
     return '<br>'.join(locations)
 
+M = DATA['mathematical_review']
+RATIO_NOTE = next(row['result'] for row in M['items'] if row['id'] == 'ENT-MATH-07')
+RATIO_TITLE = 'Correction to the comparison criterion · 16 December 2026'
+
+def math_html():
+    body = '<section id="mathematical-review"><h2>Mathematical review · 16 December 2026</h2>'
+    body += f'<p><a href="{E(M["related_review"])}">Source equations and proofs</a> · <a href="{E(M["proof_code"])}">Reproduce the calculations</a></p>'
+    for item in M['items']:
+        refs = ' · '.join(f'<a href="paper-status.html#{key}">{key}</a>' for key in item['finding_ids'])
+        body += f'<p id="{item["id"]}"><strong>{E(item["topic"])}.</strong> {E(item["result"])} {refs}</p>'
+    return body + '</section>'
+
 def finding_html(f):
     body = f'<article class="claim" id="{f["finding_id"]}"><h3>{E(f["finding_id"] + " — " + f["title"])}</h3><p class="badge">{E(f["classification"])} · {f["status_date"]}</p><p>{locations_html(f)}</p><dl>'
+    if f['finding_id'] == 'FORMAL-UNITY-01':
+        body += f'<dt>{RATIO_TITLE}</dt><dd>{E(RATIO_NOTE)} The earlier basis is retained below.</dd>'
     for label, key in [('Historical source statement', 'historical_statement_or_source_evidence'), ('Reason for correction or qualification', 'basis'), ('Current annotation', 'current_annotation'), ('Possible future update', 'future_update_rule')]:
         body += '<dt>' + E(label) + '</dt><dd>' + E(f[key]) + '</dd>'
     body += '</dl>'
@@ -125,6 +139,7 @@ def main():
 <p><a href="{Q['review_url']}">Quantum calculations and controls</a> · <a href="{A['evidence_recovery']}">Stage-1, DKT and STSR review</a> · <a href="{DATA['previous_release']['url']}">Previous register</a></p>
 <details><summary>What would reopen a claim?</summary><p>{E(Q['review_policy'])}</p><ol>''' + ''.join('<li>'+E(x)+'</li>' for x in Q['reopening_requirements']) + '</ol></details></section>' + axiom_views()
     intro_html += f'<p class="notice"><strong>Current documentary status — {DATE}.</strong> Source-specific corrections apply alongside the preserved papers. Null physical predictions in the JSON mean not established, never zero.</p>' + paragraphs(INTRO)
+    intro_html += math_html()
     body = intro_html + '<h2 id="current-values">What to use now</h2>' + table_html()
     body += '<h2 id="method">What a defensible new value requires</h2><ol>' + ''.join('<li>' + E(x) + '</li>' for x in DATA['future_revision_requirements']) + '</ol>'
     body += '<p><a href="paper-status.html">Read the complete per-paper and website finding register</a>, including the source location, exact correction, reasoning and future update rule. <a href="' + REPO + '/blob/main/docs/ENT_Correction_Method_2026-12-13.md">Review method and verification checkpoints</a>.</p>'
@@ -158,13 +173,18 @@ def main():
     md += ['', '## Source-specific findings', '']
     for f in DATA['findings']:
         paper_body += finding_html(f)
-        md += [f'### {f["finding_id"]} — {f["title"]}', '', f'**Status:** {f["classification"]}. **Assessment:** {f["status_date"]}.', '', '**Locations:** ' + json.dumps(f['locations'], ensure_ascii=False), '', '**Historical source:** ' + f['historical_statement_or_source_evidence'], '', '**Basis:** ' + f['basis'], '', '**Current annotation:** ' + f['current_annotation'], '', '**Possible future update:** ' + f['future_update_rule'], '']
+        md += [f'### {f["finding_id"]} — {f["title"]}', '']
+        if f['finding_id'] == 'FORMAL-UNITY-01':
+            md += [f'> **{RATIO_TITLE}.** {RATIO_NOTE} The earlier FORMAL-UNITY-01 basis is retained below.', '']
+        md += [f'**Status:** {f["classification"]}. **Assessment:** {f["status_date"]}.', '', '**Locations:** ' + json.dumps(f['locations'], ensure_ascii=False), '', '**Historical source:** ' + f['historical_statement_or_source_evidence'], '', '**Basis:** ' + f['basis'], '', '**Current annotation:** ' + f['current_annotation'], '', '**Possible future update:** ' + f['future_update_rule'], '']
         if f['external_primary_sources']:
             md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in f['external_primary_sources']), '']
     (ROOT / 'paper-status.html').write_text(page('ENT paper-by-paper corrections and evidence status', 'paper-status.html', paper_body))
     (ROOT / 'docs/ENT_Paper_Status_2026-12-13.md').write_text('\n'.join(md) + '\n')
     overview = ['# ENT public corrections — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']
     overview += ['| ' + ' | '.join(row) + ' |' for row in TABLE]
+    overview += ['', '## Mathematical review · 16 December 2026', '', f'[Source equations and proofs]({M["related_review"]}) · [Reproduce the calculations]({M["proof_code"]})', '']
+    overview += [f'- **{item["topic"]}.** {item["result"]}' for item in M['items']]
     overview += ['', '## Evidence and exact source locations', '', f'- [Complete paper and claim register]({SITE}/paper-status.html)', f'- [Numerical provenance by claim]({SITE}/corrections.html#numerical-register)', f'- [Machine-readable record](../ent-claims.json)', '- [Method and verification checkpoints](ENT_Correction_Method_2026-12-13.md)', '', '## Future numerical revisions', '']
     overview += [f'{i}. {x}' for i,x in enumerate(DATA['future_revision_requirements'],1)]
     overview += ['', '## Preservation and interpretation', '', DATA['history_policy'], '', DATA['scientific_boundary'], '', 'A possible future repair is explicitly prospective. It is not evidence that the historical computation used that repair. A correction must not be described as independent empirical validation.', '']

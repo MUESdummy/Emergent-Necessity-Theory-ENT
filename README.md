@@ -15,6 +15,8 @@ These archives have separate identifiers. The strike marks a change in reading p
 
 [16 December decision and tests](docs/integrity-2026-12-16/README.md) · [Quantum analysis](docs/integrity-2026-12-16/quantum/quantum_review.md) · [15 falsification cases](docs/integrity-2026-12-16/falsifiers/ENT_falsification_and_prediction.md) · [Stage-1, DKT and STSR evidence search](docs/integrity-2026-12-16/recover/ENT_Run_Recovery_2026-12-16.md)
 
+**Mathematical review · 16 December 2026.** K84 Figure 4(c) and its caption disagree on the gravitational coupling. The cited neural implementation cannot produce the reported positive raw crossing. The [eight checks and corrections](docs/integrity-2026-12-16/mathematical_review.md) preserve the original equations, thresholds and test criteria.
+
 ## Public correction update — 13 December 2026
 
 The historical papers contain calculation errors, inconsistent numerical output attribution and unsupported validation claims. The [dated correction and justification](docs/ENT_Public_Corrections_2026-12-13.md) identifies them explicitly; [every repository paper has a companion status](https://emergent-necessity.org/paper-status.html). Original PDFs, Word sources and scientific executables remain unchanged.

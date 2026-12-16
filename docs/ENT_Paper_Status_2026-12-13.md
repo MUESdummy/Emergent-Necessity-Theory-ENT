@@ -186,6 +186,8 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 
 ### FORMAL-UNITY-01 — Coherence and resilience formulas are not established equivalents
 
+> **Correction to the comparison criterion · 16 December 2026.** For nonzero denominators, the exact equality criterion is N₁D₂ = N₂D₁. Numerators need not match separately. Under the stated pair-counting conventions a single off-diagonal score cannot recover the all-pairs score. The earlier FORMAL-UNITY-01 basis is retained below.
+
 **Status:** unresolved_definition. **Assessment:** 2026-12-13.
 
 **Locations:** [{"paper_id": "P-6838ff0483", "location": "p. 3, introduction and axioms A1–A3; p. 4 quality-index factors; pp. 11–12 companion"}]
@@ -2099,4 +2101,36 @@ Earlier October 2 and December 3 corrections are preserved. Several problems per
 **Possible future update:** Publish a dated, source-specific revision with evidence; preserve the historical record.
 
 **Primary reference records:** [https://philarchive.org/archive/TCCPUY](https://philarchive.org/archive/TCCPUY)
+
+### FORMAL-K84-09 — Gravity labels disagree within K84 Figure 4 and the surrounding text
+
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
+
+**Locations:** [{"paper_id": "P-5ef9f38efb", "location": "pp. 8–9, 13 Fig. 4(c), caption, §7.5, and p. 15 before §9. Native direct body paragraphs 124–125, 167, 239, 241 and 268."}]
+
+**Historical source:** The embedded panel calls 1.27 × 10⁻¹⁹ m² a constraint and 1.13 × 10⁻¹⁹ m² a prediction. The caption calls 1.13 × 10⁻¹⁹ a dimensionless constraint. The native detectability condition in ¶268 uses m². Its expression is missing in the rendered p. 15 sentence.
+
+**Basis:** The grid calculation divides an inserted 10⁻¹⁹ by 0.8888344614, yielding about 1.125068889 × 10⁻¹⁹ in its numerical convention. This rounds to the 1.13 coefficient, without reproducing the 1.27 label or supplying detector observations. A prediction and a constraint may differ. The role and units attached to 1.13 conflict here.
+
+**Current annotation:** Retain all labels as historical. No physical limit on χ or claim of detectability follows from this calculation. The separate Phase 2.1 unit conflict remains under EXT-P01.
+
+**Possible future update:** Recover the figure-generation record, define the field and coordinate units and derive the response linking the predicted perturbation to the observed strain. Supply detector data and an uncertainty model before evaluating an observational limit.
+
+**Primary reference records:** [https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Manuscript%20ENT%20_final%20%285%2984.%20.docx](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Manuscript%20ENT%20_final%20%285%2984.%20.docx) · [https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/ENT_Py.Code%20for%20Complete%20Simulations.py#L41-L68](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/ENT_Py.Code%20for%20Complete%20Simulations.py#L41-L68)
+
+### FORMAL-K84-10 — The cited correlation statistic cannot produce the reported positive raw neural crossing
+
+**Status:** confirmed_error. **Assessment:** 2026-12-16.
+
+**Locations:** [{"paper_id": "P-5ef9f38efb", "location": "§§4.2 and 5.1, native direct body paragraphs 132 and 152. Neural_validation.py lines 17–44."}]
+
+**Historical source:** K84 attributes a synthetic trajectory rising from about 0.3 to 0.8 through 0.5 to the neural implementation.
+
+**Basis:** On a finite d × d correlation matrix with unit diagonal, pⱼ = Σᵢ |Rᵢⱼ|/d ≥ 1/d. Every term of −Σⱼ pⱼ ln(dpⱼ) is nonpositive. This holds for each valid window. The column masses generally do not sum to one.
+
+**Current annotation:** Exclude this raw crossing attribution from evidence for the proposed 0.5 threshold. A ratio of two negative values may be positive. The raw trajectory and a normalized ratio are different quantities.
+
+**Possible future update:** Preserve the original run if recovered. A different normalization, sign or statistic needs distinct provenance and an independent test. No replacement cutoff has been assigned.
+
+**Primary reference records:** [https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Manuscript%20ENT%20_final%20%285%2984.%20.docx](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Manuscript%20ENT%20_final%20%285%2984.%20.docx) · [https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Simulationa/Neural_validation.py#L17-L44](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/Simulationa/Neural_validation.py#L17-L44)
 

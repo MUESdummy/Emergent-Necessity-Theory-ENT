@@ -9,6 +9,8 @@ These are separate Zenodo records. The project directs readers to K84 with its [
 
 **Decision.** The quantum integrity pause is active. Historical quantum results are ineligible as empirical support for phase transitions, hardware validation, predictive skill and any cross-domain conclusion relying on that evidence. Mathematical checks, negative results and new tests remain in scope. No replacement cutoff has been adopted. Review proceeds claim by claim, with no automatic expiry.
 
+**Mathematical review · 16 December 2026.** K84 Figure 4(c) and its caption disagree on the gravitational coupling. The cited neural implementation cannot produce the reported positive raw crossing. The [eight checks and corrections](mathematical_review.md) preserve the original equations, thresholds and test criteria.
+
 ## 1. What stays fixed?
 
 K84 §2 presents a structural, testable framework. Its four hypotheses can guide the design of prospective forecasts. The original equations, cutoff values, scope and consequences of failed tests remain in the record. Changes to an instrument or a decision rule require a new study identifier. A numerical error remains an error even if the general idea later works.
@@ -53,4 +55,4 @@ Run from the repository root with Python 3.12, NumPy 2.3.5 and SciPy 1.17.0. Cho
     python docs/integrity-2026-12-16/quantum/quantum_check.py > quantum-rerun.json
     python docs/integrity-2026-12-16/falsifiers/oscillator_check.py oscillator-rerun
 
-The [current register](../../ent-claims.json) records the pause, historical quantities, 35 unique PDFs, 143 findings, 24 numerical entries and the source-specific axiom comparison. The [verification report](../data/ENT_Correction_Verification_2026-12-16.json) documents mechanical checks. This update builds on the earlier inventory with a targeted follow-up. It adds no new empirical observations, external peer review or guarantee of completeness for third-party archives.
+The [current register](../../ent-claims.json) records the pause, historical quantities, 35 unique PDFs, 145 findings (143 earlier entries and two K84 additions), 24 numerical entries and the source-specific axiom comparison. The [verification report](../data/ENT_Correction_Verification_2026-12-16.json) documents mechanical checks. This update builds on the earlier inventory with a targeted follow-up. It adds no new empirical observations, external peer review or guarantee of completeness for third-party archives.

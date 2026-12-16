@@ -22,7 +22,7 @@
       "checkpoint": 3,
       "name": "Source and finding references resolve",
       "status": "pass",
-      "evidence": "143 source-specific findings and 24 numerical entries have unique IDs and valid references."
+      "evidence": "145 source-specific findings and 24 numerical entries have unique IDs and valid references."
     },
     {
       "checkpoint": 4,
@@ -170,7 +170,7 @@
       "checkpoint": 16,
       "name": "Appendix evidence consistency",
       "status": "pass",
-      "evidence": "15 test cases, source and output hashes, local Markdown links and archived diagnostic results checked. Rerun the two SciPy scripts separately for numerical reproduction."
+      "evidence": "15 test cases, source and output hashes, local Markdown links and archived diagnostics checked. All 143 earlier findings preserved. Eight additional mathematical checks, two new K84 findings and the amended ratio comparison verified. Rerun the two SciPy scripts separately for earlier numerical experiments."
     }
   ],
   "limitations": [

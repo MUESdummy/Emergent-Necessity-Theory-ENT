@@ -234,7 +234,27 @@ for md in A.rglob('*.md'):
         if not urlsplit(u).scheme and not u.startswith('#'):
             dest=(md.parent/unquote(urlsplit(u).path)).resolve()
             assert dest==out or dest.exists(),(md,u)
-passed('Appendix evidence consistency', '15 test cases, source and output hashes, local Markdown links and archived diagnostic results checked. Rerun the two SciPy scripts separately for numerical reproduction.')
+review = D['mathematical_review']
+n_prior = review['preserved_finding_count']
+assert n_prior == 143 and len(D['findings']) >= n_prior + 2
+frozen = json.dumps(D['findings'][:n_prior], ensure_ascii=False, sort_keys=True).encode()
+assert hashlib.sha256(frozen).hexdigest() == '39a7498adbdf33409f79a8cb9db30a2a578a5201932899e1dac2db3f04b97774' == review['prior_findings_sha256']
+assert {'FORMAL-K84-09','FORMAL-K84-10'} <= set(finding_ids)
+for page in ['corrections.html', 'paper-status.html']:
+    assert 'mathematical-review' in htmls[page].ids
+    assert all(item['id'] in htmls[page].ids for item in review['items'])
+ratio = (ROOT / 'docs/ENT_Paper_Status_2026-12-13.md').read_text().split('### FORMAL-UNITY-01 ', 1)[1].split('### ', 1)[0]
+assert ratio.index('N₁D₂ = N₂D₁') < ratio.index('**Basis:**')
+assert review['new_physical_bound'] is None and review['physical_energy_TeV'] is None
+output = subprocess.check_output([sys.executable, str(A/'mathematical_checks.py')], text=True)
+results = json.loads(output)
+assert results['detector_bound'] is None and results['vacuum']['energy_TeV'] is None
+assert results['stsr_finite_rows'][-2:] == [0.008,13.5]
+assert results['vacuum']['selected'] == 2642
+rows = {item['id']:item for item in review['items']}
+assert abs(results['vacuum']['population_fraction'] - rows['ENT-MATH-05']['population']['selection_probability_approx']) < 1e-12
+assert abs(results['gravity_numerical_quotient'] / rows['ENT-MATH-01']['grid_quotient_unmapped'] - 1) < 1e-10
+passed('Appendix evidence consistency', '15 test cases, source and output hashes, local Markdown links and archived diagnostics checked. All 143 earlier findings preserved. Eight additional mathematical checks, two new K84 findings and the amended ratio comparison verified. Rerun the two SciPy scripts separately for earlier numerical experiments.')
 assert len(checks)==16
 result={'release_id':D['release_id'],'assessment_date':D['assessment_date'],'environment':{'python':platform.python_version(),'numpy':np.__version__},'checkpoints':checks,'limitations':['These 16 checkpoints verify this documentary correction and the explicitly identified mathematics; they do not certify all ENT principles.','The legacy repository Python workflow already failed at the baseline Quantum_validation.py syntax error; no historical executable or workflow is silently repaired or disabled.','Independent empirical calibration and external peer review remain separate tasks.']}
 out.parent.mkdir(parents=True,exist_ok=True)
