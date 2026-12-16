@@ -6,7 +6,7 @@ K84 §2 treats its four axioms as provisional hypotheses. The original mathemati
 
 **Simulation results · 16 December 2026**
 
-[Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
+[Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Identify the K84 PDF](https://emergent-necessity.org/archive-guide.html#version-check) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
 
 The [Simulationa evidence record](Simulationa/README.md) separates calculations, unavailable runs and empirical claims. Preserve the original inputs when comparing values.
 

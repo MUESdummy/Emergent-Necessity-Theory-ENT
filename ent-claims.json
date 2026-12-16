@@ -5800,5 +5800,14 @@
     "archive_json": "https://emergent-necessity.org/archive-links.json",
     "independent_empirical_validation": false,
     "thresholds_changed": false
+  },
+  "version_check": {
+    "reading_copy_doi": "10.5281/zenodo.17517075",
+    "version": "4.8",
+    "reading_copy_url": "https://doi.org/10.5281/zenodo.17517075",
+    "sha256": "81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88",
+    "paper_status_url": "https://emergent-necessity.org/paper-status.html#P-5ef9f38efb",
+    "corrections_url": "https://emergent-necessity.org/corrections.html",
+    "rule": "Use the version-specific DOI for K84. Verify the SHA-256 for exact PDF identity. A grouped catalogue result or a shared title alone cannot identify this text. A different hash requires a version comparison."
   }
 }

@@ -5,6 +5,8 @@
 Earlier reading · ~~[Unity v3](https://zenodo.org/records/15939045)~~ · ~~[Unity v4](https://zenodo.org/records/16409084)~~  
 **[Current ENT manuscript · K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075)** · 1 November 2025
 
+[Checked simulation results](https://emergent-necessity.org/simulations.html) · [PhilArchive and Zenodo guide](https://emergent-necessity.org/archive-guide.html) · [Numerical checks and source hashes](https://emergent-necessity.org/Simulationa/results.json)
+
 These are separate Zenodo records. The project directs readers to K84 with its [dated corrections](https://emergent-necessity.org/corrections.html). The [prior register](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ent-claims.json) and source papers remain available.
 
 **Decision.** The quantum integrity pause is active. Historical quantum results are ineligible as empirical support for phase transitions, hardware validation, predictive skill and any cross-domain conclusion relying on that evidence. Mathematical checks, negative results and new tests remain in scope. No replacement cutoff has been adopted. Review proceeds claim by claim, with no automatic expiry.

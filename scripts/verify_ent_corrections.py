@@ -151,7 +151,7 @@ for n,p in htmls.items():
         assert target.exists(),(n,link)
         if u.fragment and target.name in htmls:
             assert u.fragment in htmls[target.name].ids,(n,link)
-release_files=generated+['archive-links.json','Simulationa/README.md','Simulationa/results.json','Simulationa/check_results.py','ent-claims.json','docs/ENT_Correction_Method_2026-12-13.md']
+release_files=generated+['Consciousness_Structure_Calibration/README.md','docs/README.md','archive-links.json','Simulationa/README.md','Simulationa/results.json','Simulationa/check_results.py','ent-claims.json','docs/ENT_Correction_Method_2026-12-13.md']
 A = ROOT / 'docs/integrity-2026-12-16'
 release_files += [str(item.relative_to(ROOT)) for item in A.rglob('*') if item.suffix in ('.md','.py','.csv','.json')]
 for n in release_files:
@@ -262,6 +262,10 @@ assert len(sim['records']) == 8 and len(sim['related']) == 8
 assert {p['paper_id'] for p in sim['paper_index']} == set(paper_ids)
 assert sim['derived_energy_TeV'] is None and sim['changes_to_historical_thresholds'] is False
 assert sim['independent_empirical_validation'] is False and sim['quantum_status'] == 'integrity_pause'
+assert 'version-check' in htmls['archive-guide.html'].ids
+assert arc['version_check'] == D['version_check']
+for key, field in [('reading_copy_doi','doi'),('reading_copy_url','url'),('sha256','sha256'),('version','version')]:
+    assert arc['version_check'][key] == K[field]
 assert len(arc['entries']) == arc['entry_count'] == 19
 assert arc['project_reading_copy'] == K['url'] == sim['current_reading']
 for item in arc['entries']:

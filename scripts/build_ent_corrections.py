@@ -167,7 +167,12 @@ def simulation_views():
              'The checker verifies source hashes, review links and selected arithmetic. It does not run the archived scripts against hardware or substitute synthetic observations for missing data.</p>'
              '<p>In these results a missing event time is written as <code>null</code>. A measured zero would mean an event at the initial sample.</p></section>')
     (ROOT/'simulations.html').write_text(page('ENT simulation results and corrections', 'simulations.html', body))
-    body = intro + ('<section class="notice"><h2>How to read the archive</h2>'
+    version = arc['version_check']
+    body = intro + (f'<section id="version-check"><h2>Identify the manuscript before quoting it</h2>'
+             f'<p>{E(version["rule"])}</p><p>K84 v{E(version["version"])} · <a href="{version["reading_copy_url"]}">{E(version["reading_copy_doi"])}</a> · '
+             f'<a href="{version["paper_status_url"]}">K84 annotations</a></p>'
+             f'<p>SHA-256 of the project PDF · <code>{version["sha256"]}</code></p></section>'
+             '<section class="notice"><h2>How to read the archive</h2>'
              f'<p>{E(arc["scope"])}</p><p>The earlier unified manuscript, <a href="#ALSENT-6">ALSENT-6</a>, differs from the '
              '<a href="paper-status.html#P-33a74b1de7">repository White Paper</a>. '
              'A later reading choice does not supply missing data or change an earlier prediction.</p>'

@@ -3,6 +3,8 @@
 **Source corrections and limits of inference**
 [Current manuscript · K84 v4.8](https://doi.org/10.5281/zenodo.17517075) · [Earlier register](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/eca3a0769b47d771de25a5f256e2db67ba7818d2/ent-claims.json) · [Current register](../../ent-claims.json) · [Reproduction code](mathematical_checks.py)
 
+[Checked simulation results](https://emergent-necessity.org/simulations.html) · [PhilArchive and Zenodo guide](https://emergent-necessity.org/archive-guide.html) · [Numerical checks and source hashes](https://emergent-necessity.org/Simulationa/results.json)
+
 This dated supplement preserves the source equations, outputs, thresholds and failure rules. It addresses eight questions. Two new K84 entries document the gravity figure and the sign of the neural implementation. The note also corrects a condition in our own earlier comparison of ratios. Every assertion below has a defined scope. No new detector measurement, neural experiment, physical energy calibration or empirical confirmation is reported. The existing quantum integrity pause continues.
 
 ## 1. Which gravity statements have compatible units?

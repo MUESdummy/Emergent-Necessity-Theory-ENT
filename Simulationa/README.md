@@ -4,7 +4,7 @@
 
 The eight archived files below retain their original thresholds and wording. This update records what their formulas and available code support. The [quantum integrity pause](https://emergent-necessity.org/corrections.html#quantum-integrity-pause) covers physical interpretations and validation claims. No new clinical, biological or hardware measurements are reported.
 
-[Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
+[Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Identify the K84 PDF](https://emergent-necessity.org/archive-guide.html#version-check) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
 
 ## Files in Simulationa
 
