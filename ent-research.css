@@ -1,0 +1,121 @@
+:root {
+  --navy: #001f3f;
+  --blue: #003366;
+  --sea: #006563;
+  --aqua: #93dce8;
+  --mint: #edf8f7;
+  --ink: #203544;
+  --muted: #425f6b;
+  --rule: #cbdee3;
+}
+* { box-sizing: border-box; }
+body {
+  font: 1.025rem/1.64 system-ui, sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: white;
+  overflow-wrap: anywhere;
+}
+a, summary { color: #005e89; text-underline-offset: .18em; }
+a:hover, summary:hover { text-decoration-thickness: 2px; color: var(--sea); }
+:focus-visible { outline: 3px solid #bc6800; outline-offset: 4px; }
+header :focus-visible, .cta:focus-visible { outline-color: #ef9e29; }
+.skip { position: absolute; inset: -10rem auto auto 1rem; background: white; padding: .5rem 1rem; }
+.skip:focus { top: 1rem; }
+h1, h2, h3 { color: var(--blue); line-height: 1.23; margin: 0 0 .65rem; text-wrap: balance; }
+h1, h2 { letter-spacing: -.025em; }
+h2 { font-size: clamp(1.42rem, 3.7vw, 1.68rem); }
+h3 { font-size: 1.13rem; margin-top: 1.35rem; }
+p { margin: .65rem 0 .9rem; }
+p:last-child, ul:last-child { margin-bottom: 0; }
+main, .directory, .guide-head > div { max-width: 55rem; margin-inline: auto; }
+main, .guide-head > div { width: min(100% - 2.25rem, 55rem); }
+main { margin-block: clamp(1.25rem, 3vw, 2rem) 3rem; }
+:target { scroll-margin-top: 1.2rem; }
+.mast, .guide-head { background: var(--navy); color: white; }
+.mast { text-align: center; padding: 1.4rem 1rem 1.15rem; }
+.mast h1 { color: white; font-size: clamp(1.55rem, 4vw, 2.15rem); margin-bottom: .9rem; }
+nav, .actions, .byline { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.25rem; }
+nav, .actions { font-weight: 650; font-size: .96rem; }
+.mast nav, .directory { justify-content: center; }
+header a { color: var(--aqua); text-decoration: none; }
+header a:hover { color: white; text-decoration: underline; }
+.notice { text-align: center; padding: .56rem 1rem; background: #f0f5f9; color: var(--blue); font-size: .9rem; }
+.notice strong { margin-inline-end: .4rem; }
+section { margin: 0 0 2.35rem; }
+#what { margin-bottom: 1.45rem; }
+summary { font-weight: 600; cursor: pointer; text-decoration: underline; }
+details p { color: var(--muted); }
+.priority {
+  margin: 0 0 1.3rem;
+  background: var(--mint);
+  border-inline-start: .32rem solid #00817e;
+  padding: clamp(1.05rem, 3vw, 1.65rem) clamp(1.05rem, 4vw, 2rem);
+}
+.eyebrow { margin: 0 0 .45rem; font-size: .78rem; font-weight: 750; letter-spacing: .1em; color: var(--sea); text-transform: uppercase; }
+.priority h2 { font-size: clamp(1.6rem, 4vw, 2.04rem); }
+.priority h2 a { color: var(--sea); text-decoration: none; }
+.priority h2 a:hover { text-decoration: underline; }
+.lead { font-weight: 620; font-size: 1.14rem; line-height: 1.45; color: var(--navy); }
+.actions { margin: 1.2rem 0 .65rem; }
+.cta { display: inline-block; background: var(--sea); color: white; border-radius: .32rem; padding: .65rem 1rem; text-decoration: none; font-weight: 650; }
+.cta:hover { background: var(--navy); color: white; text-decoration: underline; }
+.cta span { margin-inline-start: .45rem; }
+.note, .source-links { color: var(--muted); font-size: .925rem; }
+.note { border-top: 1px solid #bedad7; padding-top: .85rem; }
+.note time { font-weight: 680; }
+.directory { border-bottom: 1px solid var(--rule); padding: .5rem 0 1.25rem; margin-bottom: 1.5rem; }
+.highlight-box { background: #f6f9fb; border-inline-start: 4px solid #0074d9; padding: 1.3rem; }
+.formula { background: #f4f8fb; padding: 1rem; text-align: center; color: var(--navy); font-size: 1.2rem; font-family: Georgia, serif; }
+footer { background: #eef4f6; text-align: center; font-size: .93rem; padding: 1.35rem; }
+.guide-head > div { padding-block: 1.1rem 1.85rem; }
+.byline { justify-content: space-between; border-bottom: 1px solid #355474; padding-bottom: 1rem; margin-bottom: 1.5rem; font-size: .95rem; font-weight: 620; }
+.guide-head .eyebrow { color: var(--aqua); }
+.guide-head h1 { font-size: clamp(1.9rem, 4.55vw, 2.65rem); color: white; max-width: 36ch; margin-bottom: 1.1rem; }
+.guide-head nav { gap: .38rem 1.4rem; }
+.guide main { font-size: 1.065rem; }
+.guide section + section { border-block-start: 1px solid var(--rule); padding-top: 1.8rem; }
+.guide h2 { color: var(--sea); }
+.guide .actions { margin-bottom: 1.1rem; }
+.example { border-inline-start: 4px solid #00817e; padding: 1rem 1.25rem; background: var(--mint); margin: 1.25rem 0; }
+.example p:first-child { margin-top: 0; }
+dl { margin-block: 1rem; }
+dt { font-weight: 700; color: var(--blue); margin-top: .95rem; }
+dd { margin-inline-start: 0; }
+ul, ol { padding-inline-start: 1.4em; }
+li + li { margin-top: .48em; }
+li::marker { color: var(--sea); font-weight: 700; }
+[lang="ar"] { letter-spacing: normal; }
+html[lang="ar"] body { line-height: 1.9; }
+html[lang="ar"] :is(h1,h2,h3,.lead,.eyebrow) { letter-spacing: normal; line-height: 1.5; }
+html[lang="ar"] .eyebrow { font-size: 1rem; }
+html[lang="ar"] .guide-head h1 { font-size: clamp(1.8rem,4.4vw,2.55rem); }
+html[lang="ar"] main { font-size: 1.15rem; }
+@media (max-width: 620px) {
+  .mast { padding: 1rem .85rem; }
+  nav, .actions { gap: .48rem .95rem; font-size: .92rem; }
+  .mast nav { row-gap: .22rem; }
+  .notice { font-size: .83rem; }
+  .mast h1 { margin-bottom: .63rem; }
+  .eyebrow { letter-spacing: .07em; }
+  .actions .cta { width: 100%; text-align: center; margin-bottom: .25rem; }
+  .guide-head > div { padding-bottom: 1.25rem; }
+  .byline { margin-bottom: 1rem; font-size: .9rem; }
+  .formula { font-size: 1.08rem; padding-inline: .4rem; }
+}
+@media print {
+  .skip, nav, .byline { display: none; }
+  body, header, .mast, .guide-head, .priority, .cta { background: white; }
+  .mast h1, .guide-head h1, .guide-head .eyebrow, .cta { color: var(--navy); }
+  h2, h3, dt { break-after: avoid; }
+}
+@media (max-width: 370px) {
+  .mast { padding: .8rem .55rem; }
+  .mast h1 { font-size: 1.32rem; }
+  .mast nav { font-size: .85rem; gap: .21rem .7rem; }
+  .home main { margin-top: 1rem; }
+  #what { line-height: 1.5; margin-bottom: 1rem; }
+  .priority { padding: .9rem .82rem; }
+  .priority .eyebrow { font-size: .72rem; letter-spacing: .05em; }
+  .priority h2 { font-size: 1.42rem; }
+}

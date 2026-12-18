@@ -1,0 +1,25 @@
+# Emergent Necessity Theory (ENT)
+
+> ENT studies whether measurable coherence thresholds predict the persistence of structure. Its main research priority is the Structural Ethics Readiness Index (SERI). The framework proposes tests of AI behavior. Its deployment threshold and predictive value require independent evaluation.
+
+## Structural Ethics Readiness Index (SERI)
+
+- [AI ethics, alignment and governance research](https://emergent-necessity.org/seri) — Overview, five measures, counterexamples, dynamic thresholds and prospective tests.
+- [مؤشر الجاهزية الأخلاقية البنيوية](https://emergent-necessity.org/seri-ar) — مدخل إلى البحث والأدلة والمعايرة وحدود الاستنتاج.
+- [SERI repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics) — Current source, research status and version history.
+- [SERI v0.1 paper](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf) — Original definitions and synthetic examples.
+- [SERI research archive](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-18-methods) — Retrospective checks, interpretation, exclusions and reproduction package.
+- [Findings in JSON](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/findings.json) — Counts, denominators and scope.
+- [CodeMeta](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json) — Research software, sources and related material.
+- [Reference harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/scripts/run_seri_harness.py) — Paired score calculation.
+- [SERI log schema](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/schema/seri_v0_1_log.schema.json) — Record format.
+
+## Theory, evidence and corrections
+
+- [ENT homepage](https://emergent-necessity.org/) — Research overview.
+- [K84 v4.8](https://emergent-necessity.org/#manuscript) — The current ENT manuscript, typeset source and archival DOI.
+- [Correction record](https://emergent-necessity.org/corrections) — Current qualifications and quantum integrity pause.
+- [Paper status](https://emergent-necessity.org/paper-status) — Evidence and limitations by source.
+- [Simulation results](https://emergent-necessity.org/simulations) — Reproducibility and inference limits.
+- [Claim register](https://emergent-necessity.org/ent-claims.json) — Structured claims and correction history.
+- [AI proxy sign convention](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) — Paired score, normalization and counterexamples.
