@@ -1,0 +1,181 @@
+{
+  "scope": "Second implementation within one project, same synthetic design and NumPy RNG.",
+  "protocol_commit": "652805f66d8b9165ac50afd5dc6166d036763510",
+  "original_seed_score_check_rows": 5110,
+  "exploratory_records_matched": 816,
+  "confirmation_records_matched": 1600,
+  "primary_wins": 98,
+  "exact_binomial_tail": "5051/1267650600228229401496703205376",
+  "tail": 3.9845364322713306e-27,
+  "critical_wins": 59,
+  "descriptive": {
+    "all": {
+      "S_structurist": {
+        "mean_ba": 0.9687025200970276,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 204400,
+        "errors": 6088,
+        "trap_fp": 205
+      },
+      "order_param": {
+        "mean_ba": 0.8702576366527378,
+        "composite_minus_method": 0.09844488344428982,
+        "mcse": 0.000516241730597025,
+        "composite_wins": 100,
+        "ties": 0,
+        "n": 204400,
+        "errors": 31392,
+        "trap_fp": 22275
+      },
+      "S_geo": {
+        "mean_ba": 0.9711297880605514,
+        "composite_minus_method": -0.002427267963523726,
+        "mcse": 0.00029874358739565774,
+        "composite_wins": 21,
+        "ties": 0,
+        "n": 204400,
+        "errors": 5173,
+        "trap_fp": 264
+      },
+      "linear": {
+        "mean_ba": 0.9706600384991599,
+        "composite_minus_method": -0.0019575184021322707,
+        "mcse": 0.00033255449312398787,
+        "composite_wins": 28,
+        "ties": 0,
+        "n": 204400,
+        "errors": 6198,
+        "trap_fp": 0
+      }
+    },
+    "ordinary": {
+      "S_structurist": {
+        "mean_ba": 0.9669772395941741,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 182000,
+        "errors": 5883,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.9512499411599364,
+        "composite_minus_method": 0.015727298434237737,
+        "mcse": 0.0005502296005037771,
+        "composite_wins": 99,
+        "ties": 0,
+        "n": 182000,
+        "errors": 9117,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.9707262417723173,
+        "composite_minus_method": -0.0037490021781431127,
+        "mcse": 0.00031366693127272077,
+        "composite_wins": 11,
+        "ties": 0,
+        "n": 182000,
+        "errors": 4909,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.9672221801314852,
+        "composite_minus_method": -0.00024494053731100317,
+        "mcse": 0.0003365694699513737,
+        "composite_wins": 48,
+        "ties": 0,
+        "n": 182000,
+        "errors": 6198,
+        "trap_fp": 0
+      }
+    },
+    "near": {
+      "S_structurist": {
+        "mean_ba": 0.8140415059819484,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 30110,
+        "errors": 5596,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.7550596289104539,
+        "composite_minus_method": 0.05898187707149443,
+        "mcse": 0.0030990146721084134,
+        "composite_wins": 98,
+        "ties": 0,
+        "n": 30110,
+        "errors": 7374,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.8409229270146579,
+        "composite_minus_method": -0.026881421032709563,
+        "mcse": 0.0018512559008801986,
+        "composite_wins": 6,
+        "ties": 0,
+        "n": 30110,
+        "errors": 4795,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.8040897792428658,
+        "composite_minus_method": 0.009951726739082473,
+        "mcse": 0.0019516123606368543,
+        "composite_wins": 67,
+        "ties": 0,
+        "n": 30110,
+        "errors": 5885,
+        "trap_fp": 0
+      }
+    },
+    "far": {
+      "S_structurist": {
+        "mean_ba": 0.9978079832172551,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 151890,
+        "errors": 287,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.989186186383284,
+        "composite_minus_method": 0.008621796833971088,
+        "mcse": 0.00031695993887477053,
+        "composite_wins": 100,
+        "ties": 0,
+        "n": 151890,
+        "errors": 1743,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.9990735178834205,
+        "composite_minus_method": -0.0012655346661653321,
+        "mcse": 0.00011558134293757854,
+        "composite_wins": 9,
+        "ties": 14,
+        "n": 151890,
+        "errors": 114,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.9980266427138764,
+        "composite_minus_method": -0.00021865949662128612,
+        "mcse": 0.00012972124410005382,
+        "composite_wins": 37,
+        "ties": 3,
+        "n": 151890,
+        "errors": 313,
+        "trap_fp": 0
+      }
+    }
+  }
+}

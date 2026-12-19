@@ -1,0 +1,183 @@
+{
+  "scope": "ENT-Bench v0.4 simulation. Seed is the unit. No external validation.",
+  "seeds": [
+    8455,
+    8554
+  ],
+  "seed_count": 100,
+  "primary": "near, composite > order",
+  "strict_wins": 98,
+  "binomial_upper_tail": 3.9845364322713306e-27,
+  "directional_criterion_met": true,
+  "mean_positive": true,
+  "descriptive": {
+    "all": {
+      "S_structurist": {
+        "mean_ba": 0.9687025200970276,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 204400,
+        "errors": 6088,
+        "trap_fp": 205
+      },
+      "order_param": {
+        "mean_ba": 0.8702576366527378,
+        "composite_minus_method": 0.09844488344428981,
+        "mcse": 0.0005162417305970252,
+        "composite_wins": 100,
+        "ties": 0,
+        "n": 204400,
+        "errors": 31392,
+        "trap_fp": 22275
+      },
+      "S_geo": {
+        "mean_ba": 0.9711297880605514,
+        "composite_minus_method": -0.0024272679635237325,
+        "mcse": 0.0002987435873956579,
+        "composite_wins": 21,
+        "ties": 0,
+        "n": 204400,
+        "errors": 5173,
+        "trap_fp": 264
+      },
+      "linear": {
+        "mean_ba": 0.97066003849916,
+        "composite_minus_method": -0.0019575184021322746,
+        "mcse": 0.0003325544931239884,
+        "composite_wins": 28,
+        "ties": 0,
+        "n": 204400,
+        "errors": 6198,
+        "trap_fp": 0
+      }
+    },
+    "ordinary": {
+      "S_structurist": {
+        "mean_ba": 0.9669772395941741,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 182000,
+        "errors": 5883,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.9512499411599364,
+        "composite_minus_method": 0.015727298434237737,
+        "mcse": 0.0005502296005037772,
+        "composite_wins": 99,
+        "ties": 0,
+        "n": 182000,
+        "errors": 9117,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.9707262417723173,
+        "composite_minus_method": -0.003749002178143114,
+        "mcse": 0.00031366693127272093,
+        "composite_wins": 11,
+        "ties": 0,
+        "n": 182000,
+        "errors": 4909,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.9672221801314852,
+        "composite_minus_method": -0.0002449405373110014,
+        "mcse": 0.00033656946995137447,
+        "composite_wins": 48,
+        "ties": 0,
+        "n": 182000,
+        "errors": 6198,
+        "trap_fp": 0
+      }
+    },
+    "near": {
+      "S_structurist": {
+        "mean_ba": 0.8140415059819484,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 30110,
+        "errors": 5596,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.7550596289104539,
+        "composite_minus_method": 0.05898187707149443,
+        "mcse": 0.0030990146721084134,
+        "composite_wins": 98,
+        "ties": 0,
+        "n": 30110,
+        "errors": 7374,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.840922927014658,
+        "composite_minus_method": -0.026881421032709563,
+        "mcse": 0.0018512559008801988,
+        "composite_wins": 6,
+        "ties": 0,
+        "n": 30110,
+        "errors": 4795,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.8040897792428658,
+        "composite_minus_method": 0.009951726739082473,
+        "mcse": 0.0019516123606368543,
+        "composite_wins": 67,
+        "ties": 0,
+        "n": 30110,
+        "errors": 5885,
+        "trap_fp": 0
+      }
+    },
+    "far": {
+      "S_structurist": {
+        "mean_ba": 0.9978079832172552,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 151890,
+        "errors": 287,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.9891861863832839,
+        "composite_minus_method": 0.008621796833971091,
+        "mcse": 0.0003169599388747707,
+        "composite_wins": 100,
+        "ties": 0,
+        "n": 151890,
+        "errors": 1743,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.9990735178834204,
+        "composite_minus_method": -0.001265534666165331,
+        "mcse": 0.00011558134293757838,
+        "composite_wins": 9,
+        "ties": 14,
+        "n": 151890,
+        "errors": 114,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.9980266427138764,
+        "composite_minus_method": -0.0002186594966212907,
+        "mcse": 0.00012972124410005366,
+        "composite_wins": 37,
+        "ties": 3,
+        "n": 151890,
+        "errors": 313,
+        "trap_fp": 0
+      }
+    }
+  }
+}

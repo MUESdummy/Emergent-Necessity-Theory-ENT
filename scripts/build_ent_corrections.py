@@ -153,7 +153,7 @@ def simulation_views():
             '<p>ENT-Bench v0.4 reproduced at 97.04% balanced accuracy in its synthetic test. '
             'Two receiver simulations scored 55.77% and 77.68%, below the history baseline. '
             'Separate SERI and real EEG pilots examine pressure and waking state.</p>'
-            '<p><a href="evidence.html">Read the evidence</a> · '
+            '<p><a href="evidence.html">Read the evidence</a> · <a href="https://emergent-necessity.org/papers/ent-bench-v04/">ENT-Bench paper and 5,110 synthetic rows</a> · '
             '<a href="Simulationa/evidence-2026-12-19/evidence.json">Evidence JSON</a> · '
             f'<a href="{REPO}/tree/main/Simulationa/evidence-2026-12-19">Run the studies</a></p></section>')
     body += intro + ('<section class="notice"><h2>What the checks establish</h2><p>' + E(sim['scope']) + '</p>'

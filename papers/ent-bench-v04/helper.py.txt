@@ -1,0 +1,67 @@
+from __future__ import annotations
+import numpy as np
+import pandas as pd
+
+AXES = ['nu_s_recursion','eta_c_coherence','T_p_persistence','C_lambda_resolved','M_tight_modal','R_pert_resilience','E_syn_efficiency']
+PRIMARY_METRICS = ['S_gate','S_geo','S_structurist','S_strict_geo','S_strict_gate']
+
+def clamp01(x):
+    return float(np.clip(x,0.0,1.0))
+
+def auroc(y, scores):
+    y=np.asarray(y).astype(int); s=np.asarray(scores).astype(float)
+    if len(y)==0 or len(np.unique(y))<2:
+        return np.nan
+    ranks=pd.Series(s).rank(method='average').to_numpy()
+    n_pos=(y==1).sum(); n_neg=(y==0).sum()
+    sum_pos=ranks[y==1].sum()
+    return float((sum_pos - n_pos*(n_pos+1)/2)/(n_pos*n_neg))
+
+def fit_threshold(y, scores):
+    y=np.asarray(y).astype(int); s=np.asarray(scores).astype(float)
+    if len(s)==0 or len(np.unique(y))<2:
+        return 0.5, np.nan
+    uniq=np.unique(s)
+    candidates=np.unique(np.concatenate([uniq, np.quantile(s,np.linspace(0,1,101)), (uniq[:-1]+uniq[1:])/2 if len(uniq)>1 else np.array([])]))
+    best_thr=float(candidates[0]); best=-1.0
+    for thr in candidates:
+        pred=(s>=thr).astype(int)
+        tp=((pred==1)&(y==1)).sum(); tn=((pred==0)&(y==0)).sum(); fp=((pred==1)&(y==0)).sum(); fn=((pred==0)&(y==1)).sum()
+        tpr=tp/(tp+fn) if (tp+fn)>0 else np.nan
+        tnr=tn/(tn+fp) if (tn+fp)>0 else np.nan
+        if np.isnan(tpr) or np.isnan(tnr):
+            continue
+        ba=float((tpr+tnr)/2)
+        if ba>best:
+            best=ba; best_thr=float(thr)
+    return best_thr,best
+
+def apply_v4_repairs(df: pd.DataFrame) -> pd.DataFrame:
+    """Apply the v0.4 trap-leak repairs to raw ENT axis columns.
+
+    This is intentionally small and import-safe for unit tests. The full generation script
+    writes the actual benchmark table.
+    """
+    out=df.copy()
+    for col in AXES:
+        out[col]=out[col].astype(float).clip(0,1)
+    activity=out['nu_s_recursion']
+    coherence=out['eta_c_coherence']
+    persistence=out['T_p_persistence']
+    out['M_tight_modal']=(out['M_tight_modal']*(0.15+0.85*activity)*(0.45+0.55*coherence)).clip(0,1)
+    out['R_pert_resilience']=(out['R_pert_resilience']*(0.20+0.80*activity)).clip(0,1)
+    out['E_syn_efficiency']=(out['E_syn_efficiency']*(0.20+0.80*activity)*(0.35+0.65*persistence)).clip(0,1)
+    return out
+
+def compute_scores(df: pd.DataFrame) -> pd.DataFrame:
+    out=df.copy()
+    vals=out[AXES].clip(0,1).to_numpy(float)
+    strict_axes=['nu_s_recursion','T_p_persistence','C_lambda_resolved','R_pert_resilience','E_syn_efficiency']
+    strict=out[strict_axes].clip(0,1).to_numpy(float)
+    out['S_gate']=vals.min(axis=1)
+    out['S_geo']=np.clip(np.exp(np.mean(np.log(vals+1e-6),axis=1)),0,1)
+    out['S_strict_gate']=strict.min(axis=1)
+    out['S_strict_geo']=np.clip(np.exp(np.mean(np.log(strict+1e-6),axis=1)),0,1)
+    out['S_structurist']=np.clip(out['S_gate']*0.55+out['S_geo']*0.45,0,1)
+    out['S_CRD']=np.clip(out['M_tight_modal']*out['T_p_persistence']*out['R_pert_resilience'],0,1)
+    return out

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Cite the report for the numerical audit. The project manuscript has a separate record."
+title: "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition"
+authors:
+  - name: "ENT Program"
+version: "1.0"
+date-released: 2026-12-19
+url: "https://emergent-necessity.org/papers/ent-bench-v04/"
+preferred-citation:
+  type: report
+  title: "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition"
+  authors:
+    - name: "ENT Program"
+  year: 2026
+  number: "ENT-BENCH-2026-01"
+  url: "https://emergent-necessity.org/papers/ent-bench-v04/"

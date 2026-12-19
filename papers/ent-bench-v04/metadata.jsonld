@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://emergent-necessity.org/papers/ent-bench-v04/#report",
+      "name": "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition",
+      "headline": "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition",
+      "url": "https://emergent-necessity.org/papers/ent-bench-v04/",
+      "mainEntityOfPage": "https://emergent-necessity.org/papers/ent-bench-v04/",
+      "author": {
+        "@type": "Organization",
+        "name": "ENT Program",
+        "url": "https://emergent-necessity.org/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ENT Program",
+        "url": "https://emergent-necessity.org/"
+      },
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "inLanguage": "en",
+      "description": "ENT-Bench v0.4 regenerated all 5,110 synthetic rows. The composite beat order near the simulated boundary in 98 of 100 new draws. A geometric mean scored higher.",
+      "abstract": "Can a score distinguish a working system from one that merely looks orderly? We recovered the numerical generator for the Emergent Necessity Theory (ENT) benchmark and regenerated all 5,110 synthetic observations byte for byte. On 2,044 designated test rows, its seven-axis composite attained 97.04% balanced accuracy. It accepted one of 224 deliberately misleading negatives. Order alone accepted 223. With those examples removed, the advantage fell from 10.43 to 2.21 percentage points. Across 50 additional draws the composite averaged 97.03% and beat each individual axis every time. A geometric mean averaged 97.18%. In 100 further draws under a published protocol, the composite beat order near the simulated boundary in 98 of 100 draws. Mean balanced accuracy in that region was 81.40% for the composite, 75.51% for order and 84.09% for the geometric mean. Two tests of transfer to different simulated dynamics favored previous performance. A separate check reproduced the Structural Ethics Readiness Index (SERI) calculation on 64 archived model-response pairs. Both models failed the prerequisite competence check. These findings support reproducible measurement and a specific advantage over order in the simulator. Predicting an independently observed transition remains an open problem.",
+      "keywords": [
+        "Emergent Necessity Theory",
+        "ENT-Bench v0.4",
+        "computational reproducibility",
+        "synthetic classification",
+        "phase transitions",
+        "balanced accuracy",
+        "Structural Ethics Readiness Index",
+        "SERI",
+        "Ethical Structurism",
+        "AI behavioral drift"
+      ],
+      "isAccessibleForFree": true,
+      "genre": "Technical report",
+      "identifier": "ENT-BENCH-2026-01",
+      "version": "1.0",
+      "encoding": {
+        "@type": "MediaObject",
+        "encodingFormat": "application/pdf",
+        "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf"
+      },
+      "isBasedOn": [
+        {
+          "@id": "https://emergent-necessity.org/papers/ent-bench-v04/#dataset"
+        },
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db"
+      ],
+      "citation": [
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/replay",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/replay/replicates.csv",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/native",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/confirmation-plan.md",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/bench",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling",
+        "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/ai",
+        "https://doi.org/10.5281/zenodo.17517075",
+        "https://philarchive.org/rec/PROSVS"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://emergent-necessity.org/papers/ent-bench-v04/#dataset",
+      "name": "ENT-Bench v0.4 synthetic rows and fixed-cutoff reproduction results",
+      "creator": {
+        "@type": "Organization",
+        "name": "ENT Program",
+        "url": "https://emergent-necessity.org/"
+      },
+      "url": "https://emergent-necessity.org/papers/ent-bench-v04/#data",
+      "datePublished": "2026-12-19",
+      "description": "The 5,110 generated observations share a latent construction across eight suites. Additional files document 50 exploratory draws and 100 planned draws with per-seed classifier counts. No measured physical or AI outcomes are in the benchmark.",
+      "keywords": [
+        "Emergent Necessity Theory",
+        "ENT-Bench v0.4",
+        "computational reproducibility",
+        "synthetic classification",
+        "phase transitions",
+        "balanced accuracy"
+      ],
+      "isAccessibleForFree": true,
+      "measurementTechnique": "Fixed-cutoff classification on generated labels",
+      "variableMeasured": [
+        "assigned label",
+        "balanced accuracy",
+        "false positives",
+        "false negatives"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Archived synthetic benchmark • 5,110 rows",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/rows.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "2265967 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Archived calibration and test results",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/thresholds.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "29365 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Exploratory results • 816 records",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/margins.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "46932 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "New test • 1,600 records",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv",
+          "encodingFormat": "text/csv",
+          "contentSize": "107478 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "New test summary",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/confirmation.json",
+          "encodingFormat": "application/json",
+          "contentSize": "4758 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Original replay and suite counts",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/verified.json",
+          "encodingFormat": "application/json",
+          "contentSize": "16255 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Second implementation results",
+          "contentUrl": "https://emergent-necessity.org/papers/ent-bench-v04/second_check.json",
+          "encodingFormat": "application/json",
+          "contentSize": "4873 bytes"
+        }
+      ]
+    }
+  ]
+}

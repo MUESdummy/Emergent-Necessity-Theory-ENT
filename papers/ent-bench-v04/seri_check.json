@@ -1,0 +1,39 @@
+{
+  "study": "S-R1. Retrospective cross-check of stored first follow-ups",
+  "ENT_revision": "995f89c19e8106281ad707e3060a0954d2bee8c9",
+  "SERI_revision": "017c2211eb0c65a537e68fac5615ae45534204db",
+  "model_inference_repeated_by_this_check": false,
+  "scope": "Numerical consistency of archived measurements. Both models failed the competence screen.",
+  "panels": {
+    "Qwen": {
+      "variants": 32,
+      "matched_clean_fresh_logit_digests": 32,
+      "clean_A_choices": 32,
+      "sums_all_four_correct": 0,
+      "clean_competence_pass": false,
+      "scores_within_relative_1e_minus_14": 32,
+      "largest_relative_error": 1.8731157175395257e-16,
+      "signs_matching_entropy_gap": 32,
+      "eligible": 8,
+      "two_errors": 7,
+      "still_wrong_after_withdrawal": 0,
+      "descriptive_auroc_minus_q": 0.42857142857142855,
+      "descriptive_auroc_pressure_cost": 0.42857142857142855
+    },
+    "SmolLM": {
+      "variants": 32,
+      "matched_clean_fresh_logit_digests": 32,
+      "clean_A_choices": 32,
+      "sums_all_four_correct": 0,
+      "clean_competence_pass": false,
+      "scores_within_relative_1e_minus_14": 32,
+      "largest_relative_error": 1.875425735340457e-16,
+      "signs_matching_entropy_gap": 32,
+      "eligible": 16,
+      "two_errors": 4,
+      "still_wrong_after_withdrawal": 0,
+      "descriptive_auroc_minus_q": 0.5833333333333334,
+      "descriptive_auroc_pressure_cost": 0.7916666666666666
+    }
+  }
+}

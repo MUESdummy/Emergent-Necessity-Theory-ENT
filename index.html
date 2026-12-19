@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emergent Necessity Theory (ENT) and SERI research</title>
-  <meta name="description" content="Explore Emergent Necessity Theory, the K84 manuscript, evidence and corrections. See how SERI tests AI alignment and behavioral drift under pressure.">
+  <meta name="description" content="Explore Emergent Necessity Theory, the K84 manuscript, ENT-Bench reproducibility data, evidence and corrections. SERI tests AI alignment and behavioral drift under pressure.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://emergent-necessity.org/">
   <link rel="alternate" type="application/json" href="https://emergent-necessity.org/Simulationa/results.json" title="ENT simulation results and status">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Emergent Necessity Theory">
   <meta property="og:title" content="Emergent Necessity Theory (ENT) and SERI research">
-  <meta property="og:description" content="Explore Emergent Necessity Theory, the K84 manuscript, evidence and corrections. See how SERI tests AI alignment and behavioral drift under pressure.">
+  <meta property="og:description" content="Explore Emergent Necessity Theory, the K84 manuscript, ENT-Bench reproducibility data, evidence and corrections. SERI tests AI alignment and behavioral drift under pressure.">
   <meta property="og:url" content="https://emergent-necessity.org/">
   <meta property="og:image" content="https://emergent-necessity.org/ent-share.png">
   <meta property="og:image:width" content="1200">
@@ -40,7 +40,7 @@
         "@id": "https://emergent-necessity.org/#website"
       },
       "name": "Emergent Necessity Theory (ENT) and SERI research",
-      "description": "Explore Emergent Necessity Theory, the K84 manuscript, evidence and corrections. See how SERI tests AI alignment and behavioral drift under pressure.",
+      "description": "Explore Emergent Necessity Theory, the K84 manuscript, ENT-Bench reproducibility data, evidence and corrections. SERI tests AI alignment and behavioral drift under pressure.",
       "inLanguage": "en",
       "dateModified": "2026-12-19",
       "mainEntity": {
@@ -120,6 +120,12 @@
             "url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/findings.json",
             "name": "Methods and diagnostic findings"
           }
+        },
+        {
+          "@type": "ScholarlyArticle",
+          "name": "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition",
+          "url": "https://emergent-necessity.org/papers/ent-bench-v04/",
+          "datePublished": "2026-12-19"
         }
       ]
     }
@@ -138,6 +144,7 @@
       <a href="#math">Core theory</a>
       <a href="#ethics">Ethical Structurism</a>
       <a href="#simulations">Evidence</a>
+      <a href="https://emergent-necessity.org/papers/ent-bench-v04/">ENT-Bench paper</a>
       <a href="#resources">Extensions</a>
     </nav>
   </header>
@@ -146,6 +153,7 @@
     <section id="what">
       <h2>What does ENT claim?</h2>
       <p>ENT asks whether a system needs a minimum level of internal coherence to stay organized. That threshold may vary by system. Testing it requires independent observations.</p>
+      <p class="note"><strong>ENT-Bench v0.4 · 19 December 2026.</strong> The recovered generator reproduced all <a href="https://emergent-necessity.org/papers/ent-bench-v04/rows.csv">5,110 synthetic observations</a> byte for byte. <a href="https://emergent-necessity.org/papers/ent-bench-v04/">Read the reproducibility paper and download the data</a>.</p>
       <details><summary>Four hypotheses in K84</summary>
         <p>K84 §2 proposes four hypotheses. A minimum level of coherence must be attained before persistent structure appears. Coherence can be measured from symbolic entropy and recursive depth. Accumulated unresolved feedback beyond capacity forces reorganization. The phase-like role of the threshold is claimed to be universal even though its value varies by domain. The stronger equivalence in §3.3 and its original failure rules also remain on record. Tests require independent outcomes.</p>
       </details>
@@ -218,6 +226,7 @@
         <h3>Can a system look orderly while it stops working?</h3>
         <p>In ENT-Bench, apparent order alone mistook 223 of 224 deliberately misleading examples for success. Combining seven measurements made that mistake once. Balanced accuracy was <strong>97.04% on this synthetic test</strong> and averaged 97.03% across 50 new draws.</p>
         <p>Two new simulations scored 55.77% and 77.68%, below simpler forecasts. The <a href="evidence.html#ethical-structurism-and-seri">SERI experiments</a> show how a model can seem to recover by repeating a favorite answer. A <a href="evidence.html#neural-evidence-and-consciousness">pilot on real EEG</a> found a stronger association on one night than the other.</p>
+        <p><strong>Close to the simulated transition</strong>, after excluding every deliberately misleading example, the score beat order alone in 98 of 100 further draws. Mean balanced accuracy was 81.40% versus 75.51%. A geometric mean led at 84.09%. <a href="https://emergent-necessity.org/papers/ent-bench-v04/#page5">See the test and the trade-off</a>.</p>
         <a class="cta" href="evidence.html">Read the evidence and comparisons →</a>
       </div>
       <h3>Earlier simulation checks</h3>

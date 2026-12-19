@@ -1,5 +1,11 @@
 # ENT-Bench v0.4 • original generator and fixed-rule replay
 
+## Reproducing ENT-Bench v0.4 · 19 December 2026
+
+[Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [PDF](https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
+
+The recovered generator reproduced the archived CSV byte for byte. **Does combining measurements help close to a simulated transition, even without misleading examples?** In a [test specified before 100 new draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/), the seven-axis score beat order alone on 98 draws. Mean balanced accuracy near the boundary was **81.40% versus 75.51%**. A simpler geometric mean reached **84.09%**. These are classifications inside one simulator. The [separate SERI check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 paired calculations on stored AI records. Its ability to forecast failure remains open.
+
 **Correction to the earlier recount, 19 December 2026.** The source ZIP does include the generator in `src/generate_ent_bench_v0_4_reference_slow.py`. An earlier review relied on an incomplete extract and a package note. Its missing-generator conclusion was wrong. The original file SHA-256 is `dad8ffb40a77dd90c2554ce471474c6f86ec086a8714b22bebdd522ff37a1c82`. The package manifest also listed its own checksum incorrectly. The other 45 listed entries matched. We supply the [numerical section](generator.py), original lines 11–206 with required imports and without the file-writing setup. It recreates all 5,110 CSV rows byte for byte. SHA-256 for that CSV is `e8c78c3e2e03e0a40cd8cb34081723661c09f95e571176eb8cc2c151d74c4f10`.
 
 ## How much is reproducible?

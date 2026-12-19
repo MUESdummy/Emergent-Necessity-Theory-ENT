@@ -1,5 +1,11 @@
 # Emergent Necessity Theory (ENT)
 
+## Reproducing ENT-Bench v0.4 · 19 December 2026
+
+[Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [PDF](https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
+
+The recovered generator reproduced the archived CSV byte for byte. **Does combining measurements help close to a simulated transition, even without misleading examples?** In a [test specified before 100 new draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/), the seven-axis score beat order alone on 98 draws. Mean balanced accuracy near the boundary was **81.40% versus 75.51%**. A simpler geometric mean reached **84.09%**. These are classifications inside one simulator. The [separate SERI check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 paired calculations on stored AI records. Its ability to forecast failure remains open.
+
 ENT proposes a way to test whether a domain-specific signal can predict the onset or persistence of structure. Predictive performance remains an open question in each domain.
 
 K84 §2 treats its four axioms as provisional hypotheses. The original mathematics, thresholds and failure rules remain on record. A confirmed counterexample counts against every proposition that entails the failed claim. The same axiom number can mean different things in different sources. [Compare A1–A4](docs/integrity-2026-12-16/axioms.md) · [When do the scales agree?](docs/integrity-2026-12-16/axiom_tests.md)
@@ -179,7 +185,7 @@ In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial
 
 * [Current ENT manuscript · K84 v4.8](https://doi.org/10.5281/zenodo.17517075)
 
-_Emphasis: ENT expanded into multiple domains by initially attempting to solve the pressing problem of wheather ethics can be hardcoded into a system rather than periodic monitoring and patching into an LLM System, this had eventually led (in it's early form) to [SERI: Structural Ethics Readiness Index](https://philarchive.org/rec/PROSVS), which can be found in this Repo,as well as the [ENT Wiki pages 'here'](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#applications--predictions). Additionally, variations can be found on Philpapers._
+_Emphasis: ENT expanded into multiple domains by initially attempting to solve the pressing problem of wheather ethics can be hardcoded into a system rather than periodic monitoring and patching into an LLM System, this had eventually led (in it's early form) to [SERI: Structural Ethics Readiness Index](https://philarchive.org/rec/PROSVS), available in the [SERI repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf). See also the [ENT Wiki pages 'here'](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#applications--predictions). Additionally, variations can be found on Philpapers._
 
 _For Extensions and Hypotheses, such as The Human Interface Hypothesis, The Coherence Corridor Hypothesis, The Temporal Cascade Hypothesis, The Exogenic t-Cascade Hypothesis, and more [VISIT THIS LINK HERE](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#extensional-hypotheses)._
 

@@ -1,5 +1,11 @@
 # ENT papers and corrections
 
+## Reproducing ENT-Bench v0.4 · 19 December 2026
+
+[Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [PDF](https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
+
+The recovered generator reproduced the archived CSV byte for byte. **Does combining measurements help close to a simulated transition, even without misleading examples?** In a [test specified before 100 new draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/), the seven-axis score beat order alone on 98 draws. Mean balanced accuracy near the boundary was **81.40% versus 75.51%**. A simpler geometric mean reached **84.09%**. These are classifications inside one simulator. The [separate SERI check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 paired calculations on stored AI records. Its ability to forecast failure remains open.
+
 **Reading guide · 16 December 2026.** [K84 v4.8 on Zenodo](https://doi.org/10.5281/zenodo.17517075) · [Current corrections](https://emergent-necessity.org/corrections.html) · [Simulation results](https://emergent-necessity.org/simulations.html) · [Archive guide](https://emergent-necessity.org/archive-guide.html)
 
 Read a historical paper with its dated annotation. Check the precise edition and equation before using a number.

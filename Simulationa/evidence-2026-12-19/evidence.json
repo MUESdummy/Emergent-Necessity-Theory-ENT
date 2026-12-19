@@ -2,6 +2,8 @@
   "date": "2026-12-19",
   "name": "Emergent Necessity Theory and Ethical Structurism evidence",
   "article": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/README.md",
+  "reproduction_report": "https://emergent-necessity.org/papers/ent-bench-v04/",
+  "reproduction_data": "https://emergent-necessity.org/papers/ent-bench-v04/results.json",
   "scope": "Internal evidence audit. No universal threshold or validated safety intervention.",
   "metric_units": "BA and AUROC are fractions. Missing comparisons are null, not zero.",
   "studies": [

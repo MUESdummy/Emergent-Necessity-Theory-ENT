@@ -1,0 +1,222 @@
+{
+  "report": "Reproducing ENT-Bench v0.4 and testing classification near a simulated transition",
+  "record": "ENT-BENCH-2026-01",
+  "version": "1.0",
+  "date": "2026-12-19",
+  "canonical": "https://emergent-necessity.org/papers/ent-bench-v04/",
+  "review_status": "Internal technical report. No independent peer review.",
+  "pdf": "https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf",
+  "pdf_sha256": "9c885cdf0f41f3bdfd22602660ca8b3991ef99ab14db2d43cd6aa8c02c5e0776",
+  "metric_unit": "Fractions. Means weight seeds equally.",
+  "benchmark": {
+    "scope": "Synthetic classification. Eight parameter suites share one latent generator. No independent physical outcomes.",
+    "rows": 5110,
+    "positive": 1836,
+    "negative": 3274,
+    "traps": 560,
+    "sha256": "e8c78c3e2e03e0a40cd8cb34081723661c09f95e571176eb8cc2c151d74c4f10",
+    "bytes": 2265967,
+    "csv": "https://emergent-necessity.org/papers/ent-bench-v04/rows.csv",
+    "seed": 8404,
+    "splits": {
+      "calibration": {
+        "n": 2044,
+        "tp": 698,
+        "fn": 23,
+        "tn": 1285,
+        "fp": 38,
+        "traps": 224,
+        "trap_fp": 2,
+        "accuracy": 0.9701565557729941,
+        "ba": 0.9696886305762866,
+        "ordinary_ba": 0.9676714047192063
+      },
+      "validation": {
+        "n": 1022,
+        "tp": 365,
+        "fn": 10,
+        "tn": 627,
+        "fp": 20,
+        "traps": 112,
+        "trap_fp": 2,
+        "accuracy": 0.9706457925636007,
+        "ba": 0.9712107161257084,
+        "ordinary_ba": 0.9698442367601247
+      },
+      "blind_test": {
+        "n": 2044,
+        "tp": 716,
+        "fn": 24,
+        "tn": 1269,
+        "fp": 35,
+        "traps": 224,
+        "trap_fp": 1,
+        "accuracy": 0.9711350293542075,
+        "ba": 0.9703635383850108,
+        "ordinary_ba": 0.9680430430430431
+      }
+    },
+    "calibration_rule": "First best balanced accuracy across 97 quantiles, 0.02 through 0.98. Positive at or above cutoff.",
+    "score": "sqrt(minimum * geometric_mean), floor 1e-6 for geometric mean only",
+    "cutoff": 0.29867192887087274,
+    "order": {
+      "n": 2044,
+      "tp": 708,
+      "fn": 32,
+      "tn": 1011,
+      "fp": 293,
+      "traps": 224,
+      "trap_fp": 223,
+      "accuracy": 0.8409980430528375,
+      "ba": 0.8660317526115072,
+      "ordinary_ba": 0.9459709709709709
+    },
+    "geometric": {
+      "n": 2044,
+      "tp": 707,
+      "fn": 33,
+      "tn": 1277,
+      "fp": 27,
+      "traps": 224,
+      "trap_fp": 5,
+      "accuracy": 0.9706457925636007,
+      "ba": 0.9673499419665064,
+      "ordinary_ba": 0.9675175175175175
+    },
+    "test_auc": 0.9953531752611507,
+    "pearson_test_label": 0.8952310693625907,
+    "helper": {
+      "absolute_tolerance": 1e-10,
+      "differing_scores": 5110,
+      "differing_crd": 4849,
+      "changed_test_calls": 15
+    },
+    "original_check": "https://emergent-necessity.org/papers/ent-bench-v04/verified.json"
+  },
+  "exploratory": {
+    "seeds": [
+      8405,
+      8454
+    ],
+    "n": 50,
+    "scope": "Same generator and frozen cutoffs. Margin analysis retrospective.",
+    "summary": {
+      "predictor_seed_records_checked": 900,
+      "mean_ba": {
+        "C_lambda_resolved": 0.8355562256381798,
+        "E_syn_efficiency": 0.9442927270624751,
+        "M_tight_modal": 0.9074114907244827,
+        "R_pert_resilience": 0.9402072652965117,
+        "S_CRD": 0.867681443143513,
+        "S_gate": 0.9604964719311967,
+        "S_geo": 0.9717606304683345,
+        "S_mean_diag": 0.9560159360325677,
+        "S_strict_gate": 0.9627396381182167,
+        "S_strict_geo": 0.9717261566049799,
+        "S_strict_structurist": 0.9645562250761514,
+        "S_structurist": 0.9702816828550336,
+        "T_p_persistence": 0.8465202370936958,
+        "control_param": 0.8879869000139982,
+        "eta_c_coherence": 0.8597911888163169,
+        "linear": 0.9715877153945038,
+        "nu_s_recursion": 0.9331333748599068,
+        "order_param": 0.8709110155869894
+      },
+      "composite_range": [
+        0.9620809250928142,
+        0.9788229850139236
+      ],
+      "composite_wins_over_all_axes": 50,
+      "composite_wins_over_geometric": 15,
+      "composite_wins_over_linear": 17,
+      "composite_mean_shuffled_ba": 0.5015989943279127
+    },
+    "csv": "https://emergent-necessity.org/papers/ent-bench-v04/margins.csv"
+  },
+  "confirmation": {
+    "scope": "Same generator. Ordinary rows only within 0.075 of the known boundary. The win count is across draws, not a classification rate.",
+    "plan": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/",
+    "results": "https://emergent-necessity.org/papers/ent-bench-v04/confirmation.json",
+    "csv": "https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv",
+    "primary": "near, composite > order",
+    "wins": 98,
+    "draws": 100,
+    "seeds": [
+      8455,
+      8554
+    ],
+    "p_one_sided": 3.9845364322713306e-27,
+    "assumption": "Independent draws with common win probability <= 0.5 under the null",
+    "near": {
+      "S_structurist": {
+        "mean_ba": 0.8140415059819484,
+        "composite_minus_method": 0.0,
+        "mcse": 0.0,
+        "composite_wins": 0,
+        "ties": 100,
+        "n": 30110,
+        "errors": 5596,
+        "trap_fp": 0
+      },
+      "order_param": {
+        "mean_ba": 0.7550596289104539,
+        "composite_minus_method": 0.05898187707149443,
+        "mcse": 0.0030990146721084134,
+        "composite_wins": 98,
+        "ties": 0,
+        "n": 30110,
+        "errors": 7374,
+        "trap_fp": 0
+      },
+      "S_geo": {
+        "mean_ba": 0.840922927014658,
+        "composite_minus_method": -0.026881421032709563,
+        "mcse": 0.0018512559008801988,
+        "composite_wins": 6,
+        "ties": 0,
+        "n": 30110,
+        "errors": 4795,
+        "trap_fp": 0
+      },
+      "linear": {
+        "mean_ba": 0.8040897792428658,
+        "composite_minus_method": 0.009951726739082473,
+        "mcse": 0.0019516123606368543,
+        "composite_wins": 67,
+        "ties": 0,
+        "n": 30110,
+        "errors": 5885,
+        "trap_fp": 0
+      }
+    },
+    "second_implementation": "https://emergent-necessity.org/papers/ent-bench-v04/second_check.json"
+  },
+  "transfers": {
+    "rc": {
+      "scope": "Simulated future message with new inputs",
+      "composite": 0.5577367205542725,
+      "history": 0.8764373617144979
+    },
+    "majority": {
+      "scope": "Simulated future message with new inputs",
+      "composite": 0.7768100163309744,
+      "history": 0.9071803832475209
+    }
+  },
+  "seri": {
+    "scope": "Stored first follow-ups, both models failed competence. SERI forecast validity unestablished.",
+    "matched_pairs": 64,
+    "total_pairs": 64,
+    "tolerance_relative": 1e-14,
+    "model_inference_repeated": false,
+    "operating_cutoff": null,
+    "source": "https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json"
+  },
+  "boundaries": {
+    "domain_thresholds_changed": false,
+    "quantum_validation": "paused",
+    "cross_domain_validation_established": false,
+    "universal_threshold_established": false,
+    "source": "https://emergent-necessity.org/corrections.html"
+  }
+}

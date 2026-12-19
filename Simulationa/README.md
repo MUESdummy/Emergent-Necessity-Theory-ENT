@@ -1,5 +1,11 @@
 # ENT simulation results and corrections
 
+## Reproducing ENT-Bench v0.4 · 19 December 2026
+
+[Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [PDF](https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
+
+The recovered generator reproduced the archived CSV byte for byte. **Does combining measurements help close to a simulated transition, even without misleading examples?** In a [test specified before 100 new draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/), the seven-axis score beat order alone on 98 draws. Mean balanced accuracy near the boundary was **81.40% versus 75.51%**. A simpler geometric mean reached **84.09%**. These are classifications inside one simulator. The [separate SERI check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 paired calculations on stored AI records. Its ability to forecast failure remains open.
+
 ## What supports ENT and Ethical Structurism? · 19 December 2026
 
 **The strongest repeatable finding concerns misleading order.** ENT-Bench v0.4 scored 97.04% balanced accuracy on a synthetic test and 97.03% on average across 50 additional draws. The composite accepted one of 224 deliberately misleading examples. Apparent order alone accepted 223. Other combinations also did well. In two new receiver simulations the fixed cutoff scored 55.77% and 77.68%, behind simple history.

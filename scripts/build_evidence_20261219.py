@@ -50,7 +50,7 @@ def studies():
 
 def main():
     reg=dict(date=DATE, name='Emergent Necessity Theory and Ethical Structurism evidence',
-             article=REPO+'README.md', scope='Internal evidence audit. No universal threshold or validated safety intervention.',
+             article=REPO+'README.md', reproduction_report='https://emergent-necessity.org/papers/ent-bench-v04/', reproduction_data='https://emergent-necessity.org/papers/ent-bench-v04/results.json', scope='Internal evidence audit. No universal threshold or validated safety intervention.',
              metric_units='BA and AUROC are fractions. Missing comparisons are null, not zero.',
              studies=list(studies()), further_tables=[REPO+path for path in (
                'native/native.csv','native/projections.csv','archive/results.csv','controls.json',
@@ -65,7 +65,7 @@ def main():
     desc='ENT-Bench, Ethical Structurism, SERI and EEG results. The synthetic benchmark reproduced at 97.04% balanced accuracy. New transfer tests scored 55.77% and 77.68%.'
     schema=json.dumps({'@context':'https://schema.org','@type':'TechArticle','headline':title,
                      'datePublished':DATE, 'dateModified':DATE,'url':SITE+'evidence.html','description':desc,
-                     'citation':['https://doi.org/10.5281/zenodo.17517075','https://aclanthology.org/2026.groundlm-1.53/',
+                     'citation':['https://emergent-necessity.org/papers/ent-bench-v04/','https://doi.org/10.5281/zenodo.17517075','https://aclanthology.org/2026.groundlm-1.53/',
                      'https://physionet.org/content/sleep-edfx/1.0.0/','https://doi.org/10.18112/openneuro.ds004541.v1.0.0'],
                      'isPartOf':{'@type':'WebSite','name':'Emergent Necessity Theory','url':SITE}})
     page=f'''<!DOCTYPE html>

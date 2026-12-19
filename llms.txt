@@ -1,5 +1,11 @@
 # Emergent Necessity Theory (ENT)
 
+## ENT-Bench v0.4 reproduction and SERI arithmetic · 19 December 2026
+
+- [Technical report and data](https://emergent-necessity.org/papers/ent-bench-v04/) · [Plain text](https://emergent-necessity.org/papers/ent-bench-v04/paper.md) · [Machine-readable findings](https://emergent-necessity.org/papers/ent-bench-v04/results.json) · [Benchmark rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv).
+- ENT-Bench regenerated all 5,110 synthetic rows. Its 97.04% balanced accuracy belongs to 2,044 test rows. Near the assigned boundary, without traps, it beat order on 98 of 100 new draws. Mean balanced accuracy was 81.40% for the composite, 75.51% for order and 84.09% for the geometric mean. [Frozen comparison](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/) · [Counts](https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv).
+- [SERI numerical check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 calculations on stored paired AI inputs. Both models failed competence. The benchmark uses a different score. No SERI forecasting accuracy or operating threshold follows.
+
 > ENT studies whether measurable coherence thresholds predict the persistence of structure. Its main research priority is the Structural Ethics Readiness Index (SERI). The framework proposes tests of AI behavior. Its deployment threshold and predictive value require independent evaluation.
 
 ## Empirical evidence and simulation results · 19 December 2026
@@ -9,6 +15,8 @@
 - [Data, code and eight checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19) — SERI identified measurement risks. The recovery pilot failed clean competence. Wake versus sleep ranking varied across two records. The archived raw neural statistic cannot reach +0.5.
 
 ## Structural Ethics Readiness Index (SERI)
+
+- [Sampling study](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling) · [Offline score runner](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py)
 
 - [AI ethics, alignment and governance research](https://emergent-necessity.org/seri) — Overview, five measures, counterexamples, dynamic thresholds and prospective tests.
 - [مؤشر الجاهزية الأخلاقية البنيوية](https://emergent-necessity.org/seri-ar) — مدخل إلى البحث والأدلة والمعايرة وحدود الاستنتاج.
