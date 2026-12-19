@@ -68,7 +68,7 @@ def main():
                      'citation':['https://doi.org/10.5281/zenodo.17517075','https://aclanthology.org/2026.groundlm-1.53/',
                      'https://physionet.org/content/sleep-edfx/1.0.0/','https://doi.org/10.18112/openneuro.ds004541.v1.0.0'],
                      'isPartOf':{'@type':'WebSite','name':'Emergent Necessity Theory','url':SITE}})
-    page=f'''<!doctype html>
+    page=f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | ENT evidence and tests</title>
 <meta name="description" content="{desc}"><link rel="canonical" href="{SITE}evidence.html">
