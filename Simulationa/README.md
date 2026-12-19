@@ -4,12 +4,14 @@
 
 **The strongest repeatable finding concerns misleading order.** ENT-Bench v0.4 scored 97.04% balanced accuracy on a synthetic test and 97.03% on average across 50 additional draws. The composite accepted one of 224 deliberately misleading examples. Apparent order alone accepted 223. Other combinations also did well. In two new receiver simulations the fixed cutoff scored 55.77% and 77.68%, behind simple history.
 
-[Plain-English evidence review](https://emergent-necessity.org/evidence.html) · [Data and code](evidence-2026-12-19/README.md) · [Eight checks](evidence-2026-12-19/checks.md) · [Evidence JSON](evidence-2026-12-19/evidence.json)
+[Plain-English evidence review](evidence-2026-12-19/README.md) · [Data and code](evidence-2026-12-19/) · [Eight checks](evidence-2026-12-19/checks.md) · [Evidence JSON](evidence-2026-12-19/evidence.json)
 
 - [Early ENT-Bench results](evidence-2026-12-19/native/README.md) and [recovered v0.4 generator](evidence-2026-12-19/replay/README.md) · Why the historical numbers reproduce.
 - [Receiver simulations](evidence-2026-12-19/bench/README.md) · Can the score predict the next message?
 - [SERI and Ethical Structurism](evidence-2026-12-19/ai/README.md) · How an answer preference can mimic recovery. [Why confidence can mislead](evidence-2026-12-19/priorq/README.md).
 - [EEG pilot](evidence-2026-12-19/neuro/README.md) · A continuous association in two sleep records of different strengths. The fixed positive threshold remains unreachable in the archived raw implementation.
+
+Run `python Simulationa/evidence-2026-12-19/check_release.py` from the repository root with Python 3.11 or newer. The check uses only the standard library. The general Python workflow still encounters the preserved [quantum syntax error](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/50423501579). The evidence check runs separately.
 
 ## Earlier simulation review
 

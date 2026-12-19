@@ -12,3 +12,7 @@
 8. **Consistency.** Compared denominators and baselines across the narrative and numeric files. Checked source preservation, linked pages, machine-readable results, local plan digests and the earlier correction checks. Kept historical formulas, thresholds, scripts and the quantum pause unchanged. [Evidence register](evidence.json)
 
 **Final inspection.** The public supplement distinguishes original scores from retrospective calculations, fresh synthetic trials from human recordings, and external results from ENT predictions. A local file hash records content. It does not provide peer review, external blinding or proof of publication date. The archived physical and ethical claims receive no automatic endorsement from passing software checks.
+
+## Offline check
+
+From the repository root run `python Simulationa/evidence-2026-12-19/check_release.py` with Python 3.11 or newer. This [standard-library check](check_release.py) replays the 126 earlier test calculations and verifies recorded summaries and plan hashes. For simulations, inference or signal processing follow each study’s instructions. The historical quantum script remains archived with its documented parse error and is excluded from this independent evidence check.

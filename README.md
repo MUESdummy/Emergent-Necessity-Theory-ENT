@@ -8,12 +8,14 @@ K84 §2 treats its four axioms as provisional hypotheses. The original mathemati
 
 **The strongest repeatable finding concerns misleading order.** ENT-Bench v0.4 scored 97.04% balanced accuracy on a synthetic test and 97.03% on average across 50 additional draws. The composite accepted one of 224 deliberately misleading examples. Apparent order alone accepted 223. Other combinations also did well. In two new receiver simulations the fixed cutoff scored 55.77% and 77.68%, behind simple history.
 
-[Plain-English evidence review](https://emergent-necessity.org/evidence.html) · [Data and code](Simulationa/evidence-2026-12-19/README.md) · [Eight checks](Simulationa/evidence-2026-12-19/checks.md) · [Evidence JSON](Simulationa/evidence-2026-12-19/evidence.json)
+[Plain-English evidence review](Simulationa/evidence-2026-12-19/README.md) · [Data and code](Simulationa/evidence-2026-12-19/) · [Eight checks](Simulationa/evidence-2026-12-19/checks.md) · [Evidence JSON](Simulationa/evidence-2026-12-19/evidence.json)
 
 - [Early ENT-Bench results](Simulationa/evidence-2026-12-19/native/README.md) and [recovered v0.4 generator](Simulationa/evidence-2026-12-19/replay/README.md) · Why the historical numbers reproduce.
 - [Receiver simulations](Simulationa/evidence-2026-12-19/bench/README.md) · Can the score predict the next message?
 - [SERI and Ethical Structurism](Simulationa/evidence-2026-12-19/ai/README.md) · How an answer preference can mimic recovery. [Why confidence can mislead](Simulationa/evidence-2026-12-19/priorq/README.md).
 - [EEG pilot](Simulationa/evidence-2026-12-19/neuro/README.md) · A continuous association in two sleep records of different strengths. The fixed positive threshold remains unreachable in the archived raw implementation.
+
+Run `python Simulationa/evidence-2026-12-19/check_release.py` from the repository root with Python 3.11 or newer. The check uses only the standard library. The general Python workflow still encounters the preserved [quantum syntax error](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/50423501579). The evidence check runs separately.
 
 ## Earlier simulation review
 
@@ -228,6 +230,8 @@ This repository preserves historical Python scripts described as validation scri
 **A Unified Theory of Awareness Thresholds, Structural Evolution, and τ-Dynamics**
 
 ## Simulation Files
+
+[New benchmark replays, receiver trials, SERI controls and EEG results](Simulationa/evidence-2026-12-19/README.md) · 19 December 2026
 
 [Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
 

@@ -50,7 +50,7 @@ def studies():
 
 def main():
     reg=dict(date=DATE, name='Emergent Necessity Theory and Ethical Structurism evidence',
-             article=SITE+'evidence.html', scope='Internal evidence audit. No universal threshold or validated safety intervention.',
+             article=REPO+'README.md', scope='Internal evidence audit. No universal threshold or validated safety intervention.',
              metric_units='BA and AUROC are fractions. Missing comparisons are null, not zero.',
              studies=list(studies()), further_tables=[REPO+path for path in (
                'native/native.csv','native/projections.csv','archive/results.csv','controls.json',
