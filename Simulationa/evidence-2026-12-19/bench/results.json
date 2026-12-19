@@ -1,0 +1,100 @@
+{
+  "rc": {
+    "n": 4608,
+    "positives": 1144,
+    "composite": {
+      "tp": 1144,
+      "fp": 3064,
+      "fn": 0,
+      "tn": 400,
+      "sensitivity": 1.0,
+      "specificity": 0.11547344110854503,
+      "BA": 0.5577367205542725,
+      "AUROC": 0.7280523496422746
+    },
+    "history": {
+      "tp": 928,
+      "fp": 202,
+      "fn": 216,
+      "tn": 3262,
+      "sensitivity": 0.8111888111888111,
+      "specificity": 0.9416859122401847,
+      "BA": 0.8764373617144979,
+      "AUROC": 0.9492571696490577
+    },
+    "constant": {
+      "tp": 1144,
+      "fp": 3464,
+      "fn": 0,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "BA": 0.5,
+      "AUROC": 0.5
+    },
+    "intervals": {
+      "degenerate": 0,
+      "BA": [
+        0.544660622373957,
+        0.5715336863788707
+      ],
+      "advantage": [
+        -0.34780302046794237,
+        -0.289040622797929
+      ]
+    },
+    "advantage": -0.31870064116022545,
+    "target_met": false
+  },
+  "majority": {
+    "n": 4608,
+    "positives": 934,
+    "composite": {
+      "tp": 934,
+      "fp": 1640,
+      "fn": 0,
+      "tn": 2034,
+      "sensitivity": 1.0,
+      "specificity": 0.5536200326619488,
+      "BA": 0.7768100163309744,
+      "AUROC": 0.8841957898491513
+    },
+    "history": {
+      "tp": 799,
+      "fp": 151,
+      "fn": 135,
+      "tn": 3523,
+      "sensitivity": 0.8554603854389722,
+      "specificity": 0.9589003810560697,
+      "BA": 0.9071803832475209,
+      "AUROC": 0.9707910439584138
+    },
+    "constant": {
+      "tp": 934,
+      "fp": 3674,
+      "fn": 0,
+      "tn": 0,
+      "sensitivity": 1.0,
+      "specificity": 0.0,
+      "BA": 0.5,
+      "AUROC": 0.5
+    },
+    "intervals": {
+      "degenerate": 0,
+      "BA": [
+        0.7676791415141745,
+        0.7865790024976202
+      ],
+      "advantage": [
+        -0.15069785636340105,
+        -0.10809256072154866
+      ]
+    },
+    "advantage": -0.13037036691654658,
+    "target_met": false
+  },
+  "transfer_target_met": false,
+  "cutoff": 0.29867192887087274,
+  "historical_BA": 0.9703635383850108,
+  "scope": "Two new simulated receivers. No calibration, field observations or universal claim."
+}

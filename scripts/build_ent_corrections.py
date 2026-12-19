@@ -36,6 +36,8 @@ def page(title, name, body):
               'datePublished': '2026-12-16' if companion else '2026-12-13', 'dateModified': DATE, 'url': SITE + '/' + name,
               'isPartOf': {'@type': 'WebSite', 'name': 'Emergent Necessity Theory', 'url': SITE + '/'},
               'description': description, 'about': {'@type':'ScholarlyArticle', 'identifier': K['doi'], 'url': K['url'], 'version': K['version']}, 'citation': [C['details'], Q['review_url']]}
+    if name == 'simulations.html':
+        schema['dateModified'] = '2026-12-19'
     schema_text = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -147,7 +149,14 @@ def simulation_views():
              '<a href="corrections.html#mathematical-review">Mathematical review</a> · '
              '<a href="corrections.html#quantum-integrity-pause">Quantum integrity pause</a> · '
              '<a href="corrections.html#axiom-continuity">Axioms and tests</a></p>')
-    body = intro + ('<section class="notice"><h2>What the checks establish</h2><p>' + E(sim['scope']) + '</p>'
+    body = ('<section class="notice"><h2>New evidence · 19 December 2026</h2>'
+            '<p>ENT-Bench v0.4 reproduced at 97.04% balanced accuracy in its synthetic test. '
+            'Two receiver simulations scored 55.77% and 77.68%, below the history baseline. '
+            'Separate SERI and real EEG pilots examine pressure and waking state.</p>'
+            '<p><a href="evidence.html">Read the evidence</a> · '
+            '<a href="Simulationa/evidence-2026-12-19/evidence.json">Evidence JSON</a> · '
+            f'<a href="{REPO}/tree/main/Simulationa/evidence-2026-12-19">Run the studies</a></p></section>')
+    body += intro + ('<section class="notice"><h2>What the checks establish</h2><p>' + E(sim['scope']) + '</p>'
              '<p>The protein run had zero crossings. The IIT pairs were generated with a built-in relationship. '
              'The neural score has a sign constraint. The quantum script does not parse. '
              'The original thresholds remain visible. No replacement quantum threshold or physical energy has been established.</p>'

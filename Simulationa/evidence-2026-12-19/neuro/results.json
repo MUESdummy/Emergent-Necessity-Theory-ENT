@@ -1,0 +1,228 @@
+{
+  "SC4001": {
+    "channels": [
+      "EEG Fpz-Cz",
+      "EEG Pz-Oz"
+    ],
+    "sampling_Hz": 100,
+    "recorded": {
+      "W": 1997,
+      "1": 58,
+      "2": 250,
+      "3": 101,
+      "4": 119,
+      "R": 125
+    },
+    "omitted_annotations": 0,
+    "invalid_blocks": 0,
+    "invalid_first100": 0,
+    "tau_range": [
+      -1.0369718414629867,
+      -0.0
+    ],
+    "first100_above": 0,
+    "primary": {
+      "positive": 1997,
+      "negative": 653,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.8466202366336641,
+        "first100_tau": 0.7193201747491068,
+        "spectral": 0.8348127091096063,
+        "permutation": 0.9898714841021102
+      }
+    },
+    "secondary_W_vs_34": {
+      "positive": 1997,
+      "negative": 220,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.924525424500387,
+        "first100_tau": 0.7744833158829153,
+        "spectral": 0.9731324259115947,
+        "permutation": 0.9988073018618837
+      }
+    }
+  },
+  "SC4011": {
+    "channels": [
+      "EEG Fpz-Cz",
+      "EEG Pz-Oz"
+    ],
+    "sampling_Hz": 100,
+    "recorded": {
+      "W": 1856,
+      "1": 109,
+      "2": 562,
+      "3": 96,
+      "4": 9,
+      "R": 170
+    },
+    "omitted_annotations": 0,
+    "invalid_blocks": 0,
+    "invalid_first100": 0,
+    "tau_range": [
+      -0.8855984268077448,
+      -0.0
+    ],
+    "first100_above": 0,
+    "primary": {
+      "positive": 1856,
+      "negative": 946,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.5457734927462273,
+        "first100_tau": 0.6501615240212875,
+        "spectral": 0.8077317379893563,
+        "permutation": 0.9844142988627251
+      }
+    },
+    "secondary_W_vs_34": {
+      "positive": 1856,
+      "negative": 105,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.8008004926108374,
+        "first100_tau": 0.6867918719211823,
+        "spectral": 0.9795361247947455,
+        "permutation": 1.0
+      }
+    }
+  },
+  "sub-02": {
+    "channels": [
+      "AF3",
+      "Fz",
+      "CP1",
+      "P5",
+      "P3",
+      "Pz",
+      "P2",
+      "P4",
+      "P6"
+    ],
+    "sampling_Hz": 1000,
+    "recorded": {
+      "baseline": 1,
+      "loc": 1
+    },
+    "omitted_annotations": 0,
+    "invalid_blocks": 0,
+    "invalid_first100": 0,
+    "tau_range": [
+      -7.0801027647380295,
+      -4.816880925187306
+    ],
+    "first100_above": 0,
+    "primary": {
+      "positive": 1,
+      "negative": 1,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.0,
+        "first100_tau": 0.0,
+        "spectral": 1.0,
+        "permutation": 0.0
+      }
+    },
+    "event_blocks": [
+      {
+        "seconds": 92.4,
+        "tag": "baseline",
+        "tau": -7.0801027647380295,
+        "first100_tau": -8.578309172965966,
+        "spectral": 0.6823415840730798,
+        "permutation": 0.8180115199141432
+      },
+      {
+        "seconds": 906.0,
+        "tag": "loc",
+        "tau": -4.816880925187306,
+        "first100_tau": -8.207840673365123,
+        "spectral": 0.6361617621997618,
+        "permutation": 0.8197751361400218
+      }
+    ]
+  },
+  "sub-03": {
+    "channels": [
+      "Fp1",
+      "Fpz",
+      "Fp2",
+      "AF4",
+      "F4",
+      "TP7",
+      "CP5",
+      "CP3",
+      "CP1",
+      "CP4",
+      "TP8",
+      "M1",
+      "M2",
+      "P7",
+      "P5",
+      "P1",
+      "Pz",
+      "P4",
+      "P6",
+      "P8",
+      "PO7",
+      "PO3",
+      "PO8"
+    ],
+    "sampling_Hz": 1000,
+    "recorded": {
+      "baseline": 1,
+      "loc": 1
+    },
+    "omitted_annotations": 0,
+    "invalid_blocks": 0,
+    "invalid_first100": 0,
+    "tau_range": [
+      -44.53339024582699,
+      -38.320666784028305
+    ],
+    "first100_above": 0,
+    "primary": {
+      "positive": 1,
+      "negative": 1,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 1.0,
+        "first100_tau": 1.0,
+        "spectral": 1.0,
+        "permutation": 1.0
+      }
+    },
+    "event_blocks": [
+      {
+        "seconds": 65.2,
+        "tag": "baseline",
+        "tau": -38.320666784028305,
+        "first100_tau": -21.746420892307075,
+        "spectral": 0.700908030476053,
+        "permutation": 0.950394122377229
+      },
+      {
+        "seconds": 907.6,
+        "tag": "loc",
+        "tau": -44.53339024582699,
+        "first100_tau": -31.02354175050835,
+        "spectral": 0.6777320113488039,
+        "permutation": 0.9222938198852869
+      }
+    ]
+  }
+}

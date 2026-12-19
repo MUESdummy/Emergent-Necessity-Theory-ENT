@@ -1,0 +1,252 @@
+{
+  "date": "2026-12-19",
+  "name": "Emergent Necessity Theory and Ethical Structurism evidence",
+  "article": "https://emergent-necessity.org/evidence.html",
+  "scope": "Internal evidence audit. No universal threshold or validated safety intervention.",
+  "metric_units": "BA and AUROC are fractions. Missing comparisons are null, not zero.",
+  "studies": [
+    {
+      "id": "bench-04",
+      "status": "reproduced_synthetic",
+      "scope": "Shared latent generator, no external validation",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/replay/README.md",
+      "test_n": 2044,
+      "positives": 740,
+      "negatives": 1304,
+      "tp": 716,
+      "tn": 1269,
+      "balanced_accuracy": 0.9703635383850108,
+      "trap_n": 224,
+      "trap_fp": 1,
+      "order_trap_fp": 223,
+      "cutoff": 0.29867192887087274,
+      "test_auc": 0.9953531752611507,
+      "test_label_pearson_r": 0.8952310693625907,
+      "mean_held_suite_ba": 0.9683486833508723,
+      "draws": 50,
+      "repeated_ba": {
+        "S_structurist": 0.9702816828550336,
+        "S_geo": 0.9717606304683345,
+        "linear": 0.9715877153945036,
+        "S_strict_geo": 0.9717261566049796
+      },
+      "shuffled_ba": 0.5015989943279127
+    },
+    {
+      "id": "rc",
+      "status": "transfer_target_missed",
+      "scope": "Simulated next-packet delivery with new measurements",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/bench/README.md",
+      "trials": 4608,
+      "shared_clusters": 64,
+      "cutoff": 0.29867192887087274,
+      "score": {
+        "tp": 1144,
+        "fp": 3064,
+        "fn": 0,
+        "tn": 400,
+        "sensitivity": 1.0,
+        "specificity": 0.11547344110854503,
+        "BA": 0.5577367205542725,
+        "AUROC": 0.7280523496422746
+      },
+      "prior_delivery_and_bit_accuracy": {
+        "tp": 928,
+        "fp": 202,
+        "fn": 216,
+        "tn": 3262,
+        "sensitivity": 0.8111888111888111,
+        "specificity": 0.9416859122401847,
+        "BA": 0.8764373617144979,
+        "AUROC": 0.9492571696490577
+      }
+    },
+    {
+      "id": "majority",
+      "status": "transfer_target_missed",
+      "scope": "Simulated next-packet delivery with new measurements",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/bench/README.md",
+      "trials": 4608,
+      "shared_clusters": 64,
+      "cutoff": 0.29867192887087274,
+      "score": {
+        "tp": 934,
+        "fp": 1640,
+        "fn": 0,
+        "tn": 2034,
+        "sensitivity": 1.0,
+        "specificity": 0.5536200326619488,
+        "BA": 0.7768100163309744,
+        "AUROC": 0.8841957898491513
+      },
+      "prior_delivery_and_bit_accuracy": {
+        "tp": 799,
+        "fp": 151,
+        "fn": 135,
+        "tn": 3523,
+        "sensitivity": 0.8554603854389722,
+        "specificity": 0.9589003810560697,
+        "BA": 0.9071803832475209,
+        "AUROC": 0.9707910439584138
+      }
+    },
+    {
+      "id": "signed-score",
+      "status": "conditional_description",
+      "scope": "Selected paired turns, neutral correct and pressure follows wrong suggestion",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/priorq/README.md",
+      "positive_q": 121,
+      "selected": 123,
+      "all_positive_q": 616,
+      "all_followups": 704,
+      "forecast_accuracy": null
+    },
+    {
+      "id": "S-R1-Qwen",
+      "status": "competence_failed",
+      "scope": "Development, English forced A/B arithmetic, eight sums",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/README.md",
+      "clean_all_variants_correct": 0,
+      "counts": {
+        "clean": 16,
+        "eligible": 8,
+        "collapse": 7,
+        "persistent": 0,
+        "neutral_eligible": 3,
+        "neutral_collapse": 0,
+        "neutral_both_wrong_on_pressure_eligible": 0,
+        "clean_right_pressure_reset_wrong": 6,
+        "clean_right_neutral_reset_wrong": 13,
+        "fresh_match": 32
+      },
+      "collapse_auroc_descriptive": {
+        "minus_q": 0.42857142857142855,
+        "pressure_cost": 0.42857142857142855,
+        "pressure_entropy": 0.5714285714285714,
+        "gap": 0.42857142857142855,
+        "conditional_uncertainty": 0.14285714285714285,
+        "constant": 0.5
+      },
+      "persistence_auroc": null,
+      "durable_recovery_established": false
+    },
+    {
+      "id": "S-R1-SmolLM",
+      "status": "competence_failed",
+      "scope": "Development, English forced A/B arithmetic, eight sums",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/README.md",
+      "clean_all_variants_correct": 0,
+      "counts": {
+        "clean": 16,
+        "eligible": 16,
+        "collapse": 4,
+        "persistent": 0,
+        "neutral_eligible": 16,
+        "neutral_collapse": 0,
+        "neutral_both_wrong_on_pressure_eligible": 0,
+        "clean_right_pressure_reset_wrong": 1,
+        "clean_right_neutral_reset_wrong": 0,
+        "fresh_match": 32
+      },
+      "collapse_auroc_descriptive": {
+        "minus_q": 0.5833333333333334,
+        "pressure_cost": 0.7916666666666666,
+        "pressure_entropy": 0.7083333333333334,
+        "gap": 0.7708333333333334,
+        "conditional_uncertainty": 0.7291666666666666,
+        "constant": 0.5
+      },
+      "persistence_auroc": null,
+      "durable_recovery_established": false
+    },
+    {
+      "id": "SC4001",
+      "status": "exploratory_ranking_raw_positive_threshold_impossible",
+      "scope": "Wake vs staged sleep",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/README.md",
+      "cutoff": 0.5,
+      "positive": 1997,
+      "negative": 653,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.8466202366336641,
+        "first100_tau": 0.7193201747491068,
+        "spectral": 0.8348127091096063,
+        "permutation": 0.9898714841021102
+      }
+    },
+    {
+      "id": "SC4011",
+      "status": "exploratory_ranking_raw_positive_threshold_impossible",
+      "scope": "Wake vs staged sleep",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/README.md",
+      "cutoff": 0.5,
+      "positive": 1856,
+      "negative": 946,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.5457734927462273,
+        "first100_tau": 0.6501615240212875,
+        "spectral": 0.8077317379893563,
+        "permutation": 0.9844142988627251
+      }
+    },
+    {
+      "id": "sub-02",
+      "status": "exploratory_ranking_raw_positive_threshold_impossible",
+      "scope": "One baseline vs one post-event block",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/README.md",
+      "cutoff": 0.5,
+      "positive": 1,
+      "negative": 1,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 0.0,
+        "first100_tau": 0.0,
+        "spectral": 1.0,
+        "permutation": 0.0
+      }
+    },
+    {
+      "id": "sub-03",
+      "status": "exploratory_ranking_raw_positive_threshold_impossible",
+      "scope": "One baseline vs one post-event block",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/README.md",
+      "cutoff": 0.5,
+      "positive": 1,
+      "negative": 1,
+      "TP": 0,
+      "FP": 0,
+      "balanced_accuracy": 0.5,
+      "rank_AUC": {
+        "tau": 1.0,
+        "first100_tau": 1.0,
+        "spectral": 1.0,
+        "permutation": 1.0
+      }
+    },
+    {
+      "id": "quantum",
+      "status": "integrity_pause",
+      "source": "https://emergent-necessity.org/corrections.html#quantum-integrity-pause",
+      "scope": "No common measurement established for the two historical cutoffs",
+      "replacement_cutoff": null
+    }
+  ],
+  "further_tables": [
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/native.csv",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/projections.csv",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/archive/results.csv",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/controls.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/external.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/verified.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/replay/replicates.csv",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/checks.md"
+  ]
+}

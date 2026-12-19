@@ -1,0 +1,14 @@
+[
+ [
+  "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "qwen2.5-0.5b-instruct-q8_0.gguf",
+  "9217f5db79a29953eb74d5343926648285ec7e67",
+  "ca59ca7f13d0e15a8cfa77bd17e65d24f6844b554a7b6c12e07a5f89ff76844e"
+ ],
+ [
+  "HuggingFaceTB/SmolLM2-360M-Instruct-GGUF",
+  "smollm2-360m-instruct-q8_0.gguf",
+  "593b5a2e04c8f3e4ee880263f93e0bd2901ad47f",
+  "48ab3034d0dd401fbc721eb1df3217902fee7dab9078992d66431f09b7750201"
+ ]
+]

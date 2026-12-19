@@ -2,6 +2,12 @@
 
 > ENT studies whether measurable coherence thresholds predict the persistence of structure. Its main research priority is the Structural Ethics Readiness Index (SERI). The framework proposes tests of AI behavior. Its deployment threshold and predictive value require independent evaluation.
 
+## Empirical evidence and simulation results · 19 December 2026
+
+- [What supports ENT and Ethical Structurism?](https://emergent-necessity.org/evidence.html) — ENT-Bench v0.4 reproduced at 97.04% balanced accuracy on synthetic data. Fifty same-generator repeats averaged 97.03%. Two simulated receiver transfers scored 55.77% and 77.68% and lost to simpler controls. These numbers do not measure universal predictive accuracy.
+- [Scoped results in JSON](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) — Distinct metrics, sample sizes, source links and limits. No threshold changed.
+- [Data, code and eight checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/Simulationa/evidence-2026-12-19) — SERI identified measurement risks. The recovery pilot failed clean competence. Wake versus sleep ranking varied across two records. The archived raw neural statistic cannot reach +0.5.
+
 ## Structural Ethics Readiness Index (SERI)
 
 - [AI ethics, alignment and governance research](https://emergent-necessity.org/seri) — Overview, five measures, counterexamples, dynamic thresholds and prospective tests.

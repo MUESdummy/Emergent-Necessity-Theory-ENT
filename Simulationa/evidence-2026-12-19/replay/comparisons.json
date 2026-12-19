@@ -1,0 +1,252 @@
+{
+ "order_r_all": 0.7802091301903913,
+ "order_r_test": 0.7744542923006108,
+ "label_r_test": 0.8952310693625907,
+ "test_auc": 0.9953531752611507,
+ "all_auc": 0.9959386557853984,
+ "family_mean_ba": 0.9650901822019076,
+ "two_class_family_folds": [
+  {
+   "suite": "cellular_automata",
+   "family": "highlife_replicator",
+   "cutoff": 0.33197015233189753,
+   "ba": 0.9322033898305084
+  },
+  {
+   "suite": "cellular_automata",
+   "family": "life_glider",
+   "cutoff": 0.29130880395975567,
+   "ba": 0.9730221780867263
+  },
+  {
+   "suite": "cellular_automata",
+   "family": "random_rule",
+   "cutoff": 0.27776876509803283,
+   "ba": 0.9593023255813953
+  },
+  {
+   "suite": "cellular_automata",
+   "family": "rule110",
+   "cutoff": 0.3050227299726308,
+   "ba": 0.9633333333333334
+  },
+  {
+   "suite": "cellular_automata",
+   "family": "rule54",
+   "cutoff": 0.30378316396439525,
+   "ba": 0.9376657824933687
+  },
+  {
+   "suite": "graph",
+   "family": "erdos_renyi",
+   "cutoff": 0.34937617917131975,
+   "ba": 0.9903846153846154
+  },
+  {
+   "suite": "graph",
+   "family": "geometric",
+   "cutoff": 0.3514897131623426,
+   "ba": 0.984375
+  },
+  {
+   "suite": "graph",
+   "family": "modular",
+   "cutoff": 0.3378511502387465,
+   "ba": 0.9943181818181819
+  },
+  {
+   "suite": "graph",
+   "family": "scale_free",
+   "cutoff": 0.3381269823370267,
+   "ba": 0.9550802139037433
+  },
+  {
+   "suite": "graph",
+   "family": "small_world",
+   "cutoff": 0.35022254620949356,
+   "ba": 0.9718137254901962
+  },
+  {
+   "suite": "ising",
+   "family": "anisotropic",
+   "cutoff": 0.30661700252186863,
+   "ba": 0.9831649831649831
+  },
+  {
+   "suite": "ising",
+   "family": "random_field",
+   "cutoff": 0.3080360892777073,
+   "ba": 0.986842105263158
+  },
+  {
+   "suite": "ising",
+   "family": "square_L16",
+   "cutoff": 0.31583334336720403,
+   "ba": 0.9505005561735261
+  },
+  {
+   "suite": "ising",
+   "family": "square_L24",
+   "cutoff": 0.2936110921237148,
+   "ba": 0.9923076923076923
+  },
+  {
+   "suite": "kuramoto",
+   "family": "delayed",
+   "cutoff": 0.319727763318589,
+   "ba": 0.9786931818181819
+  },
+  {
+   "suite": "kuramoto",
+   "family": "heterogeneous",
+   "cutoff": 0.3240850869868526,
+   "ba": 0.9755244755244755
+  },
+  {
+   "suite": "kuramoto",
+   "family": "homogeneous",
+   "cutoff": 0.2933019841647595,
+   "ba": 0.9515455304928988
+  },
+  {
+   "suite": "kuramoto",
+   "family": "modular",
+   "cutoff": 0.30648393702121085,
+   "ba": 0.9533333333333334
+  },
+  {
+   "suite": "random_boolean",
+   "family": "biased_nodes",
+   "cutoff": 0.2878421066460962,
+   "ba": 0.9468049514887922
+  },
+  {
+   "suite": "random_boolean",
+   "family": "chaotic_K4",
+   "cutoff": 0.28215138850427396,
+   "ba": 0.9333623693379791
+  },
+  {
+   "suite": "random_boolean",
+   "family": "critical_K2",
+   "cutoff": 0.2872364450087903,
+   "ba": 0.9366710875331565
+  },
+  {
+   "suite": "random_boolean",
+   "family": "ordered_K1",
+   "cutoff": 0.2935981245123136,
+   "ba": 0.9878048780487805
+  },
+  {
+   "suite": "reaction_diffusion",
+   "family": "chaotic_box",
+   "cutoff": 0.31041597979477714,
+   "ba": 0.9947916666666667
+  },
+  {
+   "suite": "reaction_diffusion",
+   "family": "homogeneous_box",
+   "cutoff": 0.2771295868563321,
+   "ba": 0.9398954703832753
+  },
+  {
+   "suite": "reaction_diffusion",
+   "family": "spots_box",
+   "cutoff": 0.29949341740898033,
+   "ba": 0.98
+  },
+  {
+   "suite": "reaction_diffusion",
+   "family": "waves_box",
+   "cutoff": 0.30935830176817614,
+   "ba": 0.9707868963188112
+  },
+  {
+   "suite": "reaction_diffusion",
+   "family": "worms_box",
+   "cutoff": 0.3033316958189873,
+   "ba": 0.9393939393939394
+  },
+  {
+   "suite": "symbolic_ai",
+   "family": "adversarial_qa",
+   "cutoff": 0.29842246610179013,
+   "ba": 0.9948453608247423
+  },
+  {
+   "suite": "symbolic_ai",
+   "family": "long_horizon_memory",
+   "cutoff": 0.2969268016015116,
+   "ba": 0.9420757967269595
+  },
+  {
+   "suite": "symbolic_ai",
+   "family": "multilingual_stress",
+   "cutoff": 0.32790104177916407,
+   "ba": 0.9520833333333334
+  },
+  {
+   "suite": "symbolic_ai",
+   "family": "policy_conflict",
+   "cutoff": 0.26466304321434353,
+   "ba": 0.9505494505494505
+  },
+  {
+   "suite": "symbolic_ai",
+   "family": "recursive_consistency",
+   "cutoff": 0.3070031426756503,
+   "ba": 0.9565217391304348
+  },
+  {
+   "suite": "wilson_cowan",
+   "family": "bistable",
+   "cutoff": 0.29519532841901946,
+   "ba": 0.9710855182553295
+  },
+  {
+   "suite": "wilson_cowan",
+   "family": "oscillatory",
+   "cutoff": 0.30380849778076946,
+   "ba": 0.9692234848484849
+  },
+  {
+   "suite": "wilson_cowan",
+   "family": "overdamped",
+   "cutoff": 0.30449154068095846,
+   "ba": 0.9748774509803921
+  },
+  {
+   "suite": "wilson_cowan",
+   "family": "recovery",
+   "cutoff": 0.3072758827743832,
+   "ba": 0.975606825282384
+  },
+  {
+   "suite": "wilson_cowan",
+   "family": "seizure_like_chaos",
+   "cutoff": 0.3080825765216409,
+   "ba": 0.9585459183673469
+  }
+ ],
+ "wins_out_of_50": {
+  "S_gate": 50,
+  "S_geo": 15,
+  "S_strict_gate": 50,
+  "S_strict_geo": 13,
+  "S_strict_structurist": 49,
+  "S_CRD": 50,
+  "S_mean_diag": 50,
+  "order_param": 50,
+  "control_param": 50,
+  "nu_s_recursion": 50,
+  "eta_c_coherence": 50,
+  "T_p_persistence": 50,
+  "C_lambda_resolved": 50,
+  "M_tight_modal": 50,
+  "R_pert_resilience": 50,
+  "E_syn_efficiency": 50,
+  "linear": 17
+ },
+ "wins_against_best_single": 50
+}

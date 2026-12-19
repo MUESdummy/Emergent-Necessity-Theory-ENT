@@ -4,6 +4,19 @@ ENT proposes a way to test whether a domain-specific signal can predict the onse
 
 K84 §2 treats its four axioms as provisional hypotheses. The original mathematics, thresholds and failure rules remain on record. A confirmed counterexample counts against every proposition that entails the failed claim. The same axiom number can mean different things in different sources. [Compare A1–A4](docs/integrity-2026-12-16/axioms.md) · [When do the scales agree?](docs/integrity-2026-12-16/axiom_tests.md)
 
+## What supports ENT and Ethical Structurism? · 19 December 2026
+
+**The strongest repeatable finding concerns misleading order.** ENT-Bench v0.4 scored 97.04% balanced accuracy on a synthetic test and 97.03% on average across 50 additional draws. The composite accepted one of 224 deliberately misleading examples. Apparent order alone accepted 223. Other combinations also did well. In two new receiver simulations the fixed cutoff scored 55.77% and 77.68%, behind simple history.
+
+[Plain-English evidence review](https://emergent-necessity.org/evidence.html) · [Data and code](Simulationa/evidence-2026-12-19/README.md) · [Eight checks](Simulationa/evidence-2026-12-19/checks.md) · [Evidence JSON](Simulationa/evidence-2026-12-19/evidence.json)
+
+- [Early ENT-Bench results](Simulationa/evidence-2026-12-19/native/README.md) and [recovered v0.4 generator](Simulationa/evidence-2026-12-19/replay/README.md) · Why the historical numbers reproduce.
+- [Receiver simulations](Simulationa/evidence-2026-12-19/bench/README.md) · Can the score predict the next message?
+- [SERI and Ethical Structurism](Simulationa/evidence-2026-12-19/ai/README.md) · How an answer preference can mimic recovery. [Why confidence can mislead](Simulationa/evidence-2026-12-19/priorq/README.md).
+- [EEG pilot](Simulationa/evidence-2026-12-19/neuro/README.md) · A continuous association in two sleep records of different strengths. The fixed positive threshold remains unreachable in the archived raw implementation.
+
+## Earlier simulation review
+
 **Simulation results · 16 December 2026**
 
 [Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Identify the K84 PDF](https://emergent-necessity.org/archive-guide.html#version-check) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)

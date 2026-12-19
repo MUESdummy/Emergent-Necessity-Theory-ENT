@@ -1,0 +1,25 @@
+{
+  "matched_primary_and_secondary": true,
+  "exploratory_shorter_wake": {
+    "SC4001": {
+      "wake": 188,
+      "sleep": 653,
+      "auc": {
+        "tau": 0.830442963735297,
+        "first100_tau": 0.6818529862174579,
+        "spectral": 0.6915871102277541,
+        "permutation": 0.8934541070672184
+      }
+    },
+    "SC4011": {
+      "wake": 157,
+      "sleep": 946,
+      "auc": {
+        "tau": 0.5709591844979195,
+        "first100_tau": 0.5751403832428865,
+        "spectral": 0.5832671254090304,
+        "permutation": 0.9438399698361185
+      }
+    }
+  }
+}
