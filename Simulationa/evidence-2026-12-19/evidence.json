@@ -116,7 +116,13 @@
         "wrong_given_positive": 0.4245614035087719,
         "wrong_given_negative": 0.034482758620689655,
         "difference_percentage_points": 39.007864488808224
-      },
+      }
+    },
+    {
+      "id": "M4-M5",
+      "status": "four_panel_forecast_unevaluable",
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/forecast.csv",
+      "scope": "Separate Qwen and SmolLM2 forecasts in English and Arabic. Both chose A initially. Only Qwen Arabic had two-turn events, eight of 64 eligible paths per study across all panels. No three-turn events.",
       "four_cell_forecasts": [
         {
           "study": "M4",
@@ -171,6 +177,16 @@
           "four_cell_auroc": null
         }
       ]
+    },
+    {
+      "id": "cost-redraw",
+      "status": "zero_cut_control",
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/cost_redraw.csv",
+      "scope": "Four panels with 96 fixed histories each. A positive denominator preserves the sign. Threshold decisions away from zero can change.",
+      "fixed_histories": 384,
+      "redraws_per_history": 256,
+      "total_cost_redraws": 98304,
+      "sign_changes": 0
     },
     {
       "id": "wording",
@@ -558,14 +574,14 @@
   "related_seri_studies": [
     {
       "id": "S1",
-      "source": "\"\"\"+s1+\"\"\"README.md",
-      "table": "\"\"\"+s1+\"\"\"losses.csv",
-      "data": "\"\"\"+s1+\"\"\"findings.json",
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md",
+      "table": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/losses.csv",
+      "data": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/findings.json",
       "scope": "Original next-error comparison missed its target. Two-code sensitivity depends on SmolLM2 Arabic."
     },
     {
       "id": "paired",
-      "source": "\"\"\"+pair+\"\"\"README.md",
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md",
       "scope": "SERI companion to paired-qwen and wording, using the same observations."
     }
   ]

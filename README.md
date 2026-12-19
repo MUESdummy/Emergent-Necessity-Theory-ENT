@@ -187,7 +187,7 @@ In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial
 ⸻
 
 
-## [**> Full ENT wiki here <**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki#-welcome-to-the-ent-wiki)
+## [**> Full ENT wiki here <**](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki)
 
 **Update 2026-12-13:** ENT proposes testable, domain-specific measurements. Current limitations include missing calibration and run records, source-definition differences, and confirmed calculation or output-attribution errors documented in the [correction register](https://emergent-necessity.org/paper-status.html). Independent verification is required before describing predictions as technology-ready or empirically established. The previous institutional-barrier discussion does not explain away these evidential issues.
 
@@ -220,7 +220,7 @@ For archived versions, compare the [source and correction index](https://emergen
 ![IMG_4668](https://github.com/user-attachments/assets/382293be-3558-45ad-b8ca-eb542faf2225)
 
 
-   [ENT Quick Wiki Links](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki#-quick-links)
+   [ENT Quick Wiki Links](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/_pages)
 
 ⚠️ NOTE: This repository is dedicated to the foundational theory (ENT) only. 
 

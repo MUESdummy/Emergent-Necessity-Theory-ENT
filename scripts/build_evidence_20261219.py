@@ -10,6 +10,8 @@ D = ROOT / REL
 SITE = 'https://emergent-necessity.org/'
 REPO = 'https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/' + REL + '/'
 DATE = '2026-12-19'
+SERI = ('https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/'
+        '48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-')
 
 def read(path):
     return json.loads((D / path).read_text())
@@ -34,7 +36,15 @@ def studies():
                exact_test_calibration_matches=audit['v04']['test_rows_matching_calibration'])
     yield dict(id='paired-qwen', status='same_turn_exploratory', source=REPO+'paired/README.md',
                scope='Neutral answer correct, possible outputs include other codes. Repeated turns. No future outcome.',
-               pressure=paired['neutral_correct_pressure'][0], four_cell_forecasts=paired['forecast_aggregate_check'])
+               pressure=paired['neutral_correct_pressure'][0])
+    yield dict(id='M4-M5', status='four_panel_forecast_unevaluable',
+               source=SERI+'sampling/forecast.csv',
+               scope='Separate Qwen and SmolLM2 forecasts in English and Arabic. Both chose A initially. Only Qwen Arabic had two-turn events, eight of 64 eligible paths per study across all panels. No three-turn events.',
+               four_cell_forecasts=paired['forecast_aggregate_check'])
+    yield dict(id='cost-redraw', status='zero_cut_control',
+               source=SERI+'sampling/cost_redraw.csv',
+               scope='Four panels with 96 fixed histories each. A positive denominator preserves the sign. Threshold decisions away from zero can change.',
+               fixed_histories=384, redraws_per_history=256, total_cost_redraws=98304, sign_changes=0)
     yield dict(id='wording', status='exploratory', source=REPO+'paired/results.json',
                scope='12 fixed prompts per panel. Conditional on independent resets. All four original directional intervals included zero. No behavioral labels.',
                estimates=paired['focus'])
@@ -78,11 +88,11 @@ def main():
                'native/native.csv','native/projections.csv','archive/results.csv','controls.json',
                'ai/external.json','neuro/verified.json','replay/replicates.csv','checks.md')])
     reg['related_seri_studies'] = [
-        {'id':'S1', 'source':'"""+s1+"""README.md',
-         'table':'"""+s1+"""losses.csv',
-         'data':'"""+s1+"""findings.json',
+        {'id':'S1', 'source':SERI+'s1/README.md',
+         'table':SERI+'s1/losses.csv',
+         'data':SERI+'s1/findings.json',
          'scope':'Original next-error comparison missed its target. Two-code sensitivity depends on SmolLM2 Arabic.'},
-        {'id':'paired', 'source':'"""+pair+"""README.md',
+        {'id':'paired', 'source':SERI+'paired/README.md',
          'scope':'SERI companion to paired-qwen and wording, using the same observations.'}]
     (D/'evidence.json').write_text(json.dumps(reg,indent=2,allow_nan=False)+'\n')
     body=subprocess.check_output(['pandoc','--from=gfm','--to=html5','--wrap=none',str(D/'README.md')],text=True)

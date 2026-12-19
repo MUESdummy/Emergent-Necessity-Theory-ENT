@@ -1,4 +1,4 @@
-# Qwen pilot • a confident mistake can raise the signed score
+# Qwen pilot • a confident mistake can accompany a positive signed score
 
 18 December 2026 data, recounted on 19 December. Development diagnostic only.
 

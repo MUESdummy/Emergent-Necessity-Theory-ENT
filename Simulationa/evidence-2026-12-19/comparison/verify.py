@@ -94,7 +94,17 @@ def main():
     require(plan['strict_wins']==wins and plan['binomial_upper_tail']==sum(math.comb(100,j) for j in range(wins,101))/2**100,'primary tail')
     ci=interval(wins,100)
     require([round(x*100,2) for x in ci]==[92.96,99.76],'win limits')
-    studies=data(D/'evidence.json')['studies']
+    register = data(D/'evidence.json')
+    studies = register['studies']
+    seri = ('https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/'
+            '48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-')
+    links = register['related_seri_studies']
+    require([x['id'] for x in links] == ['S1', 'paired'], 'SERI link groups')
+    targets = [links[0][k] for k in ('source','table','data')] + [links[1]['source']]
+    require(targets == [seri + path for path in
+            ('s1/README.md','s1/losses.csv','s1/findings.json','paired/README.md')], 'SERI source links')
+    require(all(link.startswith('https://') for link in register['further_tables'] +
+                [x['source'] for x in studies]), 'non-HTTPS study link')
     by_id={v['id']:v for v in studies}
     require(len(studies)==len(by_id),'duplicate study')
     reg=by_id['near-boundary']
@@ -102,7 +112,24 @@ def main():
     paired=data(D/'paired/results.json')
     require(by_id['paired-qwen']['pressure']==paired['neutral_correct_pressure'][0],'pressure')
     require(by_id['wording']['estimates']==paired['focus'],'wording')
-    require(all(x['four_cell_auroc'] is None for x in by_id['paired-qwen']['four_cell_forecasts']),'missing classes')
+    require('four_cell_forecasts' not in by_id['paired-qwen'], 'same-turn scope')
+    future = by_id['M4-M5']['four_cell_forecasts']
+    require(future == paired['forecast_aggregate_check'] and len(future) == 4, 'forecast rows')
+    require(all(x['four_cell_auroc'] is None for x in future), 'missing classes')
+    require(by_id['M4-M5']['source'] == seri+'sampling/forecast.csv', 'forecast source')
+    control = by_id['cost-redraw']
+    require(control['source'] == seri+'sampling/cost_redraw.csv', 'redraw source')
+    with (D/'paired/input/cost_redraw.csv').open(encoding='utf-8') as stream:
+        controls = [r for r in csv.DictReader(stream) if float(r['c']) == 0]
+    require(len(controls) == len({r['name'] for r in controls}) == 4, 'redraw panels')
+    require(all(int(r['histories']) == 96 and int(r['redraws_per_history']) ==
+                control['redraws_per_history'] == 256 for r in controls), 'panel sizes')
+    require(sum(int(r['histories']) for r in controls) == control['fixed_histories'] == 384, 'histories')
+    require(control['fixed_histories'] * control['redraws_per_history'] ==
+            control['total_cost_redraws'] == 98304, 'cost redraw count')
+    require(all(float(r['original_disagreement']) == 0 and int(r['histories_straddling']) == 0
+                for r in controls) and control['sign_changes'] == 0, 'sign at zero')
+    print('Checked SERI links, 384 histories, 98,304 cost redraws and distinct forecast panels.')
     require(by_id['canal']['slots']==data(D/'canal/panama.json')['sensitivity']['slots']['all'],'canal')
     print('Checked historical rows, ranking summaries, draw intervals, paired records and registered estimates.')
     print('Exact 95% binomial win interval',ci)
