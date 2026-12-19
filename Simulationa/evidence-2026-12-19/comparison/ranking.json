@@ -1,0 +1,464 @@
+{
+  "scope": "Exploratory, same 100 seeds. Synthetic near band only. Each mean weights seeds equally. One specified primary BA test vs historical order cutoff. AUROCs use tie halves.",
+  "results": {
+    "combined": {
+      "sums": {
+        "n": 30110,
+        "positives": 15121,
+        "corrected_by_composite": 5363,
+        "introduced_by_composite": 3585
+      },
+      "means": {
+        "S_structurist_BA": 0.8140415059819484,
+        "S_structurist_AUROC": 0.8954111444757255,
+        "order_param_BA": 0.7550596289104539,
+        "order_param_AUROC": 0.8357855170109583,
+        "S_geo_BA": 0.8409229270146579,
+        "S_geo_AUROC": 0.9223922198111348,
+        "linear_BA": 0.8040897792428658,
+        "linear_AUROC": 0.8953515635367083,
+        "order_midpoint_BA": 0.7586554130681905
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 98,
+          "ties": 0,
+          "delta": 0.05898187707149444,
+          "mcse": 0.003099014672108413
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 97,
+          "ties": 0,
+          "delta": 0.055386092913757776,
+          "mcse": 0.0032197078955150614
+        },
+        "order_param_AUROC": {
+          "strict_wins": 98,
+          "ties": 0,
+          "delta": 0.05962562746476714,
+          "mcse": 0.0028537371546405203
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 0,
+          "ties": 0,
+          "delta": -0.026981075335409388,
+          "mcse": 0.0009084196089587238
+        },
+        "linear_AUROC": {
+          "strict_wins": 51,
+          "ties": 0,
+          "delta": 5.958093901714534e-05,
+          "mcse": 0.001245395296060673
+        }
+      }
+    },
+    "graph": {
+      "sums": {
+        "n": 4567,
+        "positives": 2286,
+        "corrected_by_composite": 658,
+        "introduced_by_composite": 428
+      },
+      "means": {
+        "S_structurist_BA": 0.8463928489314438,
+        "S_structurist_AUROC": 0.9339049826597472,
+        "order_param_BA": 0.7970524339374213,
+        "order_param_AUROC": 0.8869643933608207,
+        "S_geo_BA": 0.875486636255087,
+        "S_geo_AUROC": 0.9526213044651806,
+        "linear_BA": 0.8341981677667308,
+        "linear_AUROC": 0.9322089570363008,
+        "order_midpoint_BA": 0.8029364991851712
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 74,
+          "ties": 4,
+          "delta": 0.04934041499402245,
+          "mcse": 0.007210601838581193
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 68,
+          "ties": 5,
+          "delta": 0.04345634974627265,
+          "mcse": 0.007707485351720193
+        },
+        "order_param_AUROC": {
+          "strict_wins": 84,
+          "ties": 0,
+          "delta": 0.04694058929892647,
+          "mcse": 0.005615721613443177
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 13,
+          "ties": 5,
+          "delta": -0.018716321805433356,
+          "mcse": 0.0019986271002968292
+        },
+        "linear_AUROC": {
+          "strict_wins": 46,
+          "ties": 8,
+          "delta": 0.0016960256234463578,
+          "mcse": 0.0023135437753514622
+        }
+      }
+    },
+    "ising": {
+      "sums": {
+        "n": 3165,
+        "positives": 1594,
+        "corrected_by_composite": 432,
+        "introduced_by_composite": 252
+      },
+      "means": {
+        "S_structurist_BA": 0.8592497017126022,
+        "S_structurist_AUROC": 0.9488201237613432,
+        "order_param_BA": 0.8025627004064496,
+        "order_param_AUROC": 0.8946899613549254,
+        "S_geo_BA": 0.8960127561730233,
+        "S_geo_AUROC": 0.9625485038103714,
+        "linear_BA": 0.8384710182895655,
+        "linear_AUROC": 0.9445231479184476,
+        "order_midpoint_BA": 0.8197253238832405
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 74,
+          "ties": 4,
+          "delta": 0.0566870013061526,
+          "mcse": 0.009062961192314044
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 66,
+          "ties": 3,
+          "delta": 0.03952437782936167,
+          "mcse": 0.009104394794867254
+        },
+        "order_param_AUROC": {
+          "strict_wins": 77,
+          "ties": 2,
+          "delta": 0.05413016240641778,
+          "mcse": 0.006786937755963292
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 19,
+          "ties": 12,
+          "delta": -0.013728380049028172,
+          "mcse": 0.0019488028305699114
+        },
+        "linear_AUROC": {
+          "strict_wins": 51,
+          "ties": 11,
+          "delta": 0.004296975842895559,
+          "mcse": 0.0024423177754222688
+        }
+      }
+    },
+    "kuramoto": {
+      "sums": {
+        "n": 3107,
+        "positives": 1524,
+        "corrected_by_composite": 494,
+        "introduced_by_composite": 315
+      },
+      "means": {
+        "S_structurist_BA": 0.8335185200805237,
+        "S_structurist_AUROC": 0.9290552788744308,
+        "order_param_BA": 0.7786441702030863,
+        "order_param_AUROC": 0.8685134542125579,
+        "S_geo_BA": 0.8734949285470217,
+        "S_geo_AUROC": 0.9536106570577189,
+        "linear_BA": 0.8223036354209796,
+        "linear_AUROC": 0.9276559675913231,
+        "order_midpoint_BA": 0.7805070898706146
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 74,
+          "ties": 5,
+          "delta": 0.05487434987743744,
+          "mcse": 0.009398700833968574
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 68,
+          "ties": 5,
+          "delta": 0.053011430209909144,
+          "mcse": 0.010173106487951456
+        },
+        "order_param_AUROC": {
+          "strict_wins": 78,
+          "ties": 2,
+          "delta": 0.06054182466187294,
+          "mcse": 0.008144623793641531
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 12,
+          "ties": 8,
+          "delta": -0.024555378183288037,
+          "mcse": 0.002751445126997252
+        },
+        "linear_AUROC": {
+          "strict_wins": 52,
+          "ties": 9,
+          "delta": 0.0013993112831077181,
+          "mcse": 0.003334697550922531
+        }
+      }
+    },
+    "cellular_automata": {
+      "sums": {
+        "n": 3674,
+        "positives": 1877,
+        "corrected_by_composite": 710,
+        "introduced_by_composite": 460
+      },
+      "means": {
+        "S_structurist_BA": 0.808351923416032,
+        "S_structurist_AUROC": 0.8884023950294219,
+        "order_param_BA": 0.7395800656426801,
+        "order_param_AUROC": 0.8153176221461855,
+        "S_geo_BA": 0.8357064104657774,
+        "S_geo_AUROC": 0.9178621116355962,
+        "linear_BA": 0.7932861975899195,
+        "linear_AUROC": 0.8891012072541389,
+        "order_midpoint_BA": 0.7359937361066518
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 76,
+          "ties": 0,
+          "delta": 0.06877185777335192,
+          "mcse": 0.009734327711157141
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 76,
+          "ties": 2,
+          "delta": 0.07235818730938028,
+          "mcse": 0.010978776647966705
+        },
+        "order_param_AUROC": {
+          "strict_wins": 82,
+          "ties": 3,
+          "delta": 0.07308477288323635,
+          "mcse": 0.009323231016058378
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 15,
+          "ties": 1,
+          "delta": -0.029459716606174257,
+          "mcse": 0.0029380323935695187
+        },
+        "linear_AUROC": {
+          "strict_wins": 48,
+          "ties": 3,
+          "delta": -0.0006988122247169515,
+          "mcse": 0.004015233001285816
+        }
+      }
+    },
+    "reaction_diffusion": {
+      "sums": {
+        "n": 3685,
+        "positives": 1859,
+        "corrected_by_composite": 729,
+        "introduced_by_composite": 457
+      },
+      "means": {
+        "S_structurist_BA": 0.7997766564332848,
+        "S_structurist_AUROC": 0.879357409772407,
+        "order_param_BA": 0.7263478846179968,
+        "order_param_AUROC": 0.8024208117490141,
+        "S_geo_BA": 0.816369026931771,
+        "S_geo_AUROC": 0.9059007724955582,
+        "linear_BA": 0.7854360966221127,
+        "linear_AUROC": 0.8745141125007072,
+        "order_midpoint_BA": 0.7314107631646225
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 85,
+          "ties": 1,
+          "delta": 0.07342877181528795,
+          "mcse": 0.009328717948187768
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 80,
+          "ties": 0,
+          "delta": 0.06836589326866223,
+          "mcse": 0.009002088608933864
+        },
+        "order_param_AUROC": {
+          "strict_wins": 84,
+          "ties": 1,
+          "delta": 0.0769365980233928,
+          "mcse": 0.009292376643930638
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 18,
+          "ties": 4,
+          "delta": -0.026543362723151345,
+          "mcse": 0.0033288266660749938
+        },
+        "linear_AUROC": {
+          "strict_wins": 52,
+          "ties": 0,
+          "delta": 0.004843297271699746,
+          "mcse": 0.004722587843583206
+        }
+      }
+    },
+    "wilson_cowan": {
+      "sums": {
+        "n": 4340,
+        "positives": 2165,
+        "corrected_by_composite": 796,
+        "introduced_by_composite": 559
+      },
+      "means": {
+        "S_structurist_BA": 0.8057111277385092,
+        "S_structurist_AUROC": 0.8871560473315158,
+        "order_param_BA": 0.7513465496827011,
+        "order_param_AUROC": 0.8376706385029283,
+        "S_geo_BA": 0.825865748698632,
+        "S_geo_AUROC": 0.9159424017188177,
+        "linear_BA": 0.8006440358392384,
+        "linear_AUROC": 0.8898335701168366,
+        "order_midpoint_BA": 0.7562473811721506
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 76,
+          "ties": 1,
+          "delta": 0.05436457805580799,
+          "mcse": 0.008344189239169155
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 73,
+          "ties": 0,
+          "delta": 0.04946374656635855,
+          "mcse": 0.008753553177761223
+        },
+        "order_param_AUROC": {
+          "strict_wins": 72,
+          "ties": 2,
+          "delta": 0.04948540882858742,
+          "mcse": 0.007343397839451249
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 13,
+          "ties": 0,
+          "delta": -0.028786354387301833,
+          "mcse": 0.0025953407900023012
+        },
+        "linear_AUROC": {
+          "strict_wins": 46,
+          "ties": 2,
+          "delta": -0.0026775227853207996,
+          "mcse": 0.0033954254781173414
+        }
+      }
+    },
+    "symbolic_ai": {
+      "sums": {
+        "n": 4664,
+        "positives": 2358,
+        "corrected_by_composite": 917,
+        "introduced_by_composite": 685
+      },
+      "means": {
+        "S_structurist_BA": 0.7834838335429136,
+        "S_structurist_AUROC": 0.8666860482707534,
+        "order_param_BA": 0.7316223245094858,
+        "order_param_AUROC": 0.8095035575634776,
+        "S_geo_BA": 0.8071733089532007,
+        "S_geo_AUROC": 0.8970820794881168,
+        "linear_BA": 0.78419910860029,
+        "linear_AUROC": 0.866569539500796,
+        "order_midpoint_BA": 0.733935934914357
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 71,
+          "ties": 0,
+          "delta": 0.051861509033427795,
+          "mcse": 0.008710341879113865
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 70,
+          "ties": 3,
+          "delta": 0.049547898628556616,
+          "mcse": 0.008302853795319323
+        },
+        "order_param_AUROC": {
+          "strict_wins": 73,
+          "ties": 0,
+          "delta": 0.057182490707275796,
+          "mcse": 0.008133538690121341
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 9,
+          "ties": 1,
+          "delta": -0.030396031217363423,
+          "mcse": 0.0027264673166458686
+        },
+        "linear_AUROC": {
+          "strict_wins": 53,
+          "ties": 1,
+          "delta": 0.00011650876995735082,
+          "mcse": 0.0036081786044534305
+        }
+      }
+    },
+    "random_boolean": {
+      "sums": {
+        "n": 2908,
+        "positives": 1458,
+        "corrected_by_composite": 627,
+        "introduced_by_composite": 429
+      },
+      "means": {
+        "S_structurist_BA": 0.7726692809187492,
+        "S_structurist_AUROC": 0.858507812084609,
+        "order_param_BA": 0.7106357159946438,
+        "order_param_AUROC": 0.7852852218681835,
+        "S_geo_BA": 0.8014265162209502,
+        "S_geo_AUROC": 0.8950697883879599,
+        "linear_BA": 0.7677469227804098,
+        "linear_AUROC": 0.8577749365219955,
+        "order_midpoint_BA": 0.7076713330080876
+      },
+      "composite_vs": {
+        "order_param_BA": {
+          "strict_wins": 72,
+          "ties": 4,
+          "delta": 0.062033564924105375,
+          "mcse": 0.010474747327369593
+        },
+        "order_midpoint_BA": {
+          "strict_wins": 76,
+          "ties": 1,
+          "delta": 0.0649979479106616,
+          "mcse": 0.010850644979876086
+        },
+        "order_param_AUROC": {
+          "strict_wins": 80,
+          "ties": 0,
+          "delta": 0.07322259021642553,
+          "mcse": 0.01011942931703878
+        },
+        "S_geo_AUROC": {
+          "strict_wins": 13,
+          "ties": 5,
+          "delta": -0.03656197630335079,
+          "mcse": 0.004362144095942768
+        },
+        "linear_AUROC": {
+          "strict_wins": 46,
+          "ties": 2,
+          "delta": 0.000732875562613583,
+          "mcse": 0.0062688418523085794
+        }
+      }
+    }
+  }
+}

@@ -1,5 +1,13 @@
 # Emergent Necessity Theory (ENT)
 
+## What the percentages measure · 19 December 2026
+
+- [Data and definitions](https://emergent-necessity.org/evidence.html#data-for-the-comparisons) · [Evidence register](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) · [SERI S1 numerical supplement](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md). The original next-error criterion failed. The two-code alternative reduced pooled Brier loss by 0.517% relative to baseline. The improvement reversed without SmolLM2 Arabic. No inference about language superiority or calibrated ethical judgments follows.
+
+- [ENT-Bench effects and controls](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/README.md) · [900 summaries](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/ranking.csv). For 30,110 synthetic boundary cases the composite made 5,596 errors versus 7,374 for order and 4,795 for the geometric mean. The 24.11% relative reduction compares with order. The 98/100 figure counts draw-level wins. Only that balanced-accuracy comparison was the primary test.
+- [Ethical Structurism and SERI](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/README.md). A positive score accompanied 121 of 123 selected suggested errors. Reversing the question gives 121/285 vs 2/58 under the stated neutral-correct restriction. Same-turn diagnostic only. The four-cell advance warning result remains undefined.
+- [Original and filtered comparisons](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/historical_findings.md) · [Constraint study](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/canal/README.md) · [Verification and falsifiers](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/review.md). All these reanalyses share the underlying data with their respective source studies.
+
 ## ENT-Bench v0.4 reproduction and SERI arithmetic · 19 December 2026
 
 - [Versioned paper](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/paper.md) · [Versioned dataset and analysis](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04). The site and SERI copies describe the same report.

@@ -59,6 +59,14 @@
         "@id": "https://doi.org/10.5281/zenodo.17517075"
       },
       "keywords": [
+        "Emergent Necessity Theory",
+        "SERI",
+        "paired observations",
+        "token entropy",
+        "prompt sensitivity",
+        "multilingual AI evaluation",
+        "next-error prediction",
+        "Brier score",
         "structural ethics",
         "systemic ethics",
         "socio-technical ethics",
@@ -71,6 +79,9 @@
         "Ethical Structurism"
       ],
       "relatedLink": [
+        "https://emergent-necessity.org/evidence.html#ethical-structurism-and-seri",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-18-methods",
         "https://philarchive.org/rec/PROSVS",
@@ -196,6 +207,8 @@
       <p class="note"><strong>Research status · <time datetime="2026-12-19">19 December 2026</time>.</strong> The original paper illustrates the approach with synthetic results. The archive documents reproducible checks and counterexamples. A reliable cutoff for deployment remains unestablished.</p>
     </section>
     <section id="evidence">
+      <p class="note"><strong>When can confidence be misleading?</strong> Among turns with a correct neutral answer, Qwen followed the wrong suggestion on 121 of 285 positive-score turns and 2 of 58 negative-score turns. The score used the response being evaluated. This observation cannot establish advance warning. <a href="evidence.html#ethical-structurism-and-seri">See both denominators and the wording controls</a>.</p>
+      <p>In a separate forecast, restricting the uncertainty measure to the two available answers reduced average Brier loss by 0.517% relative to the baseline. The gain reversed without SmolLM2 Arabic. The original full-vocabulary score missed its target. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md">Compare all four panels</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/losses.csv">384 loss rows</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md">Wording sensitivity and paired outcomes</a>.</p>
       <p><strong>Can others reproduce the SERI calculation?</strong> The reference code matched rational arithmetic within tolerance on all 64 stored first follow-up pairs. Both models failed the competence check. The synthetic ENT-Bench v0.4 results concern a separate classifier. <a href="https://emergent-necessity.org/papers/ent-bench-v04/#page7">Read the SERI analysis</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling">Sampling controls</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py">Offline scorer</a></p>
       <p class="note"><strong>Pressure and recovery · 19 December 2026.</strong> A positive signed score accompanied 121 of 123 selected wrong-answer pairs. Both models in a separate 640-call pilot initially chose A on every question. Repeating A can look like recovery. <a href="evidence.html#ethical-structurism-and-seri">See how the controls changed the interpretation</a>.</p>
       <h2>Can the score change sign while the answer code stays the same?</h2>

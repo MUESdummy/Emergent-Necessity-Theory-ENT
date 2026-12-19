@@ -1,0 +1,372 @@
+{
+  "scope": "Historical PortWatch archive and transcribed advisories. No prospective claim.",
+  "primary": {
+    "all": {
+      "mean13": {
+        "mae": 13.217619986850757,
+        "coverage": 0.7767857142857143,
+        "intervalScore": 66.58379120879121
+      },
+      "mean4": {
+        "mae": 11.811965811965813,
+        "coverage": 0.8125,
+        "intervalScore": 56.14732142857143
+      },
+      "slots": {
+        "mae": 11.167201926432154,
+        "coverage": 0.8125,
+        "intervalScore": 54.61558309118724
+      },
+      "persistent": {
+        "mae": 11.21644560700638,
+        "coverage": 0.8214285714285714,
+        "intervalScore": 54.03406084656085
+      }
+    },
+    "covered": {
+      "mean13": {
+        "mae": 17.842490842490843,
+        "coverage": 0.6666666666666666,
+        "intervalScore": 69.23076923076923
+      },
+      "mean4": {
+        "mae": 13.380952380952381,
+        "coverage": 0.7142857142857143,
+        "intervalScore": 58.523809523809526
+      },
+      "slots": {
+        "mae": 9.788696447264863,
+        "coverage": 0.8095238095238095,
+        "intervalScore": 50.75612569268115
+      },
+      "persistent": {
+        "mae": 10.063054096178398,
+        "coverage": 0.8095238095238095,
+        "intervalScore": 47.72927689594356
+      }
+    }
+  },
+  "sensitivity": {
+    "slots": {
+      "all": {
+        "n": 117,
+        "wins": 12,
+        "losses": 7,
+        "ties": 98,
+        "relative_MAE_reduction_pct": 5.458565456399267,
+        "most_gain": [
+          "2024-06-09",
+          "2024-06-23"
+        ],
+        "share_of_net_gain_pct": 61.265747756002,
+        "removing_most_gain_pct": 2.1978264736137407,
+        "all_pairs": 6786,
+        "pairs_positive": 6786,
+        "min_pct": 2.1978264736137407,
+        "max_pct": 7.528239503390327
+      },
+      "covered": {
+        "n": 21,
+        "wins": 12,
+        "losses": 7,
+        "ties": 2,
+        "relative_MAE_reduction_pct": 26.846040785565076,
+        "most_gain": [
+          "2024-06-09",
+          "2024-06-23"
+        ],
+        "share_of_net_gain_pct": 61.265747756002,
+        "removing_most_gain_pct": 12.78779123268914,
+        "all_pairs": 210,
+        "pairs_positive": 210,
+        "min_pct": 12.78779123268914,
+        "max_pct": 38.571654084786395
+      }
+    },
+    "persistent": {
+      "all": {
+        "n": 117,
+        "wins": 8,
+        "losses": 3,
+        "ties": 106,
+        "relative_MAE_reduction_pct": 5.041668884244112,
+        "most_gain": [
+          "2024-06-09",
+          "2024-06-23"
+        ],
+        "share_of_net_gain_pct": 66.33182425099359,
+        "removing_most_gain_pct": 1.7644672688612595,
+        "all_pairs": 6786,
+        "pairs_positive": 6786,
+        "min_pct": 1.7644672688612595,
+        "max_pct": 6.652632462458698
+      },
+      "covered": {
+        "n": 21,
+        "wins": 8,
+        "losses": 3,
+        "ties": 10,
+        "relative_MAE_reduction_pct": 24.79568113176286,
+        "most_gain": [
+          "2024-06-09",
+          "2024-06-23"
+        ],
+        "share_of_net_gain_pct": 66.33182425099359,
+        "removing_most_gain_pct": 10.266342380529734,
+        "all_pairs": 210,
+        "pairs_positive": 210,
+        "min_pct": 10.266342380529734,
+        "max_pct": 33.605892227562755
+      }
+    }
+  },
+  "misapplied_schedules": {
+    "suez": {
+      "mean13": {
+        "mae": 23.652014652014653,
+        "coverage": 0.9047619047619048,
+        "intervalScore": 146.82783882783883
+      },
+      "mean4": {
+        "mae": 14.714285714285714,
+        "coverage": 0.9523809523809523,
+        "intervalScore": 77.04761904761905
+      },
+      "slots": {
+        "mae": 26.120467243217636,
+        "coverage": 0.7619047619047619,
+        "intervalScore": 121.58152524581726
+      },
+      "persistent": {
+        "mae": 23.56156389102514,
+        "coverage": 0.7619047619047619,
+        "intervalScore": 121.58152524581726
+      }
+    },
+    "cape": {
+      "mean13": {
+        "mae": 53.42124542124542,
+        "coverage": 0.7142857142857143,
+        "intervalScore": 193.75824175824175
+      },
+      "mean4": {
+        "mae": 42.80952380952381,
+        "coverage": 0.5714285714285714,
+        "intervalScore": 183.92857142857142
+      },
+      "slots": {
+        "mae": 60.091428816620414,
+        "coverage": 0.6190476190476191,
+        "intervalScore": 270.92245762152425
+      },
+      "persistent": {
+        "mae": 54.26445313245443,
+        "coverage": 0.6666666666666666,
+        "intervalScore": 241.59057472195227
+      }
+    },
+    "malacca": {
+      "mean13": {
+        "mae": 36.65934065934066,
+        "coverage": 0.9523809523809523,
+        "intervalScore": 172.34432234432234
+      },
+      "mean4": {
+        "mae": 47.94047619047619,
+        "coverage": 0.7619047619047619,
+        "intervalScore": 200.66666666666666
+      },
+      "slots": {
+        "mae": 111.47017870230643,
+        "coverage": 0.47619047619047616,
+        "intervalScore": 605.7390202148576
+      },
+      "persistent": {
+        "mae": 106.78911932647267,
+        "coverage": 0.47619047619047616,
+        "intervalScore": 560.576967194744
+      }
+    }
+  },
+  "direction": {
+    "lower": {
+      "n": 4,
+      "mae": {
+        "mean13": 11.307692307692308,
+        "mean4": 11.375,
+        "slots": 14.452268964845652,
+        "persistent": 14.041666666666666
+      },
+      "wins": 2,
+      "losses": 2
+    },
+    "unchanged": {
+      "n": 2,
+      "mae": {
+        "mean13": 16.346153846153847,
+        "mean4": 19.0,
+        "slots": 19.0,
+        "persistent": 19.0
+      },
+      "wins": 0,
+      "losses": 0
+    },
+    "higher": {
+      "n": 15,
+      "mae": {
+        "mean13": 19.784615384615385,
+        "mean4": 13.166666666666666,
+        "slots": 7.316903302211968,
+        "persistent": 7.810497956871981
+      },
+      "wins": 10,
+      "losses": 5
+    }
+  },
+  "other_history_windows": {
+    "1": {
+      "all_mae": 12.52991452991453,
+      "covered_mae": 13.285714285714286
+    },
+    "2": {
+      "all_mae": 12.025641025641026,
+      "covered_mae": 14.928571428571429
+    },
+    "3": {
+      "all_mae": 12.08831908831909,
+      "covered_mae": 13.587301587301587
+    },
+    "4": {
+      "all_mae": 11.811965811965813,
+      "covered_mae": 13.380952380952381
+    },
+    "5": {
+      "all_mae": 11.738461538461538,
+      "covered_mae": 13.761904761904763
+    },
+    "6": {
+      "all_mae": 11.621082621082621,
+      "covered_mae": 13.936507936507937
+    },
+    "7": {
+      "all_mae": 11.672771672771672,
+      "covered_mae": 14.598639455782314
+    },
+    "8": {
+      "all_mae": 11.724358974358974,
+      "covered_mae": 15.041666666666666
+    },
+    "9": {
+      "all_mae": 11.94491927825261,
+      "covered_mae": 15.793650793650794
+    },
+    "10": {
+      "all_mae": 12.381196581196582,
+      "covered_mae": 16.457142857142856
+    },
+    "11": {
+      "all_mae": 12.7000777000777,
+      "covered_mae": 17.0
+    },
+    "12": {
+      "all_mae": 12.96011396011396,
+      "covered_mae": 17.47222222222222
+    },
+    "13": {
+      "all_mae": 13.217619986850757,
+      "covered_mae": 17.842490842490843
+    }
+  },
+  "noTrafficLag": {
+    "all": {
+      "mean13": {
+        "mae": 12.599605522682445,
+        "coverage": 0.7964601769911505,
+        "intervalScore": 62.35534377127298
+      },
+      "mean4": {
+        "mae": 11.4508547008547,
+        "coverage": 0.7876106194690266,
+        "intervalScore": 55.65486725663717
+      },
+      "slots": {
+        "mae": 10.854688262448144,
+        "coverage": 0.7787610619469026,
+        "intervalScore": 53.716406571219046
+      },
+      "persistent": {
+        "mae": 11.021141594308371,
+        "coverage": 0.7964601769911505,
+        "intervalScore": 55.06770271242535
+      }
+    },
+    "covered": {
+      "mean13": {
+        "mae": 16.482517482517483,
+        "coverage": 0.7272727272727273,
+        "intervalScore": 62.48951048951049
+      },
+      "mean4": {
+        "mae": 13.136363636363637,
+        "coverage": 0.6818181818181818,
+        "intervalScore": 59.72727272727273
+      },
+      "slots": {
+        "mae": 9.965842123019678,
+        "coverage": 0.7272727272727273,
+        "intervalScore": 50.206512654012876
+      },
+      "persistent": {
+        "mae": 10.851071206094524,
+        "coverage": 0.7272727272727273,
+        "intervalScore": 56.575018477457505
+      }
+    }
+  },
+  "delayedNotices": {
+    "all": {
+      "mean13": {
+        "mae": 13.217619986850757,
+        "coverage": 0.7767857142857143,
+        "intervalScore": 66.58379120879121
+      },
+      "mean4": {
+        "mae": 11.811965811965813,
+        "coverage": 0.8125,
+        "intervalScore": 56.14732142857143
+      },
+      "slots": {
+        "mae": 11.17450440268538,
+        "coverage": 0.8125,
+        "intervalScore": 54.61558309118724
+      },
+      "persistent": {
+        "mae": 11.3077265601717,
+        "coverage": 0.8125,
+        "intervalScore": 54.520006613756614
+      }
+    },
+    "covered": {
+      "mean13": {
+        "mae": 17.842490842490843,
+        "coverage": 0.6666666666666666,
+        "intervalScore": 69.23076923076923
+      },
+      "mean4": {
+        "mae": 13.380952380952381,
+        "coverage": 0.7142857142857143,
+        "intervalScore": 58.523809523809526
+      },
+      "slots": {
+        "mae": 9.829381672104264,
+        "coverage": 0.8095238095238095,
+        "intervalScore": 50.75612569268115
+      },
+      "persistent": {
+        "mae": 10.571619406670903,
+        "coverage": 0.7619047619047619,
+        "intervalScore": 50.61199294532628
+      }
+    }
+  }
+}

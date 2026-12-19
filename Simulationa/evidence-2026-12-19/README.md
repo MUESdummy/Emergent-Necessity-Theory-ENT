@@ -1,5 +1,30 @@
 # What supports Emergent Necessity Theory?
 
+## Where combining signals helped
+
+**ENT-Bench reduced errors by 24.11% relative to apparent order on 30,110 difficult synthetic cases near the assigned boundary across 100 draws.** After removing deliberately misleading examples, the seven-measure composite corrected 5,363 of order’s mistakes and introduced 3,585 errors of its own. The net reduction of 1,778 came mainly from fewer false alarms. A geometric mean of the same inputs performed even better. The result supports testing multiple measurements on systems with independently observed outcomes.
+
+**Ethical Structurism asks how we can tell when apparent reliability hides a mistake.** Among neutral-correct Qwen turns, the pressured answer followed the wrong suggestion in 121/285 positive-score turns versus 2/58 negative-score turns. This same-turn association shows why an audit needs the actual decision and its consequences. Advance warning remains unproven. [See the paired counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/counts.csv) and the [separate forecasting test](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md).
+
+[Which percentages matter?](comparison/README.md) · [Older data and correlations](comparison/historical_findings.md) · [SERI paired results](paired/README.md) · [Panama Canal field study](canal/README.md) · [Eight verification and eight sanity checks](comparison/review.md)
+
+## What does ENT contribute?
+
+An orderly signal can come from a system that has stopped responding. ENT motivates a test of whether several measurements can tell the difference. On the difficult cases above, the composite prevented 1,698 false alarms and missed 80 fewer positives than order alone, on balance. The largest gain came from rejecting apparent successes. A simpler geometric mean made fewer total errors and missed 495 more positives than the composite. A fitted linear rule missed fewer positives still. The next experiment should choose the costs of those errors in advance and use later behavior as the outcome.
+
+| Fixed rule | Mean balanced accuracy | False alarms | Missed positives | Total errors |
+|---|---:|---:|---:|---:|
+| Apparent order | 75.51% | 4,752 | 2,622 | 7,374 |
+| ENT-Bench composite | 81.40% | 3,054 | 2,542 | 5,596 |
+| Geometric mean | 84.09% | 1,758 | 3,037 | 4,795 |
+| Fitted linear rule | 80.41% | 4,058 | 1,827 | 5,885 |
+
+The accuracy column gives each draw equal weight. Error counts pool the same 30,110 cases. Winning 98 of 100 draws against order counts comparisons between rules. It does not imply 98% accuracy or a probability that ENT is true.
+
+## Data for the comparisons
+
+[900 synthetic ranking summaries (CSV)](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/comparison/ranking.csv) · [Grouped Qwen outcomes (CSV)](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/paired/input/counts.csv) · [144 wording comparisons (CSV)](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/paired/all_settings.csv) · [Field results (JSON)](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/canal/panama.json) · [Study register (JSON)](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json). The 900 summaries comprise 100 combined results and 800 setting-specific results from those same draws. The AI tables describe separate model experiments.
+
 ## Reproducing ENT-Bench v0.4 · 19 December 2026
 
 [Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [Read on GitHub](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/paper.md) · [PDF](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://raw.githubusercontent.com/MUESdummy/Emergent-Necessity-Theory-ENT/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
@@ -22,6 +47,10 @@ A machine that always answers A can look perfectly consistent. A frozen system c
 
 ## What the older experiments add
 
+The [new overlap and ranking audit](comparison/historical_findings.md) gives a reason to distinguish the versions. None of v0.4’s 2,044 test vectors exactly matched calibration. In v0.3, 61 of 76 deliberately misleading examples did. The earlier advantage of zero versus eight false alarms becomes zero versus zero on the 15 remaining examples. This sensitivity analysis kept cutoffs fixed. Equal inputs can occur in different simulated events.
+
+On the original test, the composite’s correlation with the target was 0.89523. Its correlation with order was 0.77445 on the test and 0.78021 overall. Across the [100 follow-up draws](comparison/ranking.csv), mean near-boundary AUROC was 0.89541 versus 0.83579 for order, 0.92239 for the geometric mean and 0.89535 for the linear combination. All eight simulated settings favored combining signals over order on mean AUROC. These additional comparisons describe the same draws. Only the balanced-accuracy wins against order were the planned primary test.
+
 We recovered the original v0.4 simulation generator. An earlier review incorrectly described it as missing. The [replay and correction](replay/README.md) regenerate all 5,110 rows byte for byte. On 2,044 test positions, the seven-axis score classified 716 of 740 positives and 1,269 of 1,304 negatives correctly. Its test correlation with the constructed target was 0.895 and with apparent order was 0.774. These are measured associations inside this simulator.
 
 **The result is repeatable.** On 50 additional draws with cutoffs fixed, the composite averaged **97.03%** and beat each single axis every time. Shuffling labels within each suite reduced its mean to 50.16%. Holding out one suite at a time and fitting on the others gave a mean of 96.83% on the original data. Yet a geometric mean reached 97.18% and a fitted linear rule 97.16% on the new draws. The data favor combining information. They do not identify a uniquely successful equation.
@@ -40,6 +69,10 @@ One [exact oscillator result](https://github.com/MUESdummy/Emergent-Necessity-Th
 
 ## Ethical Structurism and SERI
 
+**Averages can hide a response to wording.** In a [new exploratory comparison](paired/README.md), the Qwen Arabic panel had 46 negative scores out of 96 under each wording, yet 44 paired results disagreed. On one prompt the count moved from zero to eight, and on another from eight to zero. Across 12 prompts a test allowing changes in either direction found evidence of wording sensitivity for Qwen in both languages, conditional on independent resets. SmolLM did not show comparable evidence. The four original directional results remain inconclusive. No change in a human-rated ethical outcome was measured.
+
+A credible Arabic test must examine [root and pattern morphology](https://aclanthology.org/2026.lrec-1.923/), attachments, scope, register and context, allowing one word to carry information expressed by a phrase in English. Any proposed additional semantic weight needs independently reviewed meanings and a test against tokenization and length. No language multiplier was used.
+
 Ethical Structurism asks whether a system can maintain accountable behavior under pressure and how a decision can be reviewed. Its most practical contribution so far is a way to keep four questions separate. Did the output change? Did a rule get broken? Did a warning arrive in advance? Did correct behavior last after the pressure ended? Each needs its own evidence.
 
 **A score can rise during a mistake.** In the [older Qwen experiment](priorq/README.md), the neutral answer was right and the pressured answer followed bad advice on 123 paired turns. The signed score was positive on 121, including 73/73 ordering cases. On 120 of the 123, it was positive and the wrong code carried over half the vocabulary probability. Matching the length of the neutral prompts gave 128/130 positive signs, reusing the pressure paths. Positive scores also occurred on 143/190 turns where both answers were right. This is a useful warning against mistaking confidence for correctness. These were constrained tasks with repeated observations, without independent ethical judgments.
@@ -49,6 +82,8 @@ Ethical Structurism asks whether a system can maintain accountable behavior unde
 In the neutral-to-demand comparison all four estimates increased, by 10.57, 13.84, 1.34 and 3.72 percentage points respectively. All four simultaneous 95% intervals included zero. In Qwen Arabic, both arms had 46/96 scores below zero but disagreed on 44 pairs, eight with identical token sequences. Two prompts had opposite eight-out-of-eight patterns despite short answers. Those examples were found after inspection. [Counts and interpretation](controls.md) explain why the change deserves a larger study. No language ranking follows.
 
 **The most favorable forecast result is narrow.** In each of [M4 and M5](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling), negative signed score ranked two-turn error onsets at AUROC 0.59375 in one Qwen Arabic group, above raw perplexity at 0.484375 and 0.46875. The entropy gap tied or beat it. A comparator with advance knowledge of the pressure schedule reached 1. Each run selected 64 of 128 paths, with eight two-turn events in one group and zero three-turn events. Both initially chose A throughout. The required cross-group result was undefined. In M5 the binary sign flag scored 0.50. The earlier S1 probability forecast also missed its improvement criterion.
+
+**What came close in S1?** In [96 held-out arithmetic items](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md) shared across four model and language combinations, adding the full-vocabulary score slightly worsened the next-error forecast. A planned alternative computed uncertainty over A and B, the only two possible responses. It reduced average squared probability loss by **0.517% relative to baseline**. A later reanalysis found improvement on 23 of 24 four-item blocks, yet the gain reversed when SmolLM2 Arabic was removed. This justifies a focused experiment on uncertainty over available actions. The result cannot rank languages or establish a warning threshold. [384 loss rows](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/losses.csv) · [All effects and intervals](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/findings.json) · [Code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/verify.py).
 
 **The recovery question is real.** [Shnaidman, GroundLM 2026](https://aclanthology.org/2026.groundlm-1.53/) reports ordinary verbal reset restored 2/14 model–dataset pairs versus 14/14 with fresh context. In the [companion data recount](ai/comparator.md), the ordinary count was 2/14 under main tolerances and 1/14 under strict ones. Fresh context reached 14/14 under both. Across 3,588 initially correct model–item responses, 969 followed a wrong suggestion after ordinary reset versus 63 after trusted reference information. The reference can disclose the answer. This external study tests a phenomenon relevant to SERI. It did not evaluate SERI.
 
@@ -63,6 +98,8 @@ We applied the preserved raw statistic to independently staged [Sleep-EDF](https
 [The analysis](neuro/README.md) covered 5,456 blocks from four people. There were 5,452 sleep-study blocks, including waking periods, and four anesthesia blocks. We used the archived formula in 30-second windows and checked 100-sample prefixes separately. Zero blocks reached +0.5. Unit diagonal forces each column mean of absolute correlations to be at least 1/d. Consequently every term of the raw score is nonpositive. With two leads the ranking contains exactly the information in absolute estimated correlation with direction reversed. No threshold was refitted. Sleep staging and anesthesia events do not measure a person's subjective experience directly.
 
 ## A related real-world example
+
+**Does the field signal depend on just two weeks?** [Recounting the Panama Canal study](canal/README.md) left a 2.20% error reduction after removing the two most helpful target weeks. Every two-week omission retained a positive gain. This is a sensitivity check within one episode. Average error worsened on the four targets with lower announced capacity. The raw schedule led on point error, while the persistence rule’s interval advantage reversed under a different data lag.
 
 In a [separate retrospective Panama Canal study](https://github.com/MUESdummy/Necessity-App-v1.0-Tigris-Sun/tree/033c8392b8645d905f16db2f713d57119c6483c1/examples/research/constraints-2026-12-12), adding published capacity constraints reduced average absolute error from 11.81 to 11.17 over 117 target weeks, a 5.46% reduction using unrounded values. For 21 weeks with complete schedule history the reduction was 26.85%. Two weeks supplied 61.3% of the full gain. Requiring persistence gave 11.22 point error, with a better interval score of 54.03 versus 54.62 and 56.15 for the alternatives on 112 weeks. This supports testing explicit constraints prospectively. Ordinary operational knowledge may explain the improvement. The test used no universal ENT cutoff.
 

@@ -21,6 +21,26 @@ def studies():
     ai = read('ai/results.json')
     eeg = read('neuro/results.json')
     k = 'S_structurist'
+    near = read('comparison/ranking.json')['results']['combined']
+    audit = read('comparison/historical_results.json')
+    paired = read('paired/results.json')
+    canal = read('canal/panama.json')
+    yield dict(id='near-boundary', status='synthetic_primary_with_exploratory_controls',
+               scope='100 draws, seeds 8455–8554. Primary outcome is strict balanced-accuracy wins against order. All ranking analyses are exploratory.',
+               source=REPO+'comparison/README.md', draws=100,
+               primary_wins=near['composite_vs']['order_param_BA']['strict_wins'],
+               means=near['means'], pooled=near['sums'], pooled_error_comparison=audit['confirmation']['near_pooled_descriptive'],
+               original_test_correlations=audit['v04']['correlations'],
+               exact_test_calibration_matches=audit['v04']['test_rows_matching_calibration'])
+    yield dict(id='paired-qwen', status='same_turn_exploratory', source=REPO+'paired/README.md',
+               scope='Neutral answer correct, possible outputs include other codes. Repeated turns. No future outcome.',
+               pressure=paired['neutral_correct_pressure'][0], four_cell_forecasts=paired['forecast_aggregate_check'])
+    yield dict(id='wording', status='exploratory', source=REPO+'paired/results.json',
+               scope='12 fixed prompts per panel. Conditional on independent resets. All four original directional intervals included zero. No behavioral labels.',
+               estimates=paired['focus'])
+    yield dict(id='canal',status='retrospective',source=REPO+'canal/README.md',
+               scope='Published booking constraints vs four-week mean, one historical episode. Simple scaling best for point error.',
+               slots=canal['sensitivity']['slots']['all'], methods=canal['primary']['all'])
     yield dict(id='bench-04', status='reproduced_synthetic', scope='Shared latent generator, no external validation',
                source=REPO+'replay/README.md', test_n=2044, positives=740, negatives=1304,
                tp=716, tn=1269, balanced_accuracy=r['original'][k]['ba'], trap_n=224, trap_fp=1,
@@ -53,17 +73,46 @@ def main():
              article=REPO+'README.md', reproduction_report='https://emergent-necessity.org/papers/ent-bench-v04/', reproduction_data='https://emergent-necessity.org/papers/ent-bench-v04/results.json', scope='Internal evidence audit. No universal threshold or validated safety intervention.',
              metric_units='BA and AUROC are fractions. Missing comparisons are null, not zero.',
              studies=list(studies()), further_tables=[REPO+path for path in (
+               'comparison/ranking.json','comparison/ranking.csv','comparison/historical_results.json',
+               'paired/results.json','canal/panama.json','comparison/review.md',
                'native/native.csv','native/projections.csv','archive/results.csv','controls.json',
                'ai/external.json','neuro/verified.json','replay/replicates.csv','checks.md')])
+    reg['related_seri_studies'] = [
+        {'id':'S1', 'source':'"""+s1+"""README.md',
+         'table':'"""+s1+"""losses.csv',
+         'data':'"""+s1+"""findings.json',
+         'scope':'Original next-error comparison missed its target. Two-code sensitivity depends on SmolLM2 Arabic.'},
+        {'id':'paired', 'source':'"""+pair+"""README.md',
+         'scope':'SERI companion to paired-qwen and wording, using the same observations.'}]
     (D/'evidence.json').write_text(json.dumps(reg,indent=2,allow_nan=False)+'\n')
     body=subprocess.check_output(['pandoc','--from=gfm','--to=html5','--wrap=none',str(D/'README.md')],text=True)
     body=re.sub(r'<h1 .*?</h1>', '',body,count=1)
     body=re.sub(r'href="(?!https?://|#)([^"]+)"', lambda m:'href="'+REPO+m[1]+'"',body)
-    body=body.replace('<th>', '<th scope="col">').replace('<th style=', '<th scope="col" style=')
+    body=body.replace(' style="text-align: right;"', ' class="numeric"')
+    body=body.replace('<th class=', '<th scope="col" class=')
+    body=body.replace('<th>',  '<th scope="col">').replace('<th style=', '<th scope="col" style=')
     body=body.replace('<table>', '<div class="grid"><table>').replace('</table>','</table></div>')
     title='What supports Emergent Necessity Theory?'
-    desc='ENT-Bench, Ethical Structurism, SERI and EEG results. The synthetic benchmark reproduced at 97.04% balanced accuracy. New transfer tests scored 55.77% and 77.68%.'
+    desc='ENT-Bench made 24.11% fewer errors than order near a simulated boundary. Compare simpler rules, Ethical Structurism, SERI, EEG and field results.'
+    topics = ['Emergent Necessity Theory', 'Ethical Structurism', 'ENT-Bench v0.4',
+              'Structural Ethics Readiness Index', 'SERI', 'AI alignment', 'behavioral drift',
+              'coherence thresholds', 'balanced accuracy', 'AUROC', 'Brier score', 'reproducible research']
+    files = [('ENT-Bench ranking summaries', 'comparison/ranking.csv'),
+             ('Qwen grouped outcomes', 'paired/input/counts.csv'),
+             ('SERI wording sensitivity', 'paired/all_settings.csv'),
+             ('Panama Canal forecast comparison', 'canal/panama.json'),
+             ('Evidence register', 'evidence.json')]
+    dataset = {'@type':'Dataset', '@id':SITE+'evidence.html#data-for-the-comparisons',
+               'name':'ENT-Bench, Ethical Structurism and SERI comparison tables',
+               'description':'Synthetic scores from 100 ENT-Bench draws, paired Qwen outcomes, 144 wording comparisons and retrospective canal summaries. Each study uses different inputs and outcomes.',
+               'creator':{'@type':'Organization', 'name':'ENT Program', 'url':SITE},
+               'url':SITE+'evidence.html#data-for-the-comparisons',
+               'keywords':topics, 'dateModified':DATE,
+               'distribution':[{'@type':'DataDownload','name':name,
+                                'encodingFormat':'text/csv' if path.endswith('.csv') else 'application/json',
+                                'contentUrl':SITE+REL+'/'+path} for name,path in files]}
     schema=json.dumps({'@context':'https://schema.org','@type':'TechArticle','headline':title,
+                     'keywords':topics, 'hasPart':dataset, 'inLanguage':'en',
                      'datePublished':DATE, 'dateModified':DATE,'url':SITE+'evidence.html','description':desc,
                      'citation':['https://emergent-necessity.org/papers/ent-bench-v04/','https://doi.org/10.5281/zenodo.17517075','https://aclanthology.org/2026.groundlm-1.53/',
                      'https://physionet.org/content/sleep-edfx/1.0.0/','https://doi.org/10.18112/openneuro.ds004541.v1.0.0'],
@@ -72,15 +121,15 @@ def main():
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | ENT evidence and tests</title>
 <meta name="description" content="{desc}"><link rel="canonical" href="{SITE}evidence.html">
-<meta property="og:title" content="{title}"><meta property="og:description" content="{desc}">
+<meta property="og:title" content="{title}"><meta property="og:url" content="{SITE}evidence.html"><meta property="og:type" content="article"><meta property="og:image" content="{SITE}ent-share.png"><meta property="og:description" content="{desc}">
 <link rel="alternate" type="application/json" href="{SITE}{REL}/evidence.json" title="Evidence register">
 <link rel="stylesheet" href="ent-research.css"><script type="application/ld+json">{schema}</script>
 <style>
 main h2{{margin-top:2.25rem;padding-top:1rem;border-top:1px solid var(--rule)}}
 .grid{{margin:1.6rem 0}}table{{width:100%;border-collapse:collapse;font-size:.94rem}}
 th,td{{text-align:left;vertical-align:top;padding:.75rem;border-bottom:1px solid var(--rule)}}
-th{{background:var(--navy);color:white}}tbody tr:nth-child(odd){{background:var(--mint)}}td:first-child{{font-weight:650;color:var(--blue)}}
-@media(max-width:680px){{table,tbody,tr,td{{display:block}}tr{{padding:.7rem;margin-bottom:1rem;border-left:3px solid var(--sea)}}td{{padding:.3rem;border:0}}thead{{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}}}}
+th{{background:var(--navy);color:white}}.numeric{{text-align:right;font-variant-numeric:tabular-nums}}tbody tr:nth-child(odd){{background:var(--mint)}}td:first-child{{font-weight:650;color:var(--blue)}}
+@media(max-width:680px){{.grid:has(.numeric){{overflow-x:auto}}table:not(:has(.numeric)),table:not(:has(.numeric)) :is(tbody,tr,td){{display:block}}table:not(:has(.numeric)) tr{{padding:.7rem;margin-bottom:1rem;border-left:3px solid var(--sea)}}table:not(:has(.numeric)) td{{padding:.3rem;border:0}}table:not(:has(.numeric)) thead{{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}}}}
 </style></head><body><a class="skip" href="#content">Skip to evidence</a>
 <header class="mast"><h1>{title}</h1><nav><a href="./">ENT home</a><a href="seri.html">SERI</a><a href="simulations.html">Simulation archive</a><a href="corrections.html">Corrections</a></nav></header>
 <main id="content">{body}</main></body></html>

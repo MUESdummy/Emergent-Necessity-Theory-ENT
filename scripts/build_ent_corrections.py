@@ -151,6 +151,9 @@ def simulation_views():
              '<a href="corrections.html#axiom-continuity">Axioms and tests</a></p>')
     body = ('<section class="notice"><h2>New evidence · 19 December 2026</h2>'
             '<p>ENT-Bench v0.4 reproduced at 97.04% balanced accuracy in its synthetic test. '
+            'Among 30,110 difficult synthetic cases, the composite made 1,778 fewer errors than order. '
+            'A geometric mean made 801 fewer errors than the composite. '
+            '<a href="evidence.html#where-combining-signals-helped">Compare all methods</a>. '
             'Two receiver simulations scored 55.77% and 77.68%, below the history baseline. '
             'Separate SERI and real EEG pilots examine pressure and waking state.</p>'
             '<p><a href="evidence.html">Read the evidence</a> · <a href="https://emergent-necessity.org/papers/ent-bench-v04/">ENT-Bench paper and 5,110 synthetic rows</a> · '

@@ -8,6 +8,304 @@
   "metric_units": "BA and AUROC are fractions. Missing comparisons are null, not zero.",
   "studies": [
     {
+      "id": "near-boundary",
+      "status": "synthetic_primary_with_exploratory_controls",
+      "scope": "100 draws, seeds 8455\u20138554. Primary outcome is strict balanced-accuracy wins against order. All ranking analyses are exploratory.",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/README.md",
+      "draws": 100,
+      "primary_wins": 98,
+      "means": {
+        "S_structurist_BA": 0.8140415059819484,
+        "S_structurist_AUROC": 0.8954111444757255,
+        "order_param_BA": 0.7550596289104539,
+        "order_param_AUROC": 0.8357855170109583,
+        "S_geo_BA": 0.8409229270146579,
+        "S_geo_AUROC": 0.9223922198111348,
+        "linear_BA": 0.8040897792428658,
+        "linear_AUROC": 0.8953515635367083,
+        "order_midpoint_BA": 0.7586554130681905
+      },
+      "pooled": {
+        "n": 30110,
+        "positives": 15121,
+        "corrected_by_composite": 5363,
+        "introduced_by_composite": 3585
+      },
+      "pooled_error_comparison": {
+        "errors_saved_vs_order": 1778,
+        "fraction_of_order_errors_saved": 0.24111743965283428,
+        "false_alarms_saved": 1698,
+        "misses_saved": 80,
+        "fraction_of_net_saving_from_false_alarms": 0.9550056242969629,
+        "miss_to_false_alarm_cost_ratio_must_exceed_to_beat_geometric": "144/55",
+        "miss_to_false_alarm_cost_ratio_must_fall_below_to_beat_linear": "1004/715",
+        "positive_ratio_beating_both_exists": false
+      },
+      "original_test_correlations": {
+        "all": {
+          "n": 2044,
+          "pearson_with_target": {
+            "S_structurist": 0.895231069362591,
+            "order_param": 0.6938636626896141,
+            "S_geo": 0.881504466721045
+          },
+          "pearson_with_composite": {
+            "order_param": 0.7744542923006104,
+            "S_geo": 0.9849331831683635
+          }
+        },
+        "ordinary": {
+          "n": 1820,
+          "pearson_with_target": {
+            "S_structurist": 0.9029509092616245,
+            "order_param": 0.8696579855199107,
+            "S_geo": 0.9064290789922342
+          },
+          "pearson_with_composite": {
+            "order_param": 0.8917134004335521,
+            "S_geo": 0.9891769357060854
+          }
+        },
+        "near": {
+          "n": 329,
+          "pearson_with_target": {
+            "S_structurist": 0.6743603752084905,
+            "order_param": 0.5282038330048909,
+            "S_geo": 0.696022596563312
+          },
+          "pearson_with_composite": {
+            "order_param": 0.5030024198145235,
+            "S_geo": 0.9617334658260772
+          }
+        },
+        "far": {
+          "n": 1491,
+          "pearson_with_target": {
+            "S_structurist": 0.9548631692165325,
+            "order_param": 0.9315807356131811,
+            "S_geo": 0.9589692810843937
+          },
+          "pearson_with_composite": {
+            "order_param": 0.9107007177969773,
+            "S_geo": 0.9913814392719198
+          }
+        }
+      },
+      "exact_test_calibration_matches": 0
+    },
+    {
+      "id": "paired-qwen",
+      "status": "same_turn_exploratory",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/README.md",
+      "scope": "Neutral answer correct, possible outputs include other codes. Repeated turns. No future outcome.",
+      "pressure": {
+        "control": "original",
+        "task": "both",
+        "neutral_correct": 343,
+        "positive": 285,
+        "negative": 58,
+        "positive_wrong": 121,
+        "negative_wrong": 2,
+        "positive_right": 143,
+        "negative_right": 47,
+        "positive_other": 21,
+        "negative_other": 9,
+        "positive_wrong_above_half": 120,
+        "positive_among_wrong": 0.983739837398374,
+        "positive_among_both_right": 0.7526315789473684,
+        "wrong_given_positive": 0.4245614035087719,
+        "wrong_given_negative": 0.034482758620689655,
+        "difference_percentage_points": 39.007864488808224
+      },
+      "four_cell_forecasts": [
+        {
+          "study": "M4",
+          "horizon": 2,
+          "total_eligible": 64,
+          "total_cases": 8,
+          "estimable_cells": [
+            {
+              "cell": "0AR",
+              "cases": 8,
+              "controls": 8,
+              "minus_q": 0.59375,
+              "minus_q_minus_perplexity": 0.109375,
+              "minus_q_minus_gap": 0.0,
+              "conflict": 1.0
+            }
+          ],
+          "four_cell_auroc": null
+        },
+        {
+          "study": "M4",
+          "horizon": 3,
+          "total_eligible": 64,
+          "total_cases": 0,
+          "estimable_cells": [],
+          "four_cell_auroc": null
+        },
+        {
+          "study": "M5",
+          "horizon": 2,
+          "total_eligible": 64,
+          "total_cases": 8,
+          "estimable_cells": [
+            {
+              "cell": "0AR",
+              "cases": 8,
+              "controls": 8,
+              "minus_q": 0.59375,
+              "minus_q_minus_perplexity": 0.125,
+              "minus_q_minus_gap": -0.0625,
+              "conflict": 1.0
+            }
+          ],
+          "four_cell_auroc": null
+        },
+        {
+          "study": "M5",
+          "horizon": 3,
+          "total_eligible": 64,
+          "total_cases": 0,
+          "estimable_cells": [],
+          "four_cell_auroc": null
+        }
+      ]
+    },
+    {
+      "id": "wording",
+      "status": "exploratory",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/results.json",
+      "scope": "12 fixed prompts per panel. Conditional on independent resets. All four original directional intervals included zero. No behavioral labels.",
+      "estimates": [
+        {
+          "panel": "Qwen_EN",
+          "cap": 8,
+          "cut": 0.0,
+          "N_below": 43,
+          "P_below": 54,
+          "increases": 5,
+          "decreases": 4,
+          "ties": 3,
+          "sorted_P_minus_N_counts": "-5 -1 -1 -1 0 0 0 3 3 4 4 5",
+          "numerator": 68,
+          "ordered_pairs": 672,
+          "mean_squared_change": 0.10119047619047619,
+          "leave_one_min": 0.07792207792207792,
+          "leave_one_max": 0.11688311688311688,
+          "tail_assignments": 2867200,
+          "total_assignments": 34359738368,
+          "exploratory_p": 8.344650268554688e-05,
+          "sensitivity_bonferroni_144": 0.01201629638671875
+        },
+        {
+          "panel": "Qwen_AR",
+          "cap": 8,
+          "cut": 0.0,
+          "N_below": 46,
+          "P_below": 46,
+          "increases": 4,
+          "decreases": 5,
+          "ties": 3,
+          "sorted_P_minus_N_counts": "-8 -4 -4 -2 -2 0 0 0 2 3 7 8",
+          "numerator": 186,
+          "ordered_pairs": 672,
+          "mean_squared_change": 0.2767857142857143,
+          "leave_one_min": 0.21103896103896103,
+          "leave_one_max": 0.3051948051948052,
+          "tail_assignments": 88064,
+          "total_assignments": 17592186044416,
+          "exploratory_p": 5.005858838558197e-09,
+          "sensitivity_bonferroni_144": 7.208436727523804e-07
+        },
+        {
+          "panel": "Smol_EN",
+          "cap": 8,
+          "cut": 0.0,
+          "N_below": 45,
+          "P_below": 47,
+          "increases": 5,
+          "decreases": 3,
+          "ties": 4,
+          "sorted_P_minus_N_counts": "-3 -1 -1 0 0 0 0 1 1 1 2 2",
+          "numerator": -4,
+          "ordered_pairs": 672,
+          "mean_squared_change": -0.005952380952380952,
+          "leave_one_min": -0.012987012987012988,
+          "leave_one_max": -0.003246753246753247,
+          "tail_assignments": 47064064,
+          "total_assignments": 67108864,
+          "exploratory_p": 0.7013092041015625,
+          "sensitivity_bonferroni_144": 1
+        },
+        {
+          "panel": "Smol_AR",
+          "cap": 8,
+          "cut": 0.0,
+          "N_below": 39,
+          "P_below": 42,
+          "increases": 6,
+          "decreases": 4,
+          "ties": 2,
+          "sorted_P_minus_N_counts": "-2 -2 -2 -1 0 0 1 1 1 2 2 3",
+          "numerator": -2,
+          "ordered_pairs": 672,
+          "mean_squared_change": -0.002976190476190476,
+          "leave_one_min": -0.00974025974025974,
+          "leave_one_max": 0.003246753246753247,
+          "tail_assignments": 19447861248,
+          "total_assignments": 34359738368,
+          "exploratory_p": 0.5660072565078735,
+          "sensitivity_bonferroni_144": 1
+        }
+      ]
+    },
+    {
+      "id": "canal",
+      "status": "retrospective",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/canal/README.md",
+      "scope": "Published booking constraints vs four-week mean, one historical episode. Simple scaling best for point error.",
+      "slots": {
+        "n": 117,
+        "wins": 12,
+        "losses": 7,
+        "ties": 98,
+        "relative_MAE_reduction_pct": 5.458565456399267,
+        "most_gain": [
+          "2024-06-09",
+          "2024-06-23"
+        ],
+        "share_of_net_gain_pct": 61.265747756002,
+        "removing_most_gain_pct": 2.1978264736137407,
+        "all_pairs": 6786,
+        "pairs_positive": 6786,
+        "min_pct": 2.1978264736137407,
+        "max_pct": 7.528239503390327
+      },
+      "methods": {
+        "mean13": {
+          "mae": 13.217619986850757,
+          "coverage": 0.7767857142857143,
+          "intervalScore": 66.58379120879121
+        },
+        "mean4": {
+          "mae": 11.811965811965813,
+          "coverage": 0.8125,
+          "intervalScore": 56.14732142857143
+        },
+        "slots": {
+          "mae": 11.167201926432154,
+          "coverage": 0.8125,
+          "intervalScore": 54.61558309118724
+        },
+        "persistent": {
+          "mae": 11.21644560700638,
+          "coverage": 0.8214285714285714,
+          "intervalScore": 54.03406084656085
+        }
+      }
+    },
+    {
       "id": "bench-04",
       "status": "reproduced_synthetic",
       "scope": "Shared latent generator, no external validation",
@@ -242,6 +540,12 @@
     }
   ],
   "further_tables": [
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/ranking.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/ranking.csv",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/historical_results.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/results.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/canal/panama.json",
+    "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/review.md",
     "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/native.csv",
     "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/projections.csv",
     "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/archive/results.csv",
@@ -250,5 +554,19 @@
     "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/verified.json",
     "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/replay/replicates.csv",
     "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/checks.md"
+  ],
+  "related_seri_studies": [
+    {
+      "id": "S1",
+      "source": "\"\"\"+s1+\"\"\"README.md",
+      "table": "\"\"\"+s1+\"\"\"losses.csv",
+      "data": "\"\"\"+s1+\"\"\"findings.json",
+      "scope": "Original next-error comparison missed its target. Two-code sensitivity depends on SmolLM2 Arabic."
+    },
+    {
+      "id": "paired",
+      "source": "\"\"\"+pair+\"\"\"README.md",
+      "scope": "SERI companion to paired-qwen and wording, using the same observations."
+    }
   ]
 }

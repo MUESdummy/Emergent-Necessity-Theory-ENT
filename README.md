@@ -1,5 +1,13 @@
 # Emergent Necessity Theory (ENT)
 
+## Where combining signals helped
+
+**ENT-Bench reduced errors by 24.11% relative to apparent order on 30,110 difficult synthetic cases near the assigned boundary across 100 draws.** After removing deliberately misleading examples, the seven-measure composite corrected 5,363 of order’s mistakes and introduced 3,585 errors of its own. The net reduction of 1,778 came mainly from fewer false alarms. A geometric mean of the same inputs performed even better. The result supports testing multiple measurements on systems with independently observed outcomes.
+
+**Ethical Structurism asks how we can tell when apparent reliability hides a mistake.** Among neutral-correct Qwen turns, the pressured answer followed the wrong suggestion in 121/285 positive-score turns versus 2/58 negative-score turns. This same-turn association shows why an audit needs the actual decision and its consequences. Advance warning remains unproven. [See the paired counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/counts.csv) and the [separate forecasting test](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md).
+
+[Which percentages matter?](Simulationa/evidence-2026-12-19/comparison/README.md) · [Older data and correlations](Simulationa/evidence-2026-12-19/comparison/historical_findings.md) · [SERI paired results](Simulationa/evidence-2026-12-19/paired/README.md) · [Panama Canal field study](Simulationa/evidence-2026-12-19/canal/README.md) · [Eight verification and eight sanity checks](Simulationa/evidence-2026-12-19/comparison/review.md)
+
 ## Reproducing ENT-Bench v0.4 · 19 December 2026
 
 [Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [Read on GitHub](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/paper.md) · [PDF](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://raw.githubusercontent.com/MUESdummy/Emergent-Necessity-Theory-ENT/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
