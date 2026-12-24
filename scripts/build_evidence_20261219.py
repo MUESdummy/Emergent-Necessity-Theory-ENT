@@ -173,7 +173,7 @@ def main():
                'description':'Synthetic scores from 100 ENT-Bench draws, paired Qwen outcomes, 144 wording comparisons and retrospective canal summaries. Each study uses different inputs and outcomes.',
                'creator':{'@type':'Organization', 'name':'ENT Program', 'url':SITE},
                'url':SITE+'evidence.html#data-for-the-comparisons',
-               'keywords':topics, 'dateModified':DATE,
+               'keywords':topics, 'dateModified':UPDATED,
                'distribution':[{'@type':'DataDownload','name':name,
                                 'encodingFormat':'text/csv' if path.endswith('.csv') else 'application/json',
                                 'contentUrl':SITE+REL+'/'+path} for name,path in files]}
