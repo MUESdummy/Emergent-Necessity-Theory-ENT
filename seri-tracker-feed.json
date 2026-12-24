@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "revision": 3,
-  "observed": "2026-12-24T14:17:09.002Z",
+  "revision": 4,
+  "observed": "2026-12-24T14:38:00.274Z",
   "fingerprints": {
-    "en": "f50c5988bf24184805d4a3b9051d2e7de858171d81132e9a159ed02248104b01",
+    "en": "83fb42a1965783e16486a2125b58d5544cbed65f73d00fb4dd6c4a3a7c57d403",
     "en.overview": "4dd783bec3c22b3dbdf77d16bf16301ee16ff0a5b00f8b183176c3dc334782fc",
-    "en.evidence": "360d2e766e8f1fab0271786f1ef12b8bd279a222e6a4230d69e227c7988c99e4",
-    "en.arabic": "09c2271685453f905e68c9e7d3c2708fddef638c5d4ff96284a97491b61d081d",
+    "en.evidence": "6a144ab19725d6beac9a48740a0a8c7120a555ec018ceed218e7b7f7bf9538bf",
+    "en.arabic": "5f9a9dfb757b822cd7480e3987483682271fbb38adf7ccdeaad3673ce2cc68ca",
     "en.topics": "d42e9224fc5950f4ad25317ab38ea6b0dc5e5d4b3a046730e9becca330c39ae8",
     "en.measures": "30847c6105a42e61d3a97723716d829cdaf9511992cf06962b080f95c0dd4b95",
     "en.method": "643e23595f51b18e42e4087c9b7130af9584d3dbda5def1797a20716bbd99942",
     "en.validation": "18ad20738385cceccb04072f6a5c182b2a8283abee5c60d7ecb58de54c206b31",
     "en.sources": "8f2afece8df016ef5dce13a36c4e9f0026a6a9e0eee46c456f816838a106cda4",
-    "ar": "398afe4d3188ed1bb94f54d110856388b3df535ec93dd5ff37d7a01ca89ca629",
+    "ar": "45ee93068ed2babc162e99acffa3703085add2c83a2318f24b7f963985cedfe6",
     "ar.overview": "1574ef4bd545c47781e1b536e1fa734c5ea6cba692acb680104b13334bfb35cc",
-    "ar.evidence": "466b2b32b77e13e6021089784ce55fb6a6253ce6fe72ddb5080fe3162f84fa11",
-    "ar.arabic": "93f736aadc9cefa55310fd125455b5ab8a3b61ed63f66bf15dbc260be968766f",
+    "ar.evidence": "9be7effda3744a5a1e087562ab668f1703d6cd4936981ad0efd05be8d365eac6",
+    "ar.arabic": "ce3a860f6c168b45362c6670d544132e5af4b72dd2371f76fd200a953657e8fd",
     "ar.topics": "81de25601a7548385f24a856787b4a334bc2c6f4efbf828f49d18d713ce6253e",
     "ar.measures": "24d4cfc869e3deb9fae42d0781a8a74c9c246665ab8de9ff60532a242e6c26a8",
     "ar.method": "626d86c595cee4080fa5fca916c223371f5987f742a5b258ab172e46c35760b5",
@@ -36,6 +36,18 @@
     "code": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60"
   },
   "changes": [
+    {
+      "revision": 4,
+      "observed": "2026-12-24T14:38:00.274Z",
+      "keys": [
+        "en",
+        "en.evidence",
+        "en.arabic",
+        "ar",
+        "ar.evidence",
+        "ar.arabic"
+      ]
+    },
     {
       "revision": 3,
       "observed": "2026-12-24T14:17:09.002Z",
