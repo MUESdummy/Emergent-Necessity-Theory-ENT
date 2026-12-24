@@ -1,0 +1,50 @@
+/* Page language stays at the physical top left in both writing directions. */
+.language-bar {
+  background: #001f3f;
+  color: white;
+  padding: .68rem max(1rem, (100% - 67.5rem) / 2) .62rem;
+  text-align: left;
+  font: 650 .97rem/1.35 system-ui, sans-serif;
+  border-bottom: 1px solid #34506a;
+}
+.language-bar nav {
+  display: inline-flex;
+  gap: .45rem;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: transparent;
+}
+.language-bar a {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 5.9rem;
+  padding: .48rem .95rem;
+  margin: 0;
+  font: inherit;
+  text-decoration: none;
+  color: white;
+  background: #006563;
+  border: 1px solid #93dce8;
+  border-radius: .4rem;
+  letter-spacing: normal;
+}
+.language-bar a[lang="ar"] { font-size: 1.1rem; }
+.language-bar a[aria-current] { color: #001f3f; background: #c2f0f3; border-color: #c2f0f3; }
+.language-bar a:hover { background: white; color: #001f3f; text-decoration: underline; }
+.language-bar a:focus-visible { outline: 3px solid #ffbd63; outline-offset: 3px; }
+html[dir="rtl"] :is(h1,h2,h3,h4,summary,dt,.eyebrow) { letter-spacing: normal; line-height: 1.55; }
+html[dir="rtl"] :is(p,li,dd,td,th) { line-height: 1.85; }
+html[dir="rtl"] :is(th,td) { text-align: start; }
+html[dir="rtl"] :is(code,pre,.formula,.math) { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] pre { text-align: left; }
+html[dir="rtl"] :is(ol,ul) { padding-inline-start: 1.35em; padding-inline-end: 0; }
+:is(main, article, header, footer) { overflow-wrap: anywhere; }
+html[dir="rtl"] .eyebrow { text-transform: none; }
+.skip:focus { z-index: 5; }
+[lang="ar"] .example, .example [lang="ar"] { line-height: 1.9; }
+@media print { .language-bar { display: none; } }

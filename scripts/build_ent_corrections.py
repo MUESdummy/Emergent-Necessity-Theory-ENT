@@ -4,6 +4,7 @@ Run from any directory. Generated files must be committed with the register.
 This script changes documentation only; it does not fit or recalibrate ENT.
 """
 from pathlib import Path
+from site_languages import bilingual
 import html
 import json
 
@@ -74,7 +75,7 @@ def page(title, name, body):
     if NOTES:
         schema['dateModified'] = NOTES['added']
     schema_text = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
-    return f'''<!DOCTYPE html>
+    view = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(description)}">
 {alternate}<link rel="canonical" href="{SITE}/{name}"><link rel="alternate" type="application/json" href="{SITE}/ent-claims.json" title="ENT claim-status register">
@@ -82,6 +83,7 @@ def page(title, name, body):
 <style>
 body{{font:17px/1.65 system-ui,sans-serif;color:#1e293b;background:#fff;margin:0}}header{{background:#102b46;color:#fff;padding:1.5rem max(1rem,calc((100vw - 1080px)/2))}}header a{{color:#d5f3ff}}nav{{display:flex;gap:1.25rem;flex-wrap:wrap}}main{{max-width:1080px;margin:auto;padding:1.5rem}}h1{{line-height:1.2}}h2,h3{{line-height:1.3}}a{{color:#005b94;overflow-wrap:anywhere}}a:focus-visible{{outline:3px solid #d88b00;outline-offset:3px}}.notice{{border-left:5px solid #b86b00;background:#fff8eb;padding:1rem}}.claim,.paper{{border-top:1px solid #cbd5e1;padding-top:1rem;margin-top:2rem;scroll-margin-top:1rem}}.badge{{font-size:.9rem;background:#eef2f6;padding:.2rem .5rem}}.table-wrap{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.94rem}}th,td{{border:1px solid #cbd5e1;padding:.65rem;vertical-align:top;text-align:left}}th{{background:#eef4f8}}code{{white-space:normal;overflow-wrap:anywhere}}footer{{padding:1.5rem;background:#f1f5f9}}small{{font-size:.88rem}}dt{{font-weight:650;margin-top:.75rem}}dd{{margin-left:0}}blockquote{{margin-left:0;padding-left:1rem;border-left:3px solid #cbd5e1}}li{{margin:.35rem 0}}
 </style></head><body><header><h1>{E(title)}</h1><nav><a href="./">ENT home</a><a href="corrections.html">Current corrections</a><a href="paper-status.html">Every paper and finding</a><a href="simulations.html">Simulation results</a><a href="archive-guide.html">Archive guide</a><a href="glossary.html">Glossary</a><a href="ent-claims.json">Machine-readable register</a></nav></header><main>{body}</main><footer>Assessment: {DATE}, Asia/Riyadh. Historical sources and current status are separate. <a href="{REPO}">Repository and revision history</a>.</footer></body></html>'''
+    return bilingual(view, name)
 
 def locations_html(f):
     locations = []
@@ -115,6 +117,11 @@ def finding_html(f):
     for label, key in [('Historical source statement', 'historical_statement_or_source_evidence'), ('Reason for correction or qualification', 'basis'), ('Current annotation', 'current_annotation'), ('Possible future update', 'future_update_rule')]:
         body += '<dt>' + E(label) + '</dt><dd>' + E(f[key]) + '</dd>'
     body += '</dl>'
+    if f['finding_id'] == 'FORMAL-ROADMAP-02':
+        body += ('<p><strong>Reading note · 24 December 2026.</strong> For τ_max &gt; 0 and β &gt; 0, '
+                 'the diffusion factor βτ(1−τ/τ_max) is nonnegative exactly when 0 ≤ τ ≤ τ_max. '
+                 'At β = 0 the factor vanishes for every finite real τ, so nonnegativity alone '
+                 'places no restriction on τ in that case.</p>')
     if f['external_primary_sources']:
         body += '<p>Primary reference records: ' + ' · '.join(f'<a href="{E(u, quote=True)}">{E(u)}</a>' for u in f['external_primary_sources']) + '</p>'
     return body + '</article>'

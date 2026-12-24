@@ -1,5 +1,13 @@
 # Emergent Necessity Theory (ENT)
 
+## English and Arabic editions · العربية والإنجليزية · 24 December 2026
+
+- [English](https://emergent-necessity.org/) · [العربية](https://emergent-necessity.org/ar) · [Page pairs](https://emergent-necessity.org/sitemap.xml)
+- [Arabic dialogue tests](https://emergent-necessity.org/seri#arabic) · [اختبارات فهم الحوار العربي](https://emergent-necessity.org/seri-ar#arabic) · [Source guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archive/languages/arabic/README.md) · [Revision](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/5b65a53587d90ecaba75ab722094f2fdf0352332)
+- The proposed tests ask which action a reply affirms. The [paired Qwen experiment](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/README.md) separately found negative scores in 46 of 96 trials under each condition, with 22 switches in each direction. These observations do not establish advance warning.
+- تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
+- [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
+
 ## What the percentages measure · 19 December 2026
 
 - [Glossary and reading notes](https://emergent-necessity.org/glossary.html) · 24 December 2026 — Plain-language meanings of balanced accuracy, composite, order, trap, draw, signed score, the study codes and the abbreviations. Twelve reading notes mark where two files use different names for one thing, or one name for different things. It adds explanation only. No value, threshold or correction changed.

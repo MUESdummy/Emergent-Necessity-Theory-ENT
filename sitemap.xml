@@ -1,13 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://emergent-necessity.org/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://emergent-necessity.org/corrections.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://emergent-necessity.org/paper-status.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://emergent-necessity.org/simulations.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://emergent-necessity.org/archive-guide.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://emergent-necessity.org/seri</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://emergent-necessity.org/seri-ar</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://emergent-necessity.org/evidence.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://emergent-necessity.org/papers/ent-bench-v04/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://emergent-necessity.org/glossary.html</loc><lastmod>2026-12-24</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://emergent-necessity.org/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/ar</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/seri</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/seri-ar</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/glossary.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/glossary-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/glossary.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/glossary-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/glossary.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/glossary-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/glossary.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/corrections.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/corrections.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/corrections-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/corrections.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/corrections-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/corrections.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/corrections-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/corrections.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/paper-status.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/paper-status.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/paper-status-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/paper-status.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/paper-status-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/paper-status.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/paper-status-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/paper-status.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/simulations.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/simulations.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/simulations-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/simulations.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/simulations-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/simulations.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/simulations-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/simulations.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/archive-guide.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/archive-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/archive-guide-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/archive-guide.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/archive-guide-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/archive-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/archive-guide-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/archive-guide.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/evidence.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/evidence.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/evidence-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/evidence.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/evidence-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/evidence.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/evidence-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/evidence.html"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/papers/ent-bench-v04/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/papers/ent-bench-v04/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/papers/ent-bench-v04/"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/papers/ent-bench-v04/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/papers/ent-bench-v04/"/>
+  </url>
 </urlset>

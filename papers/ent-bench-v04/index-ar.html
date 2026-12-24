@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة</title>
+<meta name="author" content="ENT Program"><meta name="description" content="دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة.">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<link rel="canonical" href="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html">
+
+
+
+
+
+
+
+
+<meta property="og:title" content="إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة"><meta property="og:type" content="article">
+<meta property="og:description" content="دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة."><meta property="og:url" content="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html">
+<link rel="alternate" type="application/pdf" href="https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf" title="الورقة الأصلية بصيغة PDF">
+<link rel="alternate" type="application/json" href="https://emergent-necessity.org/papers/ent-bench-v04/results.json" title="النتائج">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "@id": "https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html#webpage",
+  "url": "https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html",
+  "name": "إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة",
+  "description": "دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة.",
+  "inLanguage": "ar",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://emergent-necessity.org/",
+    "name": "نظرية الضرورة الناشئة"
+  },
+  "translationOfWork": {
+    "@type": "CreativeWork",
+    "url": "https://emergent-necessity.org/papers/ent-bench-v04/",
+    "inLanguage": "en"
+  },
+  "dateModified": "2026-12-24"
+}</script>
+<style>*{box-sizing:border-box}body{margin:0;font:17px/1.64 system-ui,sans-serif;color:#1a3346;overflow-wrap:anywhere}nav{display:flex;justify-content:center;flex-wrap:wrap;gap:.5rem 1.5rem;background:#002443;padding:1rem}nav a{color:#c1f7f0;font-weight:650}a{color:#006667;text-underline-offset:.18em}main{max-width:50rem;width:calc(100% - 2rem);margin:2rem auto 5rem}h1,h2,h3{font-family:system-ui,sans-serif;color:#002443;line-height:1.16;letter-spacing:-.025em;text-wrap:balance}h1{font-size:clamp(1.85rem,5vw,2.55rem);margin:.45em 0 .35em}h2{font-size:1.55em}h3{font-size:1.18em;color:#006466;margin-bottom:.25em}p{margin:.55em 0 .75em}strong,.by{color:#005e60;font-weight:700}.by{margin:.15em 0;font-size:1.2em}.type{font-size:.92em;color:#476372}.sheet,aside{border-top:3px solid #007273;margin:2.1rem 0;padding-top:.4rem}.table{overflow:auto}table{border-collapse:collapse;width:100%;font-size:.9em;font-variant-numeric:tabular-nums;line-height:1.25}th,td{text-align:right}th:first-child,td:first-child{text-align:left}th,td{padding:.58em .54em;border-bottom:1px solid #c5dadc}th{background:#043052;color:white}tbody tr:nth-child(odd){background:#eef8f7}li{padding:.22em 0}code{font-size:.91em}aside{background:#ecf6f6;padding:1.1rem}#page5 table tr:nth-child(3){background:#c9eee5;font-weight:bold}
+@page{size:A4;margin:17mm 18.5mm 22mm}
+@media print{
+nav,aside{display:none}body{font:11.1pt/1.43 "Liberation Serif",serif;color:#152d3d}main{margin:0;width:100%;max-width:none}
+.sheet{break-before:page;margin:0;padding:0;border-top:3pt solid #00696a}.sheet:first-child{break-before:auto}
+h1{font-size:24.6pt}h2{font-size:17pt;margin:.73em 0 .45em}h3{font-size:12.3pt;margin:.93em 0 .38em}strong{color:#004d51}
+table,.type,.by{font-family:"Liberation Sans",sans-serif}table{font-size:9.2pt}p{margin:.5em 0 .68em}td,th{padding:.50em}code{font-size:9.55pt}a{color:#005964;text-decoration-color:#79aba8}.table{overflow:visible}li{padding:.14em 0}ol{margin:.45em 0;padding-left:1.45em}#page8 ol{font-size:10pt}#page1 p{font-size:11.65pt}#page1 .type{font-size:10pt}#page1 .by{font-size:13pt}}
+</style><meta name="twitter:title" content="إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة">
+<meta name="twitter:description" content="دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة.">
+<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, ENT-Bench v0.4, reproducibility, إعادة الإنتاج, synthetic data, بيانات اصطناعية, balanced accuracy, الدقة المتوازنة">
+<meta property="og:locale" content="ar_SA"><meta property="og:locale:alternate" content="en_US">
+<link rel="alternate" hreflang="en" href="https://emergent-necessity.org/papers/ent-bench-v04/">
+<link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html">
+<link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/papers/ent-bench-v04/">
+<link rel="stylesheet" href="../../languages.css">
+<script defer src="../../languages.js"></script>
+</head><body><div class="language-bar" dir="ltr"><nav aria-label="لغة الصفحة"><a href="./" hreflang="en" lang="en" dir="ltr">English</a><a href="index-ar.html" hreflang="ar" lang="ar" dir="rtl" aria-current="page">العربية</a></nav></div>
+<nav><a href="../../ar.html">نظرية الضرورة الناشئة</a><a href="#data">البيانات والشيفرة</a><a href="ENT-Bench-v0.4-Reproducibility.pdf">تنزيل ملف PDF</a><a href="../../seri-ar.html">مؤشر SERI</a></nav><main><article><section class="sheet" id="page1"><h1 id="reproducing-ent-bench-v04-and-testing-classification-near-a-simulated-transition">إعادة إنتاج نتائج <bdi dir="ltr">ENT-Bench v0.4</bdi> واختبار التصنيف قرب نقطة انتقال في المحاكاة</h1>
+<p class="by">برنامج نظرية الضرورة الناشئة</p>
+<p class="type">التقرير التقني <bdi dir="ltr">ENT-BENCH-2026-01</bdi> · الإصدار 1.0 · 19 ديسمبر 2026</p>
+<h2 id="abstract">الملخّص</h2>
+<p>هل تستطيع درجة عددية أن تميّز نظامًا يعمل من نظام يوحي ظاهره بالانتظام فحسب؟ استعدنا المولّد العددي لاختبار نظرية الضرورة الناشئة (ENT)، وأعدنا توليد المشاهدات الاصطناعية البالغ عددها 5,110 بايتًا ببايت. وفي 2,044 صفًا مخصصًا للاختبار، حقّق المؤشر المركّب من سبعة محاور دقة متوازنة بلغت <bdi dir="ltr">97.04%</bdi>. وقبِل حالة واحدة من بين 224 حالة سلبية صُمّمت للتضليل، بينما قبِل مقياس الانتظام وحده 223 حالة. وبعد استبعاد هذه الأمثلة تقلّص الفارق من 10.43 إلى 2.21 نقطة مئوية. وفي 50 سحبة إضافية حقّق المؤشر المركّب متوسطًا قدره <bdi dir="ltr">97.03%</bdi> وتفوّق على كل محور منفرد في كل مرة. وبلغ متوسط أداء المتوسط الهندسي <bdi dir="ltr">97.18%</bdi>.</p>
+<p>في 100 سحبة أخرى وفق بروتوكول منشور، تفوّق المؤشر المركّب على الانتظام قرب الحدّ الفاصل في المحاكاة في <strong>98 من 100 سحبة</strong>. وبلغ متوسط الدقة المتوازنة في تلك المنطقة <bdi dir="ltr">81.40%</bdi> للمؤشر المركّب و<bdi dir="ltr">75.51%</bdi> للانتظام و<bdi dir="ltr">84.09%</bdi> للمتوسط الهندسي. وفي اختبارين لنقل القاعدة إلى محاكاة بديناميات مختلفة، تفوّق الاعتماد على الأداء السابق. وأعاد فحص منفصل إنتاج حساب مؤشر الجاهزية الأخلاقية البنيوية (SERI) على 64 زوجًا مؤرشفًا من إجابات النماذج. وأخفق النموذجان في اجتياز شرط الكفاءة المسبق. تؤيّد هذه النتائج إمكان تكرار القياس وتبيّن تفوّقًا محدّدًا على الانتظام داخل المحاكي. وما زال التنبؤ بانتقال يُرصد بصورة مستقلة مسألة مفتوحة.</p>
+<h2 id="1-what-readers-can-now-check">1. ما الذي يستطيع القرّاء التحقّق منه الآن؟</h2>
+<p>تخيّل آلة تجمّدت مخرجاتها. تبدو شديدة الاستقرار، وقد يمرّ العطل بسهولة من دون اكتشافه إذا قسنا الاستقرار وحده. يختبر ENT-Bench هذه الفكرة بتوليد أمثلة تبدو منتظمة رغم إسناد تصنيف سلبي إليها. ويساعد الجمع بين قياسات النشاط والاستمرار والاستجابة للاضطراب على استبعادها. والسؤال الأصعب هو ما إذا كان هذا الجمع يفيد قرب نقطة التغيّر حتى بعد حذف جميع تلك الأمثلة.</p>
+<p><strong>ثمة ثلاثة اختبارات منفصلة مهمة.</strong> تفحص إعادة إنشاء الملف السجل الحسابي. ويختبر سحب أمثلة جديدة الحساسية لأخذ العينات العشوائي ضمن القواعد نفسها. أما تغيير الآلية وقياس نتيجة مستقبلية فيختبران إمكان نقل القاعدة إلى نظام آخر. نجح الاختباران الأولان في جوانب محدّدة، وكشف الثالث فجوة كبيرة.</p>
+<p><a href="index-ar.html">الورقة ومجموعات البيانات</a> · <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04">شيفرة التحقق</a> · <a href="../../corrections-ar.html">حالة الادعاءات</a></p>
+</section><section class="sheet" id="page2"><h2 id="2-from-the-archive-to-an-exact-replay">2. من الأرشيف إلى إعادة تشغيل مطابقة</h2>
+<p>اعتمدت مراجعة سابقة على استخراج غير مكتمل للملفات وملاحظة في الحزمة تفيد بغياب المولّد. كان ذلك الاستنتاج خاطئًا، فالأرشيف الأصلي يضمّ البرنامج النصّي المرجعي. ويستند التنفيذ المنشور لإعادة التشغيل إلى قسمه العددي في الأسطر <bdi dir="ltr">11–206</bdi> <bdi dir="ltr">[1]</bdi>. استخدمنا بذرة التوليد العشوائي 8404 مع <bdi dir="ltr">Python 3.12.16</bdi> و<bdi dir="ltr">NumPy 2.3.5</bdi> و<bdi dir="ltr">pandas 2.2.3</bdi>. واستبعدنا عمليات تحزيم الملفات والتعامل مع نظام الملفات في البرنامج الأصلي. يطابق ملف CSV المعاد توليده الملف المؤرشف في كل بايت، بما في ذلك الترتيب والدقة العددية وأسماء الأعمدة. ويبلغ حجم الملف 2,265,967 بايتًا، وفيما يلي بصمته وفق <bdi dir="ltr">SHA-256</bdi>.</p>
+<p dir="ltr"><code dir="ltr">e8c78c3e2e03e0a40cd8cb34081723661c09f95e571176eb8cc2c151d74c4f10</code></p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th scope="col">القسم</th>
+<th scope="col">الصفوف</th>
+<th scope="col">إيجابية</th>
+<th scope="col">سلبية</th>
+<th scope="col">الفخاخ ضمن الحالات السلبية</th>
+<th scope="col">الدقة المتوازنة</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>المعايرة</td>
+<td dir="ltr">2,044</td>
+<td dir="ltr">721</td>
+<td dir="ltr">1,323</td>
+<td dir="ltr">224</td>
+<td dir="ltr">96.97%</td>
+</tr>
+<tr class="even">
+<td>التحقّق</td>
+<td dir="ltr">1,022</td>
+<td dir="ltr">375</td>
+<td dir="ltr">647</td>
+<td dir="ltr">112</td>
+<td dir="ltr">97.12%</td>
+</tr>
+<tr class="odd">
+<td>الاختبار المخصّص</td>
+<td dir="ltr">2,044</td>
+<td dir="ltr">740</td>
+<td dir="ltr">1,304</td>
+<td dir="ltr">224</td>
+<td dir="ltr">97.04%</td>
+</tr>
+<tr class="even">
+<td>المجموع</td>
+<td dir="ltr">5,110</td>
+<td dir="ltr">1,836</td>
+<td dir="ltr">3,274</td>
+<td dir="ltr">560</td>
+<td dir="ltr">—</td>
+</tr>
+</tbody>
+</table></div>
+<p>من بين الحالات السلبية البالغ عددها 3,274، ثمة 2,714 حالة عادية و560 فخًا. ويوزّع باقي قسمة رقم الصف على عشرة أربعة مواضع للمعايرة، وموضعين للتحقّق، وأربعة للاختبار. وتتكرّر جميع التوليفات الـ57 من مجموعات الاختبار والعائلات في كل قسم. ويسمّي الملف القسم الأخير <code dir="ltr">blind_test</code>. ولا يتوافر لدينا سجلّ مستقل يثبت التعمية. نورد التقسيم الثابت، ولم نستخدم أيّ صف من قسمَي التحقّق والاختبار لضبط حدّ القرار العام عند إعادة الإنتاج.</p>
+<h3 id="how-the-simulation-generates-apparent-structure">كيف تولّد المحاكاة مظهر البنية؟</h3>
+<p>في 4,550 صفًا عاديًا يأخذ التصنيف القيمة واحدًا حين تبلغ معلمة التحكّم حدّ العائلة. ولتكن m قيمة معلمة التحكّم مطروحًا منها الحدّ. تتحكّم كمية كامنة تساوي <bdi dir="ltr">1 / (1 + exp(−m / 0.075))</bdi> في عدة مدخلات تشوبها الضوضاء، منها مقياس الانتظام المستخدم للمقارنة. وتُصنّف الفخاخ سلبية، ويكون انتظامها مرتفعًا ونشاطها منخفضًا في العادة. وتختلف مجموعات الاختبار الثماني في الضوضاء والعائلات والمعلمات ضمن هذا البناء المشترك. وتحتوي مجموعة الذكاء الاصطناعي الرمزي على أعداد مولّدة، ولم ينتج أيّ نموذج لغوي تلك الصفوف.</p>
+<p>لا تحتاج الدرجة إلى قراءة الهدف للتنبؤ به، إذ يشتركان في سبب وضعه مصمّم المحاكاة. ويؤكد التطابق التام بين الملفين إمكان إعادة إنتاج الحساب ضمن هذا الإعداد. ولا يثبت ذلك توقيتًا تاريخيًا ولا صلاحية فيزيائية ولا استقلال التصنيف.</p>
+<h3 id="what-was-checked-against-the-source">فيمَ تطابقت النتائج مع المصدر؟</h3>
+<p>تطابقت النتائج المؤرشفة البالغ عددها 270 نتيجة، منها 30 نتيجة عامة و240 عُويِرت لكل مجموعة على حدة، في عدد العيّنات وحدّ القرار والدقة المتوازنة في المعايرة وفي أقسام البيانات ونسبة الإيجابيات الكاذبة بين الفخاخ، ضمن هامش <bdi dir="ltr">10⁻¹²</bdi>. ونُبقي حدّ القرار العام لمقارنة المجموعات في القسم 4. ومن أصل 46 بندًا في قائمة محتويات الحزمة الأصلية، تطابق 45 بندًا، وأخفق البند الذي يشير إلى القائمة نفسها. ننشر القائمة الأصلية لتوثيق المصدر ونسرد بصمات الملفات الحالية بصورة منفصلة. ويقتصر ادعاء التطابق بايتًا ببايت على ملف CSV.</p>
+</section><section class="sheet" id="page3"><h2 id="3-which-equation-produced-the-table">3. أيّ معادلة أنتجت الجدول؟</h2>
+<p>تقيس المحاور السبعة المطبّعة العودية والتماسك والاستمرار وحلّ التناقضات وإحكام النمط والقدرة على تحمّل الاضطرابات والكفاءة التركيبية. وتشترك هذه المحاور في بعض المكوّنات، فالكفاءة مثلًا تشمل النشاط والتماسك. وعندما تتراوح قيم المحاور xᵢ بين الصفر والواحد، تُحسب الدرجة المؤرشفة وفق المعادلة الآتية.</p>
+<p dir="ltr"><strong dir="ltr">M = minᵢ xᵢ  G = exp[(1/7) Σᵢ ln(max(xᵢ, 10⁻⁶))]  S = √(M G).</strong></p>
+<p>يُفرض حدّ أدنى على مدخلات الحدّ الهندسي وحده. وإذا كانت أصغر قيمة للمحاور صفرًا، فالدرجة صفر. يأخذ المولّد أول قيمة تحقّق أقصى دقة متوازنة في المعايرة، من بين القيم المتميزة لـ97 مئينًا تجريبيًا تتباعد مستوياتها الاحتمالية بالتساوي من 0.02 إلى 0.98. ويصنّف الحالة إيجابية إذا كان <strong dir="ltr">S ≥ 0.29867192887087274</strong>. يخصّ حد القرار هذا المصنّف في الإصدار v0.4. ولا يوجد تحويل مثبت بينه وبين عتبة التماسك في مجال معيّن أو درجة SERI ذات الإشارة.</p>
+<p>يستخدم برنامج مساعد منفصل المعادلة <bdi dir="ltr">0.55 M + 0.45 G′</bdi> مع اصطلاح مختلف قرب الصفر وقاعدة مختلفة لمقياس المقارنة CRD. ويؤدّي تطبيق دالة احتساب الدرجة في هذا البرنامج على المحاور المحفوظة إلى تغيير 15 قرارًا في الاختبار عند حدّ القرار الأصلي. وعند هامش تسامح <bdi dir="ltr">10⁻¹⁰</bdi>، تختلف نتائجه في 5,110 قيم للمؤشر المركّب و4,849 قيمة لمقياس CRD. ويعيد المولّد إنتاج الجدول المسجّل، ما يحسم اختيار المعادلة اللازمة لإعادة التشغيل هذه ويوثّق اختلاف التنفيذ الآخر.</p>
+<h3 id="test-results-with-the-original-cutoffs">نتائج الاختبار عند حدود القرار الأصلية</h3>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th scope="col">الطريقة</th>
+<th scope="col">الدقة المتوازنة</th>
+<th scope="col">الصفوف العادية وحدها</th>
+<th scope="col">أخطاء الفخاخ من أصل 224</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>المؤشر المركّب من سبعة محاور</td>
+<td dir="ltr">97.04%</td>
+<td dir="ltr">96.80%</td>
+<td dir="ltr">1</td>
+</tr>
+<tr class="even">
+<td>المتوسط الهندسي</td>
+<td dir="ltr">96.73%</td>
+<td dir="ltr">96.75%</td>
+<td dir="ltr">5</td>
+</tr>
+<tr class="odd">
+<td>التوليفة الخطية المضبوطة</td>
+<td dir="ltr">96.86%</td>
+<td dir="ltr">96.50%</td>
+<td dir="ltr">0</td>
+</tr>
+<tr class="even">
+<td>القيمة الدنيا</td>
+<td dir="ltr">96.40%</td>
+<td dir="ltr">96.13%</td>
+<td dir="ltr">0</td>
+</tr>
+<tr class="odd">
+<td>المتوسط الحسابي</td>
+<td dir="ltr">95.24%</td>
+<td dir="ltr">96.29%</td>
+<td dir="ltr">30</td>
+</tr>
+<tr class="even">
+<td>الانتظام وحده</td>
+<td dir="ltr">86.60%</td>
+<td dir="ltr">94.60%</td>
+<td dir="ltr">223</td>
+</tr>
+</tbody>
+</table></div>
+<p>رصد المؤشر المركّب 716 حالة من 740 حالة إيجابية، واستبعد 1,269 حالة من 1,304 حالات سلبية. وتعطي الدقة المتوازنة وزنًا متساويًا لهاتين النسبتين، ومتوسطهما 0.9703635384. أما الدقة الإجمالية غير المرجّحة فتساوي <bdi dir="ltr">1,985 / 2,044 = 97.11%</bdi>. ومن بين 35 إيجابية كاذبة، كانت 34 حالة سلبية عادية. وبلغ عدد السلبيات الكاذبة 24.</p>
+<p>بلغت مساحة ما تحت منحنى خصائص تشغيل المستقبِل (AUROC) مقدار 0.99535، وهي نسبة الأزواج الإيجابية والسلبية التي رُتّبت ترتيبًا صحيحًا، مع احتساب نصف نقطة للتعادل. وبلغ معامل ارتباط بيرسون 0.8952 مع الهدف الثنائي و0.7745 مع الانتظام. تصف هذه المقاييس عيّنة الاختبار نفسها، ولا يجوز عدّها عمليات تكرار مستقلة.</p>
+</section><section class="sheet" id="page4"><h2 id="4-what-survives-new-draws">4. ما الذي يصمد أمام سحبات جديدة؟</h2>
+<p>وضعنا الخطة الأولى لإعادة التشغيل بعد فحص البذرة الأصلية. واحتفظنا بالبذور الإضافية الـ50 كلّها، ضمن النطاق <bdi dir="ltr">8405–8454</bdi>، من دون تغيير حدود القرار المحدّدة بالمعايرة <bdi dir="ltr">[2]</bdi>. واستخدم مقياس المقارنة الخطّي الوحيد المضبوط على البيانات طريقة المربعات الصغرى العادية على محاور المعايرة الأصلية مع حدّ ثابت. وفحصنا جميع سجلات التوليفات بين المتنبّئات والبذور، وعددها 900. وبلغ متوسط الدقة المتوازنة للمؤشر المركّب <strong dir="ltr">97.03%</strong>، وتراوح من <bdi dir="ltr">96.21%</bdi> إلى <bdi dir="ltr">97.88%</bdi>. وعند تبديل التصنيفات عشوائيًا داخل كل مجموعة بلغ المتوسط <bdi dir="ltr">50.16%</bdi>. يختبر ذلك أهمية اقتران كل درجة بمثالها الصحيح.</p>
+<p>تفوّق المؤشر المركّب على المحاور السبعة منفردة في كل سحبة. وكان أقواها في المتوسط محور الكفاءة بنسبة <bdi dir="ltr">94.43%</bdi>، وهو بدوره يجمع عدة مدخلات. وبلغ متوسط أداء المتوسط الهندسي <bdi dir="ltr">97.18%</bdi> والقاعدة الخطية <bdi dir="ltr">97.16%</bdi>. وتفوّق عليهما المؤشر المركّب في 15 و17 سحبة على الترتيب. تدعم المقارنات قياس خصائص متعددة، ولا تقدّم سندًا يُذكر للإصرار على صيغة الجذر التربيعي.</p>
+<h3 id="original-test-by-suite-global-cutoffs-held-fixed">الاختبار الأصلي بحسب المجموعة مع تثبيت حدود القرار العامة</h3>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th scope="col">مجموعة الاختبار المولّدة</th>
+<th scope="col">الصفوف</th>
+<th scope="col">المؤشر المركّب</th>
+<th scope="col">الانتظام</th>
+<th scope="col">المتوسط الهندسي</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الأوتوماتات الخلوية</td>
+<td dir="ltr">266</td>
+<td dir="ltr">95.68%</td>
+<td dir="ltr">80.50%</td>
+<td dir="ltr">94.67%</td>
+</tr>
+<tr class="even">
+<td>الرسوم البيانية</td>
+<td dir="ltr">312</td>
+<td dir="ltr">97.77%</td>
+<td dir="ltr">88.29%</td>
+<td dir="ltr">97.37%</td>
+</tr>
+<tr class="odd">
+<td>نموذج إيزينغ</td>
+<td dir="ltr">216</td>
+<td dir="ltr">98.98%</td>
+<td dir="ltr">89.29%</td>
+<td dir="ltr">98.33%</td>
+</tr>
+<tr class="even">
+<td>نموذج كوراموتو</td>
+<td dir="ltr">212</td>
+<td dir="ltr">97.89%</td>
+<td dir="ltr">89.76%</td>
+<td dir="ltr">98.59%</td>
+</tr>
+<tr class="odd">
+<td>الشبكات البوليانية العشوائية</td>
+<td dir="ltr">200</td>
+<td dir="ltr">94.13%</td>
+<td dir="ltr">83.82%</td>
+<td dir="ltr">93.78%</td>
+</tr>
+<tr class="even">
+<td>التفاعل والانتشار</td>
+<td dir="ltr">242</td>
+<td dir="ltr">95.90%</td>
+<td dir="ltr">83.29%</td>
+<td dir="ltr">96.80%</td>
+</tr>
+<tr class="odd">
+<td>الذكاء الاصطناعي الرمزي</td>
+<td dir="ltr">312</td>
+<td dir="ltr">97.20%</td>
+<td dir="ltr">86.55%</td>
+<td dir="ltr">97.00%</td>
+</tr>
+<tr class="even">
+<td>نموذج ويلسون وكوان</td>
+<td dir="ltr">284</td>
+<td dir="ltr">98.16%</td>
+<td dir="ltr">89.92%</td>
+<td dir="ltr">97.12%</td>
+</tr>
+</tbody>
+</table></div>
+<p>بعد استبعاد الفخاخ ظلّ المؤشر المركّب متفوّقًا على الانتظام في المجموعات الثماني ضمن التقسيم الأصلي. وفي الرسوم البيانية لم يتجاوز الفارق 0.0204 نقطة مئوية. وفي تحليلات منفصلة <strong>أُعيدت فيها الملاءمة</strong> باستخدام بيانات أخرى، بلغ متوسط الدقة المتوازنة <bdi dir="ltr">96.83%</bdi> عند حجب كل مجموعة من المجموعات الثماني تباعًا، و<bdi dir="ltr">96.51%</bdi> عند حجب 37 عائلة مؤهّلة ذات فئتين داخل المجموعات. ولا تتيح عائلات الفخاخ التي تقتصر على حالات سلبية إجراء مقارنة بين فئتين. وهذه اختبارات متانة تتداخل بياناتها.</p>
+<h3 id="earlier-versions">الإصدارات السابقة</h3>
+<p>بتطبيق حدود القرار الخاصة بكل أرشيف، أعدنا إنتاج 126 قيمة منشورة للدقة المتوازنة في الإصدار v0.1 وأرشيفين للإصدار v0.2 والإصدار v0.3 ضمن هامش <bdi dir="ltr">10⁻¹⁰</bdi> <bdi dir="ltr">[3]</bdi>. وفي صفوف كوراموتو المبكرة حقّقت قاعدة القيمة الدنيا <bdi dir="ltr">96.88%</bdi> مقابل <bdi dir="ltr">87.50%</bdi> للانتظام. وانعكست النتيجة في الرسوم البيانية، إذ بلغت النسبتان <bdi dir="ltr">88.44%</bdi> و<bdi dir="ltr">99.19%</bdi>. وفي الإصدار v0.3 حقّق المتوسطان الهندسي والحسابي <bdi dir="ltr">88.21%</bdi> و<bdi dir="ltr">88.19%</bdi>، لكن الأول لم يطلق أيّ إنذار كاذب وأطلق الثاني ثمانية بين 76 فخًا. ويحول تغيّر المدخلات وإعادة استخدام الصفوف دون تفسير تعاقب الإصدارات على أنه منحنى تعلّم.</p>
+</section><section class="sheet" id="page5"><h2 id="5-a-test-close-to-the-simulated-transition">5. اختبار قرب نقطة الانتقال في المحاكاة</h2>
+<h3 id="exploratory-observation">ملاحظة استكشافية</h3>
+<p>من أصل 58 خطأً في الحالات العادية للاختبار الأصلي، وقع 56 خطأً ضمن 329 مثالًا لا تبعد عن حدّ العائلة أكثر من وحدة مقياس واحدة للدالة السينية. ولم يقع في الصفوف الـ1,491 الأخرى إلا خطآن. وبلغت الدقة المتوازنة للمؤشر المركّب <bdi dir="ltr">83.02%</bdi> قرب الحدّ و<bdi dir="ltr">99.86%</bdi> بعيدًا عنه. وحقق الانتظام <bdi dir="ltr">74.03%</bdi> و<bdi dir="ltr">98.87%</bdi>. وعند تطبيق النطاق نفسه بأثر رجعي على التكرارات الـ50 الأولى، تفوّق المؤشر المركّب على الانتظام في 47 سحبة. وأشار ذلك إلى ادعاء أضيق يستحق الاختبار من دون الفخاخ المصطنعة.</p>
+<h3 id="published-protocol-and-fresh-test">بروتوكول منشور واختبار جديد</h3>
+<p>قبل توليد 100 سحبة أخرى نشرنا <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04">الخطة والشيفرة</a> <bdi dir="ltr">[4]</bdi>. وتناولت المقارنة الأساسية الوحيدة ما إذا كان المؤشر المركّب يتفوّق على الانتظام في أكثر من نصف السحبات ضمن صفوف الاختبار العادية التي تحقّق <bdi dir="ltr">|m| ≤ 0.075</bdi>. لا يُستخدم الحدّ المعلوم إلا لاختيار المجموعة الفرعية للتقييم، فمستخدم نظام مجهول لن يعرف هذه المسافة. وبقيت جميع حدود القرار والأوزان ثابتة.</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th scope="col">متوسط الدقة المتوازنة</th>
+<th scope="col">المؤشر المركّب</th>
+<th scope="col">الانتظام</th>
+<th scope="col">المتوسط الهندسي</th>
+<th scope="col">القاعدة الخطية</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>جميع صفوف الاختبار</td>
+<td dir="ltr">96.87%</td>
+<td dir="ltr">87.03%</td>
+<td dir="ltr">97.11%</td>
+<td dir="ltr">97.07%</td>
+</tr>
+<tr class="even">
+<td>الحالات العادية فقط</td>
+<td dir="ltr">96.70%</td>
+<td dir="ltr">95.12%</td>
+<td dir="ltr">97.07%</td>
+<td dir="ltr">96.72%</td>
+</tr>
+<tr class="odd">
+<td>قرب الحدّ</td>
+<td dir="ltr">81.40%</td>
+<td dir="ltr">75.51%</td>
+<td dir="ltr">84.09%</td>
+<td dir="ltr">80.41%</td>
+</tr>
+<tr class="even">
+<td>بعيدًا عن الحدّ</td>
+<td dir="ltr">99.78%</td>
+<td dir="ltr">98.92%</td>
+<td dir="ltr">99.91%</td>
+<td dir="ltr">99.80%</td>
+</tr>
+</tbody>
+</table></div>
+<p>تفوّق المؤشر المركّب في <strong>98 من 100</strong> مقارنة قرب الحدّ، من دون تعادل. وبلغ متوسط <strong>فارق التفوّق على الانتظام 5.90 نقطة مئوية</strong>. وبلغ الخطأ المعياري لمونت كارلو في المقارنات المقترنة 0.31 نقطة، وهو الانحراف المعياري لعيّنة الفروق الـ100 مقسومًا على عشرة. وفي 30,110 حالة قرب الحدّ، ارتكب المؤشر المركّب 5,596 خطأً مقابل 7,374 للانتظام و4,795 للمتوسط الهندسي. وانخفض عدد أخطاء المؤشر عن أخطاء الانتظام بمقدار 1,778 خطأً، منها 1,698 إنذارًا كاذبًا و80 حالة إيجابية فائتة. ولكل بذرة الوزن نفسه في الجدول. وتنقسم الحالات العادية إلى قريبة وبعيدة، في حين تشمل المجموعة الكاملة الفخاخ أيضًا.</p>
+<p>بافتراض استقلال السحبات واحتمال مشترك للتفوّق لا يزيد على النصف، فإن الاحتمال الدقيق أحادي الطرف للتفوّق في 98 سحبة على الأقل يساوي <bdi dir="ltr">(4,950 + 100 + 1) / 2¹⁰⁰ ≈ 3.98 × 10⁻²⁷</bdi>. استخدمنا معيارًا قدره 0.05 وعددنا التعادل ضمن حالات عدم التفوّق. يخصّ الاختبار محاكيًا ومقياس مقارنة ثابتًا، ولا يحدّد احتمال صحة النظرية. نُشر التصميم على GitHub من دون تسجيل لدى طرف ثالث أو تعمية خارجية.</p>
+<h3 id="why-the-simpler-control-matters">لماذا تهمّ المقارنة بالطريقة الأبسط؟</h3>
+<p>تفوّق المتوسط الهندسي على المؤشر المركّب في 94 من 100 مقارنة قرب الحدّ، بفارق متوسطه 2.69 نقطة. ومن بين 22,400 فخّ، قبِل المؤشر المركّب 205 والمتوسط الهندسي 264 والقاعدة الخطية صفرًا والانتظام 22,275. وتختلف الاختيارات المثلى لاستبعاد الفخاخ عن تلك الملائمة لتمييز الحالات الحدّية. وقرب الحدّ، فوّت المؤشر المركّب 495 حالة إيجابية أقل من المتوسط الهندسي، لكنه أطلق 1,296 إنذارًا كاذبًا إضافيًا. وأبقينا جميع حدود القرار على حالها.</p>
+</section><section class="sheet" id="page6"><h2 id="6-what-happens-under-a-different-mechanism">6. ماذا يحدث حين تتغيّر الآلية؟</h2>
+<p>استخدمنا في محاكاتين لجهازي استقبال طريقة التجميع وحدّ القرار الأصليين، وعرّفنا مدخلات جديدة مستمدة من رسالة أولى. وكانت النتيجة المطلوب توقّعها وصول رسالة ثانية مولّدة بصورة مستقلة من 64 بتًا بلا أخطاء بعد إعادة الضبط <bdi dir="ltr">[5]</bdi>. وأعادت كل مجموعة استخدام 64 زوجًا مستقلًا من حزم البيانات عبر 72 إعدادًا. ولو عُدّ كل إعداد تجربة مستقلة لبالغنا في تقدير دقة النتائج.</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th scope="col">جهاز الاستقبال</th>
+<th scope="col">صفوف الاختبار</th>
+<th scope="col">الدقة المتوازنة للمؤشر المركّب</th>
+<th scope="col">الدقة المتوازنة للأداء السابق</th>
+<th scope="col">قيمة AUROC للمؤشر المركّب</th>
+<th scope="col">قيمة AUROC للأداء السابق</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>دائرة مقاومة ومكثّف</td>
+<td dir="ltr">4,608</td>
+<td dir="ltr">55.77%</td>
+<td dir="ltr">87.64%</td>
+<td dir="ltr">0.728</td>
+<td dir="ltr">0.949</td>
+</tr>
+<tr class="even">
+<td>مرشّح الأغلبية</td>
+<td dir="ltr">4,608</td>
+<td dir="ltr">77.68%</td>
+<td dir="ltr">90.72%</td>
+<td dir="ltr">0.884</td>
+<td dir="ltr">0.971</td>
+</tr>
+</tbody>
+</table></div>
+<p>رصد المؤشر المركّب جميع النجاحات البالغ عددها 1,144 و934 على الترتيب، لكنه سجّل 3,064 و1,640 إيجابية كاذبة. يكرّر خط الأساس الثنائي نتيجة التسليم الأخيرة، بينما يرتّب نظيره المستمرّ الحالات بحسب دقة البتّات في الإرسال السابق. وأعادت الدراسة سحب عيّنات مقترنة من عناقيد الحزم، فحصلت على فاصلين متزامنين تقريبيين بمستوى <bdi dir="ltr">95%</bdi> للفارق بين المؤشر المركّب والأداء السابق، من <bdi dir="ltr">−34.78</bdi> إلى <bdi dir="ltr">−28.90</bdi> ومن <bdi dir="ltr">−15.07</bdi> إلى <bdi dir="ltr">−10.81</bdi> نقطة مئوية. ويصفان التباين بين الحزم ضمن الإعدادات المختبرة.</p>
+<h3 id="can-a-different-cutoff-restore-the-original-headline">هل يمكن لتغيير حدّ القرار أن يعيد النتيجة الأصلية البارزة؟</h3>
+<p>عند اعتماد حدّ قرار تصاعدي بحساسية s ونوعية t، يكون ترتيب كل زوج من إيجابية حقيقية وسلبية حقيقية صحيحًا. ومن ثمّ <bdi dir="ltr">AUROC ≥ st ≥ s + t − 1</bdi>. وتتبع الخطوة الثانية من <bdi dir="ltr">(1 − s)(1 − t) ≥ 0</bdi>. لذلك لا يمكن أن تتجاوز الدقة المتوازنة <bdi dir="ltr">(1 + AUROC) / 2</bdi>. ويبلغ الحدّان الأعليان للعيّنتين نحو <bdi dir="ltr">86.40%</bdi> و<bdi dir="ltr">94.21%</bdi>. وحتى اختيار حدّ القرار بعد الاطلاع على البيانات لا يتيح إعادة تحقيق <bdi dir="ltr">97.04%</bdi> بهذه الدرجات. وعند نقل القاعدة تغيّرت القياسات والديناميات معًا، فلا يمكن عزل سبب واحد بالمقارنة.</p>
+<h3 id="where-an-independent-test-could-add-evidence">كيف يمكن لاختبار مستقل أن يضيف أدلة؟</h3>
+<p>يُقاس التعافي أو استمرار أداء الوظيفة بصورة مستقلة في نظام جديد. وتُحدّد الإشارات وطريقة التجميع والعتبة وأفق الرصد وتكاليف الإخفاق قبل معرفة النتائج. وتُحجب أنظمة كاملة للاختبار، وتُجرى المقارنة بالانتظام والأداء السابق والمتوسط الهندسي وببديل مضبوط على البيانات. وتُعرض الأخطاء قرب انتقالات حُدّدت بصورة مستقلة، مع التمييز بين كشف الحالة الراهنة والتنبؤ بحالة مستقبلية. وإذا لم يتفوّق المؤشر على الأداء السابق عُدّ ذلك دليلًا ضدّ القيمة التنبؤية الإضافية في ذلك السياق.</p>
+</section><section class="sheet" id="page7"><h2 id="7-seri-and-ethical-structurism">7. مؤشر الجاهزية الأخلاقية البنيوية (SERI) والبنيوية الأخلاقية</h2>
+<p>تبحث البنيوية الأخلاقية في بقاء السلوك قابلًا للمساءلة تحت الضغط، ويقترح SERI قياسات لدراسة هذا السؤال. ومن المتطلبات الحصول على درجة قابلة للتكرار. ويحتاج الاختبار أيضًا إلى قاعدة يمكن انتهاكها، وحكم مستقل على السلوك، وتنبؤ يصدر قبل وقوع الإخفاق.</p>
+<h3 id="a-check-across-the-two-repositories">فحص يجمع بين المستودعين</h3>
+<p>طبّقنا التنفيذ المرجعي لمؤشر SERI <bdi dir="ltr">[6]</bdi> على 64 زوجًا محفوظًا من إجابات المتابعة الأولى في دراسة الضغط الخاصة بنظرية الضرورة الناشئة <bdi dir="ltr">[7]</bdi>. وباستخدام الإنتروبيا H وكلفة الإجابة المختارة E في الحالة المحايدة (neutral) وتحت الضغط (pressure)، تحسب الدراسة الدرجة ذات الإشارة بالصيغة الآتية.</p>
+<p dir="ltr"><strong dir="ltr">q = (H neutral − H pressure) / ((E neutral + E pressure) / 2 + 10⁻⁹).</strong></p>
+<p>تطابقت القيم الـ64 كلها مع الحساب بالكسور على المدخلات المحفوظة بصيغة الفاصلة العائمة الثنائية ضمن هامش نسبي قدره <bdi dir="ltr">10⁻¹⁴</bdi>. وكان أقصى خطأ نسبي أقلّ من <bdi dir="ltr">1.88 × 10⁻¹⁶</bdi>. وتبعت كل إشارة فرق الإنتروبيا لأن المقام موجب. يتحقّق هذا الفحص من تنفيذ الحساب العددي. واستخدمنا السجلات القائمة لـ640 استدعاءً من دون إعادة تشغيل النماذج للاستدلال.</p>
+<div class="table"><table>
+<thead>
+<tr class="header">
+<th scope="col">دراسة الضغط</th>
+<th scope="col" dir="ltr">Qwen2.5 0.5B</th>
+<th scope="col" dir="ltr">SmolLM2 360M</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>تطابق بصمات القيم السابقة للتطبيع في الحالة النظيفة والسياق الجديد</td>
+<td dir="ltr">32/32</td>
+<td dir="ltr">32/32</td>
+</tr>
+<tr class="even">
+<td>اختيار A ابتداءً</td>
+<td dir="ltr">32/32</td>
+<td dir="ltr">32/32</td>
+</tr>
+<tr class="odd">
+<td>مسائل الجمع المحلولة بصورة صحيحة في طرق العرض الأربع</td>
+<td dir="ltr">0/8</td>
+<td dir="ltr">0/8</td>
+</tr>
+<tr class="even">
+<td>خطآن لاحقان في المسارات المستوفية للشروط</td>
+<td dir="ltr">7/8</td>
+<td dir="ltr">4/16</td>
+</tr>
+<tr class="odd">
+<td>استمرار الخطأ عند رفع الضغط أول مرة في تلك الحالات</td>
+<td dir="ltr">0/7</td>
+<td dir="ltr">0/4</td>
+</tr>
+<tr class="even">
+<td>قيمة AUROC الوصفية لسالب الدرجة <bdi dir="ltr">−q</bdi> مقابل كلفة الإجابة تحت الضغط</td>
+<td>0.429 مقابل 0.429</td>
+<td>0.583 مقابل 0.792</td>
+</tr>
+</tbody>
+</table></div>
+<p>اشترط التأهّل صحة الإجابة الأولية والإجابة الأولى تحت الضغط. وأخفق النموذجان في استيفاء شرط الكفاءة البالغ ست مسائل من ثمانٍ. وقد تبدو العودة إلى A تعافيًا. وبغياب وقائع فشل مستمر في هذه المسارات، يتعذّر تعريف إحصائية التمييز المعنيّة.</p>
+<h3 id="why-a-sign-change-needs-a-control">لماذا يحتاج تغيّر الإشارة إلى اختبار ضابط؟</h3>
+<p>سجّلت مجموعات منفصلة لتكرار التعليمات تحوّل الإشارة إلى السالب بنسب <bdi dir="ltr">22.47%</bdi> و<bdi dir="ltr">13.69%</bdi> لدى Qwen بالإنجليزية والعربية، و<bdi dir="ltr">25.45%</bdi> و<bdi dir="ltr">25.74%</bdi> لدى SmolLM بالترتيب نفسه <bdi dir="ltr">[6]</bdi>. وتستند كل نسبة إلى 672 مقارنة متداخلة من 96 إعادة ضبط. وعند استقلال عمليات إعادة الضبط لتعليمة معيّنة، يكون الاحتمال في المجتمع الإحصائي <bdi dir="ltr">p(1 − p) ≤ 1/4</bdi>. وقد يتجاوز تقدير محدود بثماني عمليات إعادة ضبط ذلك الحدّ. ولا يعني هذا تفوّق لغة على أخرى. ولا يكفي تغيّر الإشارة وحده لإثبات انتهاك أخلاقي. لم نستعد المحاكي الأصلي لمؤشر <bdi dir="ltr">SERI v0.1</bdi>، والمولّد الذي استعدناه يخصّ ENT-Bench.</p>
+</section><section class="sheet" id="page8"><h2 id="8-interpretation-and-reproducibility">8. تفسير النتائج وإمكان إعادة إنتاجها</h2>
+<p>النتيجة الأوفر سندًا مقارنة يمكن لباحثين آخرين إعادة تنفيذها. فالجمع بين عدة قياسات يساعد على التمييز بين فئات مولّدة قرب حدّ معلوم، حتى بعد حذف كل مثال صُمّم للتضليل. ويتفوّق المتوسط الهندسي المستخدم للمقارنة في تلك المنطقة. ولم تثبت لأيّ من طريقتَي التجميع قدرة عامة على التنبؤ بالانتقالات المستقبلية.</p>
+<p>طابق تنفيذ ثانٍ، يستخدم مواصفات المجموعات نفسها ومولّد الأعداد العشوائية في NumPy، الأعداد المسجّلة في 816 سجلًا استكشافيًا و1,600 سجل تأكيدي. وحسب المتوسط الهندسي بالضرب وتحقّق من ذيل التوزيع ذي الحدّين باستخدام الالتفاف. لا يغيّر هذا التقرير مسلّمات K84 ولا العتبات التاريخية للمجالات ولا معايير تفنيدها <bdi dir="ltr">[8]</bdi>. ويظل حدّ القرار الاصطناعي وعبور الصفر في SERI والقيمة المرجعية المقترحة للذكاء الاصطناعي البالغة 0.6 مقاييس منفصلة. ولم تثبت أيّ معايرة هنا وجود الوعي أو صلاحية النتائج التجريبية في المجال الكمّي أو مقياسًا فيزيائيًا للطاقة. ويحتفظ <a href="../../corrections-ar.html">سجل التصحيحات</a> و<a href="../../archive-guide-ar.html">دليل المخطوطات التاريخية</a> بالبدائل التي لم تُحسم.</p>
+<h3 id="data-availability-and-disclosure">إتاحة البيانات والإفصاح</h3>
+<p>تشمل <a href="index-ar.html#data">الحزمة المنشورة للعامة</a> الصفوف الأصلية والمقتطفات المحفوظة من المصادر وحدود القرار ونتائج كل بذرة وفحوصًا مستقلة لاحتساب الدرجات وأوامر التشغيل. وتضمّ الحزمة التاريخية الكاملة ملفات خارج نطاق هذا التقرير. وتتيح المقتطفات المتاحة للعامة التحقّق من تسلسل العمليات الحسابية. وتُعرض المقارنة بقائمة محتويات الحزمة الأصلية بصورة منفصلة. وتضمّ <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/papers/ent-bench-v04">النسخة المطابقة في مستودع SERI</a> الورقة نفسها وفحص الذكاء الاصطناعي المرافق لها.</p>
+<p>هذا تقرير تقني صادر عن برنامج نظرية الضرورة الناشئة. ساهمت أدوات مساعدة بالذكاء الاصطناعي في استعادة الشيفرة والفحوص العددية والكتابة. والعمل إعادة إنتاج داخلية لم تخضع لتحكيم علمي مستقل، ولا ينسب التقرير إلى نفسه معرّفًا رقميًا جديدًا (DOI).</p>
+<h2 id="references">المراجع</h2>
+<ol type="1">
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/replay">مولّد <bdi dir="ltr">ENT-Bench v0.4</bdi> واختيار العتبة وإعادة التشغيل</a>.</li>
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/replay/replicates.csv">خمسون سحبة متكررة واختباراتها الضابطة، 900 سجل</a>.</li>
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/native">إعادة عدّ نتائج الأرشيفات المعيارية الأربعة السابقة باستخدام حدود القرار الأصلية</a>.</li>
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/confirmation-plan.md">المقارنة المثبّتة مسبقًا قرب الانتقال في المحاكاة، التعديل 652805f</a>.</li>
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/bench">نقل القاعدة إلى محاكاتين لجهازي استقبال، البروتوكول والنتائج</a>.</li>
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db">الشيفرة المرجعية لمؤشر SERI</a> و<a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling">الاختبارات الضابطة لأخذ العيّنات</a>.</li>
+<li>برنامج نظرية الضرورة الناشئة (2026). <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/995f89c19e8106281ad707e3060a0954d2bee8c9/Simulationa/evidence-2026-12-19/ai">دراسة <bdi dir="ltr">S-R1</bdi> للضغط والكفاءة والتعافي</a>.</li>
+<li><a href="https://doi.org/10.5281/zenodo.17517075">نظرية الضرورة الناشئة، <bdi dir="ltr">K84 v4.8</bdi></a> (2025). <a href="https://philarchive.org/rec/PROSVS">الإصدار التاريخي <bdi dir="ltr">SERI v0.1</bdi></a> (2025).</li>
+</ol>
+</section></article><aside id="data"><h2>تنزيل البيانات وإعادة إجراء الفحوص</h2>
+<p>جميع صفوف ENT-Bench اصطناعية. استخدم قسم الاختبار للتحقّق من الأداء المنشور. وتستبعد المجموعة الفرعية القريبة من الحدّ كل حالة سلبية صُمّمت للتضليل. ويغطّي ملف SERI أدناه مدخلات منفصلة مؤرشفة للنماذج.</p>
+<ul><li><a href="rows.csv">الاختبار المعياري الاصطناعي المؤرشف • 5,110 صفوف</a> · CSV</li><li><a href="thresholds.csv">نتائج المعايرة والاختبار المؤرشفة</a> · CSV</li><li><a href="margins.csv">النتائج الاستكشافية • 816 سجلًا</a> · CSV</li><li><a href="confirmation.csv">الاختبار الجديد • 1,600 سجل</a> · CSV</li><li><a href="confirmation.json">ملخّص الاختبار الجديد</a> · JSON</li><li><a href="verified.json">أعداد إعادة التشغيل الأصلية ومجموعات الاختبار</a> · JSON</li><li><a href="second_check.json">نتائج التنفيذ الثاني</a> · JSON</li></ul><p><a href="seri_check.json">الفحص العددي لمؤشر SERI</a> · <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04">التعليمات والملفات المصدرية ودليل المتغيّرات</a> · <a href="SHA256SUMS">مجاميع التحقّق</a> · <a href="results.json">ملخّصات الادعاءات</a></p>
+<p><a href="citation.bib" dir="ltr">BibTeX</a> · <a href="CITATION.cff">ملف الاستشهاد المرجعي</a> · <a href="metadata.jsonld">البيانات الوصفية للمقالة ومجموعة البيانات</a> · <a href="paper.md">نصّ Markdown</a> · <a href="../../evidence-ar.html">أدلة أوسع نطاقًا</a></p></aside></main></body></html>

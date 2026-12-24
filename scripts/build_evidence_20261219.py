@@ -1,5 +1,6 @@
 """Build the public site page and the scoped JSON register. Requires pandoc."""
 from pathlib import Path
+from site_languages import bilingual
 import csv
 import json
 import re
@@ -200,7 +201,7 @@ th{{background:var(--navy);color:white}}.numeric{{text-align:right;font-variant-
 <header class="mast"><h1>{title}</h1><nav><a href="./">ENT home</a><a href="seri.html">SERI</a><a href="simulations.html">Simulation archive</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a></nav></header>
 <main id="content">{body}</main></body></html>
 '''
-    (ROOT/'evidence.html').write_text(page)
+    (ROOT/'evidence.html').write_text(bilingual(page, 'evidence.html'))
 
 if __name__=='__main__':
     main()
