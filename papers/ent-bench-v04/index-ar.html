@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة</title>
+<title>إعادة إنتاج نتائج ENT-Bench v0.4 والتصنيف قرب حدّ الانتقال</title>
 <meta name="author" content="ENT Program"><meta name="description" content="دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة.">
 <meta name="robots" content="index,follow,max-snippet:-1">
 <link rel="canonical" href="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html">
@@ -12,7 +12,7 @@
 
 
 
-<meta property="og:title" content="إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة"><meta property="og:type" content="article">
+<meta property="og:title" content="إعادة إنتاج نتائج ENT-Bench v0.4 والتصنيف قرب حدّ الانتقال"><meta property="og:type" content="article">
 <meta property="og:description" content="دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة."><meta property="og:url" content="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html">
 <link rel="alternate" type="application/pdf" href="https://emergent-necessity.org/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf" title="الورقة الأصلية بصيغة PDF">
 <link rel="alternate" type="application/json" href="https://emergent-necessity.org/papers/ent-bench-v04/results.json" title="النتائج">
@@ -21,7 +21,7 @@
   "@type": "WebPage",
   "@id": "https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html#webpage",
   "url": "https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html",
-  "name": "إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة",
+  "name": "إعادة إنتاج نتائج ENT-Bench v0.4 والتصنيف قرب حدّ الانتقال",
   "description": "دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة.",
   "inLanguage": "ar",
   "isPartOf": {
@@ -43,7 +43,7 @@ nav,aside{display:none}body{font:11.1pt/1.43 "Liberation Serif",serif;color:#152
 .sheet{break-before:page;margin:0;padding:0;border-top:3pt solid #00696a}.sheet:first-child{break-before:auto}
 h1{font-size:24.6pt}h2{font-size:17pt;margin:.73em 0 .45em}h3{font-size:12.3pt;margin:.93em 0 .38em}strong{color:#004d51}
 table,.type,.by{font-family:"Liberation Sans",sans-serif}table{font-size:9.2pt}p{margin:.5em 0 .68em}td,th{padding:.50em}code{font-size:9.55pt}a{color:#005964;text-decoration-color:#79aba8}.table{overflow:visible}li{padding:.14em 0}ol{margin:.45em 0;padding-left:1.45em}#page8 ol{font-size:10pt}#page1 p{font-size:11.65pt}#page1 .type{font-size:10pt}#page1 .by{font-size:13pt}}
-</style><meta name="twitter:title" content="إعادة إنتاج نتائج ENT-Bench v0.4 واختبار التصنيف قرب انتقال في المحاكاة">
+</style><meta name="twitter:title" content="إعادة إنتاج نتائج ENT-Bench v0.4 والتصنيف قرب حدّ الانتقال">
 <meta name="twitter:description" content="دراسة إعادة إنتاج 5,110 مشاهدات اصطناعية وفحص الدقّة قرب الحدّ الفاصل في 100 سحبة جديدة، مع البيانات والشيفرة.">
 <meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, ENT-Bench v0.4, reproducibility, إعادة الإنتاج, synthetic data, بيانات اصطناعية, balanced accuracy, الدقة المتوازنة">
 <meta property="og:locale" content="ar_SA"><meta property="og:locale:alternate" content="en_US">
@@ -53,7 +53,7 @@ table,.type,.by{font-family:"Liberation Sans",sans-serif}table{font-size:9.2pt}p
 <link rel="stylesheet" href="../../languages.css">
 <script defer src="../../languages.js"></script>
 </head><body><div class="language-bar" dir="ltr"><nav aria-label="لغة الصفحة"><a href="./" hreflang="en" lang="en" dir="ltr">English</a><a href="index-ar.html" hreflang="ar" lang="ar" dir="rtl" aria-current="page">العربية</a></nav></div>
-<nav><a href="../../ar.html">نظرية الضرورة الناشئة</a><a href="#data">البيانات والشيفرة</a><a href="ENT-Bench-v0.4-Reproducibility.pdf">تنزيل ملف PDF</a><a href="../../seri-ar.html">مؤشر SERI</a></nav><main><article><section class="sheet" id="page1"><h1 id="reproducing-ent-bench-v04-and-testing-classification-near-a-simulated-transition">إعادة إنتاج نتائج <bdi dir="ltr">ENT-Bench v0.4</bdi> واختبار التصنيف قرب نقطة انتقال في المحاكاة</h1>
+<nav aria-label="التنقّل في الموقع"><a href="../../ar.html">نظرية الضرورة الناشئة</a><a href="#data">البيانات والشيفرة</a><a href="ENT-Bench-v0.4-Reproducibility.pdf">تنزيل ملف PDF</a><a href="../../seri-ar.html">مؤشر SERI</a></nav><main><article><section class="sheet" id="page1"><h1 id="reproducing-ent-bench-v04-and-testing-classification-near-a-simulated-transition">إعادة إنتاج نتائج <bdi dir="ltr">ENT-Bench v0.4</bdi> واختبار التصنيف قرب نقطة انتقال في المحاكاة</h1>
 <p class="by">برنامج نظرية الضرورة الناشئة</p>
 <p class="type">التقرير التقني <bdi dir="ltr">ENT-BENCH-2026-01</bdi> · الإصدار 1.0 · 19 ديسمبر 2026</p>
 <h2 id="abstract">الملخّص</h2>

@@ -56,6 +56,8 @@ def bilingual(page, name, arabic=False):
     page = re.sub(r'<link\b[^>]*\bhreflang="[^"]+"[^>]*>\s*', '', page)
     page = re.sub(r'<meta\b(?: name="keywords"| property="og:locale[^"]*")[^>]*>\s*', '', page)
     page = page.replace('</head>', tags + '</head>', 1)
+    site_label = 'التنقّل في الموقع' if arabic else 'Site navigation'
+    page = page.replace('<nav>', f'<nav aria-label="{site_label}">')
     label = 'لغة الصفحة' if arabic else 'Page language'
     buttons = []
     for lang, dest, title, direction in [('en', en, 'English', 'ltr'), ('ar', ar, 'العربية', 'rtl')]:
