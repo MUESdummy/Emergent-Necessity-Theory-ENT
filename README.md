@@ -22,7 +22,7 @@ ENT proposes a way to test whether a domain-specific signal can predict the onse
 
 K84 §2 treats its four axioms as provisional hypotheses. The original mathematics, thresholds and failure rules remain on record. A confirmed counterexample counts against every proposition that entails the failed claim. The same axiom number can mean different things in different sources. [Compare A1–A4](docs/integrity-2026-12-16/axioms.md) · [When do the scales agree?](docs/integrity-2026-12-16/axiom_tests.md)
 
-## What supports ENT and Ethical Structurism? · 19 December 2026
+## What supports [ENT and Ethical Structurism](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/README.md)? · 19 December 2026
 
 **The strongest repeatable finding concerns misleading order.** ENT-Bench v0.4 scored 97.04% balanced accuracy on a synthetic test and 97.03% on average across 50 additional draws. The composite accepted one of 224 deliberately misleading examples. Apparent order alone accepted 223. Other combinations also did well. In two new receiver simulations the fixed cutoff scored 55.77% and 77.68%, behind simple history.
 
