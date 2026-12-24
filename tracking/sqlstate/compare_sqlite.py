@@ -2,7 +2,9 @@
 from collections import Counter
 from contextlib import ExitStack, closing
 from pathlib import Path
+import os
 import sqlite3
+from tempfile import TemporaryDirectory
 import stat
 import struct
 import sys
@@ -45,13 +47,91 @@ def schema(db):
             db.execute('SELECT type,name,tbl_name,sql FROM main.sqlite_schema ORDER BY type,name').fetchall())
 
 
-def rows(db, table):
-    quoted = '"' + table.decode().replace('"', '""') + '"'
-    for row in db.execute('SELECT * FROM main.' + quoted):
+def quote(name):
+    return '"' + name.decode('utf-8').replace('"', '""') + '"'
+
+
+def indexed_query(left, right, name):
+    """Return a total order only when both copies have a usable, non-null primary key."""
+    columns = left.execute('PRAGMA main.table_xinfo(' + name + ')')
+    keys = [quote(c[1]) for c in sorted(columns, key=lambda c: c[5]) if c[5]]
+    if not keys:
+        return None
+    order = ', '.join(k + ' COLLATE BINARY' for k in keys)
+    query = 'SELECT * FROM main.' + name + ' ORDER BY ' + order
+    missing = ' OR '.join(k + ' IS NULL' for k in keys)
+    for db in (left, right):
+        plan = db.execute('EXPLAIN QUERY PLAN ' + query)
+        if any(b'TEMP B-TREE' in r[3] for r in plan):
+            return None
+        if db.execute('SELECT 1 FROM main.' + name + ' WHERE ' + missing + ' LIMIT 1').fetchone():
+            return None
+    return query
+
+
+def rows(db, query):
+    for row in db.execute(query):
         yield tuple((type(v), struct.pack('>d', v) if type(v) is float else v) for v in row)
 
 
+def encode(row):
+    """Encode complete rows with unambiguous field boundaries and SQLite storage types."""
+    key = bytearray()
+    for kind, value in row:
+        if value is None:
+            key += b'N'
+        elif kind is int:
+            key += b'I' + struct.pack('>q', value)
+        elif kind is float:
+            key += b'F' + value
+        else:
+            require(kind in (Text, bytes))
+            key += b'T' if kind is Text else b'B'
+            key += struct.pack('>Q', len(value))
+            key += value
+    return bytes(key)
+
+
+def compare_disk(left, right, query, scratch):
+    """Use exact encoded rows as keys. Only an explicit private directory permits disk spill."""
+    with TemporaryDirectory(dir=scratch) as tmp:
+        with closing(sqlite3.connect(Path(tmp) / 'counts.db')) as db:
+            db.executescript('PRAGMA temp_store=MEMORY; PRAGMA cache_size=-8192;'
+                             'CREATE TABLE counts(k BLOB PRIMARY KEY, n INTEGER NOT NULL) WITHOUT ROWID;')
+            update = ('INSERT INTO counts VALUES(?,?) ON CONFLICT(k) DO UPDATE SET n=n+excluded.n')
+            for source, step in ((left, 1), (right, -1)):
+                db.executemany(update, ((encode(r), step) for r in rows(source, query)))
+            require(db.execute('SELECT 1 FROM counts WHERE n<>0 LIMIT 1').fetchone() is None)
+
+
+def compare_table(left, right, table, scratch):
+    name = quote(table)
+    ordered = indexed_query(left, right, name)
+    if ordered:
+        for a, b in zip(rows(left, ordered), rows(right, ordered), strict=True):
+            require(a == b)
+        return
+    query = 'SELECT * FROM main.' + name
+    if scratch is not None:
+        compare_disk(left, right, query, scratch)
+        return
+    counts = Counter(rows(left, query))
+    for row in rows(right, query):
+        require(counts[row] > 0)
+        counts[row] -= 1
+        if not counts[row]:
+            del counts[row]
+    require(not counts)
+
+
 def verify(paths):
+    scratch = None
+    if len(paths) == 4 and paths[0] == '--scratch':
+        scratch = Path(paths[1]).absolute()
+        require('..' not in scratch.parts and scratch.resolve(strict=True) == scratch)
+        info = scratch.stat()
+        require(stat.S_ISDIR(info.st_mode) and info.st_uid == os.getuid() and info.st_mode & 0o077 == 0)
+        paths = paths[2:]
     require(len(paths) == 2 and sqlite3.sqlite_version_info >= (3, 37, 0))
     files = [Path(p).absolute() for p in paths]
     before = [inspect_file(p) for p in files]
@@ -64,20 +144,14 @@ def verify(paths):
         tables = [r[1] for r in metadata[2] if r[0] == b'table']
         require(any(not name.startswith(b'sqlite_') for name in tables))
         for table in tables:
-            counts = Counter(rows(left, table))
-            for row in rows(right, table):
-                require(counts[row] > 0)
-                counts[row] -= 1
-                if not counts[row]:
-                    del counts[row]
-            require(not counts)
+            compare_table(left, right, table, scratch)
     require([inspect_file(p) for p in files] == before)
 
 
 if __name__ == '__main__':
     try:
         verify(sys.argv[1:])
-    except (OSError, sqlite3.Error, ValueError, OverflowError, MemoryError):
+    except (OSError, sqlite3.Error, ValueError, OverflowError, MemoryError, RuntimeError, AttributeError):
         print('FAIL')
         sys.exit(1)
     print('PASS')

@@ -22,8 +22,9 @@ class Compare(unittest.TestCase):
                 db.commit()
 
     def verdict(self, ok, path=None):
+        options = ['--scratch', self.scratch] if hasattr(self, 'scratch') else []
         result = subprocess.run([sys.executable, Path(__file__).with_name('compare_sqlite.py'),
-                                 self.a, path or self.b], capture_output=True)
+                                 *options, self.a, path or self.b], capture_output=True)
         self.assertEqual(result.returncode, 0 if ok else 1, result.stderr)
         self.assertEqual(result.stdout, b'PASS\n' if ok else b'FAIL\n')
         self.assertEqual(result.stderr, b'')
@@ -71,6 +72,52 @@ class Compare(unittest.TestCase):
             self.verdict(False)
             side.unlink()
         self.edit('PRAGMA journal_mode=WAL;')
+        self.verdict(False)
+
+    def test_indexed_counts_and_types(self):
+        for path in (self.a, self.b):
+            self.edit('CREATE TABLE inventory(id INTEGER PRIMARY KEY, x);'
+                      'INSERT INTO inventory VALUES(1,0.0),(3,7);', path)
+        self.verdict(True)
+        self.edit('UPDATE inventory SET x=-0.0 WHERE id=1;')
+        self.verdict(False)
+        self.edit('UPDATE inventory SET x=0.0 WHERE id=1; INSERT INTO inventory VALUES(5,1);')
+        self.verdict(False)
+
+    def test_key_order_and_nulls(self):
+        for path, vals in ((self.a, "(NULL,'a'),(NULL,'b'),(1,'x')"),
+                           (self.b, "(1,'x'),(NULL,'b'),(NULL,'a')")):
+            self.edit('CREATE TABLE unkeyed(k PRIMARY KEY,x); INSERT INTO unkeyed VALUES '+vals, path)
+        self.verdict(True)
+        self.edit("UPDATE unkeyed SET x='b' WHERE x='a'")
+        self.verdict(False)
+
+    def test_composite_and_collations(self):
+        for path, vals in ((self.a, "('a',2),('A',2)"), (self.b, "('A',2),('a',2)")):
+            self.edit('CREATE TABLE paired("k""y" TEXT COLLATE NOCASE, other,'
+                      'PRIMARY KEY("k""y" COLLATE BINARY,other)) WITHOUT ROWID;'
+                      'INSERT INTO paired VALUES '+vals, path)
+        self.verdict(True)
+
+    def test_private_scratch(self):
+        private = self.a.parent / 'protected'
+        private.mkdir(mode=0o700)
+        self.scratch = private
+        self.verdict(True)
+        for path in (self.a, self.b):
+            self.edit("CREATE TABLE pairs(a,b); INSERT INTO pairs VALUES('ab','c'),(-7,1.0);", path)
+        self.verdict(True)
+        self.edit("UPDATE pairs SET a='a',b='bc' WHERE a='ab'")
+        self.verdict(False)
+        self.edit("UPDATE pairs SET a='ab',b='c' WHERE a='a';"
+                  "DELETE FROM secret WHERE rowid=1; INSERT INTO secret VALUES(NULL);")
+        self.verdict(False)
+        self.assertEqual(list(private.iterdir()), [])
+
+    def test_refuse_scratch_accessible_by_others(self):
+        self.scratch = self.a.parent / 'shared'
+        self.scratch.mkdir()
+        self.scratch.chmod(0o750)
         self.verdict(False)
 
     def test_corrupt(self):

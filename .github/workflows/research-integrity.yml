@@ -30,3 +30,14 @@ jobs:
           echo "$RUNNER_TEMP/lean-4.12.0-linux/bin" >> "$GITHUB_PATH"
       - name: Verify frozen inputs, proof and recovery
         run: python3 -B tracking/check.py --receipt "$RUNNER_TEMP/receipt.json"
+      - name: Exercise one million synthetic rows
+        run: python3 -B tracking/sqlstate/load_trial.py tracking/sqlstate/compare_sqlite.py > "$RUNNER_TEMP/load.json"
+      - name: Keep review receipts for this attempt
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: integrity-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/receipt.json
+            ${{ runner.temp }}/load.json
+          if-no-files-found: error
