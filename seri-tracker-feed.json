@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 2,
-  "observed": "2026-12-24T12:23:52.779Z",
+  "revision": 3,
+  "observed": "2026-12-24T14:17:09.002Z",
   "fingerprints": {
     "en": "f50c5988bf24184805d4a3b9051d2e7de858171d81132e9a159ed02248104b01",
     "en.overview": "4dd783bec3c22b3dbdf77d16bf16301ee16ff0a5b00f8b183176c3dc334782fc",
@@ -21,9 +21,9 @@
     "ar.method": "626d86c595cee4080fa5fca916c223371f5987f742a5b258ab172e46c35760b5",
     "ar.validation": "4920dd38c07172aeb3bca941e410401c48b11260deb77e9067e0644e2e03dbe4",
     "ar.sources": "ba0544b8a6611893eaa2f7503d6fdb46bcabde757eb7c2f6ec628abc4f2b61c0",
-    "arGuide": "fa8cb5580dc45405146326a80c7e5dee63e7662041ea9b5758b00a0c95453a46",
-    "tests": "75fb7f9761efb397e0128b6dd388a8b3c44447ef03fe0c0a889c8862d6af3f61",
-    "research": "ecdefe8e0cb2879a1977a097b02e904a2159263f8128f60aeeb8e6a7873a81cb",
+    "arGuide": "6378346ddb99e315b1846d96bc3df8b498263dee3b83dbcc14c7baa0b62af846",
+    "tests": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
+    "research": "1adca306629125bffe4e260b07c6475ec1b128032f1b338fb12325df04aee83b",
     "paired": "db8fac50846e5c33163b439fdc1e3229028660b79f747d5deec4703311f5c4e9",
     "joint": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "forecast": "259734daa3e8e5d2310e1a67285667ebfeca3070692119ba044094acf2d1e323",
@@ -36,6 +36,15 @@
     "code": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60"
   },
   "changes": [
+    {
+      "revision": 3,
+      "observed": "2026-12-24T14:17:09.002Z",
+      "keys": [
+        "arGuide",
+        "tests",
+        "research"
+      ]
+    },
     {
       "revision": 2,
       "observed": "2026-12-24T12:23:52.779Z",
