@@ -8,6 +8,11 @@ import sys
 
 import numpy as np
 
+if __package__:
+    from .quantum_history import SOURCE, historical_bytes
+else:
+    from quantum_history import SOURCE, historical_bytes
+
 HERE = Path(__file__).resolve().parent
 
 
@@ -49,8 +54,9 @@ def reproduce(root):
     curvature = np.max(abs(np.gradient(np.gradient(field, x[1]), x[1])))
     diagonal = [int(-((-1)**(a+b) + (-1)**(b+c))) for a in range(2)
                 for b in range(2) for c in range(2)]
+    original = historical_bytes(root, SOURCE)
     try:
-        ast.parse((root/'Simulationa/Quantum_validation.py').read_bytes())
+        ast.parse(original)
     except SyntaxError as exc:
         line = exc.lineno
     else:
@@ -106,7 +112,7 @@ def main(root):
                 raise ValueError('Missing review anchor ' + url)
         for source in entry['sources']:
             path = source['path']
-            if hashlib.sha256((root/path).read_bytes()).hexdigest() != source['sha256']:
+            if hashlib.sha256(historical_bytes(root, path)).hexdigest() != source['sha256']:
                 raise ValueError('Changed source ' + path)
             verified.add(path)
     observed = reproduce(root)

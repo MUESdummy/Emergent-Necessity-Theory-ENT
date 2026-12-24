@@ -17,6 +17,10 @@ from urllib.parse import unquote, urlsplit
 
 import numpy as np
 
+if not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from Simulationa.quantum_history import historical_bytes
+
 ROOT = Path(__file__).resolve().parents[1]
 D = json.loads((ROOT / 'ent-claims.json').read_text())
 checks = []
@@ -25,7 +29,7 @@ def passed(name, evidence):
     checks.append({'checkpoint': len(checks)+1, 'name': name, 'status': 'pass', 'evidence': evidence})
 
 for source in D['protected_source_files']:
-    assert hashlib.sha256((ROOT / source['path']).read_bytes()).hexdigest() == source['sha256'], source['path']
+    assert hashlib.sha256(historical_bytes(ROOT, source['path'])).hexdigest() == source['sha256'], source['path']
 passed('Historical source bytes preserved', f'{len(D["protected_source_files"])} PDF, DOCX, scientific/script and prior correction files match baseline hashes.')
 
 assert len(D['papers']) == 35
@@ -221,7 +225,7 @@ assert osc['script_sha256']==sha('falsifiers/oscillator_check.py')
 assert osc['rows']==992 and osc['minimum_errors_increasing_scalar_threshold']==80
 assert osc['minimum_errors_any_deterministic_scalar_classifier']==12
 for item in read('quantum/quantum_sources.json')['files']:
-    assert hashlib.sha256((ROOT/item['file']).read_bytes()).hexdigest()==item['sha256']
+    assert hashlib.sha256(historical_bytes(ROOT, item['file'])).hexdigest()==item['sha256']
 for item in read('recover/ENT_Run_Recovery_2026-12-16.json')['source_files']:
     b=(ROOT/item['name']).read_bytes()
     assert hashlib.sha1(b'blob '+str(len(b)).encode()+bytes(1)+b).hexdigest()==item['git_sha1']

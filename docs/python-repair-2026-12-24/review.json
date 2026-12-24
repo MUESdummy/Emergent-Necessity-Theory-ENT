@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "review_date": "2026-12-24",
+  "scope": "Local implementation and historical preservation checks. Hosted jobs are recorded separately by GitHub Actions.",
+  "parent": "b54c232f342cd2091221e52fc56b9f0a8de7111f",
+  "earlier_failed_run": 51606443525,
+  "historical_source": {
+    "ledger_path": "Simulationa/Quantum_validation.py",
+    "preserved_at": "docs/python-repair-2026-12-24/Quantum_validation.py.txt",
+    "bytes": 2508,
+    "sha256": "7e16a18ce74f2b3c34778b6e6d0f34738107092eb653895c789fb00feb26ae3e",
+    "git_blob": "7aee2ea7c27632a4615f14f046047463a5624399",
+    "parse_error_line": 58,
+    "parenthesis_only_control_sha256": "dc97b56b15e1fb3f37c6ee523c70fd1b1531760a9a7e979a4b287b0f66399bb8"
+  },
+  "unchanged_file_sha256": {
+    "ent-claims.json": "2801e6e3703e3cef833567eac3e0f0452236600aa9214a50d350ab2ba027581b",
+    "docs/integrity-2026-12-16/quantum/quantum_sources.json": "48bb2eedbc719b42774d043a08db1f3e9ea63f8b04a2ff40080e99a12b3abd98",
+    "Simulationa/results.json": "a89e0c69ec0afb97338b46ab60dd184772e2c4124a8f38ef066b46eee52342e8",
+    "docs/data/ENT_Correction_Verification_2026-12-16.json": "d5b78977ef81f06fedeefe94e3cacbef40f4a12e5d004c17d9fca8163897af8b"
+  },
+  "reviewed_file_sha256": {
+    ".github/workflows/python-package.yml": "c18610198e789643591abaadb51fc6a92003c219f61c5ad9f61126e5757bf889",
+    ".github/python-checks.txt": "d615a746a6c83e0dda4413d44c353bd53ffd9c4fe8b387378407cb74cc339849",
+    "Simulationa/Quantum_validation.py": "8f4ca3f29bc22e5cd56266456cfeaf9c0e70ab06a867cb185f4cc24fee5e6e53",
+    "Simulationa/quantum_history.py": "c5c57545ca711ed56787f5d672a10be05d915726a4b05cc66d68db27ee7e2f21",
+    "Simulationa/check_results.py": "66d839ed0c82dc9eb14127ff989bad00d7e5af0d79b330e079e9b3e49c7153a3",
+    "scripts/verify_ent_corrections.py": "0863658407e15cc319763aec2d69799ff15da73407a92810423aaf07d0a0e1e5",
+    "tests/test_quantum_repair.py": "f9ea1abf6872d0706a59bd546484637ccd1772a4b1add3027fd72f0f88e5b73b"
+  },
+  "calculation": {
+    "bytes_matching_provider_through_first_two_return_fields": 1789,
+    "matching_block_sha256": "0fb41aeda0d09fd74c976e6d1696727a7bfe430e99c998f19d1db03160eab853",
+    "shots": 1024,
+    "all_counts_compared": 1025,
+    "strict_cutoff": 1.15,
+    "zero_count_score": 0,
+    "positive_counts_above_cutoff_inclusive": [
+      1,
+      461
+    ],
+    "no_hit_result": null,
+    "sampled_time_unit": "ns"
+  },
+  "test_matrix": [
+    {
+      "python": "3.9.25",
+      "flake8": "7.3.0",
+      "fatal_lint_count": 0,
+      "package_tests_passed": 26,
+      "full_collection_passed": null
+    },
+    {
+      "python": "3.10.22",
+      "flake8": "7.4.1",
+      "fatal_lint_count": 0,
+      "package_tests_passed": 26,
+      "full_collection_passed": null
+    },
+    {
+      "python": "3.11.18",
+      "flake8": "7.5.0",
+      "fatal_lint_count": 0,
+      "package_tests_passed": 26,
+      "full_collection_passed": 71
+    },
+    {
+      "python": "3.12.16",
+      "flake8": "7.5.0",
+      "fatal_lint_count": 0,
+      "package_tests_passed": 26,
+      "full_collection_passed": 71
+    }
+  ],
+  "counting": "Package tests are included in full collection. Null denotes a compatibility-only environment. Repeated jobs are not independent evidence.",
+  "checks": {
+    "prior_package_tests": 9,
+    "new_software_regressions": 17,
+    "historical_simulation_groups": 10,
+    "historical_paths": 43,
+    "historical_stdout_sha256_python_3_12_16": "178b04e99215d761baf39a7cbeed77df797b3a6fa4fac89890eacdc2d79454d5",
+    "documentary_checks": 16,
+    "proxy_grid_cases": 4225,
+    "archive_and_live_tampering_rejections": 4,
+    "prior_failure_reproduced": true,
+    "unrelated_syntax_error_rejected": true,
+    "lean": "4.12.0",
+    "actionlint": "1.7.9"
+  },
+  "research": {
+    "new_empirical_observations": 0,
+    "new_hardware_runs": 0,
+    "historical_run_recovered": false,
+    "formula_changed": false,
+    "threshold_changed": false,
+    "quantum_status": "integrity_pause"
+  }
+}

@@ -37,6 +37,10 @@ The eight archived files below retain their original thresholds and wording. Thi
 
 [Rechecked simulation results](https://emergent-necessity.org/simulations.html) · [Paper and archive guide](https://emergent-necessity.org/archive-guide.html) · [Identify the K84 PDF](https://emergent-necessity.org/archive-guide.html#version-check) · [Machine-readable results](https://emergent-necessity.org/Simulationa/results.json)
 
+## Python repair · 24 December 2026
+
+The [original quantum source](../docs/python-repair-2026-12-24/Quantum_validation.py.txt) remains the basis of the historical table below. The [working revision](Quantum_validation.py) reports the first sampled strict exceedance or `None` within the recorded window. The [checkpoint archive](../docs/python-repair-2026-12-24/README.md) explains the preserved formula, source hashes and offline tests. Hardware validation remains open.
+
 ## Files in Simulationa
 
 | Archived source | What can be checked | Review |

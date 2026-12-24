@@ -280,6 +280,7 @@ This repository preserves historical Python scripts described as validation scri
 The archive retains original executables, including known execution errors. For the checked arithmetic run `python Simulationa/check_results.py` from the repository root with Python 3.12 and NumPy 2.3.5. The scripts and results below have different evidentiary limits.
 
 1. [`quantum_validation.py`](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/e61882291206c92db8d8db5f610e519f00500518/Simulationa/Quantum_validation.py) 
+   - **24 December 2026 · Python repair.** The [working revision](Simulationa/Quantum_validation.py) distinguishes a time-zero observation from no detection. The [repair archive](docs/python-repair-2026-12-24/README.md) preserves the original source, failed check and mathematical limits. The quantum integrity pause continues.
    - **16 December 2026.** No verified hardware result. Historical quantum evidence remains paused. [Result and source](https://emergent-necessity.org/simulations.html#quantum)
    - **Historical claim under the quantum integrity pause** · ~~validates Theorem 3 using IBM-Q Lima qubit decoherence.~~
    - **Update 2026-12-13:** the inspected source has a syntax error, constructs an Aer simulation from backend properties, and does not establish a hardware validation. Its population statistic and direction require the [October 2 correction](docs/ENT_Documentary_Errata_2026-10-02.md).
