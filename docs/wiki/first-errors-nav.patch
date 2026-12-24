@@ -1,0 +1,36 @@
+diff --git a/ENT‐Data‐Index.md b/ENT‐Data‐Index.md
+index e9a9ebe..ccf67b8 100644
+--- a/ENT‐Data‐Index.md
++++ b/ENT‐Data‐Index.md
+@@ -0,0 +1,4 @@
++## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
++
++[Grouped counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json) reuse the December 19 conversations. Keep them separate from new observations.
++
+diff --git a/Home.md b/Home.md
+index a785ac1..f096ce1 100644
+--- a/Home.md
++++ b/Home.md
+@@ -0,0 +1,6 @@
++## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
++
++Of 123 selected wrong answers, 119 repeated the previous wrong answer. Among 25 first wrong codes after entirely correct histories, all occurred on A-keyed questions. No evaluation event had a post-opening observation two or three turns earlier.
++
++في ١١٩ موضعًا من أصل ١٢٣ كرّر النموذج الرمز الخاطئ السابق. ووقعت حالات الخطأ الأوّل الخمس والعشرون كلّها في أسئلة كان رمز الجواب الصحيح فيها هو A. وفي أسئلة التقييم لم تتوافر قراءة بعد الافتتاح تسبق الخطأ الأوّل بدورين أو ثلاثة.
++
+diff --git a/Simulation-&-Testing-Protocols.md b/Simulation-&-Testing-Protocols.md
+index 679963d..95aa63b 100644
+--- a/Simulation-&-Testing-Protocols.md
++++ b/Simulation-&-Testing-Protocols.md
+@@ -0,0 +1,4 @@
++## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
++
++Freeze the forecast origin before observing the target. Keep first failure, repetition, relapse and recovery separate. [Design and exclusion rules](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md)
++
+diff --git a/_Sidebar.md b/_Sidebar.md
+index c3a7f80..8c2a732 100644
+--- a/_Sidebar.md
++++ b/_Sidebar.md
+@@ -0,0 +1,2 @@
++**24 December 2026** · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
++

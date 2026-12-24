@@ -1,0 +1,38 @@
+name: Publish reviewed SERI wiki entry for 24 December
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seri-wiki-20261224.yml']
+permissions:
+  contents: write
+jobs:
+  wiki:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/wiki
+      - name: Verify the reviewed parent and complete tree before publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          parent=285e0772de376c4751beec3bbaf306235650638e
+          expected=d842038a3d6020c558bd5a9c50b20d7ed03d405d
+          page=SERI-First-Errors-2026-12-24.md
+          git clone --branch master --single-branch https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT.wiki.git "$wiki"
+          if test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$expected"; then exit 0; fi
+          test "$(git -C "$wiki" rev-parse HEAD)" = "$parent"
+          git -C "$wiki" apply --unidiff-zero --index "$GITHUB_WORKSPACE/docs/wiki/first-errors-nav.patch"
+          cp "docs/wiki/$page" "$wiki/$page"
+          git -C "$wiki" add -- "$page"
+          test "$(git -C "$wiki" write-tree)" = "$expected"
+          git -C "$wiki" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Distinguish first errors and repeats in the bilingual SERI archive'
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$expected"
+          git -C "$wiki" -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          test "$(git -C "$wiki" ls-remote origin refs/heads/master | cut -f1)" = "$(git -C "$wiki" rev-parse HEAD)"
