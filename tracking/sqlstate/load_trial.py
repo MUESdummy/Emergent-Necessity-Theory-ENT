@@ -17,7 +17,7 @@ import time
 
 def run(checker):
     digest = hashlib.sha256(checker.read_bytes()).hexdigest()
-    if digest != 'e92fee17d43e83118d81b057fd53f779fea7db91119e017f628776ab3dc08167':
+    if digest != 'ee857f7b5e54fb466ff3347439466bae6fa0b443953eea52bee4adf6c69a4e63':
         raise RuntimeError('Use the checker from a recorded release')
     n = 1_000_000
     report = dict(rows=n, evidence='synthetic', program_sha256=digest, python=sys.version.split()[0],

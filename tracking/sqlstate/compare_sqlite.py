@@ -1,6 +1,7 @@
 """Compare two quiescent offline SQLite files. See SQLITE.md for the exact scope."""
 from collections import Counter
 from contextlib import ExitStack, closing
+from itertools import zip_longest
 from pathlib import Path
 import os
 import sqlite3
@@ -108,8 +109,9 @@ def compare_table(left, right, table, scratch):
     name = quote(table)
     ordered = indexed_query(left, right, name)
     if ordered:
-        for a, b in zip(rows(left, ordered), rows(right, ordered), strict=True):
-            require(a == b)
+        missing = object()
+        for a, b in zip_longest(rows(left, ordered), rows(right, ordered), fillvalue=missing):
+            require(a is not missing and b is not missing and a == b)
         return
     query = 'SELECT * FROM main.' + name
     if scratch is not None:

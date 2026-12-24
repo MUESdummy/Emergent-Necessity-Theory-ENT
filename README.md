@@ -43,7 +43,7 @@ K84 §2 treats its four axioms as provisional hypotheses. The original mathemati
 - [SERI and Ethical Structurism](Simulationa/evidence-2026-12-19/ai/README.md) · How an answer preference can mimic recovery. [Why confidence can mislead](Simulationa/evidence-2026-12-19/priorq/README.md).
 - [EEG pilot](Simulationa/evidence-2026-12-19/neuro/README.md) · A continuous association in two sleep records of different strengths. The fixed positive threshold remains unreachable in the archived raw implementation.
 
-Run `python Simulationa/evidence-2026-12-19/check_release.py` from the repository root with Python 3.11 or newer. The check uses only the standard library. The general Python workflow still encounters the preserved [quantum syntax error](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/50423501579). The evidence check runs separately.
+Run `python Simulationa/evidence-2026-12-19/check_release.py` from the repository root with Python 3.11 or newer. The check uses only the standard library. The [19 December workflow](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/50423501579) encountered a syntax error in the original quantum script. The [24 December repair](docs/python-repair-2026-12-24/README.md) preserves that source. The [follow-up branch review](docs/python-repair-2026-12-24/branch-review.md) explains how Python 3.9 through 3.12 now run the same offline tests. The evidence check runs separately.
 
 ## Earlier simulation review
 

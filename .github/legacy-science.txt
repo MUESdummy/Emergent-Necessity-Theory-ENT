@@ -1,0 +1,10 @@
+# Compatibility checks on constructed inputs only. Never use for archival replay.
+numpy==2.0.2 ; python_version == "3.9"
+scipy==1.13.1 ; python_version == "3.9"
+scikit-learn==1.6.1 ; python_version == "3.9"
+numpy==2.2.6 ; python_version == "3.10"
+scipy==1.15.3 ; python_version == "3.10"
+scikit-learn==1.7.2 ; python_version == "3.10"
+nilearn==0.12.1
+nibabel==5.3.2
+pandas==2.2.3

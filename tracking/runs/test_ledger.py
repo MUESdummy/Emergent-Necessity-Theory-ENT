@@ -1,4 +1,5 @@
 """Exercise portable behavior without touching a live repository or experiment."""
+import hashlib
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -25,6 +26,15 @@ class LedgerTest(unittest.TestCase):
 
     def save(self):
         self.file.write_text(json.dumps(self.run), encoding="utf-8")
+
+    def test_digest_boundaries(self):
+        binary = self.base / "binary"
+        sample_bytes = bytes(range(256)) * 2049
+        for size in (0, 1, 262143, 262144, 262145, 524289):
+            with self.subTest(size=size):
+                content = sample_bytes[:size]
+                binary.write_bytes(content)
+                self.assertEqual(ledger.digest(binary), hashlib.sha256(content).hexdigest())
 
     def test_roundtrip(self):
         for project in ("SERI", "ENT", "Necessity"):

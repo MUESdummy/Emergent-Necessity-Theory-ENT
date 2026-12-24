@@ -2,6 +2,8 @@
 
 [Failed workflow](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51606443525) · [Recorded checks](review.json) · [Tests](../../tests/test_quantum_repair.py) · [Current workflow](../../.github/workflows/python-package.yml)
 
+> **Follow-up on 24 December.** This page records the first repair at [db39f8a](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/db39f8a401c3a34c571a93a3334fc161cb44729a). The [branch and coverage review](branch-review.md) documents the four skipped steps in that run and the updated commands for all four Python versions.
+
 The [original program](Quantum_validation.py.txt) fails to parse at line 58. The [working revision](../../Simulationa/Quantum_validation.py) distinguishes an observation at time zero from a window with no qualifying sample. It also formats a returned scalar directly. These repairs concern software behavior. The [quantum integrity pause](../integrity-2026-12-16/quantum/quantum_review.md) remains in force. No provider, hardware, empirical trace or calibration was used.
 
 ## Checkpoint reviews
@@ -31,7 +33,7 @@ The passing counts are 1 through 461. At 512 counts the score equals 1. At zero 
 
 The tests replace provider, circuit execution and plotting interfaces with local stand-ins. They exercise the program's own calculation on constructed counts, with an independent finite-difference comparison. The example retains the historical backend name, credential placeholder and simulation procedure. Optional imports occur only when calling the external demonstration. Provider availability and operation of that demonstration remain unverified.
 
-## Reproduce the checks
+## Reproduce the first repair at db39f8a
 
 Use a clean environment outside the checkout. The commands below run from the repository root in a full Git clone. Python 3.9 and 3.10 cover the package and offline regressions. The tracking tools require Python 3.11 or later. Python 3.11 and 3.12 include the archived scientific dependencies for full test discovery. Ubuntu 24.04 has builds for all four interpreter lines in the [Actions interpreter manifest](https://github.com/actions/python-versions/blob/main/versions-manifest.json). The workflow pins the test tools and direct numerical requirements. Transitive dependency builds can vary.
 

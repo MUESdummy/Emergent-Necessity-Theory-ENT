@@ -1,0 +1,302 @@
+{
+  "format": 1,
+  "review_date": "2026-12-24",
+  "scope": "Offline software compatibility. GitHub records hosted outcomes separately for the published commit.",
+  "reviewed_parent": "db39f8a401c3a34c571a93a3334fc161cb44729a",
+  "github_actions_run": 51609665561,
+  "jobs_at_parent": [
+    {
+      "job_id": 159518530836,
+      "name": "build (3.11)",
+      "skipped": []
+    },
+    {
+      "job_id": 159518531339,
+      "name": "build (3.12)",
+      "skipped": []
+    },
+    {
+      "job_id": 159518531367,
+      "name": "build (3.9)",
+      "skipped": [
+        "Install archived scientific test dependencies",
+        "Full repository tests including tracking and scientific fixtures"
+      ]
+    },
+    {
+      "job_id": 159518531560,
+      "name": "build (3.10)",
+      "skipped": [
+        "Install archived scientific test dependencies",
+        "Full repository tests including tracking and scientific fixtures"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "branch": "agent-inconsistencies-4a94",
+      "head": "6c2d16a14940e10a8a6ad616269598ed5512f5a9",
+      "tree": "c27ecf1d69e7e1d2b24339932de14d0660fd115c",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "copilot/create-ssh-keypair-for-deployment",
+      "head": "0dee4f916dd5f8f594907a816a1fc0a0b847736a",
+      "tree": "33cae74a50bf0468c50ee9e49888246dbfd2fa2e",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "copilot/ent-doc-01-complete-transfer-packet",
+      "head": "c43ff598ac5167ffad3354b510d156a2e03bfd89",
+      "tree": "5f9303e04dc60cbf141d705662892f6b68e8f60c",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "copilot/ent-html-01-r2-approve-separate-html-repair",
+      "head": "6f72fb005a86785c0cfbdd1998bac15a4b613cc5",
+      "tree": "9dfe6688047fab0a5c898d73ce7345e4aaa8c7f0",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "copilot/fix-640b14ce-42a8-4d7d-8698-97bfda80a8a8",
+      "head": "92f14b69379916d7e732f299aa2883de6850ddf1",
+      "tree": "495215bc69a7a3112a219579e2f5f5474ec3f4a0",
+      "unique_commits": 3,
+      "finding": "historical website setup",
+      "paths": [
+        ".github/workflows/deploy.yml",
+        "404.html",
+        "CNAME",
+        "SETUP_INSTRUCTIONS.md",
+        "WEBSITE_README.md",
+        "_config.yml",
+        "index.html",
+        "robots.txt"
+      ]
+    },
+    {
+      "branch": "copilot/fix-29995aad-84b8-4256-bd03-23079eafa8a5",
+      "head": "92e917dd467d82e25e4f6c6b70319b8f0877b7d7",
+      "tree": "7de52e2769d57728948d0e8b6ff54a864eaaee84",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "copilot/generate-ssh-keypair",
+      "head": "8af1a432ea8f4c94b5c8601bb4368ccb975e3e1a",
+      "tree": "fe66b251af45b5be0bf0f94059c76e0ac5ed5da1",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "copilot/pull-emergent-necessity-data",
+      "head": "ba12dbdf8d9b8dd7b2c486114717014078c5151d",
+      "tree": "88c917a504556ee1d99441bc4702351a786ef4ed",
+      "unique_commits": 0,
+      "finding": "ancestor"
+    },
+    {
+      "branch": "corrections/ent-public-claims-2026-12-13",
+      "head": "34c6824ef9efb21da8ddcb617d7d238866110412",
+      "tree": "e356787b1873d9d52bb8321d1889426acc1835c3",
+      "unique_commits": 1,
+      "finding": "same full tree on main",
+      "equivalent_commit": "078b618a7444c7ebc3ba53df4cb414091375d33c"
+    },
+    {
+      "branch": "fix/ent-correction-workflow-yaml",
+      "head": "30e47238e10c5ee2ad54d891271be813d029166a",
+      "tree": "a42b8a1f6292b6c88adb1268b8da9ff67b50ab22",
+      "unique_commits": 3,
+      "finding": "same full tree on main",
+      "equivalent_commit": "499fb9ca4dc4a6ab699ea36a23d05e51ec12fead"
+    },
+    {
+      "branch": "main",
+      "head": "db39f8a401c3a34c571a93a3334fc161cb44729a",
+      "tree": "2b47b8f7dfa16e80c2c1729f5f6fff0d99797014",
+      "unique_commits": 0,
+      "finding": "reviewed parent"
+    }
+  ],
+  "side_branches_modified": [],
+  "local_runs": [
+    {
+      "python": "3.9.25",
+      "sqlite": "3.50.4",
+      "tools_and_direct_dependencies": {
+        "numpy": "2.0.2",
+        "scipy": "1.13.1",
+        "scikit-learn": "1.6.1",
+        "pandas": "2.2.3",
+        "nibabel": "5.3.2",
+        "nilearn": "0.12.1",
+        "pytest": "8.4.2",
+        "flake8": "7.3.0"
+      },
+      "fatal_lint": 0,
+      "package_subset": 26,
+      "full_passed": 74,
+      "skipped": 0,
+      "tracking_at_parent": {
+        "failed": 20,
+        "passed": 20
+      }
+    },
+    {
+      "python": "3.10.22",
+      "sqlite": "3.53.1",
+      "tools_and_direct_dependencies": {
+        "numpy": "2.2.6",
+        "scipy": "1.15.3",
+        "scikit-learn": "1.7.2",
+        "pandas": "2.2.3",
+        "nibabel": "5.3.2",
+        "nilearn": "0.12.1",
+        "pytest": "9.2.0",
+        "flake8": "7.4.1"
+      },
+      "fatal_lint": 0,
+      "package_subset": 26,
+      "full_passed": 74,
+      "skipped": 0,
+      "tracking_at_parent": {
+        "failed": 11,
+        "passed": 29
+      }
+    },
+    {
+      "python": "3.11.18",
+      "sqlite": "3.55.0",
+      "tools_and_direct_dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "scikit-learn": "1.8.0",
+        "pandas": "2.2.3",
+        "nibabel": "5.3.2",
+        "nilearn": "0.12.1",
+        "pytest": "9.2.0",
+        "flake8": "7.5.0"
+      },
+      "fatal_lint": 0,
+      "package_subset": 26,
+      "full_passed": 74,
+      "skipped": 0
+    },
+    {
+      "python": "3.12.16",
+      "sqlite": "3.55.0",
+      "tools_and_direct_dependencies": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "scikit-learn": "1.8.0",
+        "pandas": "2.2.3",
+        "nibabel": "5.3.2",
+        "nilearn": "0.12.1",
+        "pytest": "9.2.0",
+        "flake8": "7.5.0"
+      },
+      "fatal_lint": 0,
+      "package_subset": 26,
+      "full_passed": 74,
+      "skipped": 0
+    }
+  ],
+  "inventory": {
+    "rule": "Sorted unique JUnit classname::name lines, UTF-8 with LF including final LF",
+    "parent_ids_sha256": "53703deed36e4162bc81ea615f0b8af1e93be68c729fbb3e0e51f8313e554d4e",
+    "final_ids_sha256": "cd3fe1f37e2118d21473ae9f085ac268d342455d2790bbe42f3dbe3354d22f97",
+    "original_ids_retained": 71,
+    "added": [
+      "tracking.recover.test_recover.Recovery::test_large_bundle_digest",
+      "tracking.runs.test_ledger.LedgerTest::test_digest_boundaries",
+      "tracking.sqlstate.test_compare_sqlite.Compare::test_extra_indexed_row_either_side"
+    ],
+    "same_ids_across_four_versions": true,
+    "package_subset_included": true,
+    "skip_and_empty_negative_controls": "rejected"
+  },
+  "equivalence": {
+    "hash_input_lengths": [
+      0,
+      1,
+      262143,
+      262144,
+      262145,
+      524289,
+      1048576
+    ],
+    "hash_readers": [
+      "recovery",
+      "ledger"
+    ],
+    "ordered_sequence_pairs": 14641,
+    "ordered_disagreements": 0,
+    "original_checker_sha256": "e92fee17d43e83118d81b057fd53f779fea7db91119e017f628776ab3dc08167",
+    "current_checker_sha256": "ee857f7b5e54fb466ff3347439466bae6fa0b443953eea52bee4adf6c69a4e63",
+    "modified_checker_rejected": true,
+    "synthetic_rows_per_run": 1000000,
+    "same_trial_results": [
+      {
+        "case": "untouched backup",
+        "expected": "PASS",
+        "actual": "PASS",
+        "exit": 0
+      },
+      {
+        "case": "remove one Arabic diacritic",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "exit": 1
+      },
+      {
+        "case": "advance one binary64 step",
+        "expected": "FAIL",
+        "actual": "FAIL",
+        "exit": 1
+      },
+      {
+        "case": "restore both original values",
+        "expected": "PASS",
+        "actual": "PASS",
+        "exit": 0
+      }
+    ]
+  },
+  "preservation": {
+    "simulation_report_sha256": "178b04e99215d761baf39a7cbeed77df797b3a6fa4fac89890eacdc2d79454d5",
+    "documentary_checks": 16,
+    "proxy_grid_cases": 4225,
+    "tracking_checks": [
+      "baseline and selected source fingerprints",
+      "SERI bilingual publication and original counts",
+      "meaning --git",
+      "meaning --root",
+      "meaning/test_meaning",
+      "recover/test_recover",
+      "runs/test_ledger",
+      "sqlstate/test_compare_sqlite",
+      "formal lemmas",
+      "source stayed fixed"
+    ],
+    "scientific_requirements_sha256": "4e9820015de822c62f4ab5a86a525e6a539503654fb0a7280fe700b2238271ae",
+    "empirical_runs": 0,
+    "scientific_changes": [],
+    "quantum_status": "integrity_pause"
+  },
+  "reviewed_file_sha256": {
+    ".github/legacy-science.txt": "f3f2e97dba6183b2c9e2393b635bdf082227e44d059c41aacf5e506a08e0ee33",
+    ".github/workflows/python-package.yml": "b4c0a9c79a135138c3d923f50aaafec29ed6723b544bb8f3bc53f7b51b00fcbd",
+    "tracking/recover/recover.py": "f7cb713592070efea12f2cc11a86eb7a39c6cd77a94aabaa2a0c974aa1a6873a",
+    "tracking/recover/test_recover.py": "8f90937354019e565ece13170736e5e0d19f336c17789c8dd4b847916ec83b9c",
+    "tracking/runs/ledger.py": "50ce0692aec219c16299b8af4170b2d4608c70bded8197f5548b2855aebab84e",
+    "tracking/runs/test_ledger.py": "d2da622ddc308b0f0bde45a6706628405fd636873196ae68dd3afa55a508683d",
+    "tracking/sqlstate/compare_sqlite.py": "ee857f7b5e54fb466ff3347439466bae6fa0b443953eea52bee4adf6c69a4e63",
+    "tracking/sqlstate/load_trial.py": "b5c6ae757b0c47b0545ee7c2faf1c44b119316909dd9f18bd6d47710d5349010",
+    "tracking/sqlstate/test_compare_sqlite.py": "713220aebe96e9083ae7abd0189735ee8b7976445665cc0bd76cd2dba53725e9"
+  }
+}

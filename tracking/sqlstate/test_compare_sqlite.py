@@ -84,6 +84,17 @@ class Compare(unittest.TestCase):
         self.edit('UPDATE inventory SET x=0.0 WHERE id=1; INSERT INTO inventory VALUES(5,1);')
         self.verdict(False)
 
+    def test_extra_indexed_row_either_side(self):
+        for path in (self.a, self.b):
+            self.edit('CREATE TABLE keyed(k INTEGER PRIMARY KEY, value);'
+                      'INSERT INTO keyed VALUES(1,NULL);', path)
+        self.verdict(True)
+        for path in (self.a, self.b):
+            self.edit('INSERT INTO keyed VALUES(2,NULL);', path)
+            self.verdict(False)
+            self.edit('DELETE FROM keyed WHERE k=2;', path)
+            self.verdict(True)
+
     def test_key_order_and_nulls(self):
         for path, vals in ((self.a, "(NULL,'a'),(NULL,'b'),(1,'x')"),
                            (self.b, "(1,'x'),(NULL,'b'),(NULL,'a')")):

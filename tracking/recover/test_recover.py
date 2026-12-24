@@ -1,5 +1,6 @@
 """Offline black-box tests using disposable repositories."""
 import hashlib
+import json
 import os
 from pathlib import Path
 import subprocess
@@ -51,6 +52,16 @@ class Recovery(unittest.TestCase):
 
     def capture(self, **kwargs):
         return self.cli('capture', self.repo, self.snapshot, **kwargs)
+
+    def test_large_bundle_digest(self):
+        # Exercise the real CLI on a Git bundle spanning several reads.
+        (self.repo / 'binary').write_bytes(os.urandom(524289))
+        self.commit()
+        self.capture()
+        manifest = json.loads((self.snapshot / 'manifest.json').read_bytes())
+        bundle = (self.snapshot / 'full.bundle').read_bytes()
+        self.assertGreater(len(bundle), 524288)
+        self.assertEqual(manifest['bundle_sha256'], hashlib.sha256(bundle).hexdigest())
 
     def test_round_trip(self):
         self.git('branch', 'same-tip')
