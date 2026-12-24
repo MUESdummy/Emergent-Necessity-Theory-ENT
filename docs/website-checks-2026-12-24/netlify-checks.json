@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-24",
+  "scope": "Public deployment metadata only. Build hooks cannot establish service operation. 21YunBox 1.1.1 emits a retirement notice only.",
+  "deploys": [
+    {
+      "deploy_id": "6b2d39de341bf2fffbc97897",
+      "published": "2026-12-24T15:27:55.813Z",
+      "source": "f2ad9a32491c09539bbba8de2f58c9feed353b85",
+      "branch": "main",
+      "context": "production",
+      "deploy_state": "ready",
+      "plugin_state": "failed_plugin",
+      "runs": [
+        {
+          "package": "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn",
+          "version": "1.0.7",
+          "state": "failed_plugin",
+          "reporting_event": "onSuccess"
+        },
+        {
+          "package": "@netlify/angular-runtime",
+          "version": "4.0.0",
+          "state": "success",
+          "reporting_event": "onEnd"
+        },
+        {
+          "package": "@netlify/plugin-emails",
+          "version": "2.0.1",
+          "state": "success",
+          "reporting_event": "onBuild"
+        },
+        {
+          "package": "@netlify/plugin-lighthouse",
+          "version": "6.0.1",
+          "state": "success",
+          "reporting_event": "onSuccess"
+        },
+        {
+          "package": "baseline-buildhooks",
+          "version": "0.0.0-ycakr",
+          "state": "success",
+          "reporting_event": "onPreBuild"
+        },
+        {
+          "package": "neon-buildhooks",
+          "version": "0.0.0-ejqc1",
+          "state": "success",
+          "reporting_event": "onPreBuild"
+        },
+        {
+          "package": "netlify-plugin-html-validate",
+          "version": "1.0.0",
+          "state": "success",
+          "reporting_event": "onPostBuild"
+        }
+      ]
+    },
+    {
+      "deploy_id": "6b2d3b41d33683438c02fff2",
+      "published": "2026-12-24T15:33:50.332Z",
+      "source": "4edbc132bd156dc800f6c5a0f64f089d6007fe05",
+      "branch": "main",
+      "context": "production",
+      "deploy_state": "ready",
+      "plugin_state": "failed_plugin",
+      "runs": [
+        {
+          "package": "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn",
+          "version": "1.0.7",
+          "state": "failed_plugin",
+          "reporting_event": "onSuccess"
+        },
+        {
+          "package": "@netlify/angular-runtime",
+          "version": "4.0.0",
+          "state": "success",
+          "reporting_event": "onEnd"
+        },
+        {
+          "package": "@netlify/plugin-emails",
+          "version": "2.0.1",
+          "state": "success",
+          "reporting_event": "onBuild"
+        },
+        {
+          "package": "@netlify/plugin-lighthouse",
+          "version": "6.0.1",
+          "state": "success",
+          "reporting_event": "onSuccess"
+        },
+        {
+          "package": "baseline-buildhooks",
+          "version": "0.0.0-ycakr",
+          "state": "success",
+          "reporting_event": "onPreBuild"
+        },
+        {
+          "package": "neon-buildhooks",
+          "version": "0.0.0-ejqc1",
+          "state": "success",
+          "reporting_event": "onPreBuild"
+        },
+        {
+          "package": "netlify-plugin-html-validate",
+          "version": "1.0.0",
+          "state": "success",
+          "reporting_event": "onPostBuild"
+        }
+      ]
+    },
+    {
+      "deploy_id": "6b2d3c1dd2e8fdf011e4628b",
+      "published": "2026-12-24T15:37:41.933Z",
+      "source": "82c5dfc36b1475640317e4bb4d142c4843fce635",
+      "branch": "main",
+      "context": "production",
+      "deploy_state": "ready",
+      "plugin_state": "success",
+      "runs": [
+        {
+          "package": "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn",
+          "version": "1.1.1",
+          "state": "success",
+          "reporting_event": "onSuccess"
+        },
+        {
+          "package": "@netlify/angular-runtime",
+          "version": "4.0.0",
+          "state": "success",
+          "reporting_event": "onEnd"
+        },
+        {
+          "package": "@netlify/plugin-emails",
+          "version": "2.0.1",
+          "state": "success",
+          "reporting_event": "onBuild"
+        },
+        {
+          "package": "@netlify/plugin-lighthouse",
+          "version": "6.0.1",
+          "state": "success",
+          "reporting_event": "onSuccess"
+        },
+        {
+          "package": "baseline-buildhooks",
+          "version": "0.0.0-ycakr",
+          "state": "success",
+          "reporting_event": "onPreBuild"
+        },
+        {
+          "package": "neon-buildhooks",
+          "version": "0.0.0-ejqc1",
+          "state": "success",
+          "reporting_event": "onPreBuild"
+        },
+        {
+          "package": "netlify-plugin-html-validate",
+          "version": "1.0.0",
+          "state": "success",
+          "reporting_event": "onPostBuild"
+        }
+      ]
+    }
+  ]
+}

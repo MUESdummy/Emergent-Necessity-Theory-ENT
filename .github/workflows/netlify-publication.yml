@@ -1,0 +1,22 @@
+name: Verify Netlify publication and plugin reports
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ent-production-readback
+  cancel-in-progress: true
+jobs:
+  readback:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts
+      - name: Match production and every hook to the published commit
+        run: python3 -B -u scripts/check_netlify_publication.py "$GITHUB_SHA" --wait 300

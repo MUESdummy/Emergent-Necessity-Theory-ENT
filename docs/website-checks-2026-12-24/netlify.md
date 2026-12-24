@@ -9,3 +9,14 @@
 **Follow-up.** After publication, wait for all plugin runs. Check the package name, version and result as well as the deploy state. The dashboard owner can [disable](https://docs.netlify.com/extend/install-and-use/build-plugins/) the retired build plugin in the project's developer settings. Remove the local pin only after confirming that the UI entry is gone and a later deployment no longer invokes it. No China service can be inferred from a successful notice.
 
 **حدود النتيجة.** أوقف الناشر إضافة الرفع القديمة. تعرض النسخة الأخيرة إشعارًا فقط ولا تنقل الملفات إلى الصين. يبقى التحقق من نشر الموقع مستقلًا عن نتيجة كل إضافة.
+
+## Hosted review
+
+The [successor](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commit/82c5dfc36b1475640317e4bb4d142c4843fce635) reached production at 15:37:41 UTC. The first observation showed a ready deployment with plugin state `none`. A later read returned `success`. The [individual reports](https://api.netlify.com/api/v1/deploys/6b2d3c1dd2e8fdf011e4628b/plugin_runs) confirmed the same seven package names as before. All seven completed successfully, including the 1.1.1 retirement notice. The [three-deploy comparison](netlify-checks.json) preserves both earlier failures. The email, database and other build hooks do not attest to live message delivery or a database recovery test.
+
+The [read-only check](../../scripts/check_netlify_publication.py) matches the domain, branch, production commit and deployment, then checks each package, its status and deployment association. It reads the production ID again afterwards. It accepts the retirement notice or a future removal of that entry. Unexpected inventory, the former uploader and incomplete results require review. It accepted two test inventories and rejected 12 constructed failures. The [workflow](../../.github/workflows/netlify-publication.yml) retries while deployment completes. A newer push supersedes the previous check. The public APIs may become unavailable. A failed observation needs review before attributing a cause.
+
+```sh
+python3 -B scripts/check_netlify_publication.py
+python3 -B scripts/check_netlify_publication.py "$(git rev-parse HEAD)" --wait 300
+```
