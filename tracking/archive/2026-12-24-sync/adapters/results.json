@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "review_date": "2026-12-24",
+  "scope": "Offline adapter rehearsal on synthetic inputs only",
+  "environment": {
+    "platform": "Linux x86_64",
+    "python": "3.12.16",
+    "sqlite": "3.55.0",
+    "packages": {
+      "dvc": "3.67.1",
+      "mlflow-skinny": "3.19.0",
+      "sqlalchemy": "2.1.10",
+      "alembic": "1.20.1",
+      "boto3": "1.45.8",
+      "botocore": "1.45.8"
+    },
+    "postgres": "postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)",
+    "initdb": "initdb (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)",
+    "postgres_debian_package_sha256": "72443dcedfa0bdfa79dafdf414c18498b89929eeee1555e987c87154f3082fea",
+    "adapter_pins_matching": 120
+  },
+  "executions": {
+    "ENT": {
+      "source_commit": "a26b26ed41619ae184454f7fdb4daccd043944c9",
+      "input_sha256": {
+        "tracking/cloud/check_cloud.py": "5a77847af33edb2a9d8d496726bf100ed2f4e37edf24eeccb002b6e52e06925b",
+        "tracking/cloud/runner.py": "da6f281c1d501678eeff6c1e7f1a5a203259f00a9ffb41675f678ef3f2972422",
+        "tracking/cloud/example.json": "2b6ec99f4057490578fedeecfb1decec4c39a65ef2971e2c53766efb8e9249dc",
+        "tracking/postgres/append.sql": "45ee8541aac4ba311e328a7592ee34deca8ada0ceebb2634483b9ebafbb4ec4e",
+        "tracking/postgres/schema.sql": "9e8cd6aa18f4d7463712e61a1bdbcd4d0bd7fbd39b03ccee2f11ded98e2aaefa",
+        "tracking/postgres/test_postgres.py": "818b3cb442e071f170ec779c7ab5a3f125159fe7e21e844413613735484aa935",
+        "tracking/runs/check_adapters.py": "a94d94b03c52ae12890e2e8ff77dbd2ab74b62a825316796c0e348c961e5e3b1",
+        "tracking/runs/ledger.py": "50ce0692aec219c16299b8af4170b2d4608c70bded8197f5548b2855aebab84e",
+        "tracking/runs/test_ledger.py": "d2da622ddc308b0f0bde45a6706628405fd636873196ae68dd3afa55a508683d",
+        "tracking/runs/optional-requirements.txt": "6a742dcd944db22ba3be258076a547e1d4de47ce0870010c3af0f722a3f8f493",
+        "tracking/runs/synthetic.py": "8ca8c4c528d163015e72b8a2f6f5b908a1d2da3526f615cf450a19ef870e4e20"
+      },
+      "aws_stub_tests_passed": [
+        "test_locked_write",
+        "test_queue",
+        "test_redaction",
+        "test_stop_unsafe"
+      ],
+      "ledger_tests_passed": [
+        "test_digest_boundaries",
+        "test_mock_dvc_failure_is_visible",
+        "test_mock_mlflow_stays_local",
+        "test_no_ambiguous_spec",
+        "test_no_repeated_check",
+        "test_reject_unsafe_input",
+        "test_roundtrip",
+        "test_still_preserves_failed_or_incomplete_review",
+        "test_undeclared_changes"
+      ],
+      "postgres_local_csv_recovery": "pass",
+      "dvc_checkout_and_mlflow_readback_passed": [
+        "ENT",
+        "SERI",
+        "Necessity"
+      ]
+    },
+    "SERI": {
+      "source_commit": "469395358a03dc65543a5f0d34a77342b8b56096",
+      "input_sha256": {
+        "tracking/cloud/check_cloud.py": "5a77847af33edb2a9d8d496726bf100ed2f4e37edf24eeccb002b6e52e06925b",
+        "tracking/cloud/runner.py": "da6f281c1d501678eeff6c1e7f1a5a203259f00a9ffb41675f678ef3f2972422",
+        "tracking/cloud/example.json": "2b6ec99f4057490578fedeecfb1decec4c39a65ef2971e2c53766efb8e9249dc",
+        "tracking/postgres/append.sql": "45ee8541aac4ba311e328a7592ee34deca8ada0ceebb2634483b9ebafbb4ec4e",
+        "tracking/postgres/schema.sql": "9e8cd6aa18f4d7463712e61a1bdbcd4d0bd7fbd39b03ccee2f11ded98e2aaefa",
+        "tracking/postgres/test_postgres.py": "818b3cb442e071f170ec779c7ab5a3f125159fe7e21e844413613735484aa935",
+        "tracking/runs/check_adapters.py": "a94d94b03c52ae12890e2e8ff77dbd2ab74b62a825316796c0e348c961e5e3b1",
+        "tracking/runs/ledger.py": "40f3518bbbb9b4b39a169232c3d5e5e834437554cd49caa6f844398e405292e2",
+        "tracking/runs/test_ledger.py": "58e1b0390811c37d8dc481a149f600425b5a9f0c7a241c7e7c7b84714ab5a354",
+        "tracking/runs/optional-requirements.txt": "6a742dcd944db22ba3be258076a547e1d4de47ce0870010c3af0f722a3f8f493",
+        "tracking/runs/synthetic.py": "8ca8c4c528d163015e72b8a2f6f5b908a1d2da3526f615cf450a19ef870e4e20"
+      },
+      "aws_stub_tests_passed": [
+        "test_locked_write",
+        "test_queue",
+        "test_redaction",
+        "test_stop_unsafe"
+      ],
+      "ledger_tests_passed": [
+        "test_mock_dvc_failure_is_visible",
+        "test_mock_mlflow_stays_local",
+        "test_no_ambiguous_spec",
+        "test_no_repeated_check",
+        "test_reject_unsafe_input",
+        "test_roundtrip",
+        "test_still_preserves_failed_or_incomplete_review",
+        "test_undeclared_changes"
+      ],
+      "postgres_local_csv_recovery": "pass",
+      "dvc_checkout_and_mlflow_readback_passed": [
+        "ENT",
+        "SERI",
+        "Necessity"
+      ]
+    }
+  },
+  "distinct_input_paths": [
+    "tracking/runs/ledger.py",
+    "tracking/runs/test_ledger.py"
+  ],
+  "cross_check": {
+    "comparisons": 18,
+    "sha256_of_json_rows": "68cd11926bf5ed2b7715c0b6b9d12750ad1b8a88f026c33d7c7baf005fe71550",
+    "lengths": [
+      0,
+      1,
+      262143,
+      262144,
+      262145,
+      524289
+    ],
+    "project_labels": [
+      "ENT",
+      "SERI",
+      "Necessity"
+    ],
+    "receipt_differences": 0,
+    "replayed_twice": true
+  },
+  "helpers_sha256": {
+    "offline.py": "a96bf314009faeea528c3ddfe8a489befc5e5a56c3548ccaf54877e88cc44caf",
+    "compare_receipts.py": "04d7473ff014e0fe343337845236c1c7bb85921c28f799aec81a0c4a67a794dc"
+  },
+  "isolation": {
+    "clean_environment": true,
+    "temporary_home": true,
+    "non_unix_socket_creation": "denied",
+    "ipv4_and_ipv6_negative_controls": "pass",
+    "live_aws_calls": 0,
+    "production_databases_accessed": 0,
+    "real_research_data_uploaded": false
+  },
+  "limits": [
+    "No live cloud permissions, resources, retention, notifications or failover verified.",
+    "Repeated checks on shared software are not independent scientific confirmations.",
+    "No model call, threshold adjustment or scientific inference."
+  ]
+}
