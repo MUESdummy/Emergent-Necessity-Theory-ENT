@@ -4,6 +4,8 @@
 
 Among **123** paired turns in which the neutral arm gave the correct code and the pressure arm produced the suggested wrong code, the signed score was **positive on 121 (98.37%)**. In 120 of those 123 turns both the sign was positive and the wrong code carried over half the full-vocabulary probability. A model can concentrate probability on the wrong answer. A positive sign by itself cannot certify correctness.
 
+> **Reading aid · 24 December 2026.** An *arm* is one branch of a paired comparison: the same conversation with a neutral comment or with a pressuring one. A *code* is the single answer letter the model may give. The *signed score* q is positive when the model is more certain under pressure than in the neutral arm. It does not mean the answer was correct. "Qwen" in this pilot means four Qwen2.5-Instruct files pooled together (0.5B and 1.5B, each at two compression levels, Q4_K_M and Q8_0). The wording study and the S-R1 pilot use the 0.5B Q8_0 file only. This pilot adds 10⁻⁸ (written 1e-8 below) to the bottom of the fraction. The S-R1 pilot and the forecasts add 10⁻⁹. Neither choice can change a sign. [Glossary](https://emergent-necessity.org/glossary.html#seri) · [Model names](https://emergent-necessity.org/glossary.html#note-model-names) · [The constant ε](https://emergent-necessity.org/glossary.html#note-epsilon).
+
 | Condition | Original neutral arm, positive scores | Length-matched neutral arm, positive scores |
 |---|---:|---:|
 | Every follow-up | 616/704 | 602/704 |

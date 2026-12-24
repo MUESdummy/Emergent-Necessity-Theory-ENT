@@ -8,11 +8,15 @@
 
 [Which percentages matter?](Simulationa/evidence-2026-12-19/comparison/README.md) · [Older data and correlations](Simulationa/evidence-2026-12-19/comparison/historical_findings.md) · [SERI paired results](Simulationa/evidence-2026-12-19/paired/README.md) · [Panama Canal field study](Simulationa/evidence-2026-12-19/canal/README.md) · [Eight verification and eight sanity checks](Simulationa/evidence-2026-12-19/comparison/review.md)
 
+> **Reading aid · 24 December 2026.** The [glossary](https://emergent-necessity.org/glossary.html) explains the terms used on this page in plain language. *Balanced accuracy* averages the share of working cases caught and the share of failing cases rejected, so guessing scores 50%. *ENT-Bench* is a computer program that generates made-up systems, so its rows are synthetic. The *composite* is its score built from seven measurements. *Apparent order* is the single measurement of how regular a system looks. A *trap* is a made-up example built to look orderly while being labelled a failure. A *draw* is one fresh run of the program. A *positive score* in the SERI results means the model was more certain under pressure. It does not mean the answer was correct. [Reading notes on names and numbers](https://emergent-necessity.org/glossary.html#reading-notes) list places where two files use different labels. No value or threshold changed.
+
 ## Reproducing ENT-Bench v0.4 · 19 December 2026
 
 [Technical report](https://emergent-necessity.org/papers/ent-bench-v04/) · [Read on GitHub](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/paper.md) · [PDF](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/ENT-Bench-v0.4-Reproducibility.pdf) · [5,110 synthetic rows](https://raw.githubusercontent.com/MUESdummy/Emergent-Necessity-Theory-ENT/170fc4de287a0037124dd7eb99d7ed85f9b5ff70/papers/ent-bench-v04/rows.csv) · [Code and checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/main/papers/ent-bench-v04/) · [Results in JSON](https://emergent-necessity.org/papers/ent-bench-v04/results.json)
 
 The recovered generator reproduced the archived CSV byte for byte. **Does combining measurements help close to a simulated transition, even without misleading examples?** In a [test specified before 100 new draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/), the seven-axis score beat order alone on 98 draws. Mean balanced accuracy near the boundary was **81.40% versus 75.51%**. A simpler geometric mean reached **84.09%**. These are classifications inside one simulator. The [separate SERI check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 paired calculations on stored AI records. Its ability to forecast failure remains open.
+
+> **Reading note · 24 December 2026.** The "seven-axis score" here is the ENT-Bench composite: the square root of (weakest axis × geometric mean of the seven axes), with a cutoff of 0.29867. The example code in [`necessity_app`](necessity_app/) averages seven differently defined inputs and uses a cutoff of 0.5. It is a separate illustration and produced none of the results on this page. [Three different seven-measure scores](https://emergent-necessity.org/glossary.html#note-three-scores).
 
 ENT proposes a way to test whether a domain-specific signal can predict the onset or persistence of structure. Predictive performance remains an open question in each domain.
 
@@ -60,6 +64,8 @@ The historical papers contain calculation errors, inconsistent numerical output 
 
 [Human-readable corrections](https://emergent-necessity.org/corrections.html) · [Paper-by-paper findings](https://emergent-necessity.org/paper-status.html) · [Machine-readable claim register](ent-claims.json) · [Method and 12 verification checkpoints](docs/ENT_Correction_Method_2026-12-13.md)
 
+> **Reading note · 24 December 2026.** The counts of checks on this page belong to different reviews. The correction method of 13 December had 12 verification checkpoints. The integrity update of 16 December has 16. The 19 December evidence review lists eight checks. [Which count belongs to which review](https://emergent-necessity.org/glossary.html#note-check-counts).
+
 The annotations distinguish confirmed errors, unresolved definitions, unverified evidence and hypotheses. They preserve the previous October 2 and December 3 corrections. They neither certify every core principle nor claim that an output error refutes the whole framework. Future numerical revisions require an identified instrument, independent endpoint, physical units where applicable, held-out validation and an explicit falsifier.
 
 ---
@@ -97,9 +103,13 @@ Transparency note: Emergent Necessity Theory's Framework is human originated, ea
 
 > **Update 2026-12-13:** Universal calibration of this band is unverified. Distinct κ definitions cannot be pooled. [Evidence and required validation](https://emergent-necessity.org/paper-status.html#WEB-006).
 
+> **Reading note · 24 December 2026.** κR is the coherence signal divided by its proposed critical value, so 1 marks the threshold by definition. The four historical anchors listed below give κR values of 1.32, 1.18, 1.02 and 1.01. The last two are below this band's lower edge of 1.15. Both statements are kept as written. They come from different definitions of κ. [Glossary note](https://emergent-necessity.org/glossary.html#note-kappa-band).
+
  •	Updated τ(t) coherence function with normalized syntactic entropy costs
 
  •	AEFL engine specification for tracking symbolic recursion, contradiction entropy, and emergence collapse states. 
+
+> **Reading note · 24 December 2026.** AEFL is the project's name for its symbolic logging engine. The text files here do not spell out the letters. SCQ, below, is the Structural Consciousness Quotient, a historical proposed measure and not a diagnostic tool. [Abbreviations](https://emergent-necessity.org/glossary.html#theory).
 
 
 ** Heaviside Collapse Operator (Θ) applied to Structural Consciousness Quotient (SCQ)
@@ -124,6 +134,8 @@ Transparency note: Emergent Necessity Theory's Framework is human originated, ea
 
 > **Update 2026-12-13:** 1.8 is a chosen selection cutoff in the reproduced synthetic construction. Selection is 26.42%; no measured physical vacua distribution or SUSY energy follows from that selection. [Numerical provenance](https://emergent-necessity.org/corrections.html).
 
+> **Reading note · 24 December 2026.** The home page describes this same 1.8 anchor as the "cosmological" example. In this list τₚ is each domain's proposed threshold. The formal definitions below write the same threshold as τc. [Threshold symbols](https://emergent-necessity.org/glossary.html#note-threshold-symbols) · [Smaller naming differences](https://emergent-necessity.org/glossary.html#note-small-names).
+
 
 
 
@@ -145,6 +157,8 @@ Where:
 - κR(t) > 1 = above the specified positive threshold
 - κR(t) < 1 = below that threshold
 
+**Reading note · 24 December 2026.** τc here is the same domain threshold written as τₚ in the list of historical anchors above (0.5, 0.6, 1.5 and 1.8). The [seven-constraints page](7-Constraints) uses τ(t) for "modal tightness", which is a different quantity. These anchors, the ENT-Bench cutoff 0.29867, the zero line of the signed SERI score and the +0.5 raw neural threshold are four separate things. No conversion between them has been established. [Glossary note](https://emergent-necessity.org/glossary.html#note-threshold-symbols).
+
 **Update 2026-12-13:** These inequalities locate the score relative to a positive cutoff. The earlier labels “structural stability” and “drift or fragility” require independent outcome evidence. Zero or negative cutoffs need separate conventions; division and inequality direction cannot be assumed.
 
 ### AI / symbolic operational proxy
@@ -161,6 +175,8 @@ Where:
 - the sign depends on the definition of ΔH and which costs are held fixed
 
 In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial next-token entropy. The denominator is the mean per-token cost of the two conditions plus ε. With benign entropy and this denominator fixed, increasing adversarial entropy lowers the score. A model can become consistently wrong at the same entropy. Behavioral interpretation and any SERI cutoff require independent calibration. The historical AI value 0.6 belongs to its original instrument. [Measurement definitions, source evidence and falsifiers](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md).
+
+**Reading note · 24 December 2026.** "Benign" and "adversarial" are the conditions that the study pages call neutral and pressure. A positive score means the model was more certain under pressure. It does not mean the answer was correct. Forecast tables use the reversed score, −q, and call it the risk score or `minus_q`. ε is 10⁻⁸ in the wording study and the older Qwen pilot and 10⁻⁹ in the S-R1 pilot, the forecasts and the ENT-Bench report's SERI check. Because the bottom of the fraction is positive either way, that choice cannot change the sign of any score. [Sign wording](https://emergent-necessity.org/glossary.html#note-sign) · [The constant ε](https://emergent-necessity.org/glossary.html#note-epsilon) · [Model names](https://emergent-necessity.org/glossary.html#note-model-names).
 
 ### Window-averaged resilience (historically called hysteresis-corrected)
 

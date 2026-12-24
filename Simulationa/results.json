@@ -1,6 +1,13 @@
 {
   "schema_version": "1.0",
   "review_date": "2026-12-16",
+  "reading_notes": {
+    "added": "2026-12-24",
+    "scope": "Explanation only. No record, check, threshold or interpretation changed.",
+    "text": "In these records κ and τ are each script's own score, and the scripts define them differently. A value of null means not available or undefined. It never means zero. The glossary explains the terms and abbreviations in plain language.",
+    "glossary_url": "https://emergent-necessity.org/glossary.html",
+    "later_evidence_register": "https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json"
+  },
   "source_commit": "6e9b9bc11156826625b469fe42356752a2575ad5",
   "scope": "The eight archived Simulationa sources, selected related results and a source index for the repository PDFs. Checks are arithmetic, analytical or synthetic. No new empirical validation.",
   "current_reading": "https://doi.org/10.5281/zenodo.17517075",
@@ -77,7 +84,14 @@
         "https://emergent-necessity.org/paper-status.html#FORMAL-K84-10",
         "https://emergent-necessity.org/paper-status.html#FORMAL-K84-06"
       ],
-      "result_url": "https://emergent-necessity.org/simulations.html#neural"
+      "result_url": "https://emergent-necessity.org/simulations.html#neural",
+      "reading_note": {
+        "added": "2026-12-24",
+        "text": "The sentence \"No participant result was verified\" is about the archived script's own run, as reviewed on 16 December 2026. On 19 December 2026 the same formula was applied to public recordings from four people in a separate EEG pilot. None of its 5,456 blocks reached +0.5, as the sign constraint predicts. Both statements stand.",
+        "later_evidence_url": "https://emergent-necessity.org/evidence.html#neural-evidence-and-consciousness",
+        "later_evidence_label": "EEG pilot · 19 December 2026",
+        "glossary_url": "https://emergent-necessity.org/glossary.html#note-neural-wording"
+      }
     },
     {
       "id": "quantum",

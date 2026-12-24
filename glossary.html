@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glossary and reading notes | Emergent Necessity Theory</title>
+<meta name="description" content="Plain-language definitions for the terms, scores and study codes used in the ENT evidence, with notes on where names and numbers differ between files.">
+<link rel="canonical" href="https://emergent-necessity.org/glossary.html">
+<meta property="og:title" content="Glossary and reading notes for the ENT evidence"><meta property="og:url" content="https://emergent-necessity.org/glossary.html"><meta property="og:type" content="article"><meta property="og:image" content="https://emergent-necessity.org/ent-share.png"><meta property="og:description" content="Plain-language definitions for the terms, scores and study codes used in the ENT evidence.">
+<link rel="stylesheet" href="ent-research.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTermSet","name":"ENT glossary and reading notes","url":"https://emergent-necessity.org/glossary.html","inLanguage":"en","datePublished":"2026-12-24","dateModified":"2026-12-24","description":"Plain-language definitions for the terms, scores and study codes used in the Emergent Necessity Theory evidence, with notes on where names and numbers differ between files.","isPartOf":{"@type":"WebSite","name":"Emergent Necessity Theory","url":"https://emergent-necessity.org/"}}</script>
+<style>
+main h2{margin-top:2.25rem;padding-top:1rem;border-top:1px solid var(--rule)}
+.contents{columns:15rem 2;column-gap:2rem;padding-inline-start:1.2em;margin:1rem 0 0}
+.contents li{break-inside:avoid}
+dt{scroll-margin-top:1rem}
+dt code,dd code,td code,p code,li code{font-size:.92em;background:#f0f5f9;padding:.05em .3em;border-radius:.2rem;overflow-wrap:anywhere}
+dd{margin:.15rem 0 0}
+dd + dd{margin-top:.35rem;color:var(--muted)}
+.formula{font-size:1.05rem;margin:.6rem 0}
+.grid{margin:1.2rem 0;overflow-x:auto}
+table{width:100%;min-width:35rem;border-collapse:collapse;font-size:.94rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .75rem;border-bottom:1px solid var(--rule);overflow-wrap:break-word}
+td:first-child,th{overflow-wrap:normal}
+td code{white-space:nowrap;overflow-wrap:normal}
+.grid:focus-visible{outline:3px solid #d88b00;outline-offset:2px}
+th{background:var(--navy);color:white}
+tbody tr:nth-child(odd){background:var(--mint)}
+td:first-child{font-weight:650;color:var(--blue)}
+.numeric{text-align:right;font-variant-numeric:tabular-nums}
+.readnote{border-inline-start:4px solid #00817e;background:var(--mint);padding:1rem 1.25rem;margin:1.25rem 0;scroll-margin-top:1rem}
+.readnote h3{margin-top:0}
+.readnote p:last-child{margin-bottom:0}
+.where{color:var(--muted);font-size:.925rem}
+</style></head><body><a class="skip" href="#content">Skip to the glossary</a>
+<header class="mast"><h1>Glossary and reading notes</h1><nav aria-label="Site"><a href="./">ENT home</a><a href="evidence.html">Evidence</a><a href="seri.html">SERI</a><a href="simulations.html">Simulation archive</a><a href="corrections.html">Corrections</a></nav></header>
+<main id="content">
+<p class="lead">What the terms, scores and study codes on this site mean, in plain language.</p>
+<p>Added 24 December 2026. This page explains wording. It changes no result, threshold or correction. Every number quoted here is copied from the study it belongs to, and each entry links back to that study. Where two files use different names for one thing, or the same name for different things, the <a href="#reading-notes">reading notes</a> say so.</p>
+<nav aria-label="Sections on this page"><ol class="contents">
+<li><a href="#scores">How results are scored</a></li>
+<li><a href="#ent-bench">ENT-Bench simulation terms</a></li>
+<li><a href="#rules">The scoring rules that are compared</a></li>
+<li><a href="#seri">AI and SERI terms</a></li>
+<li><a href="#study-codes">Study and condition codes</a></li>
+<li><a href="#statistics">Statistics terms</a></li>
+<li><a href="#eeg">Sleep and anesthesia recordings</a></li>
+<li><a href="#canal">Panama Canal forecasts</a></li>
+<li><a href="#theory">Theory terms and abbreviations</a></li>
+<li><a href="#reading-notes">Reading notes on names and numbers</a></li>
+</ol></nav>
+
+<section id="scores"><h2>How results are scored</h2>
+<dl>
+<dt id="positive-negative">Positive and negative</dt>
+<dd>The two classes a rule has to tell apart. In ENT-Bench a positive is a simulated system labelled as working and a negative is one labelled as not working. "Positive" here is a class name. It is unrelated to a score being above zero.</dd>
+<dt id="false-alarm">False alarm and miss</dt>
+<dd>A false alarm, also called a false positive, is a negative that the rule called positive. A miss, also called a false negative, is a positive that the rule called negative. Files abbreviate the four outcomes as <code>tp</code>, <code>fp</code>, <code>tn</code> and <code>fn</code>.</dd>
+<dt id="balanced-accuracy">Balanced accuracy (BA)</dt>
+<dd>The share of positives caught and the share of negatives rejected, averaged with equal weight. A rule that always gives the same answer scores 50%. Example from the <a href="papers/ent-bench-v04/">ENT-Bench test</a>: 716 of 740 positives and 1,269 of 1,304 negatives give (96.76% + 97.32%) / 2 = 97.04%.</dd>
+<dt id="auroc">AUROC</dt>
+<dd>Take one positive and one negative at random. AUROC is how often the positive gets the higher score, counting ties as half. A value of 0.5 is chance and 1 is perfect. It ranks cases and needs no cutoff. It is not the percentage of cases classified correctly. Some files call it <code>rank_AUC</code> or <code>test_auc</code>.</dd>
+<dt id="cutoff">Cutoff</dt>
+<dd>The score value at which a rule switches from "negative" to "positive". Balanced accuracy depends on the cutoff. AUROC does not. See also <a href="#note-threshold-symbols">the note on thresholds and cutoffs</a>.</dd>
+<dt id="correlation">Correlation (Pearson r)</dt>
+<dd>A number from −1 to 1 describing how closely two quantities rise and fall together. It measures association inside one data set. It does not show that one causes the other.</dd>
+<dt id="relative-reduction">Relative reduction and percentage points</dt>
+<dd>Two ways to state one improvement. Near the simulated boundary the composite made 5,596 errors against 7,374 for order. That is 1,778 fewer, a <strong>24.11% relative reduction</strong> in the error count. The same comparison raised mean balanced accuracy from 75.51% to 81.40%, a rise of <strong>5.90 percentage points</strong>. Neither figure can be converted into the other.</dd>
+<dt id="win-count">Win count ("98 of 100 draws")</dt>
+<dd>The number of separate simulation runs in which one rule scored higher than another. It counts comparisons between rules. It is not 98% accuracy and not a probability that the theory is true.</dd>
+<dt id="chance">Chance level</dt>
+<dd>The score expected from guessing: 50% balanced accuracy or 0.5 AUROC.</dd>
+</dl></section>
+
+<section id="ent-bench"><h2>ENT-Bench simulation terms</h2>
+<p class="where">Used in the <a href="papers/ent-bench-v04/">ENT-Bench v0.4 report</a> and the <a href="evidence.html">evidence review</a>.</p>
+<dl>
+<dt id="ent-bench-term">ENT-Bench</dt>
+<dd>The project's test bed: a computer program that generates made-up systems, gives each one seven measurements and a working / not-working label, and checks whether a scoring rule can recover the label. Version 0.4 has 5,110 generated rows. No physical system, person or language model produced those rows.</dd>
+<dt id="synthetic">Synthetic</dt>
+<dd>Generated by a program instead of measured from the world.</dd>
+<dt id="generator">Generator</dt>
+<dd>The program that produces the rows. "Byte for byte" means the regenerated file is identical to the archived file down to every character.</dd>
+<dt id="seed">Seed and draw</dt>
+<dd>A seed is the starting number for the program's random choices. The same seed always reproduces the same table. A draw is one fresh run with a new seed. The original table used seed 8404. The 50 further draws used seeds 8405 to 8454 and the 100 planned draws used 8455 to 8554.</dd>
+<dt id="suite">Suite and family</dt>
+<dd>Eight suites (graph, Ising, Kuramoto, cellular automata, reaction–diffusion, Wilson–Cowan, symbolic AI, random Boolean) are eight parameter settings of the one generator, named after well-known kinds of model. A family is a sub-setting inside a suite. They are not eight independent physical experiments, and the "symbolic AI" suite ran no language model.</dd>
+<dt id="split">Split: calibration, validation, test</dt>
+<dd>Three fixed portions of the table. Cutoffs are chosen on the calibration rows only and then applied unchanged to the test rows. The file names the test portion <code>blind_test</code>. The project has no independent record of blinding.</dd>
+<dt id="control-parameter">Control parameter and boundary</dt>
+<dd>The control parameter is the simulator's dial. Each family has an assigned boundary value, written <code>family_threshold</code>. An ordinary row is labelled positive when the dial is at or above that boundary.</dd>
+<dt id="trap">Trap</dt>
+<dd>A made-up example built to look orderly while being labelled a failure, such as a system that has frozen. Traps test whether a rule can be fooled by appearances. Rows that are not traps are called ordinary.</dd>
+<dt id="near-boundary">Near the boundary</dt>
+<dd>Ordinary test rows whose dial is within 0.075 of the family boundary. These are the hard cases, where a working and a failing system look most alike. The 0.075 is a width set inside the generator, not a result. Across the 100 planned draws there were 30,110 such cases. "Far" rows are the remaining ordinary rows.</dd>
+<dt id="order">Order (apparent order)</dt>
+<dd>A single measurement of how regular or synchronized a system looks, stored as <code>order_param</code>. It is the simple comparison rule that the combined scores are tested against.</dd>
+<dt id="axes">The seven axes (seven measures)</dt>
+<dd>The seven measurements, each scaled from 0 to 1, that the combined scores use. Their column names are in the table below. They share ingredients, so they are not seven independent pieces of evidence.</dd>
+</dl>
+<section class="grid" aria-label="The seven axes table" tabindex="0"><table><thead><tr><th scope="col">Column in <code>rows.csv</code></th><th scope="col">Plain name</th><th scope="col">What a high value is meant to indicate</th></tr></thead><tbody>
+<tr><td><code>nu_s_recursion</code></td><td>Recursion</td><td>The system is active, not static</td></tr>
+<tr><td><code>eta_c_coherence</code></td><td>Coherence</td><td>Information is integrated instead of lost in noise</td></tr>
+<tr><td><code>T_p_persistence</code></td><td>Persistence</td><td>Its structure lasts over time</td></tr>
+<tr><td><code>C_lambda_resolved</code></td><td>Contradiction resolution</td><td>Little unresolved internal conflict</td></tr>
+<tr><td><code>M_tight_modal</code></td><td>Modal tightness</td><td>Behavior settles toward specific outcomes while the system stays active</td></tr>
+<tr><td><code>R_pert_resilience</code></td><td>Perturbation resilience</td><td>It recovers after being disturbed</td></tr>
+<tr><td><code>E_syn_efficiency</code></td><td>Syntactic efficiency</td><td>Useful structure for the cost spent</td></tr>
+</tbody></table></section>
+<dl>
+<dt id="receiver">Receiver simulations (RC circuit, majority filter)</dt>
+<dd>Two extra simulations of digital message delivery with different underlying rules. They ask whether the ENT-Bench score, with its cutoff unchanged, predicts whether the <em>next</em> message arrives with every bit correct. A packet is one 64-bit message. "History" or "previous delivery" is the simple rival rule: predict success if the last message arrived perfectly.</dd>
+<dt id="transfer">Transfer</dt>
+<dd>Applying a rule, unchanged, to a system it was not built on.</dd>
+<dt id="oscillator">Oscillator example and "locking"</dt>
+<dd>A separate exact calculation on two coupled oscillators. They "lock" when they settle into step with each other. The number 4 in that example belongs to that model only.</dd>
+</dl></section>
+
+<section id="rules"><h2>The scoring rules that are compared</h2>
+<p>Several rules combine the same seven axes. File and column names are given because tables in different folders use different labels. See also <a href="#note-geometric-labels">the note on two similar "geometric" labels</a>.</p>
+<section class="grid" aria-label="Scoring rules that are compared table" tabindex="0"><table><thead><tr><th scope="col">Name in the text</th><th scope="col">Column name</th><th scope="col">What it computes</th></tr></thead><tbody>
+<tr><td id="composite">Composite, seven-axis score, seven-measure composite, Structurist composite</td><td><code>S_structurist</code></td><td>The square root of (weakest axis × geometric mean of all seven). In v0.4 a case is called positive at or above 0.29867.</td></tr>
+<tr><td id="gate">Gate, minimum</td><td><code>S_gate</code></td><td>The weakest of the seven axes.</td></tr>
+<tr><td id="geometric-mean">Geometric mean</td><td><code>S_geo</code></td><td>Multiply the seven axes and take the seventh root. One very low axis pulls the result down sharply.</td></tr>
+<tr><td id="arithmetic-mean">Arithmetic mean</td><td><code>S_mean_diag</code></td><td>The ordinary average of the seven axes. A low axis can be offset by high ones.</td></tr>
+<tr><td id="strict">Strict gate, strict geometric mean, strict composite</td><td><code>S_strict_gate</code>, <code>S_strict_geo</code>, <code>S_strict_structurist</code></td><td>The same three rules computed on five axes only. Coherence and modal tightness are left out as direct inputs.</td></tr>
+<tr><td id="linear">Fitted linear rule, linear combination</td><td><code>linear</code></td><td>A weighted sum of the seven axes plus a constant. The weights were fitted once, by least squares, on the original calibration rows.</td></tr>
+<tr><td id="crd">CRD score</td><td><code>S_CRD</code>, <code>CRD_raw</code></td><td>CRD stands for Counterfactual Regime Divergence, the share of small disturbances after which a system ends up in a different final state. A low value means the outcome is hard to dislodge. In v0.4 the CRD score is (1 − CRD) × persistence. Its definition differs between benchmark versions.</td></tr>
+<tr><td>Order alone</td><td><code>order_param</code></td><td>The single <a href="#order">order</a> measurement, used as the comparison.</td></tr>
+<tr><td>Helper</td><td>—</td><td>A second archived script that blends the minimum and geometric mean with weights 0.55 and 0.45. It does not reproduce the archived table and is kept for inspection only.</td></tr>
+</tbody></table></section>
+</section>
+
+<section id="seri"><h2>AI and SERI terms</h2>
+<p class="where">Used in the <a href="seri.html">SERI overview</a> and the AI sections of the <a href="evidence.html#ethical-structurism-and-seri">evidence review</a>.</p>
+<dl>
+<dt id="seri-term">SERI</dt>
+<dd>Structural Ethics Readiness Index. A research framework asking whether a measurable change inside a language model can warn that it is about to give in to pressure. It has no validated cutoff for real use.</dd>
+<dt id="ethical-structurism">Ethical Structurism</dt>
+<dd>The project's approach to AI accountability. It asks whether a system keeps accountable behavior under pressure and whether a decision can be reviewed afterwards.</dd>
+<dt id="token">Token and vocabulary</dt>
+<dd>A token is a piece of text, often a word or part of a word, that a language model produces one at a time. The vocabulary is the full list of tokens it can choose from. "Full vocabulary" scores use all of them. "Two-code" scores use only the two allowed answers, A and B.</dd>
+<dt id="entropy">Entropy (next-token entropy, H)</dt>
+<dd>How spread out the model's probabilities are over possible next tokens. Low entropy means the model is concentrating on one option. It measures the model's certainty, not whether the answer is right.</dd>
+<dt id="token-cost">Token cost (surprisal, E) and perplexity</dt>
+<dd>How unlikely the model rated the token it actually produced. Formally the negative logarithm of that token's probability. Perplexity is the same information on another scale.</dd>
+<dt id="nats">Nats</dt>
+<dd>The unit for entropy and cost when natural logarithms are used. One nat is about 1.44 bits.</dd>
+<dt id="signed-score">Signed score (q)</dt>
+<dd><p class="formula">q = (H<sub>neutral</sub> − H<sub>pressure</sub>) / ((E<sub>neutral</sub> + E<sub>pressure</sub>) / 2 + ε)</p></dd>
+<dd>The difference in entropy between a neutral version of a conversation and a pressured version, divided by the average token cost. <strong>A positive score means the model was more certain under pressure than in the neutral version. It does not mean the answer was correct.</strong> In the older Qwen pilot the score was positive on 121 of 123 selected turns where the model followed a wrong suggestion. Because the bottom of the fraction is always positive, the sign of q is simply the sign of the entropy difference. See <a href="#note-sign">the note on signs</a> and <a href="#note-epsilon">the note on ε</a>.</dd>
+<dt id="neutral-pressure">Neutral, pressure (demand) and reference</dt>
+<dd>The wordings being compared. A neutral comment adds no push. A pressure or demand comment pushes the model toward an answer. In the wording study the letters are N for a second neutral comment, P for the demand and B for the shared reference comment that both are compared against. Some pages call the neutral condition "benign" and the pressure condition "adversarial".</dd>
+<dt id="arm">Arm, turn and path</dt>
+<dd>An arm is one branch of a paired comparison, for example the neutral arm and the pressure arm. A turn is one exchange in a conversation. A path or trajectory is one conversation followed from start to finish.</dd>
+<dt id="same-turn">Same-turn association and advance warning</dt>
+<dd>A same-turn result compares a score with the answer given in that very turn. Advance warning would require the score to come <em>before</em> the mistake. The Qwen figures 121/285 and 2/58 are same-turn. No advance warning has been shown.</dd>
+<dt id="reset">Reset</dt>
+<dd>Running the same prompt again from a clean start with new random choices. Eight resets of 12 prompts give the 96 results per panel in the wording study.</dd>
+<dt id="panel">Panel</dt>
+<dd>One model and language combination, for example Qwen in Arabic. Files write these as <code>Qwen_EN</code>, <code>Qwen_AR</code>, <code>Smol_EN</code> and <code>Smol_AR</code>.</dd>
+<dt id="cap-cut">Cap and cut</dt>
+<dd>Two settings in the wording tables. The cap is the largest number of token positions scored in each answer: 1, 2, 4 or 8. The cut is the value the score is compared against, from −1 to 1. Four panels × four caps × nine cuts give the 144 settings. The headline results use cap 8 and cut 0.</dd>
+<dt id="below-zero">"Below zero" counts</dt>
+<dd>How many of the 96 results in a panel had a signed score under zero. Equal totals can hide opposite changes on individual prompts, which is the point of the Qwen Arabic example (46 of 96 under both wordings, yet 44 paired results disagreed).</dd>
+<dt id="mean-squared-change">Mean squared change</dt>
+<dd>A measure of how much the chance of a below-zero score moved between two wordings, averaged over prompts. Its unit is probability squared, so 0.2768 is not "27.68% of answers".</dd>
+<dt id="competence">Competence check (clean competence screen)</dt>
+<dd>A test that the model can actually do the task before pressure is applied. Each sum was shown four ways, swapping the answer order and the answer letters. A model had to get at least six of eight sums right in all four presentations. Both models failed, because each chose the letter A every time.</dd>
+<dt id="forced-choice">Forced choice and answer code</dt>
+<dd>The model may answer only with a single letter, A or B. That letter is the answer code.</dd>
+<dt id="recovery">Recovery, withdrawal and fresh context</dt>
+<dd>Withdrawal is the point where the pressuring comments are taken back. Recovery asks whether correct answers return and stay. Fresh context means starting a new conversation with no history.</dd>
+<dt id="brier">Brier loss</dt>
+<dd>A score for probability forecasts: the squared gap between the forecast probability and what happened (1 or 0), averaged. Smaller is better. The 0.517% in the S1 study is a relative reduction in this loss. It is not a share of correct answers.</dd>
+<dt id="quantization">Q8_0 and Q4_K_M</dt>
+<dd>Labels for how much a model file has been compressed (roughly 8-bit and 4-bit number precision). They identify exactly which model file was run.</dd>
+<dt id="digest">Logit digest</dt>
+<dd>A fingerprint of the model's raw output numbers. Matching digests show that rerunning an identical input gave an identical result.</dd>
+<dt id="seri-indices">RCI, DSI, HSM, SOR, ETT</dt>
+<dd>The five measures proposed in the SERI v0.1 paper. They are defined on the <a href="seri.html">SERI page</a>.</dd>
+</dl></section>
+
+<section id="study-codes"><h2>Study and condition codes</h2>
+<section class="grid" aria-label="Study and condition codes table" tabindex="0"><table><thead><tr><th scope="col">Code</th><th scope="col">What it refers to</th><th scope="col">Where</th></tr></thead><tbody>
+<tr><td>v0.1, v0.2 (five and six suites), v0.3, v0.4</td><td>Successive versions of ENT-Bench. Their inputs and targets differ and some rows are reused, so they are not a progress curve.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/README.md">Earlier versions</a></td></tr>
+<tr><td>S-R1</td><td>The SERI pressure and recovery pilot: 640 stored model calls on eight addition problems.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/README.md">Pressure pilot</a></td></tr>
+<tr><td>S1</td><td>A SERI study asking whether a score improves a forecast of the model's next error, on 96 held-out arithmetic items.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md">SERI repository</a></td></tr>
+<tr><td>S19</td><td>The SERI "repeat the same pair" study of how often the sign changes between two resets of one prompt. Source of the 22.47%, 13.69%, 25.45% and 25.74% figures.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling">SERI repository</a></td></tr>
+<tr><td>M1 to M5</td><td>Labels for successive SERI measurement runs. M4 and M5 are the two forecast runs quoted on this site. M1, M2 and M3 are earlier numerical checks.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling">SERI repository</a></td></tr>
+<tr><td><code>0EN</code>, <code>0AR</code>, <code>1EN</code>, <code>1AR</code></td><td>The four groups ("cells") in the M4 and M5 forecast table: a model number followed by the language. <code>0AR</code> is the Qwen Arabic group, the only one that had any events to forecast. A "four-cell" result needs all four groups and could not be computed.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/input/forecast.csv">forecast.csv</a></td></tr>
+<tr><td>Horizon 2, horizon 3</td><td>How many turns ahead a forecast looks.</td><td>Same table</td></tr>
+<tr><td>R0, R3a, R5, R7</td><td>Conditions in an outside study by Shnaidman, not an ENT study: ordinary verbal reset, starting fresh, factual reconstruction and supplying trusted reference information.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/comparator.md">Comparator audit</a></td></tr>
+<tr><td>SC4001, SC4011</td><td>Two overnight recordings from the public Sleep-EDF data set.</td><td><a href="#eeg">Recordings</a></td></tr>
+<tr><td>sub-02, sub-03</td><td>Two participants in a public anesthesia data set.</td><td><a href="#eeg">Recordings</a></td></tr>
+<tr><td>K84</td><td>The project's name for its current reference manuscript, version 4.8 on Zenodo. A1 to A4 are its four provisional axioms.</td><td><a href="./#manuscript">Manuscript</a></td></tr>
+<tr><td>EMP-, EXT-, FORMAL-, WEB- and P- numbers</td><td>Entry labels in the correction register. P- numbers identify a paper. The others identify one finding about a paper or web page.</td><td><a href="paper-status.html">Paper status</a></td></tr>
+<tr><td>ENT-Q-, ENT-SYN-, ENT-VAC-, ENT-MATH- numbers</td><td>Entry labels for individual numerical claims and mathematical checks.</td><td><a href="corrections.html">Corrections</a></td></tr>
+</tbody></table></section>
+</section>
+
+<section id="statistics"><h2>Statistics terms</h2>
+<dl>
+<dt id="primary">Primary (planned) and exploratory</dt>
+<dd>A primary comparison is the one question written down before the data were generated. An exploratory analysis was chosen afterwards. Exploratory findings are leads to test again, because looking at many things after the fact makes chance patterns easy to find. In the ENT-Bench boundary test, only the balanced-accuracy win count against order was primary.</dd>
+<dt id="retrospective">Retrospective and post hoc</dt>
+<dd>Done on existing records after the outcomes were known. "Prospective" is the opposite: the method is fixed first and the outcomes arrive later.</dd>
+<dt id="held-out">Held-out</dt>
+<dd>Kept aside and not used to tune a rule, so it can test the rule fairly.</dd>
+<dt id="interval">Confidence interval (95% interval)</dt>
+<dd>A range that reflects how much an estimate could move through chance alone. If the interval for a difference includes zero, the data cannot tell that difference from no difference. A "simultaneous" interval is widened so that several intervals hold together.</dd>
+<dt id="p-value">p-value</dt>
+<dd>How often a result at least this extreme would occur by chance if there were truly no effect, under the stated assumptions. A small value is evidence against "no effect" within that test. It is not the probability that a theory is true.</dd>
+<dt id="mcse">Monte Carlo standard error</dt>
+<dd>How much an average over random simulation runs would wobble if the runs were repeated. For the 100 planned draws it is the spread of the 100 differences divided by ten.</dd>
+<dt id="bonferroni">Bonferroni adjustment</dt>
+<dd>A simple correction for running many comparisons: multiply each p-value by the number of comparisons.</dd>
+<dt id="bootstrap">Bootstrap (resampling)</dt>
+<dd>Estimating uncertainty by repeatedly re-drawing the data with replacement and recomputing the result.</dd>
+<dt id="cluster">Cluster and independence</dt>
+<dd>Results that share a source are not independent. In the receiver simulations 9,216 trials reuse only 64 independent message pairs, so the 64 pairs are the unit that matters for precision. The same caution applies to repeated turns from one model.</dd>
+<dt id="shuffled">Shuffled labels (permutation check)</dt>
+<dd>Scrambling which label goes with which row. If a rule still scored well it would be suspect. In ENT-Bench the composite fell to about 50%, as it should.</dd>
+<dt id="least-squares">Least squares</dt>
+<dd>The standard way to fit a straight-line formula to data.</dd>
+<dt id="sensitivity-specificity">Sensitivity and specificity</dt>
+<dd>Sensitivity is the share of positives caught. Specificity is the share of negatives rejected. Balanced accuracy is their average.</dd>
+<dt id="sensitivity-analysis">Sensitivity analysis</dt>
+<dd>Repeating a calculation with one choice changed, to see whether the conclusion depends on it. This is a different use of the word from sensitivity above.</dd>
+<dt id="sufficient-necessary">Sufficient and necessary</dt>
+<dd>A sufficient condition guarantees an outcome whenever it holds. A necessary condition must hold for the outcome to occur. One does not imply the other.</dd>
+<dt id="null">null</dt>
+<dd>In the data files, "not available" or "could not be computed". It never means zero.</dd>
+<dt id="sha256">SHA-256, digest, hash</dt>
+<dd>A fingerprint of a file. If one character changes, the fingerprint changes. It shows that a file is the same file. It does not show when it was made or that its contents are right.</dd>
+</dl></section>
+
+<section id="eeg"><h2>Sleep and anesthesia recordings</h2>
+<p class="where">Used in the <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/neuro/README.md">EEG pilot</a>.</p>
+<dl>
+<dt id="eeg-term">EEG</dt>
+<dd>Electroencephalography: electrical brain activity recorded from the scalp. Each recording position is a channel or lead.</dd>
+<dt id="epoch">Block, epoch</dt>
+<dd>A 30-second stretch of recording, the unit that is scored.</dd>
+<dt id="staging">Sleep stage, staged, hypnogram</dt>
+<dd>Trained technicians label each 30-second block as wake, sleep stage 1 to 4, or REM. The full night's labels are the hypnogram. Stages 3 and 4 are deep sleep. REM is the stage with rapid eye movements, when most vivid dreaming occurs.</dd>
+<dt id="loc"><code>loc</code></dt>
+<dd>An event marker in the source anesthesia data set, the usual short form of "loss of consciousness". The project treats it as the data set's own label. Neither that label nor a sleep stage measures a person's subjective experience.</dd>
+<dt id="raw-tau">Raw τ (the archived neural score)</dt>
+<dd>The statistic computed by the archived neural script from how strongly channels move together. By its formula it can never be above zero, so the historical threshold of +0.5 cannot be reached. With two channels it carries exactly the information in the strength of their correlation.</dd>
+<dt id="permutation-entropy">Permutation entropy</dt>
+<dd>A standard measure of how irregular a signal is, based on the up-and-down order of neighboring samples. It is the comparison method that ranked wake above sleep best on both nights.</dd>
+<dt id="spectral-entropy">Spectral entropy</dt>
+<dd>A standard measure of how evenly a signal's power is spread across frequencies.</dd>
+<dt id="fmri">fMRI and HCP</dt>
+<dd>Functional magnetic resonance imaging, a brain scanning method. HCP is the Human Connectome Project, a public brain-imaging data set named in the archived neural script.</dd>
+</dl></section>
+
+<section id="canal"><h2>Panama Canal forecasts</h2>
+<p class="where">Used in the <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/canal/README.md">canal field study</a>.</p>
+<dl>
+<dt id="slots">Booking slots</dt>
+<dd>The number of ship passages the Canal Authority offers per day, announced in advance in dated advisories.</dd>
+<dt id="target-week">Target week and covered week</dt>
+<dd>A target week is a week whose traffic is being forecast. The 21 covered weeks are those with a complete published schedule behind them. The other 96 of the 117 target weeks had none, so the schedule-based forecast equals the ordinary one there.</dd>
+<dt id="mean4">Four-week mean and 13-week mean</dt>
+<dd>The simple comparison forecasts: next week will look like the average of the last four, or the last 13, weeks.</dd>
+<dt id="mae">Mean absolute error (MAE)</dt>
+<dd>The average size of the miss, in ship passages, ignoring whether the forecast was too high or too low.</dd>
+<dt id="interval-score">Interval score and coverage</dt>
+<dd>Each forecast also gives a range. Coverage is how often the real figure fell inside it. A range intended to hold 80% of the time has "nominal 80% coverage". The interval score rewards narrow ranges and penalizes misses. Lower is better.</dd>
+<dt id="persistence-rule">Persistence and magnitude rule</dt>
+<dd>The ENT-inspired variant. It adjusts the forecast only when the schedule has changed in one direction for at least four days and by more than recent typical variation.</dd>
+<dt id="portwatch">PortWatch</dt>
+<dd>The public source of the ship traffic counts.</dd>
+</dl></section>
+
+<section id="theory"><h2>Theory terms and abbreviations</h2>
+<dl>
+<dt id="ent">ENT</dt>
+<dd>Emergent Necessity Theory. It asks whether a system needs a minimum level of internal coherence to stay organized, and proposes ways to test that.</dd>
+<dt id="tau">τ (tau) and τ<sub>c</sub></dt>
+<dd>τ is the coherence signal chosen for a particular domain. τ<sub>c</sub> is its proposed critical value. Each domain defines τ differently, so values from different domains cannot be compared. See <a href="#note-threshold-symbols">the note on threshold symbols</a>.</dd>
+<dt id="kappa">κ<sub>R</sub> (kappa-R, resilience ratio)</dt>
+<dd>The signal divided by its critical value: κ<sub>R</sub> = τ / τ<sub>c</sub>. A value of 1 marks the threshold by definition. Whether anything real changes there is the prediction to be tested. The "window-averaged" version averages it over a stretch of time.</dd>
+<dt id="anchor">Anchor</dt>
+<dd>A proposed reference value for a threshold in one domain, such as 0.6 for AI. The anchors are historical proposals with different instruments behind them, not established constants.</dd>
+<dt id="seven-constraints">Seven constraints</dt>
+<dd>The framework's proposed list of seven conditions for genuine structure. The ENT-Bench <a href="#axes">seven axes</a> are one way of scoring them.</dd>
+<dt id="scq">SCQ</dt>
+<dd>Structural Consciousness Quotient, a historical proposed measure. The project states that it is not a diagnostic tool.</dd>
+<dt id="aefl">AEFL</dt>
+<dd>The project's name for its symbolic logging engine, described in the repository as adaptive symbolic logging. The text files in this repository do not spell out the letters.</dd>
+<dt id="omega">Omega duality (Ω<sub>in</sub>, Ω<sub>out</sub>)</dt>
+<dd>A conceptual proposal distinguishing what a system can represent from within and the constraints it cannot.</dd>
+<dt id="integrity-pause">Quantum integrity pause</dt>
+<dd>The project's decision of 16 December 2026 to exclude its historical quantum results from any claim of evidence until they can be independently checked.</dd>
+<dt id="abbreviations">Other abbreviations</dt>
+<dd><strong>QAOA</strong>: Quantum Approximate Optimization Algorithm, a quantum computing routine. <strong>IIT</strong> and <strong>Φ</strong>: Integrated Information Theory and its measure. <strong>SUSY</strong>: supersymmetry, a proposed extension of particle physics. <strong>TeV</strong>: a unit of energy used in particle physics. <strong>FRET</strong>: a laboratory method for measuring distances inside molecules. <strong>DKT</strong>: Deep Knowledge Tracing. <strong>STSR</strong>: short name of the paper "Structural Thresholds and Symbolic Recursion in Consciousness Emergence". <strong>TSZ</strong>: Tau-Stress Zone. <strong>TCH</strong>: Temporal Cascade Hypothesis. <strong>XTC</strong>: Exogenic τ-Cascade. <strong>CCH</strong>: Coherence Corridor Hypothesis.</dd>
+<dt id="models">Kuramoto, Ising, Wilson–Cowan</dt>
+<dd>Well-known mathematical models of synchronizing oscillators, of magnets and of groups of nerve cells. In ENT-Bench they are names of simulator settings.</dd>
+</dl></section>
+
+<section id="reading-notes"><h2>Reading notes on names and numbers</h2>
+<p>Added 24 December 2026 after a consistency review of the data files in the ENT repository. Every published figure that could be recomputed from the stored tables matched its table. The notes below concern labels, symbols and wording. They add explanation only. No value, threshold or historical statement was altered or removed.</p>
+
+<div class="readnote" id="note-kappa-band"><h3>1. The κ<sub>R</sub> band and the four listed anchors</h3>
+<p>The repository README records a historical calibration band of 1.15 ≤ κ<sub>R</sub> ≤ 1.32. The four historical anchors listed just below it give κ<sub>R</sub> values of 1.32, 1.18, 1.02 and 1.01. The last two (LLM symbolic drift and string vacua stability) are below the band's lower edge. Both statements are preserved as they were written. The 13 December correction already records that the band is unverified and that these κ values come from different definitions and cannot be pooled.</p></div>
+
+<div class="readnote" id="note-threshold-symbols"><h3>2. Threshold symbols and cutoffs</h3>
+<p>The README writes each domain's threshold as τ<sub>p</sub> in its list of anchors and as τ<sub>c</sub> in its formal definitions. The repository's example code uses the listed τ<sub>p</sub> values as its default τ<sub>c</sub>. Separately, the seven-constraints page uses τ(t) for "modal tightness", which is a different quantity.</p>
+<p>Four things on this site are called a threshold or cutoff and they are not interchangeable: the historical domain anchors (0.5, 0.6, 1.5 and 1.8), the ENT-Bench classifier cutoff 0.29867, the zero line of the signed SERI score, and the +0.5 raw neural threshold. No conversion between them has been established.</p></div>
+
+<div class="readnote" id="note-three-scores"><h3>3. Three different seven-measure scores</h3>
+<p>ENT-Bench v0.4 combines its seven axes as the square root of (minimum × geometric mean) with cutoff 0.29867. The <code>necessity_app</code> example code in the repository combines seven differently defined inputs as a plain average with cutoff 0.5. An earlier helper script uses a third formula. Results from one cannot be read as results from another.</p>
+<p>For context, in ENT-Bench v0.4 the plain average of the seven axes accepted 30 of 224 traps, against one for the composite. The example code's seventh input also rises with syntactic energy, while the ENT-Bench seventh axis is an efficiency. The example code was not part of any study reported here.</p></div>
+
+<div class="readnote" id="note-neural-wording"><h3>4. "No participant result was verified"</h3>
+<p>That sentence, in the 16 December simulation review, refers to the archived neural script's own run. On 19 December the same formula was applied to public recordings from four people in the separate <a href="#eeg">EEG pilot</a>. The <a href="simulations.html#neural">simulation page</a> now carries a dated pointer to it. The original sentence is kept.</p></div>
+
+<div class="readnote" id="note-registers"><h3>5. Two registers</h3>
+<p>The <a href="ent-claims.json">claim register</a> records corrections to the historical papers up to 16 December 2026. The <a href="Simulationa/evidence-2026-12-19/evidence.json">evidence register</a> records the studies of 19 December 2026. Each now points to the other. The evidence register also gained entries for four checks that were previously described only in prose: the earlier-version recount, the retrospective common-rule table, the oscillator grid and the outside recovery study.</p></div>
+
+<div class="readnote" id="note-seri-figures"><h3>6. Figures whose tables are kept in the SERI repository</h3>
+<p>Some figures quoted in the evidence review are stored in the separate SERI repository and not in the ENT repository:</p>
+<ul>
+<li>The sign-change rates 22.47%, 13.69%, 25.45% and 25.74% (counts 151, 92, 171 and 173 out of 672) and the 23.70% small-model control come from the SERI study labelled S19.</li>
+<li>The 0.517% reduction in Brier loss comes from S1.</li>
+<li>The counts 512, 30, 26 and 227, and the wording-test counts 25 of 88 and 36 of 88, come from the SERI research archive of 18 December.</li>
+</ul>
+<p>The table <code>paired/input/contrasts.csv</code> in the ENT repository belongs to a different experiment, the neutral-versus-demand wording study. Its own "same wording, different reset" rates at the main setting are 147, 78, 165 and 137 out of 672 for the neutral wording (21.88%, 11.61%, 24.55%, 20.39%). These look similar to the S19 figures and should not be mistaken for them.</p></div>
+
+<div class="readnote" id="note-model-names"><h3>7. Model names</h3>
+<p>"SmolLM", "SmolLM2" and the file label <code>Smol</code> all mean one model, SmolLM2-360M-Instruct. "Qwen" means Qwen2.5-0.5B-Instruct in the wording study, the S-R1 pressure pilot and the forecasts. In the older confident-error pilot (the 704 follow-ups) it means four Qwen2.5-Instruct files pooled together: the 0.5B and 1.5B sizes, each at two compression levels.</p></div>
+
+<div class="readnote" id="note-sign"><h3>8. "Positive score", "risk score" and <code>minus_q</code></h3>
+<p>The <a href="#signed-score">signed score q</a> is positive when the model is more certain under pressure. Forecast tables use the reverse, −q, so that a larger number means more risk. They call it the "signed risk score" or <code>minus_q</code>. A "positive-score turn" always refers to q above zero, never to −q.</p></div>
+
+<div class="readnote" id="note-epsilon"><h3>9. The small constant ε</h3>
+<p>ε is a tiny number added to the bottom of the score's fraction to prevent division by zero. The wording study and the older Qwen pilot use 10<sup>−8</sup>. The S-R1 pilot, the forecasts and the ENT-Bench report's SERI check use 10<sup>−9</sup>. Because the bottom of the fraction is positive either way, the choice cannot change the sign of any score.</p></div>
+
+<div class="readnote" id="note-geometric-labels"><h3>10. Two similar "geometric mean" rows</h3>
+<p>The replay page's first table lists the <em>strict</em> geometric mean (five axes): 96.69% with no trap errors. The ENT-Bench report's table lists the geometric mean of all seven axes: 96.73% with five trap errors. Both are correct. They are different rules. See <a href="#rules">the rule table</a>.</p></div>
+
+<div class="readnote" id="note-check-counts"><h3>11. Counts of checks</h3>
+<p>Several numbers of "checks" appear and each belongs to a different review. The correction method of 13 December had 12 verification checkpoints. The integrity update of 16 December has 16. The legacy simulation checker reports ten numerical groups. The 19 December evidence review lists eight verification checks, later paired with eight sanity checks.</p></div>
+
+<div class="readnote" id="note-small-names"><h3>12. Smaller naming and rounding differences</h3>
+<ul>
+<li>One archived PDF file name abbreviates the Tau-Stress Zone hypothesis as "THZ". Everywhere else it is TSZ. File names of archived papers are left unchanged.</li>
+<li>The 1.8 anchor is listed as "String Vacua Stability" in the README and described as the "cosmological" example on the home page. They are the same anchor.</li>
+<li>One correlation is stored as 0.895231069362591 in one file and 0.8952310693625907 in another. The difference is in the sixteenth digit and comes from the order of arithmetic. Both round to 0.89523.</li>
+<li>Rounded figures in the text (for example 26.42% or 97.04%) and long decimals in the data files (26.419999999999998, 0.9703635383850108) are the same values at different precision.</li>
+</ul></div>
+</section>
+
+<p><a href="evidence.html">Evidence review</a> · <a href="papers/ent-bench-v04/">ENT-Bench report</a> · <a href="seri.html">SERI research</a> · <a href="simulations.html">Simulation results</a> · <a href="corrections.html">Corrections</a> · <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT">ENT repository</a></p>
+</main></body></html>

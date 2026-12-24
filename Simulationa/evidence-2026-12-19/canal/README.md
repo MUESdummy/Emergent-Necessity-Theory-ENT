@@ -4,6 +4,8 @@
 
 A schedule published in advance helped predict weekly canal traffic in one historical period. Using the ratio of upcoming to recent booking slots reduced average absolute error by **5.46%** across 117 target weeks and **26.85%** across the 21 with complete schedules. These relative reductions use unrounded errors against the four-week mean. The schedule changed 19 forecasts, improving 12 and worsening seven. The 96 uncovered dates and two unchanged ratios produced ties.
 
+> **Reading aid · 24 December 2026.** *Booking slots* are the ship passages the Canal Authority offers per day, announced in advance. A *target week* is a week whose traffic is being forecast. The 21 *covered weeks* are those with a complete published schedule behind them. *Mean absolute error* is the average size of the miss, in ship passages. Each forecast also gives a range. *Coverage* is how often the real figure fell inside it, and the *interval score* rewards narrow ranges and penalizes misses, so lower is better. *Retrospective* means calculated on existing records after the outcomes were known. [Glossary](https://emergent-necessity.org/glossary.html#canal).
+
 | Forecast | Mean absolute error in passages, 117 weeks | Error, 21 covered weeks | Interval score, 112 weeks | Nominal 80% coverage |
 |---|---:|---:|---:|---:|
 | 13-week mean | 13.22 | 17.84 | 66.58 | 77.68% |

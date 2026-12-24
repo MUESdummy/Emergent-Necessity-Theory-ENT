@@ -21,6 +21,16 @@ The 13 December baseline review covered all 35 unique repository PDFs, 37 file p
 
 Earlier October 2 and December 3 corrections are preserved. Several problems persisted because their qualifications had not reached summaries, tables, wiki pages and archived versions. This release makes the current status explicit beside the source record. It cannot alter immutable archives or guarantee that every search engine or AI retrieves the correction.
 
+## Reading notes · 24 December 2026
+
+This register records corrections to the historical papers up to 16 December 2026. The studies of 19 December 2026 are recorded separately in the evidence register. Neither replaces the other. The glossary explains the terms, symbols and entry labels used here in plain language. Explanation only. No finding, numerical entry, threshold, status or historical statement in this register changed.
+
+[Glossary](https://emergent-necessity.org/glossary.html) · [Evidence review · 19 December 2026](https://emergent-necessity.org/evidence.html) · [Evidence register in JSON](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json)
+
+- **Counts of checks.** The correction method of 13 December 2026 lists 12 verification checkpoints. The integrity update of 16 December 2026 has 16. The legacy simulation checker reports ten numerical groups. The evidence review of 19 December 2026 lists eight checks. Each count belongs to its own review. [Glossary note](https://emergent-necessity.org/glossary.html#note-check-counts)
+- **The κR band and the listed anchors.** The repository README records a historical band of 1.15 ≤ κR ≤ 1.32 and lists four historical anchors with κR values of 1.32, 1.18, 1.02 and 1.01. The last two are below the band's lower edge. Both statements are preserved. WEB-006 already records that the band is unverified and that distinct κ definitions cannot be pooled. [Glossary note](https://emergent-necessity.org/glossary.html#note-kappa-band)
+- **Threshold symbols.** The README writes each domain threshold as τₚ in its list of anchors and as τc in its formal definitions. The historical anchors, the ENT-Bench cutoff 0.29867, the zero line of the signed SERI score and the +0.5 raw neural threshold are four separate things. No conversion between them has been established. [Glossary note](https://emergent-necessity.org/glossary.html#note-threshold-symbols)
+
 ## Every repository paper
 
 - [AI Ethical Structurism— In Emergent Necessity theory.pdf](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) — 4 physical pages. [Dated status](https://emergent-necessity.org/paper-status.html#P-e620015e2a).

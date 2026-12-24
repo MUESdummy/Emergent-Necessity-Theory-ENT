@@ -6,6 +6,8 @@
 
 The recovered generator reproduced the archived CSV byte for byte. **Does combining measurements help close to a simulated transition, even without misleading examples?** In a [test specified before 100 new draws](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/), the seven-axis score beat order alone on 98 draws. Mean balanced accuracy near the boundary was **81.40% versus 75.51%**. A simpler geometric mean reached **84.09%**. These are classifications inside one simulator. The [separate SERI check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 paired calculations on stored AI records. Its ability to forecast failure remains open.
 
+> **Reading aid · 24 December 2026.** "Seven-axis score", "Structurist composite" and "composite" are one rule, stored in the column `S_structurist`. "Order" is the single measurement of how regular a system looks. A *trap* is an example built to look orderly while being labelled a failure. A *seed* is the starting number for the program's random choices, and a *draw* is one fresh run with a new seed. [Glossary](https://emergent-necessity.org/glossary.html) · [The scoring rules compared](https://emergent-necessity.org/glossary.html#rules).
+
 **Correction to the earlier recount, 19 December 2026.** The source ZIP does include the generator in `src/generate_ent_bench_v0_4_reference_slow.py`. An earlier review relied on an incomplete extract and a package note. Its missing-generator conclusion was wrong. The original file SHA-256 is `dad8ffb40a77dd90c2554ce471474c6f86ec086a8714b22bebdd522ff37a1c82`. The package manifest also listed its own checksum incorrectly. The other 45 listed entries matched. We supply the [numerical section](generator.py), original lines 11–206 with required imports and without the file-writing setup. It recreates all 5,110 CSV rows byte for byte. SHA-256 for that CSV is `e8c78c3e2e03e0a40cd8cb34081723661c09f95e571176eb8cc2c151d74c4f10`.
 
 ## How much is reproducible?
@@ -21,6 +23,8 @@ A system can repeat itself perfectly and still be useless. ENT-Bench includes de
 | Control parameter | 88.47% | 104 |
 | CRD score | 86.64% | 224 |
 | Order parameter | 86.60% | 223 |
+
+> **Reading note · 24 December 2026.** "Strict geometric mean" in this table is the geometric mean of five axes (`S_strict_geo`). Coherence and modal tightness are left out. The [ENT-Bench report](https://emergent-necessity.org/papers/ent-bench-v04/) lists the geometric mean of all seven axes (`S_geo`) at 96.73% with five trap errors. Both rows are correct. They are different rules. "Minimum" is the rule other pages call the gate. The helper mentioned below is a third formula and did not produce this table. [Two similar labels](https://emergent-necessity.org/glossary.html#note-geometric-labels) · [Three seven-measure scores](https://emergent-necessity.org/glossary.html#note-three-scores).
 
 The composite is the square root of the product of the minimum and the geometric mean across the seven axes. Floor each axis at 0.000001 for the geometric mean only. The minimum retains zeros. Calibration takes the first maximum of balanced accuracy over 97 quantiles from 0.02 through 0.98. The cutoff was 0.29867192887087274. The test result is (716/740 + 1269/1304)/2 = 0.9703635384. Removing traps from the evaluation gives 96.80% versus 94.60% for order. Traps explain much of the gap. The strict version drops two direct axes but retains coherence inside efficiency.
 

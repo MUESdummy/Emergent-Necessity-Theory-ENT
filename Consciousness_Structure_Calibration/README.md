@@ -4,6 +4,8 @@
 
 The two PDFs preserve their original numbers. Read the corrections below before comparing values.
 
+**Reading notes · 24 December 2026.** STSR is the short name of the first paper here, "Structural Thresholds and Symbolic Recursion in Consciousness Emergence". AEFL is the project's name for its symbolic logging engine. SCQ is the Structural Consciousness Quotient, a historical proposed measure and not a diagnostic tool. The [glossary](https://emergent-necessity.org/glossary.html#theory) explains these and the threshold symbols.
+
 ## Part 1 · Equation 4 and Table 1
 
 [Original paper](ENT_STSR_Part1.pdf) · [Table annotation](https://emergent-necessity.org/paper-status.html#EMP-007) · [Calculation](https://emergent-necessity.org/simulations.html#stsr) · [Archive title and PDF heading](https://emergent-necessity.org/archive-guide.html#ALSENT-4)

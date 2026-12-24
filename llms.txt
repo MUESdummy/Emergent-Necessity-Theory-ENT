@@ -2,6 +2,8 @@
 
 ## What the percentages measure · 19 December 2026
 
+- [Glossary and reading notes](https://emergent-necessity.org/glossary.html) · 24 December 2026 — Plain-language meanings of balanced accuracy, composite, order, trap, draw, signed score, the study codes and the abbreviations. Twelve reading notes mark where two files use different names for one thing, or one name for different things. It adds explanation only. No value, threshold or correction changed.
+
 - [Data and definitions](https://emergent-necessity.org/evidence.html#data-for-the-comparisons) · [Evidence register](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) · [SERI S1 numerical supplement](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md). The original next-error criterion failed. The two-code alternative reduced pooled Brier loss by 0.517% relative to baseline. The improvement reversed without SmolLM2 Arabic. No inference about language superiority or calibrated ethical judgments follows.
 
 - [ENT-Bench effects and controls](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/README.md) · [900 summaries](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/ranking.csv). For 30,110 synthetic boundary cases the composite made 5,596 errors versus 7,374 for order and 4,795 for the geometric mean. The 24.11% relative reduction compares with order. The 98/100 figure counts draw-level wins. Only that balanced-accuracy comparison was the primary test.
@@ -45,4 +47,5 @@
 - [Paper status](https://emergent-necessity.org/paper-status) — Evidence and limitations by source.
 - [Simulation results](https://emergent-necessity.org/simulations) — Reproducibility and inference limits.
 - [Claim register](https://emergent-necessity.org/ent-claims.json) — Structured claims and correction history.
+- [Glossary](https://emergent-necessity.org/glossary.html) — Terms, scoring rules, study codes and reading notes on names and numbers.
 - [AI proxy sign convention](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) — Paired score, normalization and counterexamples.

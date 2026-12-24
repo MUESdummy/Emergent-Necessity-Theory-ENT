@@ -16,6 +16,39 @@ E = html.escape
 
 INTRO = DATA['public_intro']
 TABLE = DATA['public_summary_table']
+NOTES = DATA.get('reading_notes')
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+
+def long_date(iso):
+    year, month, day = iso.split('-')
+    return f'{int(day)} {MONTHS[int(month) - 1]} {year}'
+
+def local(url):
+    """Site URLs become relative links so the pages also work in a preview or a local copy."""
+    return url[len(SITE) + 1:] if url.startswith(SITE + '/') else url
+
+def notes_html():
+    """Dated explanatory notes. They add wording and links. They change no entry."""
+    if not NOTES:
+        return ''
+    later = NOTES['later_evidence']
+    out = (f'<section id="reading-notes"><h2>Reading notes · {long_date(NOTES["added"])}</h2>'
+           f'<p>{E(NOTES["text"])} {E(NOTES["scope"])}</p>'
+           f'<p><a href="{E(local(NOTES["glossary_url"]))}">Glossary</a> · '
+           f'<a href="{E(local(later["human_readable_url"]))}">Evidence review · {long_date(later["date"])}</a> · '
+           f'<a href="{E(local(later["register_url"]))}">Evidence register in JSON</a></p><ul>')
+    out += ''.join(f'<li><strong>{E(x["topic"])}.</strong> {E(x["note"])} <a href="{E(local(x["url"]))}">Glossary note</a></li>' for x in NOTES['items'])
+    return out + '</ul></section>'
+
+def notes_md():
+    if not NOTES:
+        return []
+    later = NOTES['later_evidence']
+    out = [f'## Reading notes · {long_date(NOTES["added"])}', '', f'{NOTES["text"]} {NOTES["scope"]}', '',
+           f'[Glossary]({NOTES["glossary_url"]}) · [Evidence review · {long_date(later["date"])}]({later["human_readable_url"]}) · [Evidence register in JSON]({later["register_url"]})', '']
+    out += [f'- **{x["topic"]}.** {x["note"]} [Glossary note]({x["url"]})' for x in NOTES['items']]
+    return out + ['']
 
 
 def paragraphs(items):
@@ -38,6 +71,8 @@ def page(title, name, body):
               'description': description, 'about': {'@type':'ScholarlyArticle', 'identifier': K['doi'], 'url': K['url'], 'version': K['version']}, 'citation': [C['details'], Q['review_url']]}
     if name == 'simulations.html':
         schema['dateModified'] = '2026-12-19'
+    if NOTES:
+        schema['dateModified'] = NOTES['added']
     schema_text = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     return f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -46,7 +81,7 @@ def page(title, name, body):
 <script type="application/ld+json">{schema_text}</script>
 <style>
 body{{font:17px/1.65 system-ui,sans-serif;color:#1e293b;background:#fff;margin:0}}header{{background:#102b46;color:#fff;padding:1.5rem max(1rem,calc((100vw - 1080px)/2))}}header a{{color:#d5f3ff}}nav{{display:flex;gap:1.25rem;flex-wrap:wrap}}main{{max-width:1080px;margin:auto;padding:1.5rem}}h1{{line-height:1.2}}h2,h3{{line-height:1.3}}a{{color:#005b94;overflow-wrap:anywhere}}a:focus-visible{{outline:3px solid #d88b00;outline-offset:3px}}.notice{{border-left:5px solid #b86b00;background:#fff8eb;padding:1rem}}.claim,.paper{{border-top:1px solid #cbd5e1;padding-top:1rem;margin-top:2rem;scroll-margin-top:1rem}}.badge{{font-size:.9rem;background:#eef2f6;padding:.2rem .5rem}}.table-wrap{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.94rem}}th,td{{border:1px solid #cbd5e1;padding:.65rem;vertical-align:top;text-align:left}}th{{background:#eef4f8}}code{{white-space:normal;overflow-wrap:anywhere}}footer{{padding:1.5rem;background:#f1f5f9}}small{{font-size:.88rem}}dt{{font-weight:650;margin-top:.75rem}}dd{{margin-left:0}}blockquote{{margin-left:0;padding-left:1rem;border-left:3px solid #cbd5e1}}li{{margin:.35rem 0}}
-</style></head><body><header><h1>{E(title)}</h1><nav><a href="./">ENT home</a><a href="corrections.html">Current corrections</a><a href="paper-status.html">Every paper and finding</a><a href="simulations.html">Simulation results</a><a href="archive-guide.html">Archive guide</a><a href="ent-claims.json">Machine-readable register</a></nav></header><main>{body}</main><footer>Assessment: {DATE}, Asia/Riyadh. Historical sources and current status are separate. <a href="{REPO}">Repository and revision history</a>.</footer></body></html>'''
+</style></head><body><header><h1>{E(title)}</h1><nav><a href="./">ENT home</a><a href="corrections.html">Current corrections</a><a href="paper-status.html">Every paper and finding</a><a href="simulations.html">Simulation results</a><a href="archive-guide.html">Archive guide</a><a href="glossary.html">Glossary</a><a href="ent-claims.json">Machine-readable register</a></nav></header><main>{body}</main><footer>Assessment: {DATE}, Asia/Riyadh. Historical sources and current status are separate. <a href="{REPO}">Repository and revision history</a>.</footer></body></html>'''
 
 def locations_html(f):
     locations = []
@@ -141,6 +176,15 @@ def axiom_views():
     (ROOT/'docs/integrity-2026-12-16/axioms.md').write_text('\n'.join(md))
     return body + '</details></section>'
 
+def record_note(s):
+    """Optional dated note under a record. The interpretation above it stays verbatim."""
+    n = s.get('reading_note')
+    if not n:
+        return ''
+    return (f'<p><strong>Reading note · {long_date(n["added"])}.</strong> {E(n["text"])} '
+            f'<a href="{E(local(n["later_evidence_url"]))}">{E(n["later_evidence_label"])}</a> · '
+            f'<a href="{E(local(n["glossary_url"]))}">Glossary note</a></p>')
+
 def simulation_views():
     sim = json.loads((ROOT/'Simulationa/results.json').read_text())
     arc = json.loads((ROOT/'archive-links.json').read_text())
@@ -166,11 +210,16 @@ def simulation_views():
              '<p><a href="Simulationa/results.json">Results and source hashes in JSON</a> · '
              f'<a href="{REPO}/tree/main/Simulationa">Source directory</a> · '
              '<a href="#reproduction">Reproduce the checks</a></p></section>')
+    top = sim.get('reading_notes')
+    if top:
+        body += (f'<p id="reading-notes"><strong>Reading notes · {long_date(top["added"])}.</strong> {E(top["text"])} {E(top["scope"])} '
+                 f'<a href="{E(local(top["glossary_url"]))}">Glossary</a> · '
+                 f'<a href="{E(local(top["later_evidence_register"]))}">Evidence register · 19 December 2026</a></p>')
     for label, group in [('The eight archived files', sim['records']), ('Related calculations and papers', sim['related'])]:
         body += f'<h2>{label}</h2><p>' + ' · '.join(f'<a href="#{s["id"]}">{E(s["title"])}</a>' for s in group) + '</p>'
         for s in group:
             body += (f'<section class="paper" id="{s["id"]}"><h3>{E(s["title"])}</h3>'
-                     f'<p>{E(s["interpretation"])}</p><p>Review · ' +
+                     f'<p>{E(s["interpretation"])}</p>' + record_note(s) + '<p>Review · ' +
                      ' · '.join(f'<a href="{E(u)}">{E(u.split("#")[1])}</a>' for u in s['review_urls']) +
                      '</p><p>Original sources · ' +
                      ' · '.join(f'<a href="{E(v["source_url"])}">{E(v["path"])}</a>' for v in s['sources']) + '</p></section>')
@@ -214,7 +263,7 @@ def main():
 <p>{E(Q['scope'])} No replacement threshold has been assigned.</p>
 <p><a href="{Q['review_url']}">Quantum calculations and controls</a> · <a href="{A['evidence_recovery']}">Stage-1, DKT and STSR review</a> · <a href="{DATA['previous_release']['url']}">Previous register</a></p>
 <details><summary>What would reopen a claim?</summary><p>{E(Q['review_policy'])}</p><ol>''' + ''.join('<li>'+E(x)+'</li>' for x in Q['reopening_requirements']) + '</ol></details></section>' + axiom_views()
-    intro_html += f'<p class="notice"><strong>Current documentary status — {DATE}.</strong> Source-specific corrections apply alongside the preserved papers. Null physical predictions in the JSON mean not established, never zero.</p>' + paragraphs(INTRO)
+    intro_html += f'<p class="notice"><strong>Current documentary status — {DATE}.</strong> Source-specific corrections apply alongside the preserved papers. Null physical predictions in the JSON mean not established, never zero.</p>' + paragraphs(INTRO) + notes_html()
     intro_html += math_html()
     body = intro_html + '<h2 id="current-values">What to use now</h2>' + table_html()
     body += '<h2 id="method">What a defensible new value requires</h2><ol>' + ''.join('<li>' + E(x) + '</li>' for x in DATA['future_revision_requirements']) + '</ol>'
@@ -223,7 +272,7 @@ def main():
     (ROOT / 'corrections.html').write_text(page('ENT corrections and numerical claim status — 16 December 2026', 'corrections.html', body))
 
     paper_body = intro_html + '<h2>Coverage and paper index</h2><p>The original PDFs are preserved. Each link below has a companion status. Finding counts are documentary review entries; they are not counts of independently falsified principles.</p><div class="table-wrap"><table><thead><tr><th scope="col">Historical paper</th><th scope="col">Pages</th><th scope="col">Companion status</th></tr></thead><tbody>'
-    md = ['# ENT paper and claim status — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], '## Every repository paper', '']
+    md = ['# ENT paper and claim status — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], *notes_md(), '## Every repository paper', '']
     for p in DATA['papers']:
         links = '<br>'.join(f'<a href="{E(u, quote=True)}">{E(n)}</a>' for n,u in zip(p['paths'], p['source_urls']))
         paper_body += f'<tr><td>{links}</td><td>{p["physical_pages"]}</td><td><a href="#{p["paper_id"]}">Current annotations</a></td></tr>'
@@ -260,7 +309,7 @@ def main():
             md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in f['external_primary_sources']), '']
     (ROOT / 'paper-status.html').write_text(page('ENT paper-by-paper corrections and evidence status', 'paper-status.html', paper_body))
     (ROOT / 'docs/ENT_Paper_Status_2026-12-13.md').write_text('\n'.join(md) + '\n')
-    overview = ['# ENT public corrections — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']
+    overview = ['# ENT public corrections — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], *notes_md(), '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']
     overview += ['| ' + ' | '.join(row) + ' |' for row in TABLE]
     overview += ['', '## Mathematical review · 16 December 2026', '', f'[Source equations and proofs]({M["related_review"]}) · [Reproduce the calculations]({M["proof_code"]})', '']
     overview += [f'- **{item["topic"]}.** {item["result"]}' for item in M['items']]

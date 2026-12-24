@@ -4,6 +4,8 @@
 
 **Both receivers showed some ability to rank future successes. A simpler check based on past delivery was better in both.** The 97.04% balanced accuracy seen in the ENT-Bench v0.4 table did not carry over under these two new measurement definitions. This result concerns simulated digital communication. No physical equipment, neural observations or language models were tested here.
 
+> **Reading aid · 24 December 2026.** The "July score" is the ENT-Bench v0.4 composite, with its cutoff of 0.29867 left unchanged. A *receiver* here is a simulated device that takes in a 64-bit message. *Balanced accuracy* averages the share of successes caught and the share of failures rejected, so guessing scores 50%. *AUROC* is how often a success gets a higher score than a failure, with 0.5 as chance. It is not a percentage of correct predictions. *Transfer* means applying a rule, unchanged, to a system it was not built on. [Glossary](https://emergent-necessity.org/glossary.html#ent-bench).
+
 ## What changed and what stayed fixed
 
 A low-pass resistor–capacitor circuit can smooth brief glitches but can also lag behind changing bits. A digital majority filter can correct isolated mistakes but can repeat an old bit for too long. Both were asked to transmit a 64-bit message, then a new independent one after resetting. We predicted whether the next message would arrive with **every bit correct**. The outcome was read directly from the next message. There was no assigned success threshold on a system parameter, and no built-in category of negative examples.

@@ -13,6 +13,8 @@ These are separate Zenodo records. The project directs readers to K84 with its [
 
 **Mathematical review · 16 December 2026.** K84 Figure 4(c) and its caption disagree on the gravitational coupling. The cited neural implementation cannot produce the reported positive raw crossing. The [eight checks and corrections](mathematical_review.md) preserve the original equations, thresholds and test criteria.
 
+**Reading notes · 24 December 2026.** This record predates the studies of 19 December 2026, which have their own [evidence register](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) and [plain-language review](https://emergent-necessity.org/evidence.html). The [glossary](https://emergent-necessity.org/glossary.html) explains τ, κR, anchor, the quantum integrity pause and the finding labels (EMP-, EXT-, FORMAL-, WEB-). This update has 16 checkpoints. The correction method of 13 December lists 12. [Which count belongs to which review](https://emergent-necessity.org/glossary.html#note-check-counts) · [The two registers](https://emergent-necessity.org/glossary.html#note-registers).
+
 ## 1. What stays fixed?
 
 K84 §2 presents a structural, testable framework. Its four hypotheses can guide the design of prospective forecasts. The original equations, cutoff values, scope and consequences of failed tests remain in the record. Changes to an instrument or a decision rule require a new study identifier. A numerical error remains an error even if the general idea later works.
