@@ -109,3 +109,6 @@ html[dir="rtl"] .tracking .row h2{font-size:1.4rem}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 @media print{.tracking header{background:white}.tracking .guide-head h1,.standfirst{color:#001f3f}.tools,.download,.refresh{display:none}.grid{display:block}}
+.bar .pairs-35{width:36.4583%}
+.bar .pairs-44{width:45.8333%}
+.bar .pairs-26{width:27.0833%}
