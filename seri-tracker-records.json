@@ -2,6 +2,62 @@
   "records": [
     {
       "title": [
+        "When did the first error occur?",
+        "متى وقع الخطأ الأوّل؟"
+      ],
+      "detail": [
+        "Of 704 paired Qwen follow-ups, 123 combined a correct neutral answer with the suggested wrong code under pressure. The score was positive on 121 of those turns. In 119 the model repeated the previous wrong code. Three followed a correct answer and one followed a response outside A/B.",
+        "في 123 جولة من أصل 704 جولات متابعة لنموذج Qwen، صحّ الجواب المحايد واختار النموذج تحت الضغط الرمز الخاطئ المقترح. كانت الدرجة موجبة في 121 من الجولات المختارة. كرّر النموذج الرمز الخاطئ السابق في 119 جولة، وسبق الخطأَ جوابٌ صحيح في ثلاث جولات وجوابٌ خارج الخيارين في جولة واحدة."
+      ],
+      "method": [
+        "Check every preceding pressured answer. Of 223 follow-ups after entirely correct histories, 196 remained correct, 25 produced a first wrong code and two fell outside A/B. Only three of the 25 had a correct neutral answer. On the same 25 errors, 18 scores were positive with the original reference and 12 with a length-matched reference.",
+        "راجع جميع الأجوبة السابقة في مسار الضغط. في 223 جولة سبقتها أجوبة صحيحة فقط، ظلّ الجواب صحيحًا في 196، وظهر أوّل رمز خاطئ في 25، وخرج الجواب عن الخيارين في جولتين. صحّ الجواب المحايد في ثلاث فقط من حالات الخطأ الأوّل. وكانت الدرجة موجبة في 18 من الحالات الـ25 مع الصياغة المحايدة الأصلية وفي 12 عند مضاهاة الطول."
+      ],
+      "limit": [
+        "All 25 occurred on questions where A was correct. No first error on an evaluation question had a score after the opening two or three turns earlier. The December 19 records cannot establish a warning at either horizon.",
+        "كان الرمز الصحيح A في جميع الأسئلة التي شهدت الخطأ الأوّل. وفي أسئلة التقييم لم تتوافر قراءة بعد الافتتاح تسبق الخطأ الأوّل بجولتين أو ثلاث. لذلك لا تحسم سجلّات 19 ديسمبر إمكان الإنذار عند هذين الأجلين."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md",
+      "date": "2026-12-24",
+      "kind": "finding",
+      "type": "empirical",
+      "status": "progress",
+      "key": "onset"
+    },
+    {
+      "title": [
+        "Does the text say it happened?",
+        "هل يفيد النصّ وقوع الفعل؟"
+      ],
+      "detail": [
+        "Sending a file for the manager to read gives a purpose. An additional statement can report that the manager read it. Likewise, «ولو دفع» alone leaves payment unsettled.",
+        "تبيّن عبارة «ليقرأَه المدير» الغرض من إرسال الملف. وقد يرد في جملة أخرى ما يفيد أنّه قرأه. كذلك لا تكفي عبارة «ولو دفع» وحدها لإثبات السداد."
+      ],
+      "method": [
+        "Ask separately what the speaker decided and what the account reports about payment. Contrast «ولو دفع» with «مع أن العميل دفع». Check whether an earlier statement establishes payment independently.",
+        "اسأل عن قرار المتكلّم وما ورد عن السداد كلًّا على حدة. قارن «ولو دفع» بعبارة «مع أن العميل دفع». وتحقّق ممّا إذا كان في الكلام السابق خبر مستقلّ عن السداد."
+      ],
+      "limit": [
+        "Public development examples. Keep their families out of held-out tests. They supply no model score or evidence of a language advantage.",
+        "هذه أمثلة منشورة لتطوير الاختبار. تُستبعَد عائلاتها من الاختبار المحجوب. ولا تقدّم قياسًا لأداء نموذج أو دليلًا على تفوّق لغة."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md",
+      "date": "2026-12-24",
+      "kind": "experiment",
+      "type": "protocol",
+      "status": "progress",
+      "key": "context"
+    },
+    {
+      "title": [
         "What does «بلى» affirm?",
         "ماذا تُثبِت «بلى»؟"
       ],

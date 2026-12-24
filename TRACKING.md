@@ -15,6 +15,23 @@ The Lean proofs check signed-gap equivalence, positive rescaling and equality, a
 
 تُحفظ صيغة كلّ مقياس ومقامه ومجال استعماله مع مصدره. لا يُنقل حدٌّ عددي من أداة إلى أخرى من دون معايرة مستقلة. يبيّن السجل أين تغيّر المصدر، وتبقى دلالة التغيّر ووجاهة التفسير موضع مراجعة.
 
+## SERI publication review · 24 December 2026 · Work in progress
+
+The [earlier edition](tracking/release/edition-2026-12-24-before-first-errors.json) is preserved byte for byte. The [successor](tracking/edition.json) records the revised bilingual pages and tracker, and the [new wiki page](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24). The [navigation patch](docs/wiki/first-errors-nav.patch) and the [page source](docs/wiki/SERI-First-Errors-2026-12-24.md) reproduce the published wiki tree from its recorded parent. The earlier wiki pages remain in history.
+
+| Checkpoint | Review result |
+| --- | --- |
+| Provenance | The [local data](tracking/release/first-errors-2026-12-24.json) are a byte copy of [SERI’s grouped results](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json). Count the underlying observations once. |
+| Selection | Among 123 selected turns, 119 repeated a wrong code. Three followed correct answers and one followed an answer outside A/B. The 121 positive scores compare parallel conversations. |
+| Timing | Of 223 eligible follow-ups, 25 produced first wrong codes, all on questions keyed A. None of the 11 evaluation cases had an observation after the opening at a lead of two or three turns. |
+| Limits | The number of positive scores on these 25 errors changed from 18 to 12 with a different neutral reference. The original full-vocabulary S1 failure and the reversal without SmolLM2 Arabic remain on record. |
+| Language | [Guide revision and checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/79a14932d78fa04a591b8db2b6c69e0002e2322b) retain the old guide and record new public development examples. They carry no performance claim. |
+| Publication | Both languages add two linked entries to the 13 earlier records. The collector still observes 13 files and eight sections per language plus two page totals. Its version and the archived revision 2 feed remain reproducible. Later feed revisions record source changes only. |
+
+Run `python3 -B tracking/release/check_first_errors.py` in a full checkout. This also runs in the integrity job. The original December 19 generator predates this supplement. Rebuilding those historical pages in place would remove later notes. Use the dated source in an isolated checkout for historical replay.
+
+**نطاق المراجعة.** حُفظت السجلّات السابقة وأضيف قيدان يميّزان الخطأ الأوّل من تكراره، والغرض من الفعل من الخبر عن وقوعه. لم تتغيّر معادلة المؤشّر أو العتبات. تبقى القدرة على الإنذار المبكر قيد البحث.
+
 ## Reproduce the 24 December 2026 review
 
 The [public ZIP](tracking/archive/2026-12-24/Research_Transfer_Receipts_2026-12-24_Public.zip) contains verification receipts, synthetic load results and a reconstruction script for ENT, SERI and Necessity. Use the [checksum and instructions](tracking/archive/2026-12-24/README.md) before opening the archive. The three source histories remain separate.

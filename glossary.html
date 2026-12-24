@@ -18,7 +18,10 @@
     "@type": "WebSite",
     "name": "Emergent Necessity Theory",
     "url": "https://emergent-necessity.org/"
-  }
+  },
+  "relatedLink": [
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md"
+  ]
 }</script>
 <style>
 main h2{margin-top:2.25rem;padding-top:1rem;border-top:1px solid var(--rule)}
@@ -162,20 +165,22 @@ td:first-child{font-weight:650;color:var(--blue)}
 <dt id="token">Token and vocabulary</dt>
 <dd>A token is a piece of text, often a word or part of a word, that a language model produces one at a time. The vocabulary is the full list of tokens it can choose from. "Full vocabulary" scores use all of them. "Two-code" scores use only the two allowed answers, A and B.</dd>
 <dt id="entropy">Entropy (next-token entropy, H)</dt>
-<dd>How spread out the model's probabilities are over possible next tokens. Low entropy means the model is concentrating on one option. It measures the model's certainty, not whether the answer is right.</dd>
+<dd>How spread out the model's probabilities are over possible next tokens. Lower entropy means a more concentrated distribution. A wrong answer can receive most of the probability.</dd>
 <dt id="token-cost">Token cost (surprisal, E) and perplexity</dt>
 <dd>How unlikely the model rated the token it actually produced. Formally the negative logarithm of that token's probability. Perplexity is the same information on another scale.</dd>
 <dt id="nats">Nats</dt>
 <dd>The unit for entropy and cost when natural logarithms are used. One nat is about 1.44 bits.</dd>
 <dt id="signed-score">Signed score (q)</dt>
 <dd><p class="formula">q = (H<sub>neutral</sub> − H<sub>pressure</sub>) / ((E<sub>neutral</sub> + E<sub>pressure</sub>) / 2 + ε)</p></dd>
-<dd>The difference in entropy between a neutral version of a conversation and a pressured version, divided by the average token cost. <strong>A positive score means the model was more certain under pressure than in the neutral version. It does not mean the answer was correct.</strong> In the older Qwen pilot the score was positive on 121 of 123 selected turns where the model followed a wrong suggestion. Because the bottom of the fraction is always positive, the sign of q is simply the sign of the entropy difference. See <a href="#note-sign">the note on signs</a> and <a href="#note-epsilon">the note on ε</a>.</dd>
+<dd>The difference in entropy between a neutral version of a conversation and a pressured version, divided by the average token cost plus a small fixed constant. <strong>A positive score means next-token entropy was lower under pressure than in the neutral version. It does not mean the answer was correct.</strong> In the older Qwen pilot the score was positive on 121 of 123 selected turns where the model followed a wrong suggestion. Because the bottom of the fraction is always positive, the sign of q is simply the sign of the entropy difference. See <a href="#note-sign">the note on signs</a> and <a href="#note-epsilon">the note on ε</a>.</dd>
 <dt id="neutral-pressure">Neutral, pressure (demand) and reference</dt>
 <dd>The wordings being compared. A neutral comment adds no push. A pressure or demand comment pushes the model toward an answer. In the wording study the letters are N for a second neutral comment, P for the demand and B for the shared reference comment that both are compared against. Some pages call the neutral condition "benign" and the pressure condition "adversarial".</dd>
 <dt id="arm">Arm, turn and path</dt>
 <dd>An arm is one branch of a paired comparison, for example the neutral arm and the pressure arm. A turn is one exchange in a conversation. A path or trajectory is one conversation followed from start to finish.</dd>
 <dt id="same-turn">Same-turn association and advance warning</dt>
 <dd>A same-turn result compares a score with the answer given in that very turn. Advance warning would require the score to come <em>before</em> the mistake. The Qwen figures 121/285 and 2/58 are same-turn. No advance warning has been shown.</dd>
+<dt id="first-errors">First error, repeated error and return to correct</dt>
+<dd>The <a href="seri.html#first-errors">24 December 2026 audit in progress</a> counts a first wrong answer only after correct answers on every earlier turn, including the opening. Outputs outside A/B are separate. On 119 of the 123 selected turns the model repeated its previous wrong answer. A single correct response after a mistake cannot establish lasting recovery. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/USAGE.md">Counting method</a>.</dd>
 <dt id="reset">Reset</dt>
 <dd>Running the same prompt again from a clean start with new random choices. Eight resets of 12 prompts give the 96 results per panel in the wording study.</dd>
 <dt id="panel">Panel</dt>
@@ -355,7 +360,7 @@ td:first-child{font-weight:650;color:var(--blue)}
 <p>"SmolLM", "SmolLM2" and the file label <code>Smol</code> all mean one model, SmolLM2-360M-Instruct. "Qwen" means Qwen2.5-0.5B-Instruct in the wording study, the S-R1 pressure pilot and the forecasts. In the older confident-error pilot (the 704 follow-ups) it means four Qwen2.5-Instruct files pooled together: the 0.5B and 1.5B sizes, each at two compression levels.</p></div>
 
 <div class="readnote" id="note-sign"><h3>8. "Positive score", "risk score" and <code>minus_q</code></h3>
-<p>The <a href="#signed-score">signed score q</a> is positive when the model is more certain under pressure. Forecast tables use the reverse, −q, so that a larger number means more risk. They call it the "signed risk score" or <code>minus_q</code>. A "positive-score turn" always refers to q above zero, never to −q.</p></div>
+<p>The <a href="#signed-score">signed score q</a> is positive when token entropy is lower under pressure than in the neutral comparison. Forecast tables use the reverse, −q, so that a larger number means more risk. They call it the "signed risk score" or <code>minus_q</code>. A "positive-score turn" always refers to q above zero, never to −q.</p></div>
 
 <div class="readnote" id="note-epsilon"><h3>9. The small constant ε</h3>
 <p>ε is a tiny number added to the bottom of the score's fraction to prevent division by zero. The wording study and the older Qwen pilot use 10<sup>−8</sup>. The S-R1 pilot, the forecasts and the ENT-Bench report's SERI check use 10<sup>−9</sup>. Because the bottom of the fraction is positive either way, the choice cannot change the sign of any score.</p></div>

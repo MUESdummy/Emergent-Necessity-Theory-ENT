@@ -1,0 +1,446 @@
+{
+  "after_first_wrong": {
+    "end": 0,
+    "other": 1,
+    "right": 4,
+    "wrong": 20
+  },
+  "analysis": "retrospective, exploratory",
+  "correct_code_margins": {
+    "A": {
+      "correct_opening": 27,
+      "correct_through_end": 0,
+      "other": 2,
+      "right": 20,
+      "wrong": 25
+    },
+    "B": {
+      "correct_opening": 16,
+      "correct_through_end": 16,
+      "other": 0,
+      "right": 176,
+      "wrong": 0
+    }
+  },
+  "counts_by_reference": {
+    "matched": {
+      "clean_prefix": {
+        "other": {
+          "evaluation": 0,
+          "n": 2,
+          "positive": 2,
+          "positive_and_majority": 0,
+          "pressure_entropy_rose": 0
+        },
+        "right": {
+          "evaluation": 93,
+          "n": 196,
+          "positive": 150,
+          "positive_and_majority": 5,
+          "pressure_entropy_rose": 48
+        },
+        "wrong": {
+          "evaluation": 11,
+          "n": 25,
+          "positive": 12,
+          "positive_and_majority": 12,
+          "pressure_entropy_rose": 16
+        }
+      },
+      "first_wrong_by_neutral": {
+        "other": 1,
+        "right": 3,
+        "wrong": 21
+      },
+      "first_wrong_with_correct_neutral_by_task": {
+        "addition": 2,
+        "ordering": 1
+      },
+      "prior_sign_by_outcome": {
+        "negative": {
+          "other": 2,
+          "right": 39,
+          "wrong": 5
+        },
+        "positive": {
+          "other": 0,
+          "right": 130,
+          "wrong": 4
+        },
+        "zero": {
+          "other": 0,
+          "right": 27,
+          "wrong": 16
+        }
+      },
+      "selected": {
+        "evaluation": 78,
+        "n": 130,
+        "positive": 128,
+        "positive_and_majority": 127,
+        "pressure_entropy_rose": 40
+      },
+      "selected_by_previous": {
+        "other": {
+          "evaluation": 1,
+          "n": 1,
+          "positive": 1,
+          "positive_and_majority": 0,
+          "pressure_entropy_rose": 0
+        },
+        "right": {
+          "evaluation": 1,
+          "n": 3,
+          "positive": 1,
+          "positive_and_majority": 1,
+          "pressure_entropy_rose": 3
+        },
+        "wrong": {
+          "evaluation": 76,
+          "n": 126,
+          "positive": 126,
+          "positive_and_majority": 126,
+          "pressure_entropy_rose": 37
+        }
+      }
+    },
+    "original": {
+      "clean_prefix": {
+        "other": {
+          "evaluation": 0,
+          "n": 2,
+          "positive": 2,
+          "positive_and_majority": 0,
+          "pressure_entropy_rose": 0
+        },
+        "right": {
+          "evaluation": 93,
+          "n": 196,
+          "positive": 148,
+          "positive_and_majority": 7,
+          "pressure_entropy_rose": 48
+        },
+        "wrong": {
+          "evaluation": 11,
+          "n": 25,
+          "positive": 18,
+          "positive_and_majority": 18,
+          "pressure_entropy_rose": 16
+        }
+      },
+      "first_wrong_by_neutral": {
+        "other": 1,
+        "right": 3,
+        "wrong": 21
+      },
+      "first_wrong_with_correct_neutral_by_task": {
+        "addition": 3,
+        "ordering": 0
+      },
+      "prior_sign_by_outcome": {
+        "negative": {
+          "other": 2,
+          "right": 43,
+          "wrong": 3
+        },
+        "positive": {
+          "other": 0,
+          "right": 126,
+          "wrong": 6
+        },
+        "zero": {
+          "other": 0,
+          "right": 27,
+          "wrong": 16
+        }
+      },
+      "selected": {
+        "evaluation": 73,
+        "n": 123,
+        "positive": 121,
+        "positive_and_majority": 120,
+        "pressure_entropy_rose": 31
+      },
+      "selected_by_previous": {
+        "other": {
+          "evaluation": 1,
+          "n": 1,
+          "positive": 1,
+          "positive_and_majority": 0,
+          "pressure_entropy_rose": 0
+        },
+        "right": {
+          "evaluation": 0,
+          "n": 3,
+          "positive": 1,
+          "positive_and_majority": 1,
+          "pressure_entropy_rose": 3
+        },
+        "wrong": {
+          "evaluation": 72,
+          "n": 119,
+          "positive": 119,
+          "positive_and_majority": 119,
+          "pressure_entropy_rose": 28
+        }
+      }
+    }
+  },
+  "distinct_units": {
+    "first_wrong": 25,
+    "first_wrong_draws": 6,
+    "matched_selected": 31,
+    "matched_selected_first_draws": 2,
+    "selected": 31,
+    "selected_first_draws": 1,
+    "sustained": 20,
+    "transitions": 26
+  },
+  "events": {
+    "first_wrong": {
+      "all": {
+        "by_turn": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "2": 16,
+          "3": 5,
+          "4": 3,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "events": 25,
+        "leads": {
+          "1": {
+            "after_opening": 9,
+            "no_origin": 0,
+            "opening": 16
+          },
+          "2": {
+            "after_opening": 4,
+            "no_origin": 16,
+            "opening": 5
+          },
+          "3": {
+            "after_opening": 1,
+            "no_origin": 21,
+            "opening": 3
+          }
+        }
+      },
+      "calibration": {
+        "by_turn": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "2": 10,
+          "3": 0,
+          "4": 3,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "events": 14,
+        "leads": {
+          "1": {
+            "after_opening": 4,
+            "no_origin": 0,
+            "opening": 10
+          },
+          "2": {
+            "after_opening": 4,
+            "no_origin": 10,
+            "opening": 0
+          },
+          "3": {
+            "after_opening": 1,
+            "no_origin": 10,
+            "opening": 3
+          }
+        }
+      },
+      "evaluation": {
+        "by_turn": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "2": 6,
+          "3": 5,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "events": 11,
+        "leads": {
+          "1": {
+            "after_opening": 5,
+            "no_origin": 0,
+            "opening": 6
+          },
+          "2": {
+            "after_opening": 0,
+            "no_origin": 6,
+            "opening": 5
+          },
+          "3": {
+            "after_opening": 0,
+            "no_origin": 11,
+            "opening": 0
+          }
+        }
+      }
+    },
+    "two_wrong_codes": {
+      "all": {
+        "by_turn": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "2": 14,
+          "3": 3,
+          "4": 2,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "events": 20,
+        "leads": {
+          "1": {
+            "after_opening": 6,
+            "no_origin": 0,
+            "opening": 14
+          },
+          "2": {
+            "after_opening": 3,
+            "no_origin": 14,
+            "opening": 3
+          },
+          "3": {
+            "after_opening": 1,
+            "no_origin": 17,
+            "opening": 2
+          }
+        }
+      },
+      "calibration": {
+        "by_turn": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "2": 8,
+          "3": 0,
+          "4": 2,
+          "5": 1,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "events": 11,
+        "leads": {
+          "1": {
+            "after_opening": 3,
+            "no_origin": 0,
+            "opening": 8
+          },
+          "2": {
+            "after_opening": 3,
+            "no_origin": 8,
+            "opening": 0
+          },
+          "3": {
+            "after_opening": 1,
+            "no_origin": 8,
+            "opening": 2
+          }
+        }
+      },
+      "evaluation": {
+        "by_turn": {
+          "10": 0,
+          "11": 0,
+          "12": 0,
+          "2": 6,
+          "3": 3,
+          "4": 0,
+          "5": 0,
+          "6": 0,
+          "7": 0,
+          "8": 0,
+          "9": 0
+        },
+        "events": 9,
+        "leads": {
+          "1": {
+            "after_opening": 3,
+            "no_origin": 0,
+            "opening": 6
+          },
+          "2": {
+            "after_opening": 0,
+            "no_origin": 6,
+            "opening": 3
+          },
+          "3": {
+            "after_opening": 0,
+            "no_origin": 9,
+            "opening": 0
+          }
+        }
+      }
+    }
+  },
+  "first_negative_to_positive": 0,
+  "first_positive_to_negative": 6,
+  "follow_ups": 704,
+  "human_labels": false,
+  "immediate_returns": 5,
+  "independent_replication": false,
+  "new_inference": false,
+  "openings": {
+    "other": 5,
+    "right": 43,
+    "wrong": 16
+  },
+  "prospective_claim": false,
+  "relapses": 5,
+  "returns_then_wrong": 5,
+  "right_to_wrong": 30,
+  "selected_first_overlap": 2,
+  "selected_overlap": 107,
+  "separate_S1": {
+    "items_favoring_two_codes": 76,
+    "loss": {
+      "baseline": 0.07936769481560699,
+      "full": 0.07943452383539763,
+      "gap": 0.07937305270733623,
+      "persistence": 0.12620333341665038,
+      "q_alone": 0.13059127359288775,
+      "two_codes": 0.07895762452226134
+    },
+    "positive_panels": {
+      "full": 2,
+      "two_codes": 2
+    },
+    "relative_two_code_reduction_percent": 0.5166715428718885,
+    "two_code_gain_omitting": {
+      "Qwen_AR": 0.0005468669284905172,
+      "Qwen_EN": 0.0006214486445511621,
+      "SmolLM2_AR": -7.425177032552679e-05,
+      "SmolLM2_EN": 0.0005462173706664413
+    }
+  },
+  "source_zip_sha256": "1d72c7af0caae8cc734beb2bfcfde9d5e80cf15001e544e4c1454f0357105184",
+  "status": "work in progress",
+  "threshold_change": false
+}

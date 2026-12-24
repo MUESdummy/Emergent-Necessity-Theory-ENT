@@ -92,6 +92,7 @@ def main():
                 'tracking changes outside the committed release')
         git(ROOT,'diff','--exit-code','--quiet','HEAD','--',*m['files'])
     run('baseline and selected source fingerprints',lambda:verify_files(m))
+    run('SERI bilingual publication and original counts',PY+['tracking/release/check_first_errors.py'])
     for option in ('--git','--root'):
         run('meaning '+option,PY+['tracking/meaning/meaning.py',option,'.'])
     for test in ['meaning/test_meaning','recover/test_recover','runs/test_ledger','sqlstate/test_compare_sqlite']:

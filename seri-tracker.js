@@ -25,6 +25,7 @@ function apply(){
 filters.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.type;pressed(filters,b);apply();
  if(location.hash.startsWith('#records-')&&location.hash!=='#'+b.id){
   history.replaceState(null,'','#'+(b.id||'records'));
+  if(typeof keepSection==='function')keepSection();
  }}));
 $('#query').addEventListener('input',apply);
 function linkTarget(){
@@ -42,7 +43,7 @@ function linkTarget(){
 }
 linkTarget();window.addEventListener('hashchange',linkTarget);
 document.addEventListener('click',event=>{
- const link=event.target.closest('a[href^="#records"]');
+ const link=event.target.closest('a[href^="#records"],a[href^="#record-"]');
  if(link&&link.hash===location.hash) linkTarget();
 });
 const files=Object.fromEntries(all('[data-file]').map(a=>[a.dataset.file,a]));

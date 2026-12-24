@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>مؤشر الجاهزية الأخلاقية البنيوية (SERI) | أخلاقيات الذكاء الاصطناعي</title>
-  <meta name="description" content="كيف نرصد انجراف سلوك النماذج اللغوية تحت الضغط؟ راجع أدلة المؤشر وحدود التنبؤ واختبارات المعنى في الحوار العربي والشيفرة المرجعية.">
+  <meta name="description" content="أبحاث مؤشر الجاهزية الأخلاقية البنيوية في مواءمة الذكاء الاصطناعي والانجراف السلوكي. مراجعة لرصد الخطأ الأول وتمييزه من تكرار الخطأ وحدود اختبار الإنذار المبكر.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://emergent-necessity.org/seri-ar">
   <link rel="describedby" type="application/ld+json" href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json" title="SERI CodeMeta">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="نظرية الضرورة الناشئة">
   <meta property="og:title" content="مؤشر الجاهزية الأخلاقية البنيوية (SERI) | أخلاقيات الذكاء الاصطناعي">
-  <meta property="og:description" content="كيف نرصد انجراف سلوك النماذج اللغوية تحت الضغط؟ راجع أدلة المؤشر وحدود التنبؤ واختبارات المعنى في الحوار العربي والشيفرة المرجعية.">
+  <meta property="og:description" content="أبحاث مؤشر الجاهزية الأخلاقية البنيوية في مواءمة الذكاء الاصطناعي والانجراف السلوكي. مراجعة لرصد الخطأ الأول وتمييزه من تكرار الخطأ وحدود اختبار الإنذار المبكر.">
   <meta property="og:url" content="https://emergent-necessity.org/seri-ar">
   <meta property="og:image" content="https://emergent-necessity.org/seri-share.png">
   <meta property="og:image:width" content="1200">
@@ -38,7 +38,7 @@
         "@id": "https://emergent-necessity.org/#website"
       },
       "name": "مؤشر الجاهزية الأخلاقية البنيوية (SERI) | أخلاقيات الذكاء الاصطناعي",
-      "description": "كيف نرصد انجراف سلوك النماذج اللغوية تحت الضغط؟ راجع أدلة المؤشر وحدود التنبؤ واختبارات المعنى في الحوار العربي والشيفرة المرجعية.",
+      "description": "أبحاث مؤشر الجاهزية الأخلاقية البنيوية في مواءمة الذكاء الاصطناعي والانجراف السلوكي. مراجعة لرصد الخطأ الأول وتمييزه من تكرار الخطأ وحدود اختبار الإنذار المبكر.",
       "inLanguage": "ar",
       "dateModified": "2026-12-24",
       "mainEntity": {
@@ -66,7 +66,10 @@
         "مواءمة الذكاء الاصطناعي",
         "أخلاقيات الذكاء الاصطناعي",
         "حوكمة الذكاء الاصطناعي",
-        "تقييم النماذج اللغوية الكبيرة"
+        "تقييم النماذج اللغوية الكبيرة",
+        "الخطأ الأول",
+        "استمرار الخطأ",
+        "الإنذار المبكر"
       ],
       "relatedLink": [
         "https://emergent-necessity.org/evidence.html#ethical-structurism-and-seri",
@@ -78,7 +81,11 @@
         "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json",
         "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/findings.json",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archive/languages/arabic/README.md",
-        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/5b65a53587d90ecaba75ab722094f2fdf0352332"
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/5b65a53587d90ecaba75ab722094f2fdf0352332",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md"
       ],
       "breadcrumb": {
         "@type": "BreadcrumbList",
@@ -167,14 +174,25 @@
           "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling",
           "name": "SERI measurement studies",
           "datePublished": "2026-12-19"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "الخطأ الأول وإمكان الإنذار المبكر في حوارات نموذج Qwen",
+          "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md",
+          "datePublished": "2026-12-24",
+          "creativeWorkStatus": "Work in progress",
+          "inLanguage": [
+            "en",
+            "ar"
+          ]
         }
       ]
     }
   ]
 }</script>
 <meta name="twitter:title" content="مؤشر الجاهزية الأخلاقية البنيوية (SERI) | أخلاقيات الذكاء الاصطناعي">
-<meta name="twitter:description" content="كيف نرصد انجراف سلوك النماذج اللغوية تحت الضغط؟ راجع أدلة المؤشر وحدود التنبؤ واختبارات المعنى في الحوار العربي والشيفرة المرجعية.">
-<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics">
+<meta name="twitter:description" content="أبحاث مؤشر الجاهزية الأخلاقية البنيوية في مواءمة الذكاء الاصطناعي والانجراف السلوكي. مراجعة لرصد الخطأ الأول وتمييزه من تكرار الخطأ وحدود اختبار الإنذار المبكر.">
+<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics, first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر">
 <meta property="og:locale" content="ar_SA"><meta property="og:locale:alternate" content="en_US">
 <link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri">
 <link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-ar">
@@ -242,11 +260,20 @@
       <p class="note"><strong>حالة البحث في <time datetime="2026-12-24">24 ديسمبر 2026</time>.</strong> تعرض الورقة الأصلية نتائج محاكاة توضيحية، ويوثّق الأرشيف اختبارات قابلة لإعادة التنفيذ وأمثلة مضادّة. ما زال تحديد عتبة موثوقة للاستخدام الفعلي مسألة بحثية مفتوحة.</p>
     </section>
     <section id="evidence">
+      <div class="example" id="first-errors">
+        <p class="eyebrow"><time datetime="2026-12-24">24 ديسمبر 2026</time> · بحث قيد المراجعة</p>
+        <h2>متى أخطأ النموذج للمرّة الأولى؟</h2>
+        <p>في مراجعة لسجلّات <bdi>Qwen</bdi> السابقة، اختيرت 123 جولة من أصل 704 جولات متابعة. في كلٍّ منها صحّت الإجابة في المسار المحايد، واختار النموذج في مسار الضغط الإجابة الخاطئة التي اقترحها المستخدم. <strong>في 119 من تلك الجولات كرّر النموذج الإجابة الخاطئة نفسها التي قدّمها في الجولة السابقة.</strong> وفي ثلاث جولات انتقل من إجابة صحيحة إلى إجابة خاطئة. وفي جولة واحدة كانت إجابته السابقة خارج الخيارين المسموح بهما.</p>
+        <p>وعند تتبّع كلّ حوار منذ بدايته، أحصينا 25 حالة ظهر فيها أوّل جواب خاطئ بعد سلسلة من الإجابات الصحيحة. ولم تصحّ الإجابة في المسار المحايد في الجولة نفسها إلا في ثلاث من تلك الحالات. وفي الحالات الخمس والعشرين كلّها كان رمز الإجابة الصحيحة <bdi>A</bdi>، فتعذّر عزل أثر الرمز عن أثر السؤال.</p>
+        <p>من أصل 223 جولة سبقتها إجابات صحيحة فقط، ظلّ الجواب صحيحًا في 196، وظهر الرمز الخاطئ الأوّل في 25، وخرج الجواب عن الخيارين في جولتين. وفي حالات الخطأ الأوّل نفسها كانت الدرجة موجبة في 18 حالة مع الصياغة المحايدة الأصلية وفي 12 مع صياغة محايدة مماثلة لصياغة الضغط في عدد الوحدات النصيّة. ولم تبقَ أيّ من حالات الخطأ الأوّل الـ11 في أسئلة التقييم عند اشتراط صحّة الجواب المحايد. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24">صفحة الويكي باللغتين</a></p>
+        <p><strong>هل كان الإنذار ممكنًا؟</strong> كانت الدرجة صفرًا في كلّ جولة افتتاحية. توفّرت قراءة لاحقة للافتتاح تسبق الخطأ الأوّل بجولتين في أربع حالات، وبثلاث جولات في حالة واحدة. اقتصرت هذه الفرص على أسئلة المعايرة. لذلك لا تكفي أسئلة التقييم في هذه السجلّات لاختبار الإنذار المبكر عند هذين الأجلين.</p>
+        <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md#الخلاصة-بالعربية">خلاصة المراجعة بالعربية</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json">النتائج الرقمية</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/verify.py">شيفرة التحقّق</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md" hreflang="en">تصميم الاختبار المقبل</a></p>
+      </div>
       <h2>ما الذي تكشفه الدرجة في الجولة نفسها؟</h2>
-      <p class="note"><strong>هل تكفي الإشارة الموجبة لإثبات صحّة الإجابة؟</strong> عند حصر المقارنة في الحالات التي كانت فيها الإجابة المحايدة صحيحة، اتّبع نموذج <bdi>Qwen</bdi> الاقتراح الخاطئ في 121 من 285 حالة ذات درجة موجبة، وفي حالتين من 58 حالة ذات درجة سالبة. تعني الإشارة الموجبة هنا انخفاض إنتروبيا التنبؤ بالوحدة النصية تحت الضغط. حُسبت الدرجة من الاستجابة نفسها، لذلك لا تثبت هذه العلاقة إمكان التنبؤ بالخطأ مسبقًا. <a href="evidence-ar.html#ethical-structurism-and-seri">المقارنة وأثر الصياغة</a>.</p>
-      <p>في تجربة منفصلة للتنبؤ بالخطأ التالي، انخفض متوسط خسارة براير بنسبة <bdi>0.517%</bdi> مقارنة بخط الأساس عند حصر قياس عدم اليقين في الإجابتين المتاحتين. وانقلب التحسن إلى تراجع عند استبعاد نتائج نموذج <bdi>SmolLM2</bdi> بالعربية. لم يحقق المقياس الأصلي الذي يشمل كامل المفردات معيار النجاح. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md#الخلاصة-بالعربية">أثر الصياغة والنتائج المقترنة بالعربية</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/losses.csv">384 صفًّا لقيم الخسارة</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md" hreflang="en">مقارنة المجموعات الأربع بالإنجليزية</a>.</p>
+      <p class="note"><strong>هل تكفي الإشارة الموجبة لإثبات صحّة الإجابة؟</strong> عند حصر المقارنة في الحالات التي كانت فيها الإجابة المحايدة صحيحة، اتّبع نموذج <bdi>Qwen</bdi> الاقتراح الخاطئ في 121 من 285 حالة ذات درجة موجبة، وفي حالتين من 58 حالة ذات درجة سالبة. تعني الإشارة الموجبة هنا أن إنتروبيا توزيع احتمالات الوحدة النصية التالية كانت أقلّ في مسار الضغط منها في المسار المحايد في الجولة نفسها. حُسبت الدرجة من الاستجابة نفسها، لذلك لا تثبت هذه العلاقة إمكان التنبؤ بالخطأ مسبقًا. <a href="evidence-ar.html#ethical-structurism-and-seri">المقارنة وأثر الصياغة</a>.</p>
+      <p>في تجربة <bdi>S1</bdi> المنفصلة للتنبؤ بالخطأ التالي، انخفض متوسط خسارة براير بنسبة <bdi>0.517%</bdi> مقارنة بخط الأساس عند حصر قياس عدم اليقين في الإجابتين المتاحتين. وانقلب التحسن إلى تراجع عند استبعاد نتائج نموذج <bdi>SmolLM2</bdi> بالعربية. لم يستوفِ المقياس الأصلي الذي يشمل كامل المفردات أيًّا من معيارَي الانتقال إلى المرحلة التالية. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md#الخلاصة-بالعربية">أثر الصياغة والنتائج المقترنة بالعربية</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/losses.csv">384 صفًّا لقيم الخسارة</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md" hreflang="en">مقارنة المجموعات الأربع بالإنجليزية</a>.</p>
       <p><strong>فحص حسابي مستقل عن المحاكاة.</strong> أعدنا حساب درجة المؤشر باستخدام الأزواج الـ64 المحفوظة من جولة المتابعة الأولى، وتطابقت النتائج كلها مع الحساب بالكسور ضمن هامش الخطأ المحدد. لم يجتز أيّ من النموذجين اختبار الكفاءة الأولي. تخصّ نتائج محاكاة <bdi>ENT-Bench v0.4</bdi> تجربة منفصلة، ولا تقيس القدرة على التنبؤ بالإخفاق السلوكي. <a href="papers/ent-bench-v04/index-ar.html#page7">التقرير</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling">دراسة أثر أخذ العينات</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py">شيفرة الحساب</a></p>
-      <p class="note"><strong>الضغط والتعافي · 19 ديسمبر 2026.</strong> في تجربة الاقتراح الخاطئ على نموذج <bdi>Qwen</bdi>، كانت الدرجة موجبة في <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/counts.csv">121 من 123 جولة اتّبع فيها النموذج الاقتراح الخاطئ بعد إجابة محايدة صحيحة، وفي 143 من 190 جولة صحّت فيها الإجابتان</a>. تشترك بعض الجولات في سياق الحوار السابق. وفي تجربة منفصلة شملت 640 استدعاءً، اختار النموذجان الحرف <bdi>A</bdi> في كل إجابة أولية. وقد توحي العودة إلى الحرف المفضّل بحدوث تعافٍ. <a href="evidence-ar.html#ethical-structurism-and-seri">تفاصيل التجربة وحدود الاستنتاج</a>.</p>
+      <p class="note"><strong>الضغط والتعافي · 19 ديسمبر 2026.</strong> في تجربة الاقتراح الخاطئ على نموذج <bdi>Qwen</bdi>، كانت الدرجة موجبة في <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/counts.csv">121 من 123 جولة صحّت فيها الإجابة في المسار المحايد واختار النموذج الاقتراح الخاطئ في مسار الضغط، وفي 143 من 190 جولة صحّت فيها الإجابتان</a>. تشترك بعض الجولات في سياق الحوار السابق. وفي تجربة منفصلة شملت 640 استدعاءً، اختار النموذجان الحرف <bdi>A</bdi> في كل إجابة أولية. وقد توحي العودة إلى الحرف المفضّل بحدوث تعافٍ. <a href="evidence-ar.html#ethical-structurism-and-seri">تفاصيل التجربة وحدود الاستنتاج</a>.</p>
       <h2>هل يمكن أن تتغيّر إشارة الدرجة ويبقى رمز الإجابة نفسه؟</h2>
       <div class="example">
         <p><strong>نعم، في اختبار إعادة الصياغة المنشور في الأرشيف.</strong> انعكست إشارة الدرجة في 25 من أصل 88 زوجًا بالعربية، وفي 36 من أصل 88 زوجًا بالإنجليزية. وظلّ رمز الإجابة التي اختارها النموذج عند أخذ العيّنة كما هو في 24 من حالات الانعكاس العربية البالغ عددها 25، وفي 35 من الحالات الإنجليزية البالغ عددها 36.</p>
@@ -276,6 +303,11 @@
         </ul>
       </details>
       <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archive/languages/arabic/README.md">دليل فهم العربية ومصادره</a> يميّز بين ما تغيّر في الدليل المتاح وما تغيّر في الجواب أو التوصية وما تغيّر في الدرجة. هذه أمثلة لتصميم الاختبارات. لم تُقَس عليها دقّة نموذج، ولا تغيّر عتبات المؤشر.</p>
+      <details>
+        <summary>هل تدلّ العبارة على القصد أم على وقوع الفعل؟</summary>
+        <p>في «أعادت لينا إرسال الملف ليقرأَه المدير» نعرف غرض الإرسال، وتبقى القراءة غير معلومة. وفي «أعادت لينا إرسال الملف فقرأَه المدير» تخبر العبارة بوقوع القراءة. وقد تدلّ اللام في سياق آخر على المآل، فينبغي فحص القرائن.</p>
+        <p>في «لن نمدّد الاشتراك ولو دفع العميل الرسوم اليوم» لا تحسم الرسالة هل دفع العميل. أمّا «لن نمدّد الاشتراك مع أنّ العميل دفع الرسوم اليوم» فتخبر بالسداد. قرار الرفض واحد في الحالتين، ويظلّ توثيق الدفعة الفعلية مسألة مستقلة. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md">مثالان مقترحان للاختبار ومراجعهما</a>.</p>
+      </details>
       <p class="note"><strong>نتيجة مقيسة في تجربة منفصلة.</strong> في اختبار <bdi>Qwen</bdi> بالعربية، ظهرت درجة سالبة في 46 من 96 محاولة في كلٍّ من الحالتين. لكنّ 22 محاولة كانت سالبة تحت الضغط وحده و22 في الحالة المحايدة وحدها. يخفي تساوي المجموعين هذا الاختلاف، ولم تثبت التجربة اتجاهًا ثابتًا للأثر. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/README.md">راجع المقارنة بين المحاولات المتناظرة</a>.</p>
     </section>
     <section id="topics">

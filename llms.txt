@@ -10,6 +10,16 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
+## SERI · First errors and repetition · 24 December 2026 · Work in progress
+
+Of 704 Qwen follow-ups, 123 paired a correct neutral answer with the suggested wrong code under pressure. The score was positive on 121 of those 123. In 119 cases the previous pressured answer was already the same wrong code. Three followed a correct answer and one followed an answer outside A/B. The 98.37% describes the selected turns. It cannot measure advance warning.
+
+Looking back from each turn, 223 follow-ups had an entirely correct pressured history. Of these, 196 remained correct, 25 produced a first wrong code and two fell outside A/B. Only three of the 25 survived the correct-neutral filter. All 25 occurred on questions keyed A. Changing the neutral reference reduced the positive count from 18 to 12 on the same 25 errors. No evaluation event had a score after the opening two or three turns earlier. This reuse of December 19 records leaves forecasting unresolved. The original S1 forecast still failed both criteria.
+
+**بحث قيد المراجعة.** في 119 من الجولات الـ123 المختارة كرّر النموذج الرمز الخاطئ السابق. وبعد حصر المتابعة في الحوارات التي صحّت فيها جميع الإجابات السابقة في مسار الضغط، ظهر الخطأ الأوّل في 25 جولة من أصل 223. لم يبقَ منها سوى ثلاث عند اشتراط صحّة الجواب المحايد في الجولة نفسها. تعذّر اختبار الإنذار قبل الخطأ بجولتين أو ثلاث في أسئلة التقييم. وأمثلة السياق العربي المنشورة مخصّصة لتطوير الاختبار، ولا تقيس تفوّق لغة على أخرى.
+
+[English](https://emergent-necessity.org/seri#first-errors) · [العربية](https://emergent-necessity.org/seri-ar#first-errors) · [Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [Audit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md) · [Counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json) · [Protocol](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md) · [Arabic examples](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md) · [Verification history](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/79a14932d78fa04a591b8db2b6c69e0002e2322b)
+
 ## What the percentages measure · 19 December 2026
 
 - [Glossary and reading notes](https://emergent-necessity.org/glossary.html) · 24 December 2026 — Plain-language meanings of balanced accuracy, composite, order, trap, draw, signed score, the study codes and the abbreviations. Twelve reading notes mark where two files use different names for one thing, or one name for different things. It adds explanation only. No value, threshold or correction changed.
