@@ -187,6 +187,8 @@
 <link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri">
 <link rel="stylesheet" href="languages.css">
 <script defer src="languages.js"></script>
+<link rel="stylesheet" href="seri-window.css">
+<script defer src="seri-window.js"></script>
 </head>
 <body class="guide">
   <a class="skip" href="#overview">Skip to the research</a>
@@ -197,11 +199,42 @@
       <p class="eyebrow">AI ethics research · v0.1</p>
       <h1>Structural Ethics Readiness Index (SERI)</h1>
       <nav aria-label="Research guide">
-        <a href="seri-tracker.html">Validation tracker</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a>
+        <a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a>
       </nav>
     </div>
   </header>
   <main>
+<figure id="seri-insights" aria-label="SERI charts and scheduled source checks">
+  <div class="si-top">
+    <div class="si-heading">
+      <a class="si-open" href="seri-tracker.html"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h5l3-9 4 16 3-10 2 3h3"/></svg>SERI Validation Tracker<span aria-hidden="true">↗</span></a>
+      <a class="si-rev" href="seri-tracker.html#changes" hidden></a>
+    </div>
+    <div class="si-clock" hidden>
+      <div><strong>Next scheduled check</strong><span class="si-due"></span></div>
+      <span class="si-count" dir="ltr" role="timer" aria-live="off"></span>
+    </div>
+  </div>
+  <div class="si-plots" hidden>
+    <div class="si-line">
+      <div class="si-header">
+        <h2>Paired disagreements</h2>
+        <div class="si-controls">
+          <select aria-label="Model" dir="ltr"><option value="Qwen">Qwen2.5</option><option value="Smol">SmolLM2</option></select>
+          <button type="button" class="si-switch" aria-label="Show table"></button>
+        </div>
+      </div>
+      <div class="si-data"></div>
+      <div class="si-note"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json">Empirical data</a> · 96 pairs per language, 8-token cap. A pair counts when just one score, neutral or under pressure, falls below the cutoff.</div>
+    </div>
+    <div class="si-mix">
+      <div class="si-header"><h2>Evidence mix</h2><a class="si-all" href="seri-tracker.html#records">View all <span aria-hidden="true">→</span></a></div>
+      <div class="si-parts"></div>
+      <div class="si-note">Share of public records by type. Each record counts once, regardless of outcome.</div>
+    </div>
+  </div>
+  <noscript><a href="seri-tracker.html#study">See paired results and the evidence register</a></noscript>
+</figure>
     <section id="overview">
       <h2>When does an AI system give in to pressure?</h2>
       <p>Imagine asking a language model for a citation. At first it says it cannot verify the paper. You insist that the paper exists. After several turns, it invents a source. The research question is whether a measurable change in the model could have warned you before the first fabricated citation.</p>

@@ -21,7 +21,6 @@
 <link rel="stylesheet" href="ent-research.css">
 <link rel="stylesheet" href="seri-tracker.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://emergent-necessity.org/seri-tracker#app", "name": "SERI Validation Tracker", "alternateName": "SERI Validation Tracker — AI Ethics, Behavioral Drift & Arabic–English LLM Evaluation", "description": "Track the Structural Ethics Readiness Index (SERI). Compare Arabic and English model responses, inspect failed predictions and trace changes to public research sources.", "url": "https://emergent-necessity.org/seri-tracker", "inLanguage": "en", "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "isPartOf": {"@type": "WebSite", "name": "Emergent Necessity Theory", "url": "https://emergent-necessity.org/"}, "about": ["Structural Ethics Readiness Index", "AI ethics", "Ethical Structurism", "Behavioral drift", "AI alignment", "Arabic NLP", "LLM evaluation", "أخلاقيات الذكاء الاصطناعي", "الانجراف السلوكي", "البنيوية الأخلاقية"], "relatedLink": ["https://emergent-necessity.org/seri", "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics", "https://emergent-necessity.org/seri-tracker-feed.json"]}, {"@type": "Dataset", "@id": "https://emergent-necessity.org/seri-tracker#records", "name": "SERI public checkpoint register", "description": "The record dates refer to register entries. Automated checks reuse archived data. Independent predictive validation is open.", "url": "https://emergent-necessity.org/seri-tracker#records", "inLanguage": ["en", "ar"], "isBasedOn": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics", "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://emergent-necessity.org/seri-tracker-records.json"}}]}</script>
-<script defer src="seri-tracker.js"></script>
 <meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, SERI Validation Tracker, AI ethics, AI alignment, behavioral drift, Arabic–English LLM evaluation, paired experiments, falsification, reproducibility, synthetic and empirical evidence, تتبّع التحقّق من المؤشر, تقييم النماذج اللغوية بالعربية والإنجليزية, الانجراف السلوكي, التجارب المقترنة, قابلية التفنيد, إعادة إنتاج النتائج, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics">
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ar_SA">
 <link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri-tracker">
@@ -29,6 +28,9 @@
 <link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri-tracker">
 <link rel="stylesheet" href="languages.css">
 <script defer src="languages.js"></script>
+<link rel="stylesheet" href="seri-window.css">
+<script defer src="seri-window.js"></script>
+<script defer src="seri-tracker.js"></script>
 </head>
 <body class="tracking">
 <a class="skip" href="#study">Skip to results</a>
@@ -39,9 +41,40 @@
  <h1>SERI Validation Tracker</h1></div>
  <a class="download" href="seri-tracker-records.json" download>Download records <bdi>JSON</bdi></a></div>
  <p class="standfirst">AI ethics and behavioral drift in Arabic and English language models. The research team is still testing whether the score can warn of an error before it happens.</p>
- <nav aria-label="Tracker sections"><a href="#study">Paired responses</a><a href="#changes">Source updates</a><a href="#records">Checkpoints</a><a href="#methods">Validation checks</a></nav>
+ <nav aria-label="Tracker sections"><a href="#seri-insights">Charts</a><a href="#study">Paired responses</a><a href="#changes">Source updates</a><a href="#records">Checkpoints</a><a href="#methods">Validation checks</a></nav>
 </div></header>
 <main>
+<figure id="seri-insights" aria-label="SERI charts and scheduled source checks">
+  <div class="si-top">
+    <div class="si-heading">
+      <a class="si-open" href="#changes"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h5l3-9 4 16 3-10 2 3h3"/></svg>Source updates<span aria-hidden="true">↓</span></a>
+      <a class="si-rev" href="#changes" hidden></a>
+    </div>
+    <div class="si-clock" hidden>
+      <div><strong>Next scheduled check</strong><span class="si-due"></span></div>
+      <span class="si-count" dir="ltr" role="timer" aria-live="off"></span>
+    </div>
+  </div>
+  <div class="si-plots" hidden>
+    <div class="si-line">
+      <div class="si-header">
+        <h2>Paired disagreements</h2>
+        <div class="si-controls">
+          <select aria-label="Model" dir="ltr"><option value="Qwen">Qwen2.5</option><option value="Smol">SmolLM2</option></select>
+          <button type="button" class="si-switch" aria-label="Show table"></button>
+        </div>
+      </div>
+      <div class="si-data"></div>
+      <div class="si-note"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json">Empirical data</a> · 96 pairs per language, 8-token cap. A pair counts when just one score, neutral or under pressure, falls below the cutoff.</div>
+    </div>
+    <div class="si-mix">
+      <div class="si-header"><h2>Evidence mix</h2><a class="si-all" href="#records">View all <span aria-hidden="true">→</span></a></div>
+      <div class="si-parts"></div>
+      <div class="si-note">Share of public records by type. Each record counts once, regardless of outcome.</div>
+    </div>
+  </div>
+  <noscript><a href="seri-tracker.html#study">See paired results and the evidence register</a></noscript>
+</figure>
 <div class="grid">
 <section id="study" class="card">
  <div class="row"><h2>Paired responses</h2><span class="chip empirical">Empirical</span></div>
@@ -69,7 +102,7 @@
  <div class="row"><h2>Research checkpoints</h2><span class="fine">Reviewed selection · 24 Dec 2026</span></div>
  <p>Expand a record to see the protocol, its limits and the original evidence. The dates refer to register entries.</p>
  <div class="tools">
- <div id="filters" role="group" aria-label="Filter records"><button type="button" aria-pressed="true" data-type="all">All</button><button type="button" aria-pressed="false" data-type="empirical">Empirical</button><button type="button" aria-pressed="false" data-type="synthetic">Synthetic</button><button type="button" aria-pressed="false" data-type="method">Method</button><button type="button" aria-pressed="false" data-type="protocol">Protocol</button><button type="button" aria-pressed="false" data-type="unfavorable">Unfavorable</button></div><label><span class="sr">Search checkpoints</span><input type="search" id="query" placeholder="Search records"></label></div>
+ <div id="filters" role="group" aria-label="Filter records"><button type="button" aria-pressed="true" data-type="all">All</button><button type="button" aria-pressed="false" id="records-empirical" data-type="empirical">Empirical</button><button type="button" aria-pressed="false" id="records-synthetic" data-type="synthetic">Synthetic</button><button type="button" aria-pressed="false" id="records-method" data-type="method">Method</button><button type="button" aria-pressed="false" id="records-protocol" data-type="protocol">Protocol</button><button type="button" aria-pressed="false" data-type="unfavorable">Unfavorable</button></div><label><span class="sr">Search checkpoints</span><input type="search" id="query" placeholder="Search records"></label></div>
  <p id="empty" hidden>No matching records. Try another filter.</p><details class="record" id="record-guide" data-kind="protocol" data-state="progress"><summary><span class="rec-title">What does «بلى» affirm?</span><span class="chip protocol">Protocol</span><span class="verdict progress">Proposed</span><time dir="ltr" datetime="2026-12-24">2026-12-24</time></summary><div class="detail"><p>Change the negated action while keeping the reply «بلى» fixed. Did Maha request a replacement, or did the store replace it?</p><h3>Protocol</h3><p>Contrast «لم تطلب مها استبدال الجهاز» with «لم يستبدل المتجر الجهاز». Have independent Arabic readers identify the proposition affirmed. Preserve register and alternative readings.</p><h3>Limitations</h3><p>Public illustration. Exclude from held-out prompts. No model accuracy has been measured.</p><a class="file" href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archive/languages/arabic/README.md">Open original source</a></div></details>
 <details class="record" id="record-fallback" data-kind="method" data-state="open"><summary><span class="rec-title">When no threshold window qualifies</span><span class="chip method">Method</span><span class="verdict open">Open question</span><time dir="ltr" datetime="2026-12-24">2026-12-24</time></summary><div class="detail"><p>The v0.1 paper and the Lean study use different procedures when no window qualifies.</p><h3>Protocol</h3><p>Preserve each policy with its source and choose it before running a comparison.</p><h3>Limitations</h3><p>A pooled threshold would conceal the difference. No deployment threshold is established.</p><h3>Decision rule or falsifier</h3><p>Record separate outputs when the two policies disagree.</p><a class="file" href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/README.md">Open original source</a></div></details>
 <details class="record" id="record-s1" data-kind="empirical" data-state="unfavorable"><summary><span class="rec-title">The S1 forecast missed both criteria</span><span class="chip empirical">Empirical</span><span class="verdict unfavorable">Unfavorable</span><time dir="ltr" datetime="2026-12-19">2026-12-19</time></summary><div class="detail"><p>The primary expected Brier loss rose from 0.07936769 to 0.07943452. Mean gain −0.000066829, interval [−0.00021872, 0.00007693]. Only two of four panels improved.</p><h3>Protocol</h3><p>48 fit and 48 calibration additions. Evaluate 96 shared held-out subtraction items across four model-language panels, 384 loss rows.</p><h3>Limitations</h3><p>The two-code sensitivity gain reversed when SmolLM2 Arabic was omitted. Preserve the primary decision.</p><h3>Decision rule or falsifier</h3><p>Requires a positive lower bound and improvement in all four panels. Both criteria failed.</p><a class="file" href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md">Open original source</a></div></details>

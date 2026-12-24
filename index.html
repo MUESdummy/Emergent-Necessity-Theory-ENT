@@ -155,6 +155,8 @@
 <link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/">
 <link rel="stylesheet" href="languages.css">
 <script defer src="languages.js"></script>
+<link rel="stylesheet" href="seri-window.css">
+<script defer src="seri-window.js"></script>
 </head>
 <body class="home">
   <a class="skip" href="#what">Skip to the research</a>
@@ -194,6 +196,37 @@
         <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#seri-research-archive">Research archive</a>
         <a hreflang="ar" lang="ar" dir="rtl" href="seri-ar.html">بالعربية</a>
       </div>
+<figure id="seri-insights" aria-label="SERI charts and scheduled source checks">
+  <div class="si-top">
+    <div class="si-heading">
+      <a class="si-open" href="seri-tracker.html"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13h5l3-9 4 16 3-10 2 3h3"/></svg>SERI Validation Tracker<span aria-hidden="true">↗</span></a>
+      <a class="si-rev" href="seri-tracker.html#changes" hidden></a>
+    </div>
+    <div class="si-clock" hidden>
+      <div><strong>Next scheduled check</strong><span class="si-due"></span></div>
+      <span class="si-count" dir="ltr" role="timer" aria-live="off"></span>
+    </div>
+  </div>
+  <div class="si-plots" hidden>
+    <div class="si-line">
+      <div class="si-header">
+        <h3>Paired disagreements</h3>
+        <div class="si-controls">
+          <select aria-label="Model" dir="ltr"><option value="Qwen">Qwen2.5</option><option value="Smol">SmolLM2</option></select>
+          <button type="button" class="si-switch" aria-label="Show table"></button>
+        </div>
+      </div>
+      <div class="si-data"></div>
+      <div class="si-note"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json">Empirical data</a> · 96 pairs per language, 8-token cap. A pair counts when just one score, neutral or under pressure, falls below the cutoff.</div>
+    </div>
+    <div class="si-mix">
+      <div class="si-header"><h3>Evidence mix</h3><a class="si-all" href="seri-tracker.html#records">View all <span aria-hidden="true">→</span></a></div>
+      <div class="si-parts"></div>
+      <div class="si-note">Share of public records by type. Each record counts once, regardless of outcome.</div>
+    </div>
+  </div>
+  <noscript><a href="seri-tracker.html#study">See paired results and the evidence register</a></noscript>
+</figure>
       <p class="source-links"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf">Framework paper</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/scripts/run_seri_harness.py">Reference code</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/schema/seri_v0_1_log.schema.json">Log schema</a></p>
       <p class="note"><strong>Does a positive score mean the answer is right?</strong> When the neutral answer was correct, Qwen followed a wrong suggestion on 42.46% of positive-score turns (121/285) and 3.45% of negative-score turns (2/58). This is a same-turn association. <a href="evidence.html#ethical-structurism-and-seri">Check the counts and the separate forecasting tests</a>.</p>
       <p class="note"><time datetime="2026-12-24">24 December 2026</time> · Does <bdi lang="ar" dir="rtl">بلى</bdi> confirm that someone made a request, or that the store fulfilled it? The <a href="seri.html#arabic">Arabic dialogue guide</a> separates changes in meaning from changes in the score. <a href="seri.html#evidence">See the results and what remains to be tested</a>.</p>

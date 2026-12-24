@@ -22,15 +22,29 @@ function apply(){
  }
  $('#empty').hidden=records.some(r=>!r.hidden);
 }
-filters.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.type;pressed(filters,b);apply()}));
+filters.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.type;pressed(filters,b);apply();
+ if(location.hash.startsWith('#records-')&&location.hash!=='#'+b.id){
+  history.replaceState(null,'','#'+(b.id||'records'));
+ }}));
 $('#query').addEventListener('input',apply);
 function linkTarget(){
+ const kind=filters.find(b=>b.id&&'#'+b.id===location.hash);
+ if(kind||location.hash==='#records'){
+  $('#query').value='';
+  (kind||filters[0]).click();
+  $('#records').scrollIntoView({block:'start'});
+  return;
+ }
  const node=document.getElementById(location.hash.slice(1));
  if(!node||!node.matches('.record'))return;
  if(node.hidden){$('#query').value='';filters[0].click()}
  node.open=true;node.scrollIntoView({block:'start'});
 }
 linkTarget();window.addEventListener('hashchange',linkTarget);
+document.addEventListener('click',event=>{
+ const link=event.target.closest('a[href^="#records"]');
+ if(link&&link.hash===location.hash) linkTarget();
+});
 const files=Object.fromEntries(all('[data-file]').map(a=>[a.dataset.file,a]));
 const names={
  overview:t('Overview','مقدمة'),evidence:t('Findings','النتائج'),arabic:t('Arabic dialogue','الحوار العربي'),topics:t('Research topics','موضوعات البحث'),
@@ -48,6 +62,7 @@ function show(data){
  Object.keys(data.fingerprints).length!==accepted.length||!accepted.every(k=>/^[0-9a-f]{64}$/.test(data.fingerprints[k]))||
  data.changes.some(e=>!Array.isArray(e.keys)||e.keys.some(k=>!accepted.includes(k))||!Number.isSafeInteger(e.revision)||!Number.isFinite(Date.parse(e.observed))))throw new Error('format');
  const time=stamp(data.observed);
+ document.dispatchEvent(new CustomEvent('seri:revision',{detail:data.revision}));
  const box=document.createDocumentFragment();
  if(!data.changes.length)create(box,'p',t('The first observation is the baseline. Later changes appear here.','الرصد الأوّل هو المرجع. تظهر هنا التغييرات اللاحقة.'));
  data.changes.slice(0,8).forEach(event=>{
@@ -78,6 +93,7 @@ async function update(){
  finally{active=false;refresh.disabled=false;refresh.textContent=t('Refresh','تحديث')}
 }
 refresh.addEventListener('click',update);
+document.addEventListener('seri:check',update);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
 setInterval(()=>{if(!document.hidden)update()},900000);update();
 })();
