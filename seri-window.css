@@ -163,13 +163,11 @@ html[dir=rtl] #seri-insights .si-legend a{font-size:.89rem}
 #seri-insights .si-guide>strong{display:block;color:var(--guide-accent);font-size:.96rem;line-height:1.42;text-wrap:balance}
 #seri-insights .si-guide p{margin:.32rem 0 0;color:inherit;font:inherit}
 #seri-insights .si-guide summary{
- display:flex;align-items:center;justify-content:space-between;gap:.7rem;min-height:44px;
+ display:list-item;min-height:44px;
  padding-block:.45rem;color:var(--guide-accent);font-size:inherit;line-height:inherit;
- font-weight:650;cursor:pointer;text-decoration:none;list-style:none
+ font-weight:650;cursor:pointer;text-decoration:none;list-style-position:inside
 }
-#seri-insights .si-guide summary::-webkit-details-marker{display:none}
-#seri-insights .si-guide summary::after{content:"+";font:500 1.25rem/1 system-ui}
-#seri-insights .si-guide details[open] summary::after{content:"−"}
+#seri-insights .si-guide summary::marker{color:currentColor}
 #seri-insights .si-guide summary:hover{text-decoration:underline;text-underline-offset:.2em}
 #seri-insights .si-guide details[open]{padding-block-end:.7rem}
 #seri-insights .si-guide details p+p{margin-block-start:.74rem}
