@@ -128,6 +128,7 @@ html[dir=rtl] #seri-insights .si-legend a{font-size:.89rem}
 @container seri (max-width:19.7rem){
  #seri-insights .si-top,#seri-insights .si-line,#seri-insights .si-mix{padding:.86rem .73rem}
  #seri-insights .si-heading{gap:.2rem .4rem}
+ #seri-insights .si-heading a{min-height:24px}
  #seri-insights .si-open{font-size:.88rem;gap:.3rem}
  #seri-insights .si-clock{display:grid;grid-template-columns:1fr;gap:.25rem}
  #seri-insights .si-clock>div{flex-direction:row;justify-content:space-between;gap:.08rem .4rem}
@@ -156,12 +157,12 @@ html[dir=rtl] #seri-insights .si-legend a{font-size:.89rem}
 #seri-insights .si-line .si-header :is(h2,h3){flex:1 1 10rem}
 #seri-insights .si-axis-title{text-align:center;color:var(--sw-sub);font-size:.8rem;line-height:1.55;margin-block-start:.3rem}
 #seri-insights .si-guide{
- --guide-accent:#ffb579;--guide-ink:#fff0e2;
- background:#352116;border-inline-start:4px solid #d56820;border-radius:.55rem;
+ --guide-bg:#352116;--guide-accent:#ffb579;--guide-ink:#fff0e2;
+ background:var(--guide-bg);border-inline-start:4px solid #d56820;border-radius:.55rem;
  padding:.75rem .9rem .16rem;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere;color:var(--guide-ink)
 }
 #seri-insights .si-guide>strong{display:block;color:var(--guide-accent);font-size:.96rem;line-height:1.42;text-wrap:balance}
-#seri-insights .si-guide p{margin:.32rem 0 0;color:inherit;font:inherit}
+#seri-insights .si-guide p{margin:.32rem 0 0;color:inherit;background-color:var(--guide-bg);font:inherit}
 #seri-insights .si-guide summary{
  display:list-item;min-height:44px;
  padding-block:.45rem;color:var(--guide-accent);font-size:inherit;line-height:inherit;
@@ -180,5 +181,5 @@ html[dir=rtl] #seri-insights .si-axis-title{font-size:.88rem}
  #seri-insights .si-mix .si-note{margin-top:0}
 }
 @media print,(forced-colors:active){
- #seri-insights .si-guide{--guide-accent:#853400;--guide-ink:var(--sw-text);border-color:currentColor;background:transparent}
+ #seri-insights .si-guide{--guide-bg:transparent;--guide-accent:#853400;--guide-ink:var(--sw-text);border-color:currentColor}
 }

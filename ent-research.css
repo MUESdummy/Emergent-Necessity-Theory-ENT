@@ -61,6 +61,8 @@ details p { color: var(--muted); }
 .cta { display: inline-block; background: var(--sea); color: white; border-radius: .32rem; padding: .65rem 1rem; text-decoration: none; font-weight: 650; }
 .cta:hover { background: var(--navy); color: white; text-decoration: underline; }
 .cta span { margin-inline-start: .45rem; }
+/* Let the status link wrap as a single target beside the manuscript button. */
+.home #manuscript > .cta + a { display: inline-block; max-width: 100%; }
 .note, .source-links { color: var(--muted); font-size: .925rem; }
 .note { border-top: 1px solid #bedad7; padding-top: .85rem; }
 .note time { font-weight: 680; }
