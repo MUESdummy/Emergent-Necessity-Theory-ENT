@@ -1,0 +1,76 @@
+{
+  "project": "ent",
+  "repo": "MUESdummy/Emergent-Necessity-Theory-ENT",
+  "commit": "660d07877a671868924acb4d492417efdbe81044",
+  "scope": "Read-only reference snapshot of selected public records on 24 December 2026. An unchanged snapshot preserves these claims and limitations. New evidence needs a separately reviewed revision. A successful replay does not validate the underlying scientific hypothesis.",
+  "evidence": "Documentary correction and constructed mathematical tests. Zero empirical observations.",
+  "formulas": {
+    "readme_ai": "q = delta_H / (E_syn + eps)",
+    "k84_raw": "tau = delta_S_syn / E_drift",
+    "wiki_gain": "tau = delta_S_syn / E_syn",
+    "ethical_structurism": "tau = (sum_ij I(x_i;x_j) - C_contradiction(Lambda)) / E_complexity(X)",
+    "seri_paired": "q = (H_benign - H_adversarial) / ((E_benign + E_adversarial)/2 + eps)"
+  },
+  "interpretation": [
+    "K84 uses the native fraction in the versioned audit. Nearby prose calls the sustaining quantity E_syn. No equality or cross-domain calibration is inferred.",
+    "Entry necessity requires prior attainment. Sufficiency requires the outcome by its registered deadline. Maintenance requires an exit criterion and dwell time. Do not substitute a current reading for history.",
+    "An instantaneous exposure qualifies at equality. A positive local cutoff permits normalization. Use signed differences for zero or negative cutoffs.",
+    "The historical AI anchor of approximately 0.6 belongs to its original instrument. It supplies no cutoff for the paired SERI score.",
+    "The quantum integrity pause retains 0.2 and 1.5 as separate historical values. Both are excluded from empirical calibration and corroboration."
+  ],
+  "original_clause_special_case": "If persistent structure S equals continuing coherence C, one of the two original K84 4.6 clauses flags every above-threshold result. Preserve the conflict and the separate editorial correction.",
+  "reference_grid": {
+    "affine": {
+      "by_direct_result": {
+        "-1": 722,
+        "0": 131,
+        "1": 722
+      },
+      "cases": 1575,
+      "mismatches": 0
+    },
+    "finite": {
+      "by_direct_result": {
+        "-1": 964,
+        "0": 97,
+        "1": 964
+      },
+      "cases": 2025,
+      "mismatches": 0
+    },
+    "positive_reciprocal": {
+      "by_direct_result": {
+        "false": 288,
+        "true": 337
+      },
+      "cases": 625,
+      "mismatches": 0
+    }
+  },
+  "sources": {
+    "docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md": {
+      "blob": "801ed906654f1edd3fb15c7780d587894c3207a8",
+      "role": "Formula provenance and conditions",
+      "sha256": "c0bfb7f0f6e92f4d514a7b8566e69ffca2c2c49c9b22b68247e37e75c3883854",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/660d07877a671868924acb4d492417efdbe81044/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md"
+    },
+    "docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json": {
+      "blob": "b9c283eb3ea043cae724f38a6f5f8c21ebb93380",
+      "role": "Machine-readable definitions, logic and exact test grids",
+      "sha256": "75be4bdf86c357b87373d6e4c32cbe6b4ed472f8c8f13bcf4d73169d27c822d5",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/660d07877a671868924acb4d492417efdbe81044/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.json"
+    },
+    "scripts/verify_ent_proxy_audit.py": {
+      "blob": "1a6036d2c9056015bce1b02da0d16ff979c3cad9",
+      "role": "Existing grid verifier",
+      "sha256": "74464579131154e1e6ac1f640ed5f78bcd6cdbd1ef549632db1492742de0118d",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/660d07877a671868924acb4d492417efdbe81044/scripts/verify_ent_proxy_audit.py"
+    },
+    "docs/ENT_Public_Corrections_2026-12-13.md": {
+      "blob": "ab3463243468b4ff57badaf33fffb3958e715a89",
+      "role": "Correction status and exclusions",
+      "sha256": "8f0ee0cccf1b89a1e5dcdb47190ea9d9a5ce20d6afdc824c830803cdcc36ae69",
+      "url": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/660d07877a671868924acb4d492417efdbe81044/docs/ENT_Public_Corrections_2026-12-13.md"
+    }
+  }
+}

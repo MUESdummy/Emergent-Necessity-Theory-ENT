@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "project": "ENT",
+  "edition": "2026-12-24",
+  "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
+  "tree": "5f225ef069d7032562524aacca22a85a1715765b",
+  "sites_role": "collector",
+  "site_version": 3,
+  "site_commit": "8b699f1b54d29f7951ae723d2b1b10994c353d73",
+  "site_tree": "a7a3f4e34776b6c90f87d469e4f92399ed35c73b",
+  "operational_tables_at_review": 5,
+  "scope": "Counts and names matched during the review. No row data captured or compared. ENT refers only to the SERI collector.",
+  "files": {
+    "seri-ar.html": "dc93d23d6ee1ab2920b6295bca326b15fcdfc38008bc7c174569c93b7d44bc83",
+    "seri-tracker-ar.html": "15de813174b8289d9dff85343b73dc8bd8ea6074ac485181a896ef73680eefa6",
+    "seri-tracker-pairs.json": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
+    "seri-tracker-records.json": "539ba3a857261466e0ea5573af9875823c4e71205252b1887d26b6a13f0b3d40",
+    "seri-tracker.css": "f33df9f0be38caa54d2819d94787680e4e4cc675c21d67024ac1cf8e711ee5d0",
+    "seri-tracker.html": "f9352fd4a20f1e3e4755c35645b887088c91d1fc2d3a115603b43664857606f5",
+    "seri-tracker.js": "3dae5441e4ce2d62078a707dfd463e793794b9616c23fa90fa78b3bbf78ee744",
+    "seri-window.css": "5748927133c43c80002fb5e46df3cf6087f1a7481a4a34c6d6c4209dcbd285ee",
+    "seri-window.js": "3bb524631f6634fa060364fdc23dbfa2b1af48b3dd870eea796a20dcd08713ef",
+    "seri.html": "4e5f3007a99ac7f2ab3ef521636d827493ac77166fedde33d812b9ddca3c7444",
+    "tracking/formal/Boundary.lean": "d174fb21b13951f691f49bc6e394f1325779219f0541a519182b5cd6994eee2c",
+    "tracking/meaning/meaning.json": "5dd9b3380c5f549061f1efe209e512c3474547c3316ba117902ca2e624fdc4ca"
+  },
+  "wiki_commit": "285e0772de376c4751beec3bbaf306235650638e",
+  "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
+  "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
+  "feed_origin": "660d07877a671868924acb4d492417efdbe81044"
+}

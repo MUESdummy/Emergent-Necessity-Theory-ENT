@@ -1,0 +1,9 @@
+{
+  "project": "SERI",
+  "owner": "000000000000",
+  "region": "us-east-1",
+  "bucket": "replace-example-receipts",
+  "queue": "arn:aws:batch:us-east-1:000000000000:job-queue/receipts",
+  "definition": "arn:aws:batch:us-east-1:000000000000:job-definition/verify:1",
+  "image": "000000000000.dkr.ecr.us-east-1.amazonaws.com/verify@sha256:0000000000000000000000000000000000000000000000000000000000000000"
+}
