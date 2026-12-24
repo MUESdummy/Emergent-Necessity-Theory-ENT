@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-24",
+  "workflow": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51614294809",
+  "scope": "HTTPS transport from a GitHub runner. A successful response does not verify article content. Access restrictions cannot establish a missing source.",
+  "results": [
+    {
+      "url": "https://doi.org/10.1038/s41586-024-07421-0",
+      "http": "503",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://doi.org/10.1093/gigascience/giac015",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://doi.org/10.1093/pnasnexus/pgag048",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.17517075",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://journals.biologists.com/jeb/article-pdf/225/19/jeb244234/2178442/jeb244234.pdf",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSAENv4",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSECT",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-2",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-3",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-4",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-5",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-6",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSTTC",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/EACPKO",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/PROSVS",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/TCCPUY",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/TITCKS",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/TZAVWJ",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ALSENT",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ALSENT-6",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ALSJOC",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ENTASA",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/PAOQVJ",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/PROSVS",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/TCCPUY",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/archive/AESEAM.pdf",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/archive/ALSENT-4.pdf",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/rec/ALSENT-4",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/rec/ENTOBC",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/17/11/7752",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/21/4/381",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.mdpi.com/2306-5729/10/6/81",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-025-61945-1",
+      "http": "503",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-024-07566-y",
+      "http": "503",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S089360802500454X",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1053811910000959",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1053811911000917",
+      "http": "403",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/api/records/16995068",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/api/records/17517075",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/api/records/8475",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/records/15939045",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/records/16409084",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/records/17517075",
+      "http": "200",
+      "curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/records/6874129",
+      "http": "200",
+      "curl_exit": 0
+    }
+  ]
+}

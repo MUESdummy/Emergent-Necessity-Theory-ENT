@@ -25,3 +25,11 @@ To repeat the external review, use GET requests with certificate verification en
 ## خلاصة المراجعة
 
 صُحّح رابط مقال جامعة كامبريدج في [السجلّ العربي](../../paper-status-ar.html#WEB-012) والإنجليزي، وبقي العنوان السابق محفوظًا في السجلّ التاريخي. تميّز [صفحة المحاكاة](../../simulations-ar.html#quantum) و[صفحة التصحيحات](../../corrections-ar.html#ENT-Q-005) بين الخطأ في النسخة المؤرشفة والإصلاح البرمجي اللاحق. لم تتغيّر العتبات، ولم يُجرَ اختبار على جهاز كمّي. وتعذّر التحقّق من 44 وجهة خارجية أخرى في بيئة المراجعة.
+
+## Follow-up transport review
+
+The [GitHub runner](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51614294809) checked the same 44 addresses from a second network. Eight Zenodo destinations, including the current manuscript DOI, returned 200. Another 33 returned 403 and three returned 503. The [per-address results](github-retry.json) record transport only. Keep the source identifiers and the first two observations. A blocked request cannot determine whether the underlying text supports a claim.
+
+The [Pages inspection](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51613816839) returned no GitHub certificate for the custom domain and reported HTTPS enforcement off. All 20 tested legacy GitHub aliases sent an HTTP location on the first redirect. The project uses the direct [HTTPS site](https://emergent-necessity.org/) for readers. No DNS, certificate, custom domain or audience change was made. The hosting administrator must resolve the legacy routing separately. Verify the Location header of each alias before declaring closure. A successful deployment does not verify HTTPS enforcement.
+
+In [run 51614294787](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/51614294787) the deployment step saw zero matching uploads on the first attempt and two on retry. The [revised workflow](../../.github/workflows/pages.yml) assigns each attempt its own artifact name and waits for the exact upload ID. Eight local cases exercised immediate and delayed visibility, absence, wrong ID, expiry, zero bytes, duplicate names and the wrong attempt. Only the first two were accepted. No deployment or previous artifact was deleted.

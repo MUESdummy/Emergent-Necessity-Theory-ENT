@@ -2,36 +2,64 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
 
 jobs:
   deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      
-      - name: Setup Pages
-        uses: actions/configure-pages@v4
-      
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Upload this attempt
+        id: upload
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: '.'
-      
-      - name: Deploy to GitHub Pages
+          name: ${{ env.PAGES_ARTIFACT }}
+      - name: Wait for exactly the uploaded artifact in this workflow run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_ID: ${{ steps.upload.outputs.artifact_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED_ID" =~ ^[1-9][0-9]*$ ]]
+          endpoint="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT&per_page=100"
+          for delay in 1 2 4 8 15 20 30; do
+            sleep "$delay"
+            if ! data=$(gh api "$endpoint"); then continue; fi
+            count=$(jq -er '.total_count' <<<"$data")
+            if [[ "$count" == 0 ]]; then continue; fi
+            jq -e --arg name "$PAGES_ARTIFACT" --arg id "$EXPECTED_ID" '
+              .total_count == 1 and (.artifacts | length == 1) and
+              (.artifacts[0] | (.id | tostring) == $id and .name == $name and
+                .expired == false and .size_in_bytes > 0)' <<<"$data" >/dev/null
+            echo "Confirmed $PAGES_ARTIFACT with ID $EXPECTED_ID"
+            exit 0
+          done
+          echo '::error::No matching upload was visible within the allowed wait.'
+          exit 1
+      - name: Deploy the verified attempt
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
