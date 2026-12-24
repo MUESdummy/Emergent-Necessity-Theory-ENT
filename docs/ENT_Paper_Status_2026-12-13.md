@@ -2082,7 +2082,9 @@ This register records corrections to the historical papers up to 16 December 202
 
 **Possible future update:** Publish a dated, source-specific revision with evidence; preserve the historical record.
 
-**Primary reference records:** [https://www.cam.ac.uk/research/news/human-brain-is-on-the-edge-of-chaos](https://www.cam.ac.uk/research/news/human-brain-is-on-the-edge-of-chaos) · [https://quran.com/13/8](https://quran.com/13/8) · [https://www.mdpi.com/2306-5729/10/6/81](https://www.mdpi.com/2306-5729/10/6/81) · [https://arxiv.org/abs/2402.15733](https://arxiv.org/abs/2402.15733)
+**Primary reference records:** [https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos](https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos) · [https://quran.com/13/8](https://quran.com/13/8) · [https://www.mdpi.com/2306-5729/10/6/81](https://www.mdpi.com/2306-5729/10/6/81) · [https://arxiv.org/abs/2402.15733](https://arxiv.org/abs/2402.15733)
+
+Reference update · 24 December 2026. The Cambridge link now points to the original article of 23 March 2009. The archived assessment is unchanged.
 
 ### WEB-013 — Wiki graphics are conceptual illustrations with unresolved measurement equivalence
 

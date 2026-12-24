@@ -1,0 +1,46 @@
+name: Check ENT Pages HTTPS routing
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages-transport-20261224.yml']
+  workflow_dispatch:
+permissions:
+  pages: write
+  contents: read
+jobs:
+  transport:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Check GitHub hosting and request only eligible HTTPS enforcement
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          path="repos/$GITHUB_REPOSITORY/pages"
+          info=$(gh api "$path")
+          jq '{cname,https_enforced,build_type,status,certificate:.https_certificate.state}' <<<"$info"
+          if jq -e '.cname=="emergent-necessity.org" and .https_enforced==false and
+                    .build_type=="workflow" and (.https_certificate.state=="approved" or .https_certificate.state=="issued") and
+                    (.https_certificate.domains | index("emergent-necessity.org") != null)' <<<"$info" >/dev/null; then
+            if ! gh api --method PUT "$path" -F https_enforced=true; then
+              echo '::warning::Enforcement unavailable with this repository role. No DNS or domain changes requested.'
+            fi
+            gh api "$path" --jq '{cname,https_enforced,build_type,status}'
+          elif ! jq -e '.https_enforced==true' <<<"$info" >/dev/null; then
+            echo '::warning::No eligible GitHub certificate and domain combination. Leave the production host unchanged.'
+          fi
+      - name: Observe first hop without following a downgrade
+        shell: bash
+        run: |
+          set -eu
+          for path in index.html seri.html seri-ar.html seri-tracker.html seri-tracker-ar.html; do
+            next=$(curl --proto '=https' -sS -o /dev/null --max-time 15 --retry 1 -w '%{http_code} %{redirect_url}' "https://muesdummy.github.io/Emergent-Necessity-Theory-ENT/$path")
+            echo "$path $next"
+            case "$next" in
+              "200 "*|30[1278]" https://emergent-necessity.org/"*) ;;
+              *) echo "::warning::Unresolved alias for $path. Use the canonical HTTPS link." ;;
+            esac
+          done

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-24",
+  "wiki_parent": "c09af60f649f20764e9a5e08e978cb752e127cff",
+  "parent_tree": "d842038a3d6020c558bd5a9c50b20d7ed03d405d",
+  "reviewed_tree": "672054f8c1a56b55f1069579511df98a599c656f",
+  "changes": [
+    {
+      "page": "Home.md",
+      "find": "⬇️ **Click the “[Pages](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/_pages)” button below to access all wiki content (21 pages):**",
+      "replace": "**[Browse all wiki pages](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/_pages) · [جميع صفحات الويكي](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/_pages)**",
+      "count": 1
+    },
+    {
+      "page": "Home.md",
+      "find": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-ent",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#what-is-ent",
+      "count": 1
+    },
+    {
+      "page": "ENT-Home--—wiki—.md",
+      "find": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#-what-is-ent",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#what-is-ent",
+      "count": 1
+    },
+    {
+      "page": "ENT-Home--—wiki—.md",
+      "find": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/_pages)**  ",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/_pages)**<br>",
+      "count": 1
+    },
+    {
+      "page": "_Sidebar.md",
+      "find": "[[Quick Overview]]",
+      "replace": "[Quick Overview](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/A-Guide-to-ENT-(Emergent-Necessity-Theory)#what-is-ent) · [نظرة عامة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT%E2%80%90Arabic%E2%80%90Synthesis---%D9%86%D8%B8%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9#-%D8%AC%D9%88%D9%87%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%B1%D9%8A%D8%A9)",
+      "count": 1
+    },
+    {
+      "page": "_Sidebar.md",
+      "find": "[[Roadmap]] (coming soon)<br>  ",
+      "replace": "[Roadmap · archived paper and review](https://emergent-necessity.org/paper-status#P-328ae9f7ad) · [خارطة الطريق ومراجعتها](https://emergent-necessity.org/paper-status-ar#P-328ae9f7ad)",
+      "count": 1
+    },
+    {
+      "page": "The-τ-Threshold:-Foundations,-and-Reasoning..md",
+      "find": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84-and-recursion-thresholds",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#ent-core-metrics--structural-coherence-%CF%84t-and-recursion-thresholds",
+      "count": 1
+    },
+    {
+      "page": "Emergent-Necessity-Theory-(ENT)—-Structure,-Threshold,-and-Awareness..md",
+      "find": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/ENT%25E2%2580%2590Arabic%25E2%2580%2590Synthesis",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT%E2%80%90Arabic%E2%80%90Synthesis",
+      "count": 1
+    },
+    {
+      "page": "Correction-Log:-τ_c-Energy-Anchor—-From-2.18 TeV-to-1.46 TeV.md",
+      "find": "[Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT-/wiki/Formal-Axioms#-axiom-a1-threshold-emergence)",
+      "replace": "[Core Metrics](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/ENT-Core-Metrics#-formal-definitions)",
+      "count": 1
+    },
+    {
+      "page": "_Footer.md",
+      "find": "[نتائج المحاكاة وتصحيحاتها](https://emergent-necessity.org/simulations.html)",
+      "replace": "[نتائج المحاكاة وتصحيحاتها](https://emergent-necessity.org/simulations-ar)",
+      "count": 1
+    },
+    {
+      "page": "A-Guide-to-ENT-(Emergent-Necessity-Theory).md",
+      "find": "SERI-ENT-Structural-Ethics?tab=readme-ov-file#seri-v01--structural-ethics-readiness-index-ent-aligned",
+      "replace": "SERI-ENT-Structural-Ethics",
+      "count": 1
+    },
+    {
+      "page": "Emergent-Necessity-Theory:--Integration.md",
+      "find": "../raw/main/docs/ENT_Green_Paper.pdf",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/docs/ENT_Green_Paper.pdf",
+      "count": 1
+    },
+    {
+      "page": "Emergent-Necessity-Theory:--Integration.md",
+      "find": "../raw/main/docs/ENT_White_Paper.pdf",
+      "replace": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/docs/ENT_White_Paper.pdf",
+      "count": 1
+    },
+    {
+      "page": "Emergent-Necessity-Theory:--Integration.md",
+      "find": "[`docs/ENT_Yellow_Paper.pdf`](../raw/main/docs/ENT_Yellow_Paper.pdf)",
+      "replace": "`docs/ENT_Yellow_Paper.pdf` · [unavailable in the reviewed snapshot](https://emergent-necessity.org/paper-status#WEB-010)",
+      "count": 1
+    },
+    {
+      "page": "Simulation-&-Testing-Protocols.md",
+      "find": "> **Results by file · 16 December 2026.**",
+      "replace": "> **24 December 2026 · Python repair.** The [original script](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/docs/python-repair-2026-12-24/Quantum_validation.py.txt) retains the line 58 error. The [working revision](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/Simulationa/Quantum_validation.py) distinguishes a first observation at time zero from no qualifying sample. The [offline checks](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/a26b26ed41619ae184454f7fdb4daccd043944c9/docs/python-repair-2026-12-24/branch-review.md) cover software behavior. Hardware validation remains open.\n>\n> **٢٤ ديسمبر ٢٠٢٦ · إصلاح برمجي.** حُفظ خطأ السطر ٥٨ في النسخة الأصلية. تميّز النسخة المصحّحة بين تجاوز العتبة عند الزمن صفر وعدم تجاوزها في أيّ عيّنة خلال فترة الرصد. اقتصرت الاختبارات على البرمجيات، وما زال التحقّق التجريبي باستخدام العتاد معلّقًا. [تفاصيل المحاكاة](https://emergent-necessity.org/simulations-ar#quantum)\n\n> **Results by file · 16 December 2026.**",
+      "count": 1
+    }
+  ]
+}

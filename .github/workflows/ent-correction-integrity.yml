@@ -23,3 +23,5 @@ jobs:
           python -m pip install --only-binary=:all: numpy==2.3.5
       - name: Verify source preservation, numerical checks and generated views
         run: python scripts/verify_ent_corrections.py
+      - name: Verify Cambridge links and quantum repair notes in both languages
+        run: python -B scripts/check_public_views.py

@@ -1,0 +1,44 @@
+name: Publish reviewed ENT wiki links for 24 December
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/wiki-navigation-20261224.yml']
+permissions:
+  contents: write
+jobs:
+  wiki:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/wiki/navigation-2026-12-24
+      - name: Reproduce the full tree in a fresh wiki checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          parent=c09af60f649f20764e9a5e08e978cb752e127cff
+          target=672054f8c1a56b55f1069579511df98a599c656f
+          git clone --branch master --single-branch https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT.wiki.git "$wiki"
+          if test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$target"; then
+            test "$(git -C "$wiki" rev-parse HEAD^)" = "$parent"
+            exit 0
+          fi
+          test "$(git -C "$wiki" rev-parse HEAD)" = "$parent"
+          python3 -B docs/wiki/navigation-2026-12-24/replay.py "$wiki" --stage
+          test "$(git -C "$wiki" write-tree)" = "$target"
+          git -C "$wiki" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Repair bilingual ENT wiki links and clarify archived Python status'
+      - name: Publish only the reviewed successor and confirm the remote commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          test "$(git -C "$wiki" rev-parse HEAD^)" = c09af60f649f20764e9a5e08e978cb752e127cff
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = 672054f8c1a56b55f1069579511df98a599c656f
+          git -C "$wiki" -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          test "$(git -C "$wiki" ls-remote origin refs/heads/master | cut -f1)" = "$(git -C "$wiki" rev-parse HEAD)"

@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-24",
+  "scope": "Two HTTPS GET checks of problem references from the 20 public pages. Only the replacement URL was added on retry. Null indicates no status, including timeout exit 28, or no initial probe. Access responses do not determine scientific merit or prove a source missing.",
+  "baseline": "a26b26ed41619ae184454f7fdb4daccd043944c9",
+  "results": [
+    {
+      "url": "https://doi.org/10.1038/s41586-024-07421-0",
+      "first_http": "503",
+      "retry_http": "503",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://doi.org/10.1093/gigascience/giac015",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://doi.org/10.1093/pnasnexus/pgag048",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.17517075",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://journals.biologists.com/jeb/article-pdf/225/19/jeb244234/2178442/jeb244234.pdf",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSAENv4",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSECT",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-2",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-3",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-4",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-5",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSENT-6",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/ALSTTC",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/EACPKO",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/PROSVS",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/TCCPUY",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/TITCKS",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/archive/TZAVWJ",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ALSENT",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ALSENT-6",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ALSJOC",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/ENTASA",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/PAOQVJ",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/PROSVS",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philarchive.org/rec/TCCPUY",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/archive/AESEAM.pdf",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/archive/ALSENT-4.pdf",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/rec/ALSENT-4",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://philpapers.org/rec/ENTOBC",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.cam.ac.uk/research/news/human-brain-is-on-the-edge-of-chaos",
+      "first_http": "404",
+      "retry_http": "404",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/17/11/7752",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/21/4/381",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.mdpi.com/2306-5729/10/6/81",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-025-61945-1",
+      "first_http": "503",
+      "retry_http": "503",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.nature.com/articles/s41586-024-07566-y",
+      "first_http": "503",
+      "retry_http": "503",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S089360802500454X",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1053811910000959",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1053811911000917",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/api/records/16995068",
+      "first_http": "403",
+      "retry_http": null,
+      "retry_curl_exit": 28
+    },
+    {
+      "url": "https://zenodo.org/api/records/17517075",
+      "first_http": "403",
+      "retry_http": null,
+      "retry_curl_exit": 28
+    },
+    {
+      "url": "https://zenodo.org/api/records/8475",
+      "first_http": "403",
+      "retry_http": null,
+      "retry_curl_exit": 28
+    },
+    {
+      "url": "https://zenodo.org/records/15939045",
+      "first_http": "403",
+      "retry_http": null,
+      "retry_curl_exit": 28
+    },
+    {
+      "url": "https://zenodo.org/records/16409084",
+      "first_http": "403",
+      "retry_http": null,
+      "retry_curl_exit": 28
+    },
+    {
+      "url": "https://zenodo.org/records/17517075",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://zenodo.org/records/6874129",
+      "first_http": "403",
+      "retry_http": "403",
+      "retry_curl_exit": 0
+    },
+    {
+      "url": "https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos",
+      "first_http": null,
+      "retry_http": "200",
+      "retry_curl_exit": 0
+    }
+  ]
+}

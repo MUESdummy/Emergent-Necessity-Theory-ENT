@@ -15,6 +15,30 @@ REPO = 'https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT'
 DATE = DATA['assessment_date']
 E = html.escape
 
+# Presentation corrections leave the original WEB-012 finding and simulation record intact.
+CAMBRIDGE_ARCHIVED = 'https://www.cam.ac.uk/research/news/human-brain-is-on-the-edge-of-chaos'
+CAMBRIDGE_CURRENT = 'https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos'
+CAMBRIDGE_NOTE = ('Reference update · 24 December 2026. The Cambridge link now points to the '
+                  'original article of 23 March 2009. The archived assessment is unchanged.')
+REPAIR = f'{REPO}/blob/a26b26ed41619ae184454f7fdb4daccd043944c9'
+QUANTUM_NOTE = (
+    '<p id="quantum-software"><strong>Software update · 24 December 2026.</strong> '
+    'The description below concerns the archived source. The '
+    f'<a href="{REPAIR}/Simulationa/Quantum_validation.py">repaired version</a> parses and distinguishes '
+    'a threshold exceedance at time zero from no observed exceedance during the sampled interval. '
+    f'The <a href="{REPAIR}/docs/python-repair-2026-12-24/branch-review.md">tests</a> used constructed inputs. '
+    'No quantum hardware was tested. The quantum integrity pause remains in force.</p>'
+)
+
+
+def primary_references(finding):
+    for url in finding['external_primary_sources']:
+        if finding['finding_id'] == 'WEB-012' and url == CAMBRIDGE_ARCHIVED:
+            yield CAMBRIDGE_CURRENT
+        else:
+            yield url
+
+
 INTRO = DATA['public_intro']
 TABLE = DATA['public_summary_table']
 NOTES = DATA.get('reading_notes')
@@ -123,14 +147,19 @@ def finding_html(f):
                  'At β = 0 the factor vanishes for every finite real τ, so nonnegativity alone '
                  'places no restriction on τ in that case.</p>')
     if f['external_primary_sources']:
-        body += '<p>Primary reference records: ' + ' · '.join(f'<a href="{E(u, quote=True)}">{E(u)}</a>' for u in f['external_primary_sources']) + '</p>'
+        body += '<p>Primary reference records: ' + ' · '.join(f'<a href="{E(u, quote=True)}">{E(u)}</a>' for u in primary_references(f)) + '</p>'
+    if f['finding_id'] == 'WEB-012':
+        body += f'<p>{CAMBRIDGE_NOTE}</p>'
     return body + '</article>'
 
 def numerical_html():
     out = '<h2 id="numerical-register">Numerical provenance and instrument distinctions</h2>'
     sources = {s['id']: s for s in DATA['numerical_claims']['sources']}
     for c in DATA['numerical_claims']['claims']:
-        out += f'<article class="claim" id="{c["claim_id"]}"><h3>{E(c["claim_id"] + " — " + c["quantity"])}</h3><dl>'
+        out += f'<article class="claim" id="{c["claim_id"]}"><h3>{E(c["claim_id"] + " — " + c["quantity"])}</h3>'
+        if c['claim_id'] == 'ENT-Q-005':
+            out += QUANTUM_NOTE
+        out += '<dl>'
         fields = [('Historical value or expression', 'source_reported_values'), ('Units', 'units'), ('Source role', 'source_role'), ('Definition, where explicitly attributed', 'definition'), ('Definition scope caveat', 'source_definition_caveat'), ('Current status', 'current_status'), ('Current disposition', 'current_action'), ('Limitations', 'limitations'), ('Reproduced or derived value', 'audit_derived_value'), ('Derived replacement value', 'derived_replacement_value')]
         for label, key in fields:
             if key in c:
@@ -212,7 +241,8 @@ def simulation_views():
             f'<a href="{REPO}/tree/main/Simulationa/evidence-2026-12-19">Run the studies</a></p></section>')
     body += intro + ('<section class="notice"><h2>What the checks establish</h2><p>' + E(sim['scope']) + '</p>'
              '<p>The protein run had zero crossings. The IIT pairs were generated with a built-in relationship. '
-             'The neural score has a sign constraint. The quantum script does not parse. '
+             'The neural score has a sign constraint. The archived quantum script had a syntax error. '
+             '<a href="#quantum">A later revision fixed it</a>. '
              'The original thresholds remain visible. No replacement quantum threshold or physical energy has been established.</p>'
              '<p><a href="Simulationa/results.json">Results and source hashes in JSON</a> · '
              f'<a href="{REPO}/tree/main/Simulationa">Source directory</a> · '
@@ -225,7 +255,8 @@ def simulation_views():
     for label, group in [('The eight archived files', sim['records']), ('Related calculations and papers', sim['related'])]:
         body += f'<h2>{label}</h2><p>' + ' · '.join(f'<a href="#{s["id"]}">{E(s["title"])}</a>' for s in group) + '</p>'
         for s in group:
-            body += (f'<section class="paper" id="{s["id"]}"><h3>{E(s["title"])}</h3>'
+            software_update = QUANTUM_NOTE if s['id'] == 'quantum' else ''
+            body += (f'<section class="paper" id="{s["id"]}"><h3>{E(s["title"])}</h3>{software_update}'
                      f'<p>{E(s["interpretation"])}</p>' + record_note(s) + '<p>Review · ' +
                      ' · '.join(f'<a href="{E(u)}">{E(u.split("#")[1])}</a>' for u in s['review_urls']) +
                      '</p><p>Original sources · ' +
@@ -313,7 +344,9 @@ def main():
             md += [f'> **{RATIO_TITLE}.** {RATIO_NOTE} The earlier FORMAL-UNITY-01 basis is retained below.', '']
         md += [f'**Status:** {f["classification"]}. **Assessment:** {f["status_date"]}.', '', '**Locations:** ' + json.dumps(f['locations'], ensure_ascii=False), '', '**Historical source:** ' + f['historical_statement_or_source_evidence'], '', '**Basis:** ' + f['basis'], '', '**Current annotation:** ' + f['current_annotation'], '', '**Possible future update:** ' + f['future_update_rule'], '']
         if f['external_primary_sources']:
-            md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in f['external_primary_sources']), '']
+            md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in primary_references(f)), '']
+        if f['finding_id'] == 'WEB-012':
+            md += [CAMBRIDGE_NOTE, '']
     (ROOT / 'paper-status.html').write_text(page('ENT paper-by-paper corrections and evidence status', 'paper-status.html', paper_body))
     (ROOT / 'docs/ENT_Paper_Status_2026-12-13.md').write_text('\n'.join(md) + '\n')
     overview = ['# ENT public corrections — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], *notes_md(), '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']
