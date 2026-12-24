@@ -8,6 +8,20 @@ from .models import DomainThreshold
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
 
+# Reading note, 2026-12-24 (comment only, no value changed).
+# These four pairs are copied from the historical list in README.md.
+# - tau_p here is the same domain threshold that README.md writes as tau_c in
+#   its formal definitions. service.py uses it as the default tau_c.
+# - The README also records a historical band 1.15 <= kappa_R <= 1.32. Two of
+#   the kappa_r values below (1.02 and 1.01) are under its lower edge. Both
+#   statements are preserved. The band is unverified and the kappa definitions
+#   differ between domains.
+# - "qaoa" is a quantum anchor. Quantum results are under the integrity pause
+#   of 2026-12-16 and are not eligible as evidence.
+# - "string_vacua_stability" is the anchor the home page calls cosmological.
+# - All four are historical proposed anchors with different instruments behind
+#   them. None is an established constant.
+# See https://emergent-necessity.org/glossary.html#reading-notes
 _DOMAIN_THRESHOLDS: Dict[str, DomainThreshold] = {
     "qaoa": DomainThreshold("qaoa", tau_p=1.5, kappa_r=1.32, source="README.md"),
     "eeg_recovery": DomainThreshold("eeg_recovery", tau_p=0.5, kappa_r=1.18, source="README.md"),

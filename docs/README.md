@@ -10,6 +10,8 @@ The recovered generator reproduced the archived CSV byte for byte. **Does combin
 
 Read a historical paper with its dated annotation. Check the precise edition and equation before using a number.
 
+**Reading notes · 24 December 2026.** The [glossary](https://emergent-necessity.org/glossary.html) explains the terms, scoring rules, study codes and abbreviations used across these papers and corrections in plain language. Two machine-readable registers cover different periods. The [claim register](https://emergent-necessity.org/ent-claims.json) records corrections to the historical papers up to 16 December 2026. The [evidence register](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) records the studies of 19 December 2026. [How the two registers relate](https://emergent-necessity.org/glossary.html#note-registers).
+
 | Historical text | Current review |
 |---|---|
 | [White Paper](ENT_White_Paper.pdf) | [Claims and conditions](https://emergent-necessity.org/paper-status.html#P-33a74b1de7). [ALSENT-6](https://emergent-necessity.org/archive-guide.html#ALSENT-6) is a different manuscript. |

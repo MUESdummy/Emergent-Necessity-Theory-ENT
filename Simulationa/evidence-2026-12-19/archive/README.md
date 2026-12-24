@@ -2,6 +2,8 @@
 
 **Question.** What happens if the July v0.4 final aggregation and cutoff are applied to seven already-computed columns in older synthetic tables? This is a retrospective calculation. The versions use different measurements and targets. The results below cannot establish a trend or be substituted for the original performance of an older method.
 
+> **Reading aid · 24 December 2026.** The "July v0.4 final aggregation and cutoff" is the ENT-Bench composite: the square root of (weakest axis × geometric mean of the seven axes), called working at or above 0.29867. *Retrospective* means calculated on existing tables after their outcomes were known. In the table, "17/72" means 17 of 72 traps were wrongly called working. A *trap* is an example built to look orderly while being labelled a failure. [Glossary](https://emergent-necessity.org/glossary.html#rules).
+
 | Saved input | All rows | Balanced accuracy | Trap errors |
 |---|---:|---:|---:|
 | v0.1 | 470 | 85.30% | 17/72 |

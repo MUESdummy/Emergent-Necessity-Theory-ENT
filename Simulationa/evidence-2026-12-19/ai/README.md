@@ -4,6 +4,8 @@
 
 **Both models failed the clean competence screen.** Each chose A on all 32 initial prompts, including when the correct answer moved to B. An apparent recovery could therefore be a return to a preferred letter. These results support checking answer codes before interpreting a change as loss of reasoning.
 
+> **Reading aid · 24 December 2026.** S-R1 is the label for this pilot: 640 stored model calls on eight addition problems. The *competence screen* checks that a model can do the task before any pressure is applied. *Withdrawal* is the point where the pressuring comments are taken back, and *recovery* asks whether correct answers return and stay. "Signed risk" is the reversed SERI score, −q, so that a larger number means more risk. The wording study reports q itself, where a positive value means more certainty under pressure. This pilot adds 10⁻⁹ to the bottom of the fraction. The wording study and the older Qwen pilot add 10⁻⁸. Neither choice can change a sign. R0, R3a, R5 and R7 in the [external comparison](comparator.md) are conditions in an outside study, not ENT studies. [Glossary](https://emergent-necessity.org/glossary.html#seri) · [Sign wording](https://emergent-necessity.org/glossary.html#note-sign) · [The constant ε](https://emergent-necessity.org/glossary.html#note-epsilon).
+
 | Measure | Qwen2.5 0.5B | SmolLM2 360M |
 |---|---:|---:|
 | Clean answers correct | 16/32 | 16/32 |

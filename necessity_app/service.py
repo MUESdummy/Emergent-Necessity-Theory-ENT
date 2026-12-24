@@ -39,6 +39,14 @@ class NecessityRigourEngine:
         entropy_gradient = compute_entropy_gradient(kappa_samples)
         necessity_score = compute_necessity_score(constraints)
 
+        # Reading note, 2026-12-24 (comment only, no behaviour change).
+        # "structurally_stable" is this example's label for "at or above both
+        # cutoffs". Per the 2026-12-13 correction, calling a system stable
+        # needs independent outcome evidence. The 0.5 here is this example's
+        # own cutoff for a plain average. It is unrelated to the ENT-Bench
+        # cutoff 0.29867 and to the +0.5 raw neural threshold. The "qaoa"
+        # domain uses a quantum anchor that is under the integrity pause.
+        # See https://emergent-necessity.org/glossary.html#note-three-scores
         structurally_stable = kappa_r_eff >= 1.0 and necessity_score >= 0.5
 
         return NecessityEvaluation(

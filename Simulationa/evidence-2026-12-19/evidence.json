@@ -1,5 +1,6 @@
 {
   "date": "2026-12-19",
+  "updated": "2026-12-24",
   "name": "Emergent Necessity Theory and Ethical Structurism evidence",
   "article": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/README.md",
   "reproduction_report": "https://emergent-necessity.org/papers/ent-bench-v04/",
@@ -553,6 +554,93 @@
       "source": "https://emergent-necessity.org/corrections.html#quantum-integrity-pause",
       "scope": "No common measurement established for the two historical cutoffs",
       "replacement_cutoff": null
+    },
+    {
+      "id": "native-archives",
+      "status": "recounted_synthetic",
+      "added": "2026-12-24",
+      "scope": "Reported test balanced accuracies in v0.1, two v0.2 archives and v0.3, each at its own recorded cutoffs. Rows are reused across versions. No progress curve.",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/README.md",
+      "reported_scores": 126,
+      "matched_within_1e_10": 126,
+      "scores_by_archive": {
+        "v01": 15,
+        "v02_six": 28,
+        "v02_five": 35,
+        "v03": 48
+      },
+      "noise_means_replayed": 18,
+      "noise_means_matched_within_1e_12": 18
+    },
+    {
+      "id": "retrospective-aggregation",
+      "status": "retrospective_not_a_trend",
+      "added": "2026-12-24",
+      "scope": "The v0.4 combination and cutoff applied to seven saved columns of older tables. Different inputs and targets, overlapping rows.",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/archive/README.md",
+      "cutoff": 0.29867192887087274,
+      "full_tables": {
+        "v01": {
+          "rows": 470,
+          "balanced_accuracy": 0.85296825,
+          "trap_fp": 17,
+          "traps": 72
+        },
+        "v02_six": {
+          "rows": 1035,
+          "balanced_accuracy": 0.84718678,
+          "trap_fp": 32,
+          "traps": 139
+        },
+        "v02_five": {
+          "rows": 1172,
+          "balanced_accuracy": 0.92607712,
+          "trap_fp": 0,
+          "traps": 184
+        },
+        "v03": {
+          "rows": 2072,
+          "balanced_accuracy": 0.82577663,
+          "trap_fp": 8,
+          "traps": 244
+        }
+      }
+    },
+    {
+      "id": "oscillator",
+      "status": "exact_sufficiency_necessity_fails",
+      "added": "2026-12-24",
+      "scope": "Two-oscillator model on a fixed grid. The number 4 belongs to this model only. No empirical runs.",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/falsifiers/ENT_falsification_and_prediction.md",
+      "cases": 992,
+      "locks": 496,
+      "cases_above_4": 298,
+      "slips_above_4": 0,
+      "locks_missed": 198,
+      "mixed_outcome_score_groups": 10,
+      "minimum_errors_any_score_only_rule": 12
+    },
+    {
+      "id": "external-recovery-comparator",
+      "status": "external_study_not_a_SERI_test",
+      "added": "2026-12-24",
+      "scope": "Recount of an outside study of recovery after a wrong suggestion. 14 model and dataset pairs that reuse tasks and models. SERI was not evaluated.",
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/comparator.md",
+      "reference": "10.18653/2026.groundlm-1.53, Appendix N, Table 22",
+      "pairs": 14,
+      "ordinary_reset_reported": 2,
+      "fresh_context_reported": 14,
+      "ordinary_reset_recount": {
+        "strict": 1,
+        "main": 2
+      },
+      "trusted_reference_recount": {
+        "strict": 2,
+        "main": 3
+      },
+      "initially_correct_responses": 3588,
+      "followed_wrong_suggestion_after_ordinary_reset": 969,
+      "followed_wrong_suggestion_with_trusted_reference": 63
     }
   ],
   "further_tables": [
@@ -584,5 +672,21 @@
       "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md",
       "scope": "SERI companion to paired-qwen and wording, using the same observations."
     }
-  ]
+  ],
+  "glossary": "https://emergent-necessity.org/glossary.html",
+  "related_registers": [
+    {
+      "id": "ent-claims",
+      "url": "https://emergent-necessity.org/ent-claims.json",
+      "human_readable": "https://emergent-necessity.org/corrections.html",
+      "scope": "Corrections to the historical papers and numerical claims, assessed 2026-12-16. Its thresholds and corrections are not changed by the studies listed here."
+    },
+    {
+      "id": "legacy-simulations",
+      "url": "https://emergent-necessity.org/Simulationa/results.json",
+      "human_readable": "https://emergent-necessity.org/simulations.html",
+      "scope": "Checks of the eight archived simulation files, reviewed 2026-12-16."
+    }
+  ],
+  "update_note": "2026-12-24. Added four study entries that restate stored tables, links to the related registers and a glossary. No earlier entry, value or threshold was changed."
 }

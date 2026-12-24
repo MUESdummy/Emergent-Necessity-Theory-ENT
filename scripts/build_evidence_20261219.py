@@ -1,5 +1,6 @@
 """Build the public site page and the scoped JSON register. Requires pandoc."""
 from pathlib import Path
+import csv
 import json
 import re
 import subprocess
@@ -10,11 +11,57 @@ D = ROOT / REL
 SITE = 'https://emergent-necessity.org/'
 REPO = 'https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/' + REL + '/'
 DATE = '2026-12-19'
+UPDATED = '2026-12-24'
+GLOSSARY = SITE + 'glossary.html'
+DOCS = 'https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/integrity-2026-12-16/'
 SERI = ('https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/'
         '48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-')
 
 def read(path):
     return json.loads((D / path).read_text())
+
+def table(path):
+    return list(csv.DictReader((D / path).read_text(encoding='utf-8').splitlines()))
+
+def added_studies():
+    """Entries added on 2026-12-24. Each restates a stored table already described in the article."""
+    native = table('native/native.csv')
+    noise = [r for r in table('native/projections.csv') if r['replay_AUROC']]
+    yield dict(id='native-archives', status='recounted_synthetic', added=UPDATED,
+               scope='Reported test balanced accuracies in v0.1, two v0.2 archives and v0.3, each at its own recorded cutoffs. Rows are reused across versions. No progress curve.',
+               source=REPO+'native/README.md', reported_scores=len(native),
+               matched_within_1e_10=sum(int(r['matches_1e_10']) for r in native),
+               scores_by_archive={v: sum(r['version'] == v for r in native) for v in ('v01','v02_six','v02_five','v03')},
+               noise_means_replayed=len(noise),
+               noise_means_matched_within_1e_12=sum(float(r['difference_abs']) < 1e-12 for r in noise))
+    full = {r['archive']: r for r in table('archive/results.csv') if r['subset'] == 'all' and r['suite'] == 'all'}
+    yield dict(id='retrospective-aggregation', status='retrospective_not_a_trend', added=UPDATED,
+               scope='The v0.4 combination and cutoff applied to seven saved columns of older tables. Different inputs and targets, overlapping rows.',
+               source=REPO+'archive/README.md', cutoff=read('replay/summary.json')['cutoffs']['S_structurist'],
+               full_tables={k: dict(rows=int(r['N']), balanced_accuracy=float(r['BA']), trap_fp=int(r['trap_FP']), traps=int(r['traps']))
+                            for k, r in full.items()})
+    osc = json.loads((ROOT/'docs/integrity-2026-12-16/falsifiers/results/oscillator_result.json').read_text())
+    yield dict(id='oscillator', status='exact_sufficiency_necessity_fails', added=UPDATED,
+               scope='Two-oscillator model on a fixed grid. The number 4 belongs to this model only. No empirical runs.',
+               source=DOCS+'falsifiers/ENT_falsification_and_prediction.md', cases=osc['rows'], locks=osc['stable_locks'],
+               cases_above_4=osc['cases_strictly_above_4'], slips_above_4=osc['slipping_cases_strictly_above_4'],
+               locks_missed=osc['stable_locks']-osc['cases_strictly_above_4'],
+               mixed_outcome_score_groups=osc['mixed_label_score_groups'],
+               minimum_errors_any_score_only_rule=osc['minimum_errors_any_deterministic_scalar_classifier'])
+    ext = read('ai/external.json')
+    pairs = ext['R7_companion_fourteen']
+    def passed(name):
+        return {k: pairs[name]['satisfied_counts'][k] for k in ('strict', 'main')}
+    yield dict(id='external-recovery-comparator', status='external_study_not_a_SERI_test', added=UPDATED,
+               scope='Recount of an outside study of recovery after a wrong suggestion. 14 model and dataset pairs that reuse tasks and models. SERI was not evaluated.',
+               source=REPO+'ai/comparator.md', reference=ext['reference'], pairs=pairs['clean']['n_pairs'],
+               ordinary_reset_reported=ext['table4_reported']['ordinary_strong_reset'],
+               fresh_context_reported=ext['table4_reported']['fresh_context_deletion'],
+               ordinary_reset_recount=passed('ordinary_strong_reset'),
+               trusted_reference_recount=passed('evidence_grounded_recovery'),
+               initially_correct_responses=pairs['ordinary_strong_reset']['contaminated_given_clean_correct']['eligible'],
+               followed_wrong_suggestion_after_ordinary_reset=pairs['ordinary_strong_reset']['contaminated_given_clean_correct']['count'],
+               followed_wrong_suggestion_with_trusted_reference=pairs['evidence_grounded_recovery']['contaminated_given_clean_correct']['count'])
 
 def studies():
     r = read('replay/summary.json')
@@ -77,9 +124,10 @@ def studies():
                    source=REPO+'neuro/README.md',cutoff=0.5, **p['primary'])
     yield dict(id='quantum',status='integrity_pause',source=SITE+'corrections.html#quantum-integrity-pause',
                scope='No common measurement established for the two historical cutoffs', replacement_cutoff=None)
+    yield from added_studies()
 
 def main():
-    reg=dict(date=DATE, name='Emergent Necessity Theory and Ethical Structurism evidence',
+    reg=dict(date=DATE, updated=UPDATED, name='Emergent Necessity Theory and Ethical Structurism evidence',
              article=REPO+'README.md', reproduction_report='https://emergent-necessity.org/papers/ent-bench-v04/', reproduction_data='https://emergent-necessity.org/papers/ent-bench-v04/results.json', scope='Internal evidence audit. No universal threshold or validated safety intervention.',
              metric_units='BA and AUROC are fractions. Missing comparisons are null, not zero.',
              studies=list(studies()), further_tables=[REPO+path for path in (
@@ -94,6 +142,14 @@ def main():
          'scope':'Original next-error comparison missed its target. Two-code sensitivity depends on SmolLM2 Arabic.'},
         {'id':'paired', 'source':SERI+'paired/README.md',
          'scope':'SERI companion to paired-qwen and wording, using the same observations.'}]
+    reg['glossary'] = GLOSSARY
+    reg['related_registers'] = [
+        {'id':'ent-claims', 'url':SITE+'ent-claims.json', 'human_readable':SITE+'corrections.html',
+         'scope':'Corrections to the historical papers and numerical claims, assessed 2026-12-16. Its thresholds and corrections are not changed by the studies listed here.'},
+        {'id':'legacy-simulations', 'url':SITE+'Simulationa/results.json', 'human_readable':SITE+'simulations.html',
+         'scope':'Checks of the eight archived simulation files, reviewed 2026-12-16.'}]
+    reg['update_note'] = ('2026-12-24. Added four study entries that restate stored tables, links to the related registers and a glossary. '
+                          'No earlier entry, value or threshold was changed.')
     (D/'evidence.json').write_text(json.dumps(reg,indent=2,allow_nan=False)+'\n')
     body=subprocess.check_output(['pandoc','--from=gfm','--to=html5','--wrap=none',str(D/'README.md')],text=True)
     body=re.sub(r'<h1 .*?</h1>', '',body,count=1)
@@ -123,7 +179,7 @@ def main():
                                 'contentUrl':SITE+REL+'/'+path} for name,path in files]}
     schema=json.dumps({'@context':'https://schema.org','@type':'TechArticle','headline':title,
                      'keywords':topics, 'hasPart':dataset, 'inLanguage':'en',
-                     'datePublished':DATE, 'dateModified':DATE,'url':SITE+'evidence.html','description':desc,
+                     'datePublished':DATE, 'dateModified':UPDATED,'url':SITE+'evidence.html','description':desc,
                      'citation':['https://emergent-necessity.org/papers/ent-bench-v04/','https://doi.org/10.5281/zenodo.17517075','https://aclanthology.org/2026.groundlm-1.53/',
                      'https://physionet.org/content/sleep-edfx/1.0.0/','https://doi.org/10.18112/openneuro.ds004541.v1.0.0'],
                      'isPartOf':{'@type':'WebSite','name':'Emergent Necessity Theory','url':SITE}})
@@ -141,7 +197,7 @@ th,td{{text-align:left;vertical-align:top;padding:.75rem;border-bottom:1px solid
 th{{background:var(--navy);color:white}}.numeric{{text-align:right;font-variant-numeric:tabular-nums}}tbody tr:nth-child(odd){{background:var(--mint)}}td:first-child{{font-weight:650;color:var(--blue)}}
 @media(max-width:680px){{.grid:has(.numeric){{overflow-x:auto}}table:not(:has(.numeric)),table:not(:has(.numeric)) :is(tbody,tr,td){{display:block}}table:not(:has(.numeric)) tr{{padding:.7rem;margin-bottom:1rem;border-left:3px solid var(--sea)}}table:not(:has(.numeric)) td{{padding:.3rem;border:0}}table:not(:has(.numeric)) thead{{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}}}}
 </style></head><body><a class="skip" href="#content">Skip to evidence</a>
-<header class="mast"><h1>{title}</h1><nav><a href="./">ENT home</a><a href="seri.html">SERI</a><a href="simulations.html">Simulation archive</a><a href="corrections.html">Corrections</a></nav></header>
+<header class="mast"><h1>{title}</h1><nav><a href="./">ENT home</a><a href="seri.html">SERI</a><a href="simulations.html">Simulation archive</a><a href="corrections.html">Corrections</a><a href="glossary.html">Glossary</a></nav></header>
 <main id="content">{body}</main></body></html>
 '''
     (ROOT/'evidence.html').write_text(page)

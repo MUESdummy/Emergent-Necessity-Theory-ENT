@@ -6,6 +6,8 @@ The early scores sometimes distinguished working systems from frozen or repetiti
 
 Balanced accuracy averages the fractions correctly classified among positives and negatives. A trap is an intentionally misleading negative. Gate means the smallest of seven measurements. Geometric means their geometric aggregation. CRD measures aspects of response to perturbation. Its implementation and the input measurements vary by version.
 
+> **Reading aid · 24 December 2026.** v0.1 to v0.4 are successive versions of ENT-Bench, the program that generates the made-up systems. Their inputs and targets differ, so the rows below are not a progress curve. CRD stands for Counterfactual Regime Divergence, the share of small disturbances after which a system ends up in a different final state. *Held-out* rows were kept aside and not used to set a cutoff. A *suite* is one parameter setting of the generator, named after a well-known kind of model. [Glossary](https://emergent-necessity.org/glossary.html#ent-bench) · [Study codes](https://emergent-necessity.org/glossary.html#study-codes).
+
 ## Decisions on held-out seeds
 
 | Source and test scope | Test size | Gate | Geometric | CRD | Other comparison |
