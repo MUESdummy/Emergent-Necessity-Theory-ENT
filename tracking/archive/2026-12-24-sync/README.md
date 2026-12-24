@@ -14,3 +14,11 @@
 ## خلاصة المراجعة
 
 تطابقت الصفحات العشرون مع مصادرها، وتحقّقنا من روابط الويكي ومن سجلَّي المتابعة بالعربية والإنجليزية. بقي الإصدار الرابع بعد التحديث المجدول. نجحت فحوص البناء السبعة بعد استبدال أداة الرفع المتقاعدة بإشعار الناشر. لا يدل ذلك على تشغيل مرآة في الصين. لا تزال الإحالة الأولى من عناوين صفحات غيت هب القديمة تستخدم بروتوكول HTTP. لم تتغيّر المعادلات أو العتبات أو تصنيفات الأدلة.
+
+## Recurring workflow runtime · 24 December 2026
+
+GitHub reported that it had forced Node 20 actions onto Node 24. The recurring checks now use [checkout 6.1.0](https://github.com/actions/checkout/releases/tag/v6.1.0) and [setup-python 6.3.0](https://github.com/actions/setup-python/releases/tag/v6.3.0) where applicable. The review matched the full commit IDs to release tags and checked each action's declared Node 24 runtime. The upload action already targeted Node 24.
+
+The parsed workflows were identical after removing only these two action version identifiers. Triggers, permissions, job names, conditions, dependency selections, test commands, timeouts and artifact requirements were unchanged. The earlier jobs and warnings remain in GitHub Actions. Check the new hosted run before attributing a pass to these versions.
+
+[Hosted verification](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions)
