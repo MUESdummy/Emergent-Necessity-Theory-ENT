@@ -1,0 +1,8 @@
+{
+  "name": "ent-publication",
+  "version": "0.0.0",
+  "private": true,
+  "devDependencies": {
+    "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn": "1.1.1"
+  }
+}
