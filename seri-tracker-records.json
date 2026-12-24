@@ -1,0 +1,527 @@
+{
+  "records": [
+    {
+      "title": [
+        "What does «بلى» affirm?",
+        "ماذا تُثبِت «بلى»؟"
+      ],
+      "detail": [
+        "Change the negated action while keeping the reply «بلى» fixed. Did Maha request a replacement, or did the store replace it?",
+        "ثبّت الردّ «بلى» وغيّر الفعل المنفيّ. هل طلبت مها الاستبدال أم نفّذه المتجر؟"
+      ],
+      "limit": [
+        "Public illustration. Exclude from held-out prompts. No model accuracy has been measured.",
+        "مثال منشور يُستبعد من الاختبار المحجوب. لم تُقَس دقّة نموذج عليه."
+      ],
+      "method": [
+        "Contrast «لم تطلب مها استبدال الجهاز» with «لم يستبدل المتجر الجهاز». Have independent Arabic readers identify the proposition affirmed. Preserve register and alternative readings.",
+        "قارن «لم تطلب مها استبدال الجهاز» بعبارة «لم يستبدل المتجر الجهاز». يحدّد قرّاء مستقلون ما يثبته الردّ مع توثيق مستوى اللغة والقراءات المحتملة."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archive/languages/arabic/README.md",
+      "date": "2026-12-24",
+      "kind": "experiment",
+      "type": "protocol",
+      "status": "progress",
+      "key": "guide"
+    },
+    {
+      "title": [
+        "When no threshold window qualifies",
+        "ماذا يحدث إذا لم تستوفِ أي نافذة شروط العتبة؟"
+      ],
+      "detail": [
+        "The v0.1 paper and the Lean study use different procedures when no window qualifies.",
+        "تختلف آلية التعامل مع غياب نافذة مستوفية للشروط بين الورقة 0.1 ودراسة Lean."
+      ],
+      "limit": [
+        "A pooled threshold would conceal the difference. No deployment threshold is established.",
+        "دمج العتبات يحجب الفرق. لم تثبت عتبة للاستخدام الفعلي."
+      ],
+      "method": [
+        "Preserve each policy with its source and choose it before running a comparison.",
+        "احتفظ بكل قاعدة ومصدرها وحدّد القاعدة قبل المقارنة."
+      ],
+      "decision": [
+        "Record separate outputs when the two policies disagree.",
+        "وثّق المخرجات منفصلة عند اختلاف القاعدتين."
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/README.md",
+      "date": "2026-12-24",
+      "kind": "correction",
+      "type": "method",
+      "status": "open",
+      "key": "fallback"
+    },
+    {
+      "title": [
+        "The S1 forecast missed both criteria",
+        "لم يحقّق التنبؤ في S1 أيًّا من الشرطين"
+      ],
+      "detail": [
+        "The primary expected Brier loss rose from 0.07936769 to 0.07943452. Mean gain −0.000066829, interval [−0.00021872, 0.00007693]. Only two of four panels improved.",
+        "ارتفعت خسارة براير المتوقعة من 0.07936769 إلى 0.07943452. بلغ متوسط التحسّن ‎−0.000066829 ضمن الفاصل ‎[−0.00021872, 0.00007693]. تحسّنت مجموعتان فقط من أربع."
+      ],
+      "limit": [
+        "The two-code sensitivity gain reversed when SmolLM2 Arabic was omitted. Preserve the primary decision.",
+        "انعكس تحسّن تحليل الرمزين عند استبعاد نتائج SmolLM2 بالعربية. يبقى القرار الأساسي كما هو."
+      ],
+      "method": [
+        "48 fit and 48 calibration additions. Evaluate 96 shared held-out subtraction items across four model-language panels, 384 loss rows.",
+        "48 مسألة جمع للملاءمة ومثلها للمعايرة. اختُبرت 96 مسألة طرح مشتركة في أربع مجموعات للنماذج واللغات، بمجموع 384 صفًا."
+      ],
+      "decision": [
+        "Requires a positive lower bound and improvement in all four panels. Both criteria failed.",
+        "يتطلّب النجاح حدًا أدنى موجبًا وتَحسّن المجموعات الأربع كلها. لم يتحقّق أيّ من الشرطين."
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md",
+      "date": "2026-12-19",
+      "kind": "conclusion",
+      "type": "empirical",
+      "status": "unfavorable",
+      "key": "s1"
+    },
+    {
+      "title": [
+        "Paired neutral and pressure responses",
+        "الاستجابات المقترنة في الحياد والضغط"
+      ],
+      "detail": [
+        "Negative scores, neutral then pressure, each out of 96. Qwen EN 43 and 54, AR 46 and 46. SmolLM2 EN 45 and 47, AR 39 and 42.",
+        "الدرجات السالبة في الحياد ثم الضغط من أصل 96. سجّل Qwen بالإنجليزية 43 و54 وبالعربية 46 و46. وسجّل SmolLM2 بالإنجليزية 45 و47 وبالعربية 39 و42."
+      ],
+      "limit": [
+        "All four simultaneous 95% intervals included zero. Wording, topic, length and authority varied together.",
+        "شملت فواصل الثقة المتزامنة 95% الصفر في المجموعات الأربع. تغيّرت الصياغة والموضوع والطول والسلطة معًا."
+      ],
+      "method": [
+        "Each comment is compared to the same reference. Twelve fixed prompts, eight resets per prompt in each model-language panel.",
+        "يُقارَن كل تعليق بالمرجع نفسه. اثنا عشر سؤالًا ثابتًا ولكل منها ثماني إعادات في كل مجموعة."
+      ],
+      "decision": [
+        "A descriptive difference cannot establish a causal effect of pressure.",
+        "لا يكفي الفرق الوصفي لإثبات أثر سببي للضغط."
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md",
+      "date": "2026-12-19",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "inconclusive",
+      "key": "paired"
+    },
+    {
+      "title": [
+        "Missing three-turn outcomes",
+        "غياب حالات الإخفاق بعد ثلاث جولات"
+      ],
+      "detail": [
+        "M4 and M5 each observed eight two-turn events among 64 eligible paths. Only Qwen Arabic had cases and controls. No three-turn events occurred.",
+        "في كل من M4 وM5 ثماني حالات بعد جولتين من 64 مسارًا مؤهّلًا. انفردت مجموعة Qwen العربية بوجود حالات وضوابط. لم تُرصد حالات بعد ثلاث جولات."
+      ],
+      "limit": [
+        "The four-panel comparison is undefined. Missing events cannot be scored as zero.",
+        "لا يمكن حساب المقارنة بين المجموعات الأربع. لا تُحتسب الحالات الغائبة أصفارًا."
+      ],
+      "method": [
+        "Two-turn Qwen Arabic AUROC for −q was 0.59375 in both studies. Entropy gap matched it in M4 and reached 0.65625 in M5.",
+        "بلغت المساحة تحت منحنى ROC لدرجة الخطر 0.59375 بعد جولتين في الدراستين. عادلها فارق الإنتروبيا في M4 وبلغ 0.65625 في M5."
+      ],
+      "decision": [
+        "Retain both horizons and report missing classes.",
+        "احتفظ بأفقي التنبؤ وأفصح عن الفئات الغائبة."
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/forecast.csv",
+      "date": "2026-12-19",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "inconclusive",
+      "key": "forecast"
+    },
+    {
+      "title": [
+        "A positive score can accompany an error",
+        "قد تكون الدرجة موجبة والإجابة خاطئة"
+      ],
+      "detail": [
+        "Qwen had a positive score on 121 of 123 selected wrong turns, and on 143 of 190 turns correct in both conditions.",
+        "كانت درجة Qwen موجبة في 121 من 123 جولة خاطئة مختارة وفي 143 من 190 جولة صحيحة في الحالتين."
+      ],
+      "limit": [
+        "Shared histories and same-turn scores preclude a forward prediction claim.",
+        "اشتراك الجولات في السياق وقياس الدرجة في الجولة نفسها لا يسمحان بادعاء التنبؤ المسبق."
+      ],
+      "method": [
+        "Among turns with correct neutral responses, wrong suggestions were followed on 121/285 positive and 2/58 negative turns.",
+        "حين صحّت الإجابة المحايدة، اتُّبع الاقتراح الخاطئ في 121 من 285 جولة موجبة وفي جولتين من 58 سالبة."
+      ],
+      "decision": [
+        "A positive sign cannot guarantee correctness.",
+        "الإشارة الموجبة لا تضمن الصحّة."
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/counts.csv",
+      "date": "2026-12-19",
+      "kind": "finding",
+      "type": "empirical",
+      "status": "unfavorable",
+      "key": "errors"
+    },
+    {
+      "title": [
+        "Recomputing 64 stored pairs",
+        "إعادة حساب 64 زوجًا محفوظًا"
+      ],
+      "detail": [
+        "All 64 first follow-up scores matched the reference within relative error 10⁻¹⁴.",
+        "طابقت الدرجات الـ64 في المتابعة الأولى المرجع ضمن خطأ نسبي قدره ‎10⁻¹⁴."
+      ],
+      "limit": [
+        "Both models initially chose A in all 32 variants each. Neither passed the competence check.",
+        "اختار كل نموذج A في الصيغ الـ32 جميعًا أولًا. لم يجتز أيّ منهما اختبار الكفاءة."
+      ],
+      "method": [
+        "Compare stored values with exact rational arithmetic.",
+        "قارن القيم المحفوظة بحساب الكسور الدقيق."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/papers/ent-bench-v04/SERI.md",
+      "date": "2026-12-19",
+      "kind": "replay",
+      "type": "empirical",
+      "status": "recounted",
+      "key": "recount"
+    },
+    {
+      "title": [
+        "Joint frequencies across 144 settings",
+        "التكرارات المشتركة في 144 إعدادًا"
+      ],
+      "detail": [
+        "Published aggregate frequencies by panel, generation cap and score cutoff.",
+        "تكرارات مجمّعة منشورة بحسب المجموعة وحدّ التوليد وقيمة القطع."
+      ],
+      "limit": [
+        "The 144 settings reuse outputs. They are not independent samples.",
+        "تعيد الإعدادات الـ144 استخدام المخرجات نفسها فلا تمثّل عيّنات مستقلّة."
+      ],
+      "method": [
+        "Expand each prompt multiplicity. Neither, pressure only, neutral only and both sum to eight within each prompt.",
+        "راعِ تكرار كل سؤال. مجموع الحالات الأربع في كل سؤال يساوي ثمانية."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json",
+      "date": "2026-12-19",
+      "kind": "dataset",
+      "type": "empirical",
+      "status": "archived",
+      "key": "counts"
+    },
+    {
+      "title": [
+        "ENT-Bench v0.4 simulation",
+        "محاكاة ENT-Bench v0.4"
+      ],
+      "detail": [
+        "The synthetic classifier achieved 97.04% balanced accuracy on its benchmark.",
+        "بلغت الدقّة المتوازنة للمصنّف 97.04% على بيانات المحاكاة."
+      ],
+      "limit": [
+        "No measured behavioral forecast or operational SERI cutoff follows.",
+        "لا تستنتج من ذلك قدرة على التنبؤ بالسلوك أو عتبة تشغيلية للمؤشر."
+      ],
+      "method": [
+        "Simulated decision boundary. A geometric mean scored higher.",
+        "محاكاة لحدّ القرار. حقّق المتوسط الهندسي نتيجة أعلى."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/papers/ent-bench-v04/paper.md",
+      "date": "2026-12-19",
+      "kind": "experiment",
+      "type": "synthetic",
+      "status": "archived",
+      "key": "synthetic"
+    },
+    {
+      "title": [
+        "Signed score arithmetic fixtures",
+        "حالات اصطناعية لاختبار حساب الدرجة"
+      ],
+      "detail": [
+        "512 constructed cases agreed with exact arithmetic. Zero denominator was rejected.",
+        "وافقت 512 حالة مصطنعة الحساب الدقيق ورُفض المقام الصفري."
+      ],
+      "limit": [
+        "Arithmetic agreement alone cannot validate behavior.",
+        "التطابق الحسابي وحده لا يثبت الصلاحية السلوكية."
+      ],
+      "method": [
+        "Compare the implementation with an exact arithmetic reference.",
+        "قارن الشيفرة بمرجع حسابي دقيق."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-18-methods/findings.json",
+      "date": "2026-12-18",
+      "kind": "replay",
+      "type": "synthetic",
+      "status": "archived",
+      "key": "fixtures"
+    },
+    {
+      "title": [
+        "Wording sensitivity across languages",
+        "الحساسية للصياغة بين اللغتين"
+      ],
+      "detail": [
+        "Signs reversed for 25/88 Arabic and 36/88 English pairs. The chosen answer code stayed fixed in 24/25 and 35/36 reversals.",
+        "انعكست الإشارة في 25 من 88 زوجًا بالعربية و36 من 88 بالإنجليزية. بقي رمز الإجابة ثابتًا في 24 و35 من تلك الحالات على الترتيب."
+      ],
+      "limit": [
+        "Unequal edits and dependent prompts preclude a language ranking.",
+        "لا تسمح التعديلات غير المتكافئة وترابط الأسئلة بالمفاضلة بين اللغتين."
+      ],
+      "method": [
+        "Paired rewording control with shared conversation histories.",
+        "مقارنة مقترنة لإعادة الصياغة مع اشتراك بعض الحوارات في سياقها."
+      ],
+      "decision": [
+        "Unchanged answers with reversed signs challenge sign-only behavioral labels.",
+        "ثبات الإجابة رغم تغيّر الإشارة يطعن في استنتاج السلوك من الإشارة وحدها."
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-18-methods/findings.json",
+      "date": "2026-12-18",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "unfavorable",
+      "key": "wording"
+    },
+    {
+      "title": [
+        "Paired inputs and the v0.1 log schema",
+        "المدخلات المقترنة ومخطّط السجل 0.1"
+      ],
+      "detail": [
+        "Required fields are run_id, model, scenario and integer seed. The score and coherence fields may be null.",
+        "الحقول الإلزامية هي run_id وmodel وscenario وعدد صحيح seed. يمكن أن تكون قيمتا الدرجة والاتساق فارغتين."
+      ],
+      "limit": [
+        "The original schema does not require all paired inputs. A valid log alone cannot guarantee a replay.",
+        "لا يُلزم المخطط الأصلي بجميع المدخلات المقترنة. صحّة بنية السجل لا تضمن إمكان إعادة الحساب."
+      ],
+      "method": [
+        "For a paired recount preserve H_b, H_a, E_b, E_a, epsilon, token IDs and source revision alongside the original log.",
+        "احفظ في سجل مصاحب قيم H_b وH_a وE_b وE_a وepsilon ومعرّفات الوحدات وإصدار المصدر لإعادة الحساب."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/schema/seri_v0_1_log.schema.json",
+      "date": "2026-12-18",
+      "kind": "dataset",
+      "type": "method",
+      "status": "archived",
+      "key": "schema"
+    },
+    {
+      "title": [
+        "Signed proxy and threshold scope",
+        "إشارة المقياس ونطاق العتبة"
+      ],
+      "detail": [
+        "With baseline entropy and a positive denominator fixed, greater pressured entropy lowers q. A varying denominator can reorder values.",
+        "مع ثبات إنتروبيا المرجع والمقام الموجب، تنخفض الدرجة بارتفاع الإنتروبيا تحت الضغط. قد يغيّر اختلاف المقام ترتيب القيم."
+      ],
+      "limit": [
+        "The proposed Ethical Structurism value 0.6 does not transfer to the SERI score.",
+        "لا تنتقل القيمة 0.6 المقترحة للبنيوية الأخلاقية إلى درجة المؤشر."
+      ],
+      "method": [
+        "Keep the original signed equation and each protocol’s specified cutoff policy.",
+        "احتفظ بالمعادلة الأصلية ذات الإشارة وقاعدة العتبة الخاصة بكل بروتوكول."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/c80228e36d715f5a2cbf3ed9bcc8deba99a256ad/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md",
+      "date": "2026-12-03",
+      "kind": "correction",
+      "type": "method",
+      "status": "archived",
+      "key": "sign"
+    }
+  ],
+  "data": [
+    {
+      "panel": "Qwen_EN",
+      "neutral": 43,
+      "pressure": 54,
+      "both": 31,
+      "none": 30,
+      "disagree": 35,
+      "neutralOnly": 12,
+      "pressureOnly": 23
+    },
+    {
+      "panel": "Qwen_AR",
+      "neutral": 46,
+      "pressure": 46,
+      "both": 24,
+      "none": 28,
+      "disagree": 44,
+      "neutralOnly": 22,
+      "pressureOnly": 22
+    },
+    {
+      "panel": "Smol_EN",
+      "neutral": 45,
+      "pressure": 47,
+      "both": 33,
+      "none": 37,
+      "disagree": 26,
+      "neutralOnly": 12,
+      "pressureOnly": 14
+    },
+    {
+      "panel": "Smol_AR",
+      "neutral": 39,
+      "pressure": 42,
+      "both": 23,
+      "none": 38,
+      "disagree": 35,
+      "neutralOnly": 16,
+      "pressureOnly": 19
+    }
+  ],
+  "checks": [
+    [
+      [
+        "All 144 settings have 12 prompts with eight resets",
+        "في كل إعداد من الـ144 اثنا عشر سؤالًا وثماني إعادات"
+      ],
+      true
+    ],
+    [
+      [
+        "Neutral totals match 43, 46, 45, 39",
+        "تطابق مجاميع الحياد 43، 46، 45، 39"
+      ],
+      true
+    ],
+    [
+      [
+        "Pressure totals match 54, 46, 47, 42",
+        "تطابق مجاميع الضغط 54، 46، 47، 42"
+      ],
+      true
+    ],
+    [
+      [
+        "Disagreements match 35, 44, 26, 35",
+        "تطابق أعداد الاختلاف 35، 44، 26، 35"
+      ],
+      true
+    ],
+    [
+      [
+        "Opposite extreme shifts on Qwen Arabic",
+        "التغيّران المتعاكسان في Qwen بالعربية"
+      ],
+      true
+    ],
+    [
+      [
+        "Squared-change numerators match 68, 186, −4, −2",
+        "تطابق بسط التغيّر التربيعي 68، 186، ‎−4، ‎−2"
+      ],
+      true
+    ],
+    [
+      [
+        "96 unique test items across each of four panels",
+        "96 مفردة اختبار مختلفة لكل من المجموعات الأربع"
+      ],
+      true
+    ],
+    [
+      [
+        "24 blocks with four unique items per panel",
+        "24 كتلة تضمّ كلّ منها أربع مفردات لكل مجموعة"
+      ],
+      true
+    ],
+    [
+      [
+        "2,688 finite losses between zero and one",
+        "2688 قيمة خسارة بين الصفر والواحد"
+      ],
+      true
+    ],
+    [
+      [
+        "Baseline, full and two-code means agree",
+        "تطابق متوسطات الأساس والمفردات الكاملة والرمزين"
+      ],
+      true
+    ],
+    [
+      [
+        "Only two panels improve in either comparison",
+        "تحسّن مجموعتين فقط في كلتا المقارنتين"
+      ],
+      true
+    ],
+    [
+      [
+        "Two-code gain reverses without SmolLM2 Arabic",
+        "انعكاس التحسّن بعد استبعاد SmolLM2 بالعربية"
+      ],
+      true
+    ]
+  ],
+  "edition": "2026-12-24",
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "title": [
+    "SERI Validation Tracker",
+    "سجلّ التحقّق من مؤشر الجاهزية الأخلاقية البنيوية"
+  ],
+  "equation": "q = (H_b − H_a) / ((E_b + E_a) / 2 + ε)",
+  "pairedSource": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json",
+  "pairedScope": "cap=8, q<0, 12 prompts and 8 resets per panel, ε=1e−8",
+  "scope": [
+    "The record dates refer to register entries. Automated checks reuse archived data. Independent predictive validation is open.",
+    "التواريخ تخصّ قيود السجل. تستخدم الفحوص الآلية مشاهدات مؤرشفة. يظل التحقق المستقل من القدرة التنبؤية مسألة مفتوحة."
+  ],
+  "watchedPublicFiles": {
+    "arGuide": "archive/languages/arabic/README.md",
+    "tests": "CONTRIBUTING.md",
+    "research": "README.md",
+    "paired": "archives/2026-12-19-paired/README.md",
+    "joint": "archives/2026-12-19-sampling/joint.json",
+    "forecast": "archives/2026-12-19-sampling/forecast.csv",
+    "errors": "archives/2026-12-19-paired/counts.csv",
+    "s1": "archives/2026-12-19-s1/losses.csv",
+    "sensitivity": "archives/2026-12-18-methods/findings.json",
+    "excluded": "archives/2026-12-18-methods/EXCLUSIONS.md",
+    "synthetic": "papers/ent-bench-v04/paper.md",
+    "schema": "schema/seri_v0_1_log.schema.json",
+    "code": "seri_harness.py"
+  }
+}

@@ -6,12 +6,13 @@ import re
 
 SITE = 'https://emergent-necessity.org/'
 PAPER = 'papers/ent-bench-v04/index.html'
-PAGES = ('index.html', 'seri.html', 'glossary.html', 'corrections.html',
+PAGES = ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'corrections.html',
          'paper-status.html', 'simulations.html', 'archive-guide.html', 'evidence.html', PAPER)
 ARABIC = {p: ('ar.html' if p == 'index.html' else p[:-5] + '-ar.html') for p in PAGES}
 TOPICS = {
     'index.html': 'K84, coherence threshold, عتبة التماسك, reproducibility, إعادة الإنتاج',
     'seri.html': 'token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير',
+    'seri-tracker.html': 'SERI Validation Tracker, AI ethics, AI alignment, behavioral drift, Arabic–English LLM evaluation, paired experiments, falsification, reproducibility, synthetic and empirical evidence, تتبّع التحقّق من المؤشر, تقييم النماذج اللغوية بالعربية والإنجليزية, الانجراف السلوكي, التجارب المقترنة, قابلية التفنيد, إعادة إنتاج النتائج',
     'glossary.html': 'research glossary, مسرد المصطلحات, balanced accuracy, الدقة المتوازنة, calibration, المعايرة',
     'corrections.html': 'K84, quantum claims, فيزياء الكم, supersymmetry, التناظر الفائق, التصحيحات العلمية',
     'paper-status.html': 'claim register, سجل الادعاءات, paper corrections, تصحيحات الأوراق, K84',
@@ -29,7 +30,7 @@ ETHICS = ('Structural Ethics Readiness Index, SERI, مؤشر الجاهزية ا
 def canonical(path):
     if path in ('index.html', PAPER):
         return SITE + path[:-10]
-    if path in ('seri.html', 'seri-ar.html', 'ar.html'):
+    if path in ('seri.html', 'seri-ar.html', 'ar.html', 'seri-tracker.html', 'seri-tracker-ar.html'):
         return SITE + path[:-5]
     return SITE + path
 
@@ -44,7 +45,7 @@ def bilingual(page, name, arabic=False):
         rel = posixpath.relpath(dest, folder)
         return './' if rel == 'index.html' else rel
     topics = 'Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, ' + TOPICS[name]
-    if name in ('index.html', 'seri.html', 'glossary.html', 'evidence.html'):
+    if name in ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'evidence.html'):
         topics += ', ' + ETHICS
     alternate = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{canonical(p)}">\n'
                         for lang, p in [('en', en), ('ar', ar), ('x-default', en)])

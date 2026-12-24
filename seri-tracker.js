@@ -1,0 +1,83 @@
+(() => {
+'use strict';
+const ar=document.documentElement.lang==='ar', t=(en,arabic)=>ar?arabic:en;
+const $=q=>document.querySelector(q), all=q=>Array.from(document.querySelectorAll(q));
+const panels=all('#panels button'),filters=all('#filters button');
+function pressed(controls,target){controls.forEach(el=>el.setAttribute('aria-pressed',String(el===target)))}
+for(const panel of panels)panel.addEventListener('click',()=>{
+  const counts=panel.dataset.counts.split(',').map(Number),[n,p,b]=counts;
+  pressed(panels,panel);
+  $('#selected').textContent=panel.querySelector('bdi').textContent;
+  $('#sample').textContent=t('Negative scores under neutral wording and pressure were '+(n+b)+' and '+(p+b)+' respectively. The signs differed in '+(n+p)+' pairs.','بلغ عدد الدرجات السالبة في الحياد '+(n+b)+' وتحت الضغط '+(p+b)+'. اختلفت الإشارة في '+(n+p)+' زوجًا.');
+  all('.distribution dd').forEach((d,i)=>{d.textContent=String(counts[i])});
+});
+const records=all('.record');
+let filter='all';
+function clean(s){return s.toLowerCase().normalize('NFD').replace(/[\u064B-\u065F\u0670\u0640]/g,'').normalize('NFC').trim()}
+function apply(){
+ const q=clean($('#query').value);
+ for(const rec of records){
+  const matches=filter==='all'||rec.dataset.kind===filter||rec.dataset.state===filter;
+  rec.hidden=!(matches&&clean(rec.textContent).includes(q));
+ }
+ $('#empty').hidden=records.some(r=>!r.hidden);
+}
+filters.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.type;pressed(filters,b);apply()}));
+$('#query').addEventListener('input',apply);
+function linkTarget(){
+ const node=document.getElementById(location.hash.slice(1));
+ if(!node||!node.matches('.record'))return;
+ if(node.hidden){$('#query').value='';filters[0].click()}
+ node.open=true;node.scrollIntoView({block:'start'});
+}
+linkTarget();window.addEventListener('hashchange',linkTarget);
+const files=Object.fromEntries(all('[data-file]').map(a=>[a.dataset.file,a]));
+const names={
+ overview:t('Overview','مقدمة'),evidence:t('Findings','النتائج'),arabic:t('Arabic dialogue','الحوار العربي'),topics:t('Research topics','موضوعات البحث'),
+ method:t('Method','المنهج'),measures:t('Measures','المقاييس'),validation:t('Validation','التحقق'),sources:t('Sources','المصادر')
+};
+const labels={en:t('English','الإنجليزية'),ar:t('Arabic','العربية')};
+const accepted=[...Object.keys(files),...['en','ar'].flatMap(l=>Object.keys(names).map(s=>l+'.'+s))];
+const stamp=d=>new Intl.DateTimeFormat(ar?'ar-SA-u-ca-gregory-nu-latn':'en-GB',{timeZone:'Asia/Riyadh',year:'numeric',month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(d))+t(' Riyadh',' بتوقيت الرياض');
+const status=$('#status'), list=$('#events'),refresh=$('#refresh');
+function create(node,tag,text){
+ const el=document.createElement(tag);el.textContent=text;node.append(el);return el;
+}
+function show(data){
+ if(data.version!==1||!Number.isSafeInteger(data.revision)||data.revision<1||!Array.isArray(data.changes)||data.changes.length>60||
+ Object.keys(data.fingerprints).length!==accepted.length||!accepted.every(k=>/^[0-9a-f]{64}$/.test(data.fingerprints[k]))||
+ data.changes.some(e=>!Array.isArray(e.keys)||e.keys.some(k=>!accepted.includes(k))||!Number.isSafeInteger(e.revision)||!Number.isFinite(Date.parse(e.observed))))throw new Error('format');
+ const time=stamp(data.observed);
+ const box=document.createDocumentFragment();
+ if(!data.changes.length)create(box,'p',t('The first observation is the baseline. Later changes appear here.','الرصد الأوّل هو المرجع. تظهر هنا التغييرات اللاحقة.'));
+ data.changes.slice(0,8).forEach(event=>{
+  const entry=create(box,'div','');entry.className='event';
+  create(entry,'strong',t('Revision ','الإصدار ')+event.revision);
+  create(entry,'small',stamp(event.observed));
+  const changed=event.keys.filter(k=>!event.keys.some(other=>other.startsWith(k+'.')));
+  for(const key of changed){
+   const [src,part]=key.split('.');
+   const label=part?labels[src]+' · '+names[part]:files[src].textContent;
+   const a=create(entry,'a',label);
+   a.href=part?(src==='ar'?'seri-ar':'seri')+'.html#'+part:files[src].href;
+  }
+ });
+ list.replaceChildren(box);
+ status.textContent=(data.revision===1?t('Baseline recorded · ','أُثبت المرجع في '):t('Last change observed · ','آخر تغيير مرصود · '))+time;
+}
+let active=false;
+async function update(){
+ if(active)return;
+ active=true;refresh.disabled=true;
+ refresh.textContent=t('Checking…','جارٍ الفحص…');
+ try{
+  const r=await fetch('seri-tracker-feed.json',{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(13000)});
+  if(!r.ok)throw new Error('http');
+  show(await r.json());
+ }catch{status.textContent=t('Update unavailable. Open the revision history to check the published files.','تعذّر جلب التحديث. راجع سجلّ الإصدارات للتحقق من الملفات المنشورة.')}
+ finally{active=false;refresh.disabled=false;refresh.textContent=t('Refresh','تحديث')}
+}
+refresh.addEventListener('click',update);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
+setInterval(()=>{if(!document.hidden)update()},900000);update();
+})();

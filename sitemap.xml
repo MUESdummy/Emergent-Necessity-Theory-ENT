@@ -126,4 +126,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/papers/ent-bench-v04/index-ar.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/papers/ent-bench-v04/"/>
   </url>
+  <url>
+    <loc>https://emergent-necessity.org/seri-tracker</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri-tracker"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-tracker-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri-tracker"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/seri-tracker-ar</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri-tracker"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-tracker-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri-tracker"/>
+  </url>
 </urlset>
