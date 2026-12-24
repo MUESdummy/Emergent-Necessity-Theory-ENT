@@ -151,3 +151,36 @@ html[dir=rtl] #seri-insights .si-legend a{font-size:.89rem}
  #seri-insights .si-top{background:white}
 }
 @media print{#seri-insights .si-clock,#seri-insights .si-switch{display:none}}
+
+/* The explanation stays below the chart and table in either reading direction. */
+#seri-insights .si-line .si-header :is(h2,h3){flex:1 1 10rem}
+#seri-insights .si-axis-title{text-align:center;color:var(--sw-sub);font-size:.8rem;line-height:1.55;margin-block-start:.3rem}
+#seri-insights .si-guide{
+ --guide-accent:#ffb579;--guide-ink:#fff0e2;
+ background:#352116;border-inline-start:4px solid #d56820;border-radius:.55rem;
+ padding:.75rem .9rem .16rem;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere;color:var(--guide-ink)
+}
+#seri-insights .si-guide>strong{display:block;color:var(--guide-accent);font-size:.96rem;line-height:1.42;text-wrap:balance}
+#seri-insights .si-guide p{margin:.32rem 0 0;color:inherit;font:inherit}
+#seri-insights .si-guide summary{
+ display:flex;align-items:center;justify-content:space-between;gap:.7rem;min-height:44px;
+ padding-block:.45rem;color:var(--guide-accent);font-size:inherit;line-height:inherit;
+ font-weight:650;cursor:pointer;text-decoration:none;list-style:none
+}
+#seri-insights .si-guide summary::-webkit-details-marker{display:none}
+#seri-insights .si-guide summary::after{content:"+";font:500 1.25rem/1 system-ui}
+#seri-insights .si-guide details[open] summary::after{content:"−"}
+#seri-insights .si-guide summary:hover{text-decoration:underline;text-underline-offset:.2em}
+#seri-insights .si-guide details[open]{padding-block-end:.7rem}
+#seri-insights .si-guide details p+p{margin-block-start:.74rem}
+#seri-insights .si-guide a{display:inline;font-size:inherit;color:var(--guide-accent);text-decoration:underline;text-underline-offset:.18em}
+html[dir=rtl] #seri-insights .si-guide{line-height:1.8;font-size:.94rem}
+html[dir=rtl] #seri-insights .si-guide>strong{line-height:1.65;font-size:1rem}
+html[dir=rtl] #seri-insights .si-axis-title{font-size:.88rem}
+@container seri (min-width:46.01rem){
+ #seri-insights .si-mix .si-parts{max-height:30rem}
+ #seri-insights .si-mix .si-note{margin-top:0}
+}
+@media print,(forced-colors:active){
+ #seri-insights .si-guide{--guide-accent:#853400;--guide-ink:var(--sw-text);border-color:currentColor;background:transparent}
+}

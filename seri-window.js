@@ -74,6 +74,7 @@ const language=[t('English','الإنجليزية'),t('Arabic','العربية')
 const series={},model=inside('select'),toggle=inside('.si-switch'),data=inside('.si-data');
 let table=false,point=4;
 const qLabel=c=>String(c).replace('-','−');
+const cutoffLabel=t('Score cutoff','الحدّ الفاصل للدرجة');
 function aggregate(joint){
  if(joint.fields.join(',')!=='panel,cap,cut,neither,demand_only,control_only,both,prompts')throw Error('Schema');
  for(const panel of ['Qwen_EN','Qwen_AR','Smol_EN','Smol_AR']){
@@ -97,7 +98,7 @@ function render(){
  toggle.setAttribute('aria-label',label);toggle.title=label;
  toggle.innerHTML=icon(table?'<path d="M2 2v16h16M5 13l4-5 4 2 5-7"/>':'<rect x="2" y="3" width="16" height="14" rx="2"/><path d="M2 8h16M2 12.5h16M8 8v9"/>');
  if(table){
-  data.innerHTML='<table><thead><tr><th scope="col">'+t('Cutoff','الحدّ')+'</th>'+language.map(l=>'<th scope="col">'+l+'</th>').join('')+'</tr></thead><tbody>'+
+  data.innerHTML='<table><thead><tr><th scope="col">'+cutoffLabel+'</th>'+language.map(l=>'<th scope="col">'+l+'</th>').join('')+'</tr></thead><tbody>'+
     cuts.map((c,i)=>'<tr><th scope="row"><bdi dir="ltr">q &lt; '+qLabel(c)+'</bdi></th>'+lines.map(a=>'<td><bdi dir="ltr">'+a[i]+'/96</bdi></td>').join('')+'</tr>').join('')+'</tbody></table>';
   return;
  }
@@ -109,8 +110,9 @@ function render(){
    '<path d="'+path+' L600 180 H0Z" fill="url(#si-tint-'+j+')"/><path d="'+path+'" stroke="currentColor" fill="none" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g>';
  };
  data.innerHTML='<div class="si-key">'+language.map((l,j)=>'<span class="si-'+j+'"><i></i>'+l+' <strong></strong></span>').join('')+'<bdi class="si-cut" dir="ltr"></bdi></div>'+
- '<div class="si-chart" dir="ltr" role="group" aria-label="'+t('Disagreements per 96 pairs at nine preset cutoffs','عدد الاختلافات من أصل 96 زوجًا عند تسعة حدود محدّدة سلفًا')+'">'+
- '<div class="si-axes"></div><svg viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true">'+lines.map(curve).join('')+'</svg></div>';
+ '<div class="si-chart" dir="ltr" role="group" aria-label="'+t('Score disagreements per 96 pairs at nine preset score cutoffs','عدد اختلافات الدرجات من أصل 96 زوجًا عند تسعة حدود فاصلة محدّدة سلفًا')+'">'+
+ '<div class="si-axes"></div><svg viewBox="0 0 600 180" preserveAspectRatio="none" aria-hidden="true">'+lines.map(curve).join('')+'</svg></div>'+
+ '<div class="si-axis-title">'+cutoffLabel+'</div>';
  const chart=inside('.si-chart'),keys=box.querySelectorAll('.si-key strong');
  for(let v=0;v<=top;v+=10){
   const grid=document.createElement('span');
@@ -124,7 +126,7 @@ function render(){
  }
  cuts.forEach((c,i)=>{
   const b=document.createElement('button');b.type='button';b.style.left=i*12.5+'%';
-  b.setAttribute('aria-label','q < '+c+' · '+language[0]+' '+lines[0][i]+'/96 · '+language[1]+' '+lines[1][i]+'/96');
+  b.setAttribute('aria-label',cutoffLabel+' '+qLabel(c)+' · '+language[0]+' '+lines[0][i]+'/96 · '+language[1]+' '+lines[1][i]+'/96');
   b.innerHTML='<span>'+qLabel(c)+'</span>';
   lines.forEach((values,j)=>{
    // The hit area extends 5% above and 15% below the plot.

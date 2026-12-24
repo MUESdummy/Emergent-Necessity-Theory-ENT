@@ -59,14 +59,26 @@
   <div class="si-plots" hidden>
     <div class="si-line">
       <div class="si-header">
-        <h2>اختلاف التصنيف بين الاستجابتين</h2>
+        <h2>اختلاف الدرجات تحت الضغط</h2>
         <div class="si-controls">
           <select aria-label="النموذج" dir="ltr"><option value="Qwen">Qwen2.5</option><option value="Smol">SmolLM2</option></select>
           <button type="button" class="si-switch" aria-label="عرض الجدول"></button>
         </div>
       </div>
       <div class="si-data"></div>
-      <div class="si-note"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json">بيانات تجريبية</a> · 96 زوجًا لكل لغة، بحدّ أقصى 8 وحدات نصية. يُحتسب الزوج إذا وقعت إحدى الدرجتين وحدها دون الحدّ، في الحياد أو تحت الضغط.</div>
+      <div class="si-note"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json">بيانات تجريبية</a> · 96 زوجًا لكل لغة، بحدّ أقصى 8 وحدات نصية.</div>
+      <div class="si-guide">
+        <strong>هل يمكن أن نتوقّع متى سيجيب النموذج بثقة ويُخطئ؟</strong>
+        <p>نحتسب الزوج إذا كانت درجة واحدة فقط دون الحدّ الفاصل، سواء تحت الضغط أو من دونه. ولا يدلّ ارتفاع العدد وحده على تحسّن الإجابات أو تراجعها.</p>
+        <details>
+          <summary>ماذا تعني الدرجات؟</summary>
+          <p>تعني <strong>الدرجة الموجبة</strong> أن عدم اليقين بشأن ما سيكتبه النموذج لاحقًا أقلّ منه في الإجابة المرجعية، وتعني <strong>الدرجة السالبة</strong> أنه أكبر. ولا تثبت أيّ من الإشارتين صحّة الإجابة. وقد تتغيّر الإشارة وتبقى الإجابة كما هي.</p>
+          <p><strong>قراءة الرسم</strong> · يبيّن المحور الأفقي حدودًا فاصلة مختلفة نطبّقها على الأزواج نفسها، ولا يقيس شدّة الضغط. ولا تكفي قمّة المنحنى وحدها لتحديد متى يرضخ النموذج للضغط.</p>
+          <p><strong>مثال من إجابات <bdi>Qwen2.5</bdi> بالعربية عند حدّ الصفر</strong> · في 22 مقارنة كانت الدرجة سالبة تحت الضغط فقط، وفي 22 أخرى كانت سالبة في الوضع المحايد فقط. وهكذا بلغ <a href="#study">عدد الاختلافات 44</a>.</p>
+          <p>إذا شكّكت في إجابة صحيحة، فهل يتراجع النموذج عنها؟ لمعرفة ذلك، علينا التحقّق من صحّة كلتا الإجابتين وفق معيار مستقلّ.</p>
+          <p>يستند مشروع <a href="seri-ar.html#overview"><bdi>SERI</bdi></a> إلى نظرية الضرورة الناشئة والبنيوية الأخلاقية لدراسة ما إذا كانت هذه الدرجات تُنذر بالخطأ قبل وقوعه. ولم يثبت ذلك بعد.</p>
+        </details>
+      </div>
     </div>
     <div class="si-mix">
       <div class="si-header"><h2>توزيع الأدلة</h2><a class="si-all" href="#records">عرض الكل <span aria-hidden="true">←</span></a></div>
