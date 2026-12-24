@@ -11,9 +11,21 @@ jobs:
   transport:
     if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
-    timeout-minutes: 4
+    timeout-minutes: 6
     steps:
-      - name: Check GitHub hosting and request only eligible HTTPS enforcement
+      - name: Verify production HTTPS and identify the responsible service
+        shell: bash
+        run: |
+          set -euo pipefail
+          for page in / /ar /seri /seri-ar /seri-tracker /seri-tracker-ar /seri-tracker-feed.json; do
+            url="https://emergent-necessity.org$page"
+            status=$(curl --proto '=https' -fsS --max-time 20 --retry 1 -D "$RUNNER_TEMP/headers" -o /dev/null -w '%{http_code}' "$url")
+            [[ "$status" == 200 ]]
+            grep -Eiq '^strict-transport-security: *max-age=[1-9][0-9]+' "$RUNNER_TEMP/headers"
+            grep -Eiq '^(server: *netlify|x-nf-request-id:)' "$RUNNER_TEMP/headers"
+            echo "$page HTTPS $status with HSTS via Netlify"
+          done
+      - name: Request only HTTPS enforcement on the existing destination
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
@@ -21,26 +33,35 @@ jobs:
           set -euo pipefail
           path="repos/$GITHUB_REPOSITORY/pages"
           info=$(gh api "$path")
-          jq '{cname,https_enforced,build_type,status,certificate:.https_certificate.state}' <<<"$info"
-          if jq -e '.cname=="emergent-necessity.org" and .https_enforced==false and
-                    .build_type=="workflow" and (.https_certificate.state=="approved" or .https_certificate.state=="issued") and
-                    (.https_certificate.domains | index("emergent-necessity.org") != null)' <<<"$info" >/dev/null; then
-            if ! gh api --method PUT "$path" -F https_enforced=true; then
-              echo '::warning::Enforcement unavailable with this repository role. No DNS or domain changes requested.'
+          show='{"cname": .cname, "https_enforced": .https_enforced, "build_type": .build_type, "certificate": .https_certificate.state}'
+          jq "$show" <<<"$info"
+          jq -e '.cname=="emergent-necessity.org" and .build_type=="workflow" and (.https_enforced|type=="boolean")' <<<"$info" >/dev/null
+          if jq -e '.https_enforced==false' <<<"$info" >/dev/null; then
+            # GitHub decides eligibility. Never send a custom domain, source or DNS setting.
+            if ! gh api --method PUT "$path" -F https_enforced=true --silent; then
+              echo '::warning::GitHub did not accept the single HTTPS setting. Verify its readback.'
             fi
-            gh api "$path" --jq '{cname,https_enforced,build_type,status}'
-          elif ! jq -e '.https_enforced==true' <<<"$info" >/dev/null; then
-            echo '::warning::No eligible GitHub certificate and domain combination. Leave the production host unchanged.'
           fi
-      - name: Observe first hop without following a downgrade
+          after=$(gh api "$path")
+          jq "$show" <<<"$after"
+          jq -e '.cname=="emergent-necessity.org" and .build_type=="workflow"' <<<"$after" >/dev/null
+          if ! jq -e '.https_enforced==true' <<<"$after" >/dev/null; then
+            echo '::warning::OPEN. GitHub Pages enforcement remains off.'
+          fi
+      - name: Observe every legacy HTML route without following a downgrade
         shell: bash
         run: |
-          set -eu
-          for path in index.html seri.html seri-ar.html seri-tracker.html seri-tracker-ar.html; do
-            next=$(curl --proto '=https' -sS -o /dev/null --max-time 15 --retry 1 -w '%{http_code} %{redirect_url}' "https://muesdummy.github.io/Emergent-Necessity-Theory-ENT/$path")
+          set -euo pipefail
+          open=0
+          for path in index.html ar.html {archive-guide,corrections,evidence,glossary,paper-status,seri,seri-tracker,simulations}{,-ar}.html papers/ent-bench-v04/index{,-ar}.html; do
+            next=$(curl --proto '=https' -sS -o /dev/null --max-time 12 --retry 1 -w '%{http_code} %{redirect_url}' "https://muesdummy.github.io/Emergent-Necessity-Theory-ENT/$path")
             echo "$path $next"
             case "$next" in
-              "200 "*|30[1278]" https://emergent-necessity.org/"*) ;;
-              *) echo "::warning::Unresolved alias for $path. Use the canonical HTTPS link." ;;
+              30[1278]" https://emergent-necessity.org/$path") ;;
+              *) open=$((open+1)) ;;
             esac
           done
+          echo "Legacy routes requiring review: $open/20" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [[ "$open" -gt 0 ]]; then
+            echo '::warning::Open legacy routes. Use the official HTTPS addresses.'
+          fi
