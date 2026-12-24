@@ -1,6 +1,6 @@
 # Emergent Necessity Theory (ENT)
 
-## data update> Where combining signals helped
+## (data update) Where combining signals helped
 
 **ENT-Bench reduced errors by 24.11% relative to apparent order on 30,110 difficult synthetic cases near the assigned boundary across 100 draws.** After removing deliberately misleading examples, the seven-measure composite corrected 5,363 of order’s mistakes and introduced 3,585 errors of its own. The net reduction of 1,778 came mainly from fewer false alarms. A geometric mean of the same inputs performed even better. The result supports testing multiple measurements on systems with independently observed outcomes.
 
