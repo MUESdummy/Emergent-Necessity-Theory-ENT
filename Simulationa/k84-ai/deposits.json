@@ -1,0 +1,209 @@
+[
+  {
+    "doi": "10.5281/zenodo.15848625",
+    "issued": "2025-07-09",
+    "registered": "2025-07-09T14:30:14Z",
+    "created": "2025-07-09T14:30:13.628811+00:00",
+    "revision": 3,
+    "count": 4,
+    "total_bytes": 773261,
+    "entries": [
+      {
+        "key": "ENT- Simulation—Py.pdf.pdf",
+        "size": 216947,
+        "checksum": "md5:449f443e2536aac29a970474242c0f02",
+        "id": "38ac2859-f5a4-43f1-86fb-6b62f53dbb23",
+        "pdf_sha256": "1aea507db6503f9349f7a2fdf24acabacb111dc5b430cabfdc2d59b19e5f8bbf",
+        "capture_url": "https://zenodo.org/records/15848625/files/ENT-%20Simulation%E2%80%94Py.pdf.pdf?download=1",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      },
+      {
+        "key": "ENT— operational dynamics. .pdf",
+        "size": 204049,
+        "checksum": "md5:0c7e2a9f0ddcd91d2e6d83207f3ff437",
+        "id": "f6023aa0-d9eb-4c8a-90d4-37a0bbba314d",
+        "capture_url": "https://web.archive.org/web/20250804204022id_/https://zenodo.org/records/15848625/files/ENT%E2%80%94%20operational%20dynamics.%20.pdf?download=1",
+        "pdf_sha256": "064edc67182c82c7ad3f2c8652d2aacaf9d5028735cfd3d3b3458d7a1d3f1882",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      },
+      {
+        "key": "Emergent Necessity Theory (ENT)..pdf",
+        "size": 141692,
+        "checksum": "md5:dfc567e44118630743503942897575ed",
+        "id": "4fb456dd-3c28-430c-8e38-ebf1c5d8b5c1",
+        "capture_url": "https://web.archive.org/web/20250804204050id_/https://zenodo.org/records/15848625/files/Emergent%20Necessity%20Theory%20(ENT)..pdf",
+        "pdf_sha256": "dbb04fe44514d63af4073614fc84cd6f58e11872775346ee42d1aa28c4ec99bd",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      },
+      {
+        "key": "Threshold Of Conciousness And Structural Emergence  .pdf",
+        "size": 210573,
+        "checksum": "md5:c9a32aaa32abcf5bc5309b2ed2570292",
+        "id": "3031c572-54ce-44b7-bcf0-eb739e207078",
+        "capture_url": "https://web.archive.org/web/20250804204021id_/https://zenodo.org/records/15848625/files/Threshold%20Of%20Conciousness%20And%20Structural%20Emergence%20%20.pdf",
+        "pdf_sha256": "ad9573dcdc0e36ca8e21fcfd279090dfb0da1bd9f601d94be0b76ad0024170d3",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      }
+    ],
+    "snapshots": [
+      {
+        "url": "https://web.archive.org/web/20250805034200id_/https://zenodo.org/records/15848625",
+        "html_sha256": "1008ee1985ceef442942e1fe9438fa4ed8eedbeacf24b9029536c89a5819b753"
+      }
+    ],
+    "id": "15848625"
+  },
+  {
+    "id": "15857238",
+    "created": "2025-07-10T17:26:39.092043+00:00",
+    "updated": "2025-07-11T11:05:14.489825+00:00",
+    "revision": 6,
+    "count": 1,
+    "total_bytes": 9056623,
+    "entries": [
+      {
+        "key": "ENT_Final_SubmissionManu_12pp.pdf",
+        "size": 9056623,
+        "checksum": "md5:27b5ecf4b61655dbb7a5a68d69d76ed8",
+        "id": "a5712fc8-d3b6-41aa-acde-b2f518c5eee1",
+        "capture_url": "https://web.archive.org/web/20250804203735id_/https://zenodo.org/records/15857238/files/ENT_Final_SubmissionManu_12pp.pdf",
+        "pdf_sha256": "15ddc9454d84e254b4fd20e2ff1e58a429a33cce73e54f05e107b20ef799e80e",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      }
+    ],
+    "issued": "2025-07-10",
+    "parent_id": "15848624",
+    "source": "https://api.openaire.eu/graph/v2/researchProducts?pid=10.5281/zenodo.16409084",
+    "snapshots": [
+      {
+        "url": "https://web.archive.org/web/20250804203707id_/https://zenodo.org/records/15857238",
+        "html_sha256": "5fd750ee6f0b43f81ce48b07b58e136f61b16cd061dba438230d32eca786782f"
+      }
+    ]
+  },
+  {
+    "doi": "10.5281/zenodo.15939045",
+    "issued": "2025-07-15",
+    "registered": "2025-07-15T21:37:40Z",
+    "created": "2025-07-15T21:37:39.242082+00:00",
+    "revision": 5,
+    "count": 1,
+    "total_bytes": 357264,
+    "entries": [
+      {
+        "key": "ENT_Unity—FINAL. .pdf",
+        "size": 357264,
+        "checksum": "md5:a7de4e3bf3ffc95c3b784da136b5ddec",
+        "id": "efd4b2ca-01a1-4619-a19b-9e4bebcaea81",
+        "capture_url": "https://web.archive.org/web/20250804204111id_/https://zenodo.org/records/15939045/files/ENT_Unity%E2%80%94FINAL.%20.pdf",
+        "pdf_sha256": "1e2f3ddfb4378be6c8039e9fa72ad362292ede4c90133294ff687dd814e079f1",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      }
+    ],
+    "snapshots": [
+      {
+        "url": "https://web.archive.org/web/20250805130642id_/https://zenodo.org/records/15939045",
+        "html_sha256": "520f7f8381a73b5d7a7a765cc38fbd55b017b63cdfd8c98e10fd2469224886be"
+      }
+    ],
+    "id": "15939045"
+  },
+  {
+    "doi": "10.5281/zenodo.16409084",
+    "issued": "2025-07-24",
+    "registered": "2025-07-24T12:11:21Z",
+    "created": "2025-07-24T12:11:19.413425+00:00",
+    "revision": 3,
+    "count": 1,
+    "total_bytes": 1224819,
+    "entries": [
+      {
+        "key": "ENT_Structural_Framework—24:07:25. .pdf",
+        "size": 1224819,
+        "checksum": "md5:8b3ea3ffa3c3677040c3226dc6ad533b",
+        "id": "741578f8-31d2-4d43-8aae-ff9e298582df",
+        "capture_url": "https://web.archive.org/web/20250805064345id_/https://zenodo.org/records/16409084/files/ENT_Structural_Framework%E2%80%9424:07:25.%20.pdf",
+        "pdf_sha256": "aa11b707e7d1f89954888a3b280b47d11e1fb4799a27604c9eab038fc169a84d",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      }
+    ],
+    "snapshots": [
+      {
+        "url": "https://web.archive.org/web/20250805061646id_/https://zenodo.org/records/16409084",
+        "html_sha256": "ed30b39b47dbc26255251c4019da5b33bd78b732fc29c99cc9240788eab2b759"
+      }
+    ],
+    "id": "16409084"
+  },
+  {
+    "doi": "10.5281/zenodo.17465609",
+    "issued": "2025-09-24",
+    "registered": "2025-10-28T13:32:17Z",
+    "created": "2025-10-28T13:32:16.211009+00:00",
+    "revision": 3,
+    "count": 1,
+    "total_bytes": 1827160,
+    "entries": [
+      {
+        "key": "ENT— Complete Manuscript. K84.  .pdf",
+        "size": 1827160,
+        "checksum": "md5:5c5df15fcba6ce01ec488fe43381dabe",
+        "id": "199e4032-e9a9-4adf-8d0c-06ba877e1bf4",
+        "capture_url": "https://web.archive.org/web/20260503234552id_/https://zenodo.org/records/17465609/files/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf",
+        "pdf_sha256": "81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      }
+    ],
+    "snapshots": [
+      {
+        "url": "https://web.archive.org/web/20260504101900id_/https://zenodo.org/records/17465609",
+        "html_sha256": "3a56904e793cbad1d4cd906bafd1cda3f3fa88a22424d13648cdbf90430b8482"
+      }
+    ],
+    "id": "17465609"
+  },
+  {
+    "doi": "10.5281/zenodo.17517075",
+    "issued": "2025-11-01",
+    "registered": "2025-11-03T20:45:30Z",
+    "created": "2025-11-03T20:45:29.314879+00:00",
+    "revision": 3,
+    "count": 1,
+    "total_bytes": 1827160,
+    "entries": [
+      {
+        "key": "ENT— Complete Manuscript. K84.  .pdf",
+        "size": 1827160,
+        "checksum": "md5:5c5df15fcba6ce01ec488fe43381dabe",
+        "id": "29d82ff7-d57d-46e9-a756-d1f1f744f9c7",
+        "capture_url": "https://web.archive.org/web/20260503230754id_/https://zenodo.org/records/17517075/files/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf",
+        "pdf_sha256": "81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88",
+        "embedded_files_reported": 0,
+        "status": "downloaded_and_checked"
+      }
+    ],
+    "snapshots": [
+      {
+        "url": "https://web.archive.org/web/20260418072004id_/https://zenodo.org/records/17517075",
+        "html_sha256": "0d4467c4ea3f5f04d02a2a69656111860b49689309fb3b0694e4364755a03db8"
+      },
+      {
+        "url": "https://web.archive.org/web/20260503211028id_/https://zenodo.org/records/17517075",
+        "html_sha256": "3a6387d60cdabceeb433b4ca79ca296a9837a1d31d7be747f604e91f1ead9fdd"
+      },
+      {
+        "url": "https://web.archive.org/web/20261224055756id_/https://zenodo.org/records/17517075",
+        "html_sha256": "7896011a10d0ada8d9b58dcfe73dad1eb81fba0b80df73fbcab71f60fcee9e1d"
+      }
+    ],
+    "id": "17517075"
+  }
+]

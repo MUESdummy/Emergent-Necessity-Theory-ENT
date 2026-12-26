@@ -1,0 +1,159 @@
+{
+  "id": "ENT-K84-AI-Table2",
+  "review_date": "2026-12-26",
+  "scope": "Documentary recovery of AI threshold in K84 section 5.5, Table 2, PDF p. 9. No new experiment.",
+  "recovery": {
+    "status": "unresolved",
+    "verified_estimate_count": 0,
+    "verified_trial_link_count": 0,
+    "original_estimates": null,
+    "trial_records": null,
+    "unit_of_n": null,
+    "trial_to_estimate_map": null,
+    "resampling_unit": null,
+    "generation_code": null,
+    "used_0_60_to_generate_estimates": null,
+    "generated_independently_of_0_60": null,
+    "new_simulations": 0
+  },
+  "interpretation": {
+    "earlier_reference": "Unity, Appendix B, uses 0.60 as the AI threshold in the resilience comparison. The AI score is 0.61. Its 0.59 is EEG.",
+    "current_status": "Historical hypothesis for a prospective test. K84 reports a compatible median. Independent empirical or simulation calibration is unverified.",
+    "count_warning": "Do not infer 20 seeds, 500 trials per estimate, 20 independent observations, or 10,000 threshold estimates.",
+    "negative_evidence": "Missing records in the reviewed sources do not prove that no runs took place."
+  },
+  "sources": [
+    {
+      "commit": "5131e9af24b12c16518fd9d867cff9ca6ff2743b",
+      "path": "ENT_Py.Code for Complete Simulations.py",
+      "location": "lines 12–21",
+      "bytes": 3648,
+      "sha256": "3411cca26d5d59856847d1e279eac86d1f2631e2d329e303d16e9dfebdeb1507"
+    },
+    {
+      "commit": "48e093c37628a5f363ac165fd13c54bc254904db",
+      "path": "ENT- Simulation—Py.pdf.pdf",
+      "location": "secs. 2–3",
+      "bytes": 179979,
+      "sha256": "a3055bf894b98c17494a763593591911276d3cbb6dc383b370c394dd90117e94"
+    },
+    {
+      "commit": "f35b6aa88b589f32328ba34512c9558cad0e9e7d",
+      "path": "ENT_Cross Domain Simulations. V2. .pdf",
+      "location": "Table 1, sec. 7",
+      "bytes": 128935,
+      "sha256": "6b9c98f72713df584b595bdaa23e8051793fcf53662be12bd67e9609dd9a8e83"
+    },
+    {
+      "commit": "65ced4b8b9dc0ac78f8049181bf36c49b901508f",
+      "path": "Why Tau Thresh_Scientific Humility Framwork. .pdf",
+      "location": "secs. 3.1 and 5",
+      "bytes": 268749,
+      "sha256": "0f50edc81de8cb23bc0dc8bcf40200bd07741f008f92721dd48ac480751a4d7d"
+    },
+    {
+      "commit": "ddee0963f05279cf6f13ae11e98b20ba23474cad",
+      "path": "README.md",
+      "location": "line 11",
+      "bytes": 5319,
+      "sha256": "672de5a70d7420965c1f29c7fbc983ed26b10aebe1da3827cb5cf5f7d91ce5ff"
+    },
+    {
+      "commit": "92440b682514f84464dfeec17b5bed70cbe2f5b6",
+      "path": "ENT_Unity—FINAL. .pdf",
+      "location": "sec. 3.3 and Appendix B",
+      "bytes": 394589,
+      "sha256": "96107e2ab7585d1e531b929ad1c4c942821230f0812aec96055e32f1fb2e6051"
+    },
+    {
+      "commit": "7bca6367a9ec21d1d62d618d4f3207066de0bbdc",
+      "path": "AI Ethical Structurism— In Emergent Necessity theory.pdf",
+      "location": "Eq. 2",
+      "bytes": 198102,
+      "sha256": "dcaa3c04770b8fb569b2668aeafc1a67d045cfda4878c6aeffe5d5dfc75e099f"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "README.md",
+      "location": "line 11",
+      "bytes": 7712,
+      "sha256": "56b8151ab386b6cca8c13eeda824e5380816c2893aca2a86988f8a39db0ecfee"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "ENT_Py.Code for Complete Simulations.py",
+      "location": "lines 12–21",
+      "bytes": 3648,
+      "sha256": "3411cca26d5d59856847d1e279eac86d1f2631e2d329e303d16e9dfebdeb1507"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "Simulationa/iit_correlation.py",
+      "location": "lines 5–35",
+      "bytes": 1222,
+      "sha256": "036b470f53416a46c0de1edf8cf35d03e0ac17d03748347797359f4acc40c13d"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "Simulationa/Neural_validation.py",
+      "location": "connectivity",
+      "bytes": 2712,
+      "sha256": "43ee79f7369dd5d1ae3201ef3db1bc9436cd9719cf7e365e481f8882b93aa308"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "Simulationa/Quantum_validation.py",
+      "location": "qubit",
+      "bytes": 2508,
+      "sha256": "7e16a18ce74f2b3c34778b6e6d0f34738107092eb653895c789fb00feb26ae3e"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "Simulationa/protein_validation.py",
+      "location": "trajectory",
+      "bytes": 3183,
+      "sha256": "ba5410b9493daeaf587baac323b8c397f7c7308959ac94f0a8c861309501bc40"
+    },
+    {
+      "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+      "path": "Unifying ENT_ev.py",
+      "location": "three examples",
+      "bytes": 416,
+      "sha256": "2e6e40763f3a936ff6bca9c7064ebb74dd46688a1f34056cdc866a2b0eddd92f"
+    },
+    {
+      "commit": "78ad155a6babae95eab51e76161b3844a0959c45",
+      "path": "Manuscript ENT _final (5)84. .docx",
+      "location": "Table 2",
+      "bytes": 492061,
+      "sha256": "ec31779676f43a501dc5118629a235f6d946cab646d8226097ddf6db01528b46"
+    },
+    {
+      "commit": "f8af3acf9a213ac69a092ccd8cdea9ccd6c32385",
+      "path": "ENT— Complete Manuscript. K84.  .pdf",
+      "location": "pp. 7–9 and 17",
+      "bytes": 1827160,
+      "sha256": "81a1b752601077e8e1c978e8549e32300c877cf67524a7d496ba09b04447cd88"
+    }
+  ],
+  "reported": {
+    "row": "AI (LLM Drift)",
+    "threshold_cell": "≈ 0.6 (median 0.59 [0.57–0.61], n=20)",
+    "resilience_cell": "≈ 1.02 (median 1.01 [1.00–1.03], n=20)",
+    "seed": 42,
+    "trials_per_domain": 10000,
+    "bootstrap_resamples": 2000,
+    "note_describes": "Median and IQR, bias-corrected and accelerated bootstrap",
+    "ai_threshold": {
+      "n": 20,
+      "median": "0.59",
+      "printed_brackets": [
+        "0.57",
+        "0.61"
+      ]
+    }
+  },
+  "history": "git-sources.json",
+  "deposits": "deposits.json",
+  "originals": "originals/README.md"
+}

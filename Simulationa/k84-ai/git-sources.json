@@ -1,0 +1,154 @@
+{
+  "snapshot": "2026-12-26",
+  "scope": "Reachable Git objects at pinned tips. Year uses UTC committer time. Root and nested trees are counted separately from files. Filename matching folds case, spaces, underscores and hyphens per component for repro.sh, requirements.txt, make figs.py, ent-py-complete-sims.py and seeds.",
+  "method": "Aggregate SHA-256 over sorted unique tuples in compact UTF-8 JSON, without terminal newline. Tuples contain path and Git blob ID, with SHA-256 of original file bytes appended for 2025. This is an inventory check, not a search of every possible file content.",
+  "expected": {
+    "repository": {
+      "commits": 260,
+      "trees": 525,
+      "paths": 393,
+      "blobs": 858,
+      "path_blob_sha256": "d3e778c31b0b5a623ca4e4a876f2e591cd10039d236ce5fef20b407e92f2ee9a",
+      "commits_2025": 140,
+      "trees_2025": 176,
+      "paths_2025": 83,
+      "blobs_2025": 132,
+      "path_blob_content_sha256_2025": "07900fbf4c335ecfaacfabf3cc3378f8f3913edd6203a6ddf97abaf5d250dcc6",
+      "reproduction_name_hits_2025": [],
+      "python_sources_2025": [
+        "ENT_Py.Code for Complete Simulations.py",
+        "Simulationa/Neural_validation.py",
+        "Simulationa/Quantum_validation.py",
+        "Simulationa/iit_correlation.py",
+        "Simulationa/protein_validation.py",
+        "Unifying ENT_ev.py"
+      ],
+      "k84_cited_commit": {
+        "commit": "3964431549742f7185be2ad01497d795db1d2edf",
+        "files": 53,
+        "path_blob_sha256": "0f9a9eff5cbf44175b682e9076c805eb27e8f33278b3248624da9c0435e2bb11",
+        "simulationa_files": [
+          "Simulationa/ENT— operational dynamics. .pdf",
+          "Simulationa/Neural_validation.py",
+          "Simulationa/Quantum_validation.py",
+          "Simulationa/TSZ Simulations (prelim). .pdf",
+          "Simulationa/Why Tau Thresh_Scientific Humility Framwork. .pdf",
+          "Simulationa/exogenic t-Cascade Hypothesis (XTC) sim evident result. .pdf",
+          "Simulationa/iit_correlation.py",
+          "Simulationa/protein_validation.py"
+        ]
+      }
+    },
+    "wiki": {
+      "commits": 406,
+      "trees": 400,
+      "paths": 43,
+      "blobs": 411,
+      "path_blob_sha256": "3a6ea2f509b1561f6072eaeab5322632c0ced23b0559324beca3c39cee57ed34",
+      "commits_2025": 310,
+      "trees_2025": 304,
+      "paths_2025": 39,
+      "blobs_2025": 290,
+      "path_blob_content_sha256_2025": "576bc710345fc489defd1630da9639d7bdf84f82b272fe1336f2fbabef7811d6",
+      "reproduction_name_hits_2025": [],
+      "python_sources_2025": [],
+      "k84_cited_commit": null
+    }
+  },
+  "repository": [
+    {
+      "ref": "refs/heads/agent-inconsistencies-4a94",
+      "oid": "6c2d16a14940e10a8a6ad616269598ed5512f5a9"
+    },
+    {
+      "ref": "refs/heads/copilot/create-ssh-keypair-for-deployment",
+      "oid": "0dee4f916dd5f8f594907a816a1fc0a0b847736a"
+    },
+    {
+      "ref": "refs/heads/copilot/ent-doc-01-complete-transfer-packet",
+      "oid": "c43ff598ac5167ffad3354b510d156a2e03bfd89"
+    },
+    {
+      "ref": "refs/heads/copilot/ent-html-01-r2-approve-separate-html-repair",
+      "oid": "6f72fb005a86785c0cfbdd1998bac15a4b613cc5"
+    },
+    {
+      "ref": "refs/heads/copilot/fix-29995aad-84b8-4256-bd03-23079eafa8a5",
+      "oid": "92e917dd467d82e25e4f6c6b70319b8f0877b7d7"
+    },
+    {
+      "ref": "refs/heads/copilot/fix-640b14ce-42a8-4d7d-8698-97bfda80a8a8",
+      "oid": "92f14b69379916d7e732f299aa2883de6850ddf1"
+    },
+    {
+      "ref": "refs/heads/copilot/generate-ssh-keypair",
+      "oid": "8af1a432ea8f4c94b5c8601bb4368ccb975e3e1a"
+    },
+    {
+      "ref": "refs/heads/copilot/pull-emergent-necessity-data",
+      "oid": "ba12dbdf8d9b8dd7b2c486114717014078c5151d"
+    },
+    {
+      "ref": "refs/heads/corrections/ent-public-claims-2026-12-13",
+      "oid": "34c6824ef9efb21da8ddcb617d7d238866110412"
+    },
+    {
+      "ref": "refs/heads/fix/ent-correction-workflow-yaml",
+      "oid": "30e47238e10c5ee2ad54d891271be813d029166a"
+    },
+    {
+      "ref": "refs/heads/main",
+      "oid": "774f2dfa520c2be4e16e2738714dbfacb6dbb07c"
+    },
+    {
+      "ref": "refs/pull/10/head",
+      "oid": "8af1a432ea8f4c94b5c8601bb4368ccb975e3e1a"
+    },
+    {
+      "ref": "refs/pull/11/head",
+      "oid": "6f72fb005a86785c0cfbdd1998bac15a4b613cc5"
+    },
+    {
+      "ref": "refs/pull/12/head",
+      "oid": "c43ff598ac5167ffad3354b510d156a2e03bfd89"
+    },
+    {
+      "ref": "refs/pull/13/head",
+      "oid": "34c6824ef9efb21da8ddcb617d7d238866110412"
+    },
+    {
+      "ref": "refs/pull/14/head",
+      "oid": "30e47238e10c5ee2ad54d891271be813d029166a"
+    },
+    {
+      "ref": "refs/pull/15/head",
+      "oid": "ba12dbdf8d9b8dd7b2c486114717014078c5151d"
+    },
+    {
+      "ref": "refs/pull/16/head",
+      "oid": "6c2d16a14940e10a8a6ad616269598ed5512f5a9"
+    },
+    {
+      "ref": "refs/pull/7/head",
+      "oid": "92f14b69379916d7e732f299aa2883de6850ddf1"
+    },
+    {
+      "ref": "refs/pull/8/head",
+      "oid": "92e917dd467d82e25e4f6c6b70319b8f0877b7d7"
+    },
+    {
+      "ref": "refs/tags/v0.9.0-beta",
+      "oid": "b233a2d2fafde33028a9ca6427adaa1c220ee985"
+    },
+    {
+      "ref": "refs/tags/v0.9.1-rc1",
+      "oid": "e70b562c60958b5567701c72f2ea07799ad273b1"
+    }
+  ],
+  "wiki": [
+    {
+      "ref": "refs/heads/master",
+      "oid": "83bcc65ca04c40978f8e693747d6d5b94d54942f"
+    }
+  ]
+}

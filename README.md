@@ -224,6 +224,8 @@ On 26 December 2026 we retained the 2025 proposal for independent testing. [K84 
 
 This is an open-source research and engineering project. You’re welcome to [request another trial](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/issues/new?title=ENT%20AI%20threshold%20trial%20request), [discuss a test](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/discussions) or [contribute a replication or counterexample](docs/ai-threshold-2026-12-26/README.md#contribute).
 
+[K84 AI simulation sources and recovery review](Simulationa/k84-ai/README.md) · [Original records and contributions](Simulationa/k84-ai/originals/README.md)
+
 [Source table and conditional derivation](docs/ai-threshold-2026-12-26/README.md#retention) · [English](https://emergent-necessity.org/ai-threshold) · [العربية](https://emergent-necessity.org/ai-threshold-ar) · [Data](docs/ai-threshold-2026-12-26/results.json)
 
 **Reading note · 24 December 2026.** "Benign" and "adversarial" are the conditions that the study pages call neutral and pressure. A positive score means the model was more certain under pressure. It does not mean the answer was correct. Forecast tables use the reversed score, −q, and call it the risk score or `minus_q`. ε is 10⁻⁸ in the wording study and the older Qwen pilot and 10⁻⁹ in the S-R1 pilot, the forecasts and the ENT-Bench report's SERI check. Because the bottom of the fraction is positive either way, that choice cannot change the sign of any score. [Sign wording](https://emergent-necessity.org/glossary.html#note-sign) · [The constant ε](https://emergent-necessity.org/glossary.html#note-epsilon) · [Model names](https://emergent-necessity.org/glossary.html#note-model-names).

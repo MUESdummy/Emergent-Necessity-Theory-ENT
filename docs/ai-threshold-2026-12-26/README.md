@@ -10,6 +10,8 @@
 
 **Decision · 26 December 2026.** We retained **approximately 0.6** as the historical AI hypothesis for independent tests. There are two reasons. The candidate was on record before the present comparisons, so preserving it protects a test against retrospective adjustment. It is also the closest of the three proposed values to the simulation median in K84. This is a retrospective comparison of reported numbers. It leaves the original selection process and the best predictor of behavior unresolved.
 
+**Recovery review · 26 December 2026.** The [K84 AI source directory](../../Simulationa/k84-ai/README.md) records each checkpoint and distinguishes a verified earlier use of 0.60 as a reference from the unknown inputs to K84. The [originals directory](../../Simulationa/k84-ai/originals/README.md) contains no verified estimates. A matching summary alone cannot establish independent calibration.
+
 ### What was reported, and when
 
 - **6 July 2025.** [Cross Domain Simulations V2, Table 1 and §7](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/ENT_Cross%20Domain%20Simulations.%20V2.%20.pdf) records approximately 0.6 for AI and describes simulation rather than empirical extraction.

@@ -29,6 +29,12 @@ The recovered generator reproduced the archived CSV byte for byte. **Does combin
 
 Run `python Simulationa/evidence-2026-12-19/check_release.py` from the repository root with Python 3.11 or newer. The check uses only the standard library. The [19 December workflow](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/actions/runs/50423501579) encountered a syntax error in the original quantum script. The [24 December repair](../docs/python-repair-2026-12-24/README.md) preserves that source. The [follow-up branch review](../docs/python-repair-2026-12-24/branch-review.md) explains how Python 3.9 through 3.12 now run the same offline tests. The evidence check runs separately.
 
+## K84 AI threshold sources · 26 December 2026
+
+[Source review](k84-ai/README.md) · [Reported row, original file hashes and evidence status](k84-ai/record.json) · [Contribute an original record](k84-ai/originals/README.md)
+
+The published median is 0.59. A July paper already used 0.60 as the reference for a resilience calculation. The original 20 estimates and the mapping to 10,000 AI trials remain unverified. The historical code with 10,000 configurations concerns string vacua.
+
 ## Earlier simulation review
 
 **16 December 2026** · [K84 v4.8](https://doi.org/10.5281/zenodo.17517075) · [Mathematical review](https://emergent-necessity.org/corrections.html#mathematical-review) · [Machine-readable results](results.json)
