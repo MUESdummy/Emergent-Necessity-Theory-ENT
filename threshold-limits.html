@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENT methods supplement | System size and phase transitions</title>
+<meta name="description" content="A mathematical supplement to Emergent Necessity Theory. Explore mutual information, compare Curie–Weiss and Ising systems, and examine what a test of vacuum stability requires.">
+<meta name="keywords" content="Emergent Necessity Theory, ENT, mutual information, joint entropy, synchronization, finite-size scaling, phase transitions, Curie–Weiss, Ising chain, quantum field theory, ultraviolet divergences, vacuum stability, K84, نظرية الضرورة الناشئة، عتبة التماسك">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="ENT methods supplement | System size and phase transitions">
+<meta property="og:description" content="A mathematical supplement to Emergent Necessity Theory. Explore mutual information, compare Curie–Weiss and Ising systems, and examine what a test of vacuum stability requires."><meta property="og:url" content="https://emergent-necessity.org/threshold-limits">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:site_name" content="Emergent Necessity Theory">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ENT methods supplement | System size and phase transitions">
+<meta name="twitter:description" content="A mathematical supplement to Emergent Necessity Theory. Explore mutual information, compare Curie–Weiss and Ising systems, and examine what a test of vacuum stability requires.">
+<link rel="canonical" href="https://emergent-necessity.org/threshold-limits">
+<link rel="alternate" hreflang="en" href="https://emergent-necessity.org/threshold-limits"><link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/threshold-limits-ar">
+<link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/threshold-limits">
+<link rel="alternate" type="application/json" href="docs/threshold-limits-2026-12-26/results.json" title="ENT-MI-2026-12-26">
+<link rel="stylesheet" href="ent-research.css"><link rel="stylesheet" href="languages.css"><link rel="stylesheet" href="threshold-limits.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "name": "Mathematical Scope, Scaling Limits and Physical Realizability",
+  "headline": "Mathematical Scope, Scaling Limits and Physical Realizability",
+  "description": "A mathematical supplement to Emergent Necessity Theory. Explore mutual information, compare Curie–Weiss and Ising systems, and examine what a test of vacuum stability requires.",
+  "identifier": "ENT-MI-2026-12-26-en",
+  "inLanguage": "en",
+  "url": "https://emergent-necessity.org/threshold-limits",
+  "dateModified": "2026-12-26",
+  "author": {
+    "@type": "Organization",
+    "name": "Emergent Necessity Theory"
+  },
+  "keywords": "Emergent Necessity Theory, ENT, mutual information, joint entropy, synchronization, finite-size scaling, phase transitions, Curie–Weiss, Ising chain, quantum field theory, ultraviolet divergences, vacuum stability, K84, نظرية الضرورة الناشئة، عتبة التماسك",
+  "citation": [
+    "https://doi.org/10.5281/zenodo.17517075",
+    "https://arxiv.org/abs/1909.05612",
+    "https://arxiv.org/abs/0903.5284",
+    "https://arxiv.org/abs/1712.07283",
+    "https://arxiv.org/abs/2202.12301",
+    "https://doi.org/10.1007/s00440-025-01395-4",
+    "https://arxiv.org/abs/1403.0884",
+    "https://doi.org/10.1103/PhysRevD.21.3305"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Emergent Necessity Theory",
+    "url": "https://emergent-necessity.org/",
+    "@id": "https://emergent-necessity.org/#website"
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "name": "Information-theoretic definitions and measurement conventions",
+      "url": "https://emergent-necessity.org/threshold-limits#definitions",
+      "position": 1
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "System-size dependence, redundancy and higher-order constraints",
+      "url": "https://emergent-necessity.org/threshold-limits#size",
+      "position": 2
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "Phase transitions, finite-size scaling and independent stability criteria",
+      "url": "https://emergent-necessity.org/threshold-limits#transitions",
+      "position": 3
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "Relativistic observables, ultraviolet behavior and vacuum stability",
+      "url": "https://emergent-necessity.org/threshold-limits#fields",
+      "position": 4
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "Counterexamples, falsification conditions and unresolved predictions",
+      "url": "https://emergent-necessity.org/threshold-limits#falsification",
+      "position": 5
+    },
+    {
+      "@type": "Dataset",
+      "name": "ENT-MI-2026-12-26",
+      "url": "https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json",
+      "description": "Analytic examples and synthetic checks only.",
+      "@id": "https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json",
+        "encodingFormat": "application/json"
+      }
+    }
+  ],
+  "alternativeHeadline": "ENT methods supplement | System size and phase transitions",
+  "@id": "https://emergent-necessity.org/threshold-limits#article",
+  "mainEntityOfPage": "https://emergent-necessity.org/threshold-limits",
+  "datePublished": "2026-12-26",
+  "genre": "Research methods supplement",
+  "articleSection": [
+    "Information-theoretic definitions and measurement conventions",
+    "System-size dependence, redundancy and higher-order constraints",
+    "Phase transitions, finite-size scaling and independent stability criteria",
+    "Relativistic observables, ultraviolet behavior and vacuum stability",
+    "Counterexamples, falsification conditions and unresolved predictions"
+  ],
+  "about": {
+    "@type": "Thing",
+    "name": "Historical ENT pairwise mutual information score"
+  },
+  "workTranslation": {
+    "@type": "TechArticle",
+    "@id": "https://emergent-necessity.org/threshold-limits-ar#article",
+    "inLanguage": "ar"
+  }
+}</script>
+<script src="languages.js" defer></script>
+<script src="threshold-limits.js" defer></script>
+</head><body class="guide">
+<a class="skip" href="#main">Skip to content</a>
+<div class="language-bar" dir="ltr"><nav aria-label="Page language"><a href="threshold-limits.html" hreflang="en" lang="en" dir="ltr" aria-current="page">English</a><a href="threshold-limits-ar.html" hreflang="ar" lang="ar" dir="rtl">العربية</a></nav></div>
+<header class="guide-head"><div>
+<div class="byline"><a href="index.html">Emergent Necessity Theory</a><time datetime="2026-12-26">26 December 2026</time></div>
+<p class="eyebrow">ENT methods supplement · <bdi dir="ltr">ENT-MI-2026-12-26</bdi></p>
+<h1>Mathematical Scope, Scaling Limits and Physical Realizability</h1>
+<nav aria-label="Sections"><a href="#definitions">Definitions</a><a href="#size">System size</a><a href="#transitions">Phase transitions</a><a href="#fields">Fields and vacua</a><a href="#falsification">Falsification</a></nav>
+</div></header>
+<main id="main">
+<p class="lead">Ten sensors may agree because they all read the same signal. How much of a high score comes from the system, and how much comes from counting the same relationship many times?</p>
+<p>At a shared draw probability of 0.70, increasing the number of sites from three to ten raises the score from <strong>0.1012 to 6.6762</strong> with the same mutual information between every pair. We have yet to disturb the system or measure whether it recovers.</p>
+<section id="definitions"><h2>Information-theoretic definitions and measurement conventions</h2><p>This review tests a formula ENT published in 2025. The K84 manuscript assigns 0.6 to an AI example, 1.5 to a quantum example and 1.8 to a vacuum example. Here they serve only as numerical reference levels. Quantum validation remains paused.</p>
+<p>With probability <var>p</var>, draw one fair bit and copy it to all sites. Otherwise draw independent fair bits. This reproduces the table without requiring any site to influence another directly.</p>
+<p>H is the joint entropy, I is the mutual information per pair, and ΣI counts each pair in both orders. We exclude self-pairs. If joint entropy is zero, the ratio is undefined.</p>
+<p class="formula" dir="ltr">τ = ΣI / H − 1 &nbsp; · &nbsp; ΣI = N(N − 1) I</p>
+<p>This calculation uses the 2025 pairwise formula. K84 uses a separate raw ratio of sustaining information to drift in §3.1. A shared symbol does not establish equivalence.</p></section>
+<section id="size"><h2>System-size dependence, redundancy and higher-order constraints</h2>
+<div id="experiment" hidden class="lab"><div class="lab-grid">
+<div>
+<label for="mix">Shared draw probability <bdi dir="ltr">p = <output id="mixValue" for="mix"></output></bdi></label>
+<input dir="ltr" type="range" id="mix" min="0" max="100" value="70" step="1">
+<label for="sites">Sites <bdi dir="ltr">N = <output id="nValue" for="sites"></output></bdi></label>
+<input dir="ltr" type="range" id="sites" min="3" max="10" value="3" step="1">
+<label for="level">Reference level c</label>
+<select id="level" dir="ltr"><option>0.6</option><option>1.5</option><option>1.8</option></select>
+</div>
+<figure><svg dir="ltr" id="curve" viewBox="0 0 542 266" aria-hidden="true"></svg>
+<figcaption>Score τ by number of sites N. The dot marks the chosen size. <span class="rule">Dashed line <bdi dir="ltr">c = <span id="rule"></span></bdi></span></figcaption></figure>
+</div><dl class="readouts" aria-live="polite" aria-atomic="true"><div><dt>Score τ</dt><dd><bdi dir="ltr" id="m-tau"></bdi></dd></div><div><dt>τ / c</dt><dd><bdi dir="ltr" id="ratio"></bdi></dd></div><div><dt>Joint bits H</dt><dd><bdi dir="ltr" id="m-h"></bdi></dd></div><div><dt>Bits per pair I</dt><dd><bdi dir="ltr" id="m-i"></bdi></dd></div><div><dt>Sum ΣI in bits</dt><dd><bdi dir="ltr" id="m-sum"></bdi></dd></div><div><dt>p at crossing</dt><dd><bdi dir="ltr" id="root"></bdi></dd></div></dl></div>
+<p>Hold <var>p</var> at 0.70. The score passes the three levels at four, five and six sites respectively. The underlying curve is smooth. For three sites it reaches 0.6 at <var>p</var> ≈ 0.783745.</p>
+<p>There is a stronger result. For ten binary sites with this same average information per pair, the score must be at least about <strong>4.4117</strong> under any joint distribution. If relationships weaken with distance, the score can instead remain bounded as the system grows.</p>
+<table><caption>Three sites. H, I and ΣI are measured in bits.</caption><thead><tr><th scope="col">p</th><th scope="col">H</th><th scope="col">I</th><th scope="col">ΣI</th><th scope="col">τ</th></tr></thead><tbody><tr><th scope="row">0.00</th><td><bdi dir="ltr">3.0000</bdi></td><td><bdi dir="ltr">0.0000</bdi></td><td><bdi dir="ltr">0.0000</bdi></td><td><bdi dir="ltr">−1.0000</bdi></td></tr><tr><th scope="row">0.40</th><td><bdi dir="ltr">2.7060</bdi></td><td><bdi dir="ltr">0.1187</bdi></td><td><bdi dir="ltr">0.7123</bdi></td><td><bdi dir="ltr">−0.7368</bdi></td></tr><tr><th scope="row">0.70</th><td><bdi dir="ltr">2.1258</bdi></td><td><bdi dir="ltr">0.3902</bdi></td><td><bdi dir="ltr">2.3410</bdi></td><td><bdi dir="ltr">0.1012</bdi></td></tr><tr><th scope="row">0.80</th><td><bdi dir="ltr">1.8476</bdi></td><td><bdi dir="ltr">0.5310</bdi></td><td><bdi dir="ltr">3.1860</bdi></td><td><bdi dir="ltr">0.7244</bdi></td></tr><tr><th scope="row">0.90</th><td><bdi dir="ltr">1.5032</bdi></td><td><bdi dir="ltr">0.7136</bdi></td><td><bdi dir="ltr">4.2816</bdi></td><td><bdi dir="ltr">1.8484</bdi></td></tr></tbody></table>
+<p>Copying a single fair bit to ten sites counts 90 ordered pairs but leaves just one bit of joint entropy. The reverse problem is also possible. Start with two independent fair bits and set a third bit to one exactly when they differ. Each pair is independent, yet any two bits determine the third. The score misses this constraint.</p>
+</section>
+<section id="transitions"><h2>Phase transitions, finite-size scaling and independent stability criteria</h2>
+<h3>Curie–Weiss model</h3><p>In the zero-field Curie–Weiss magnetic model, we can locate a transition independently. With both magnetic orientations represented, the critical inverse temperature is β = 1 in the chosen units in the infinite-size limit. As the system grows, the crossing of every fixed score level above −1 approaches that same point.</p><table><caption>Inverse temperature β at which each score level c is reached.</caption><thead><tr><th scope="col">N</th><th scope="col"><bdi dir="ltr">c = 0.6</bdi></th><th scope="col"><bdi dir="ltr">c = 1.5</bdi></th><th scope="col"><bdi dir="ltr">c = 1.8</bdi></th></tr></thead><tbody><tr><th scope="row">16</th><td><bdi dir="ltr">1.16174</bdi></td><td><bdi dir="ltr">1.24506</bdi></td><td><bdi dir="ltr">1.26689</bdi></td></tr><tr><th scope="row">64</th><td><bdi dir="ltr">1.05816</bdi></td><td><bdi dir="ltr">1.09585</bdi></td><td><bdi dir="ltr">1.10546</bdi></td></tr><tr><th scope="row">256</th><td><bdi dir="ltr">1.02456</bdi></td><td><bdi dir="ltr">1.04283</bdi></td><td><bdi dir="ltr">1.04742</bdi></td></tr><tr><th scope="row">1,024</th><td><bdi dir="ltr">1.01126</bdi></td><td><bdi dir="ltr">1.02029</bdi></td><td><bdi dir="ltr">1.02254</bdi></td></tr><tr><th scope="row">4,096</th><td><bdi dir="ltr">1.00539</bdi></td><td><bdi dir="ltr">1.00988</bdi></td><td><bdi dir="ltr">1.01100</bdi></td></tr></tbody></table><p>The score can help locate the transition in this model. The result gives no preference to any one cutoff. At the critical point itself, the score tends to about <strong>−0.01115</strong>.</p>
+<h3>One-dimensional Ising chain</h3><p>A one-dimensional zero-field Ising chain with only nearest-neighbor interactions crosses all three levels without a magnetic ordering transition at any positive temperature, even in the infinite chain.</p><p>For example, as the correlation of neighboring spins rises from 0.60 to 0.80, the infinite-chain score increases from 0.1818 to 4.9341. The free energy remains smooth throughout this range.</p>
+</section>
+<section id="fields"><h2>Relativistic observables, ultraviolet behavior and vacuum stability</h2><p>In a massless Dirac field example, two separated intervals have finite mutual information while the entropy of their union diverges as the short-distance cutoff is removed. The resulting score tends to −1 at every fixed positive gap. Using the entropy of a globally pure state instead would give a zero denominator.</p>
+<p>There is a constructive alternative. Under specified conditions, the signs of three measurements of a free scalar field in spacelike separated regions reproduce the three-bit probability law exactly. That identifies what could be measured. The lifetime of a vacuum remains a separate question.</p>
+<p>The K84 simulation selects <strong>2,642 of 10,000</strong> synthetic cases using another ratio and the 1.8 cutoff. It never independently measures their lifetimes. A physical test needs a field model and an independently calculated outcome such as perturbation growth or the vacuum decay rate, depending on the claim.</p></section>
+<section id="falsification"><h2>Counterexamples, falsification conditions and unresolved predictions</h2>
+<h3>Can the score identify persistence?</h3><p>Consider two systems with the same distribution at each instant. One redraws independently at every step. The other keeps its previous state 99% of the time and redraws otherwise. At three sites and <var>p</var> = 0.8, both score <strong>0.7244</strong>. Their one-step correlations are <strong>0 and 0.99</strong>. The snapshot cannot distinguish immediate loss of memory from strong persistence.</p>
+<h3>How to test the claim</h3><p>Specify the sites, measurement, independent stability criterion and time horizon in advance. Hold out system sizes and mechanisms. Formation before any required crossing defeats a claim of prior necessity. Reaching the threshold without the stipulated outcome defeats a claim of sufficiency.</p>
+<p>Whether a given ENT measure predicts persistence better than size, ordinary pair correlation or a standard order parameter remains open. Each test needs an independent outcome and a threshold fixed before the test.</p>
+<h3 id="proofs">Proofs and code</h3>
+<p class="note">Mathematical examples and numerical checks, prepared with AI assistance. No empirical validation or change to the original equations.</p>
+<ul>
+<li><a href="https://doi.org/10.5281/zenodo.17517075">ENT reference manuscript · K84 v4.8</a> · <a href="paper-status.html#P-5ef9f38efb">Reading notes</a></li>
+<li><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/README.md">Derivation, bounds and original equations</a></li>
+<li><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/controls.md">Curie–Weiss and Ising proofs</a></li>
+<li><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/fields.md">Quantum fields, the vacuum generator and gravity</a></li>
+<li><a href="docs/threshold-limits-2026-12-26/results.json">Numerical record and metadata (JSON)</a> · <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/verify.py">Verification code (Python)</a></li>
+</ul></section></main>
+<footer><a href="index.html">ENT home</a> · <a href="paper-status.html">Paper status</a> · <a href="https://doi.org/10.5281/zenodo.17517075">K84 v4.8</a></footer>
+</body></html>

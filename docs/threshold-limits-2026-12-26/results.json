@@ -1,0 +1,305 @@
+{
+  "id": "ENT-MI-2026-12-26",
+  "date": "2026-12-26",
+  "subject": "Emergent Necessity Theory | Mutual information, size, phase transitions and QFT",
+  "basis_commit": "972dc4a46be62d6a4adc1cbc54f3381a511c1e4b",
+  "related_findings": [
+    "FORMAL-UNIVERSAL-01",
+    "EMP-030",
+    "FORMAL-LATEX-01",
+    "FORMAL-K84-07"
+  ],
+  "status": "Analytic examples and numerical checks. No measured transitions or new calibration.",
+  "empirical_validation": false,
+  "quantum_validation_paused": true,
+  "score": "ordered i!=j, Shannon bits, H>0, sum(I)/H - 1",
+  "law": "one shared fair bit with probability p, otherwise N independent fair bits",
+  "cutoffs_in_array_order_for_illustration_only": [
+    0.6,
+    1.5,
+    1.8
+  ],
+  "three_bit_table": [
+    {
+      "p": 0.0,
+      "H": 3.0,
+      "pair_bits": 0.0,
+      "sum_bits": 0.0,
+      "tau": -1.0,
+      "kappa_demo": -1.6666666667
+    },
+    {
+      "p": 0.4,
+      "H": 2.7060075793,
+      "pair_bits": 0.1187091008,
+      "sum_bits": 0.7122546046,
+      "tau": -0.7367876535,
+      "kappa_demo": -1.2279794225
+    },
+    {
+      "p": 0.7,
+      "H": 2.1258093917,
+      "pair_bits": 0.3901596953,
+      "sum_bits": 2.3409581717,
+      "tau": 0.1012079356,
+      "kappa_demo": 0.1686798927
+    },
+    {
+      "p": 0.8,
+      "H": 1.8475846798,
+      "pair_bits": 0.5310044064,
+      "sum_bits": 3.1860264385,
+      "tau": 0.7244278291,
+      "kappa_demo": 1.2073797151
+    },
+    {
+      "p": 0.9,
+      "H": 1.5031837317,
+      "pair_bits": 0.7136030429,
+      "sum_bits": 4.2816182573,
+      "tau": 1.8483665483,
+      "kappa_demo": 3.0806109139
+    }
+  ],
+  "size_at_p_0.70": [
+    {
+      "N": 3,
+      "H": 2.1258093917,
+      "sum_bits": 2.3409581717,
+      "tau": 0.1012079356,
+      "crossing_p": [
+        0.7837450548,
+        0.8758332484,
+        0.8969146195
+      ]
+    },
+    {
+      "N": 4,
+      "H": 2.5674261895,
+      "sum_bits": 4.6819163434,
+      "tau": 0.8235836195,
+      "crossing_p": [
+        0.6719175757,
+        0.7664811044,
+        0.7895812558
+      ]
+    },
+    {
+      "N": 5,
+      "H": 2.9559614174,
+      "sum_bits": 7.8031939057,
+      "tau": 1.6398158852,
+      "crossing_p": [
+        0.5966434693,
+        0.6888161248,
+        0.7120527722
+      ]
+    },
+    {
+      "N": 6,
+      "H": 3.3093405349,
+      "sum_bits": 11.7047908585,
+      "tau": 2.536895262,
+      "crossing_p": [
+        0.541716456,
+        0.630426676,
+        0.6532326133
+      ]
+    },
+    {
+      "N": 7,
+      "H": 3.6406507094,
+      "sum_bits": 16.3867072019,
+      "tau": 3.5010380039,
+      "crossing_p": [
+        0.4995440214,
+        0.5847216565,
+        0.6069172874
+      ]
+    },
+    {
+      "N": 8,
+      "H": 3.9586326961,
+      "sum_bits": 21.8489429359,
+      "tau": 4.5193155347,
+      "crossing_p": [
+        0.4659898117,
+        0.5478644988,
+        0.5694126055
+      ]
+    },
+    {
+      "N": 9,
+      "H": 4.2687913355,
+      "sum_bits": 28.0914980604,
+      "tau": 5.5806678876,
+      "crossing_p": [
+        0.4385604032,
+        0.5174363988,
+        0.5383548838
+      ]
+    },
+    {
+      "N": 10,
+      "H": 4.5744555334,
+      "sum_bits": 35.1143725755,
+      "tau": 6.6761862301,
+      "crossing_p": [
+        0.4156464241,
+        0.4918249164,
+        0.5121518287
+      ]
+    },
+    {
+      "N": 16,
+      "H": 6.3811291704,
+      "sum_bits": 93.6383268681,
+      "tau": 13.6742566037,
+      "crossing_p": [
+        0.3295191644,
+        0.394139472,
+        0.4117506686
+      ]
+    },
+    {
+      "N": 32,
+      "H": 11.1812908945,
+      "sum_bits": 387.0384177213,
+      "tau": 33.6148241176,
+      "crossing_p": [
+        0.2373324121,
+        0.2872839512,
+        0.3011817548
+      ]
+    },
+    {
+      "N": 64,
+      "H": 20.7812908992,
+      "sum_bits": 1573.1238913835,
+      "tau": 74.6990457913,
+      "crossing_p": [
+        0.1716823092,
+        0.2096804508,
+        0.2204019288
+      ]
+    },
+    {
+      "N": 128,
+      "H": 39.9812908992,
+      "sum_bits": 6342.4360065302,
+      "tau": 157.6350981642,
+      "crossing_p": [
+        0.1239042008,
+        0.1523330043,
+        0.1604335751
+      ]
+    }
+  ],
+  "N10_same_mean_MI_lower_bound": 4.4117335332,
+  "N10_noisy_common_bit_at_p_0.70": {
+    "H": 5.0793552321,
+    "tau": 5.9131555032
+  },
+  "open_Ising_chain": [
+    {
+      "r": 0.6,
+      "K": 0.6931471806,
+      "tau_limit": 0.1817869537
+    },
+    {
+      "r": 0.7,
+      "K": 0.8673005277,
+      "tau_limit": 1.4260131885
+    },
+    {
+      "r": 0.8,
+      "K": 1.0986122887,
+      "tau_limit": 4.9341167478
+    }
+  ],
+  "enumerated_chain_cases": 9,
+  "zero_field_Curie_Weiss": [
+    {
+      "N": 16,
+      "tau_at_beta_1": -0.3569265293,
+      "crossing_beta": [
+        1.1617358041,
+        1.2450564902,
+        1.2668948622
+      ]
+    },
+    {
+      "N": 64,
+      "tau_at_beta_1": -0.1863613785,
+      "crossing_beta": [
+        1.0581601858,
+        1.0958548761,
+        1.1054582808
+      ]
+    },
+    {
+      "N": 256,
+      "tau_at_beta_1": -0.0978573408,
+      "crossing_beta": [
+        1.0245552439,
+        1.0428321195,
+        1.0474177756
+      ]
+    },
+    {
+      "N": 1024,
+      "tau_at_beta_1": -0.0538637188,
+      "crossing_beta": [
+        1.0112622419,
+        1.0202914056,
+        1.022538266
+      ]
+    },
+    {
+      "N": 4096,
+      "tau_at_beta_1": -0.0322347082,
+      "crossing_beta": [
+        1.0053921618,
+        1.0098824806,
+        1.0109951021
+      ]
+    }
+  ],
+  "critical_limit_tau": -0.0111481504,
+  "Dirac_two_intervals_L_equals_gap_equals_1": [
+    {
+      "epsilon": 0.01,
+      "tau": -0.9355165103
+    },
+    {
+      "epsilon": 0.0001,
+      "tau": -0.9682697741
+    },
+    {
+      "epsilon": 1e-08,
+      "tau": -0.9842597475
+    },
+    {
+      "epsilon": 1e-16,
+      "tau": -0.9921607218
+    }
+  ],
+  "earlier_normal_iid_conditional_check": {
+    "selection_probability": 0.3445782584,
+    "probability_at_most_18_in_100": 0.0002144424
+  },
+  "K84_seed42": {
+    "draws": 10000,
+    "selected": 2642,
+    "conditional_2x2_discriminant_failures": 8210,
+    "selected_failing_conditional_test": 852
+  },
+  "enumerated_mixture_cases": 369,
+  "enumerated_Curie_Weiss_cases": 45,
+  "limitations": [
+    "No unique extrapolation from three nodes",
+    "No inference of dynamics from a snapshot",
+    "No chosen cutoff follows from the Curie-Weiss limit",
+    "No cosmological vacuum lifetime or physical cutoff derived"
+  ]
+}

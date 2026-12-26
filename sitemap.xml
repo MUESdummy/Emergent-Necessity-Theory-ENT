@@ -140,4 +140,18 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-tracker-ar"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri-tracker"/>
   </url>
+  <url>
+    <loc>https://emergent-necessity.org/threshold-limits</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/threshold-limits"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/threshold-limits-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/threshold-limits"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/threshold-limits-ar</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/threshold-limits"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/threshold-limits-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/threshold-limits"/>
+  </url>
 </urlset>

@@ -201,6 +201,8 @@ Where:
 
 **Update 2026-12-13:** These inequalities locate the score relative to a positive cutoff. The earlier labels “structural stability” and “drift or fragility” require independent outcome evidence. Zero or negative cutoffs need separate conventions; division and inequality direction cannot be assumed.
 
+**Methods supplement** · [Mathematical Scope, Scaling Limits and Physical Realizability](docs/threshold-limits-2026-12-26/README.md) examines the historical pairwise score in two magnetic models. [Interactive example](https://emergent-necessity.org/threshold-limits) · [ملحق رياضي تفاعلي](https://emergent-necessity.org/threshold-limits-ar)
+
 ### AI / symbolic operational proxy
 
 For symbolic or AI-system testing, τ may be operationalized through a domain-specific proxy rather than treated as a universal raw equation:

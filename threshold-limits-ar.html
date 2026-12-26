@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ملحق نظرية الضرورة الناشئة | حجم النظام والتحوّلات الطورية</title>
+<meta name="description" content="ملحق رياضي لنظرية الضرورة الناشئة يتيح اختبار أثر حجم النظام في المعلومات المتبادلة، ويقارن نموذج كوري وفايس بسلسلة إيزينغ، ويبيّن ما يلزم لاختبار استقرار الفراغ.">
+<meta name="keywords" content="نظرية الضرورة الناشئة، المعلومات المتبادلة، الإنتروبيا المشتركة، التزامن، حجم النظام، التحول الطوري، نموذج كوري وفايس، سلسلة إيزينغ، نظرية الحقول الكمومية، استقرار الفراغ، K84, Emergent Necessity Theory, ENT, mutual information, finite-size scaling">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="ملحق نظرية الضرورة الناشئة | حجم النظام والتحوّلات الطورية">
+<meta property="og:description" content="ملحق رياضي لنظرية الضرورة الناشئة يتيح اختبار أثر حجم النظام في المعلومات المتبادلة، ويقارن نموذج كوري وفايس بسلسلة إيزينغ، ويبيّن ما يلزم لاختبار استقرار الفراغ."><meta property="og:url" content="https://emergent-necessity.org/threshold-limits-ar">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Emergent Necessity Theory">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ملحق نظرية الضرورة الناشئة | حجم النظام والتحوّلات الطورية">
+<meta name="twitter:description" content="ملحق رياضي لنظرية الضرورة الناشئة يتيح اختبار أثر حجم النظام في المعلومات المتبادلة، ويقارن نموذج كوري وفايس بسلسلة إيزينغ، ويبيّن ما يلزم لاختبار استقرار الفراغ.">
+<link rel="canonical" href="https://emergent-necessity.org/threshold-limits-ar">
+<link rel="alternate" hreflang="en" href="https://emergent-necessity.org/threshold-limits"><link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/threshold-limits-ar">
+<link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/threshold-limits">
+<link rel="alternate" type="application/json" href="docs/threshold-limits-2026-12-26/results.json" title="ENT-MI-2026-12-26">
+<link rel="stylesheet" href="ent-research.css"><link rel="stylesheet" href="languages.css"><link rel="stylesheet" href="threshold-limits.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "name": "النطاق الرياضي وحدود التوسّع وإمكان التحقّق الفيزيائي",
+  "headline": "النطاق الرياضي وحدود التوسّع وإمكان التحقّق الفيزيائي",
+  "description": "ملحق رياضي لنظرية الضرورة الناشئة يتيح اختبار أثر حجم النظام في المعلومات المتبادلة، ويقارن نموذج كوري وفايس بسلسلة إيزينغ، ويبيّن ما يلزم لاختبار استقرار الفراغ.",
+  "identifier": "ENT-MI-2026-12-26-ar",
+  "inLanguage": "ar",
+  "url": "https://emergent-necessity.org/threshold-limits-ar",
+  "dateModified": "2026-12-26",
+  "author": {
+    "@type": "Organization",
+    "name": "Emergent Necessity Theory"
+  },
+  "keywords": "نظرية الضرورة الناشئة، المعلومات المتبادلة، الإنتروبيا المشتركة، التزامن، حجم النظام، التحول الطوري، نموذج كوري وفايس، سلسلة إيزينغ، نظرية الحقول الكمومية، استقرار الفراغ، K84, Emergent Necessity Theory, ENT, mutual information, finite-size scaling",
+  "citation": [
+    "https://doi.org/10.5281/zenodo.17517075",
+    "https://arxiv.org/abs/1909.05612",
+    "https://arxiv.org/abs/0903.5284",
+    "https://arxiv.org/abs/1712.07283",
+    "https://arxiv.org/abs/2202.12301",
+    "https://doi.org/10.1007/s00440-025-01395-4",
+    "https://arxiv.org/abs/1403.0884",
+    "https://doi.org/10.1103/PhysRevD.21.3305"
+  ],
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Emergent Necessity Theory",
+    "url": "https://emergent-necessity.org/",
+    "@id": "https://emergent-necessity.org/#website"
+  },
+  "hasPart": [
+    {
+      "@type": "WebPageElement",
+      "name": "تعريفات نظرية المعلومات وقواعد القياس",
+      "url": "https://emergent-necessity.org/threshold-limits-ar#definitions",
+      "position": 1
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "أثر حجم النظام وتكرار احتساب المعلومات والقيود التي تربط أكثر من عنصرين",
+      "url": "https://emergent-necessity.org/threshold-limits-ar#size",
+      "position": 2
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "التحوّلات الطورية وأثر الحجم المحدود ومعايير الاستقرار المستقلّة",
+      "url": "https://emergent-necessity.org/threshold-limits-ar#transitions",
+      "position": 3
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "الكميّات القابلة للرصد في الفيزياء النسبيّة وسلوك الحقول عند المسافات القصيرة واستقرار الفراغ",
+      "url": "https://emergent-necessity.org/threshold-limits-ar#fields",
+      "position": 4
+    },
+    {
+      "@type": "WebPageElement",
+      "name": "الأمثلة المضادّة وشروط التفنيد والتنبّؤات التي لم تُحسم",
+      "url": "https://emergent-necessity.org/threshold-limits-ar#falsification",
+      "position": 5
+    },
+    {
+      "@type": "Dataset",
+      "name": "ENT-MI-2026-12-26",
+      "url": "https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json",
+      "description": "أمثلة رياضيّة وفحوص لبيانات اصطناعيّة فقط.",
+      "@id": "https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json",
+      "distribution": {
+        "@type": "DataDownload",
+        "contentUrl": "https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json",
+        "encodingFormat": "application/json"
+      }
+    }
+  ],
+  "alternativeHeadline": "ملحق نظرية الضرورة الناشئة | حجم النظام والتحوّلات الطورية",
+  "@id": "https://emergent-necessity.org/threshold-limits-ar#article",
+  "mainEntityOfPage": "https://emergent-necessity.org/threshold-limits-ar",
+  "datePublished": "2026-12-26",
+  "genre": "ملحق منهجي للبحث",
+  "articleSection": [
+    "تعريفات نظرية المعلومات وقواعد القياس",
+    "أثر حجم النظام وتكرار احتساب المعلومات والقيود التي تربط أكثر من عنصرين",
+    "التحوّلات الطورية وأثر الحجم المحدود ومعايير الاستقرار المستقلّة",
+    "الكميّات القابلة للرصد في الفيزياء النسبيّة وسلوك الحقول عند المسافات القصيرة واستقرار الفراغ",
+    "الأمثلة المضادّة وشروط التفنيد والتنبّؤات التي لم تُحسم"
+  ],
+  "about": {
+    "@type": "Thing",
+    "name": "مقياس المعلومات المتبادلة بين الأزواج في الصيغة المبكّرة للنظرية"
+  },
+  "translationOfWork": {
+    "@type": "TechArticle",
+    "@id": "https://emergent-necessity.org/threshold-limits#article",
+    "inLanguage": "en"
+  }
+}</script>
+<script src="languages.js" defer></script>
+<script src="threshold-limits.js" defer></script>
+</head><body class="guide">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="language-bar" dir="ltr"><nav aria-label="لغة الصفحة"><a href="threshold-limits.html" hreflang="en" lang="en" dir="ltr">English</a><a href="threshold-limits-ar.html" hreflang="ar" lang="ar" dir="rtl" aria-current="page">العربية</a></nav></div>
+<header class="guide-head"><div>
+<div class="byline"><a href="ar.html">نظرية الضرورة الناشئة</a><time datetime="2026-12-26">26 ديسمبر 2026</time></div>
+<p class="eyebrow">ملحق رياضي لنظرية الضرورة الناشئة · <bdi dir="ltr">ENT-MI-2026-12-26</bdi></p>
+<h1>النطاق الرياضي وحدود التوسّع وإمكان التحقّق الفيزيائي</h1>
+<nav aria-label="أقسام الصفحة"><a href="#definitions">التعريفات</a><a href="#size">حجم النظام</a><a href="#transitions">التحوّلات الطورية</a><a href="#fields">الحقول والفراغ</a><a href="#falsification">التفنيد</a></nav>
+</div></header>
+<main id="main">
+<p class="lead">قد تتّفق عشرة حسّاسات لأنّها تقرأ الإشارة نفسها. فهل صار النظام أقدر على مقاومة الاضطراب، أم أنّنا أحصينا العلاقة نفسها مرّات أكثر؟</p>
+<p>عندما يكون احتمال السحب المشترك <bdi dir="ltr">0.70</bdi>، يرفع الانتقال من ثلاثة عناصر إلى عشرة قيمة المقياس من <bdi>0.1012</bdi> إلى <bdi>6.6762</bdi> مع ثبات مقدار المعلومات المتبادلة بين كلّ عنصرين. ولم نُجرِ بعدُ أيّ اختبار لقدرة النظام على استعادة حالته بعد اضطراب.</p>
+<section id="definitions"><h2>تعريفات نظرية المعلومات وقواعد القياس</h2><p>تتناول المراجعة صيغة نشرتها النظرية عام 2025. وفي المخطوطة <bdi>K84</bdi> ترد القيمة <bdi>0.6</bdi> في سياق الذكاء الاصطناعي، و<bdi>1.5</bdi> في مثال كمومي، و<bdi>1.8</bdi> في مثال للفراغ. نستخدم هذه القيم للمقارنة الحسابية فقط. ما زال اعتماد النتائج الكمومية دليلًا على صحّة النظرية معلّقًا.</p>
+<p>باحتمال <bdi>p</bdi> نسحب بِتًّا واحدًا متساوي الاحتمالين وننسخه إلى جميع العناصر. وفي سائر المرّات نسحب لكلّ عنصر بِتًّا مستقلًّا متساوي الاحتمالين. هكذا تتطابق أرقام الجدول مع أنّ العناصر لا تحتاج إلى التأثير المباشر بعضها في بعض.</p>
+<p>يرمز <bdi>H</bdi> إلى الإنتروبيا المشتركة، و<bdi>I</bdi> إلى المعلومات المتبادلة بين عنصرين. نعدّ الزوج في كلا الترتيبين ونستبعد اقتران العنصر بنفسه. عند انعدام الإنتروبيا المشتركة تكون النسبة غير معرّفة.</p>
+<p class="formula" dir="ltr">τ = ΣI / H − 1 &nbsp; · &nbsp; ΣI = N(N − 1) I</p>
+<p>نستخدم هنا صيغة عام 2025 القائمة على أزواج العناصر. وفي القسم 3.1 من مخطوطة <bdi>K84</bdi> نسبة أخرى تربط ما يحفظ البنية بضغط الانهيار. ولا يكفي اشتراك الصيغتين في الرمز لإثبات تكافئهما.</p></section>
+<section id="size"><h2>أثر حجم النظام وتكرار احتساب المعلومات والقيود التي تربط أكثر من عنصرين</h2>
+<div id="experiment" hidden class="lab"><div class="lab-grid">
+<div>
+<label for="mix">احتمال السحب المشترك <bdi dir="ltr">p = <output id="mixValue" for="mix"></output></bdi></label>
+<input dir="ltr" type="range" id="mix" min="0" max="100" value="70" step="1">
+<label for="sites">عدد العناصر <bdi dir="ltr">N = <output id="nValue" for="sites"></output></bdi></label>
+<input dir="ltr" type="range" id="sites" min="3" max="10" value="3" step="1">
+<label for="level">القيمة المرجعيّة c</label>
+<select id="level" dir="ltr"><option>0.6</option><option>1.5</option><option>1.8</option></select>
+</div>
+<figure><svg dir="ltr" id="curve" viewBox="0 0 542 266" aria-hidden="true"></svg>
+<figcaption>قيمة τ بحسب عدد العناصر N. تبيّن النقطة الداكنة العدد المختار. <span class="rule">الخطّ المتقطّع <bdi dir="ltr">c = <span id="rule"></span></bdi></span></figcaption></figure>
+</div><dl class="readouts" aria-live="polite" aria-atomic="true"><div><dt>قيمة المقياس τ</dt><dd><bdi dir="ltr" id="m-tau"></bdi></dd></div><div><dt>τ / c</dt><dd><bdi dir="ltr" id="ratio"></bdi></dd></div><div><dt>الإنتروبيا H بالبِتّ</dt><dd><bdi dir="ltr" id="m-h"></bdi></dd></div><div><dt>البِتّات لكلّ زوج I</dt><dd><bdi dir="ltr" id="m-i"></bdi></dd></div><div><dt>المجموع ΣI بالبِتّ</dt><dd><bdi dir="ltr" id="m-sum"></bdi></dd></div><div><dt>قيمة p عند العبور</dt><dd><bdi dir="ltr" id="root"></bdi></dd></div></dl></div>
+<p>عند تثبيت <bdi dir="ltr">p = 0.70</bdi>، تعبر القيمة المحسوبة المستويات الثلاثة تباعًا عند أربعة عناصر وخمسة وستّة. والمنحنى يتغيّر بسلاسة. فعند ثلاثة عناصر، يبلغ المقياس <bdi>0.6</bdi> حين تكون <bdi dir="ltr">p ≈ 0.783745</bdi>.</p>
+<p>ثمّة نتيجة أعمّ. إذا ظلّ متوسّط المعلومات المتبادلة بين الأزواج عند قيمته في هذه الحالة، فإنّ المقياس لعشرة عناصر ثنائيّة لا يقلّ عن نحو <bdi>4.4117</bdi> مهما كان توزيعها المشترك. أمّا إذا ضعفت العلاقات مع المسافة، فقد يظلّ المقياس محدودًا مهما اتّسع النظام.</p>
+<table><caption>ثلاثة عناصر. تُقاس الإنتروبيا والمعلومات المتبادلة ومجموعها بالبِتّ.</caption><thead><tr><th scope="col">p</th><th scope="col">H</th><th scope="col">I</th><th scope="col">ΣI</th><th scope="col">τ</th></tr></thead><tbody><tr><th scope="row">0.00</th><td><bdi dir="ltr">3.0000</bdi></td><td><bdi dir="ltr">0.0000</bdi></td><td><bdi dir="ltr">0.0000</bdi></td><td><bdi dir="ltr">−1.0000</bdi></td></tr><tr><th scope="row">0.40</th><td><bdi dir="ltr">2.7060</bdi></td><td><bdi dir="ltr">0.1187</bdi></td><td><bdi dir="ltr">0.7123</bdi></td><td><bdi dir="ltr">−0.7368</bdi></td></tr><tr><th scope="row">0.70</th><td><bdi dir="ltr">2.1258</bdi></td><td><bdi dir="ltr">0.3902</bdi></td><td><bdi dir="ltr">2.3410</bdi></td><td><bdi dir="ltr">0.1012</bdi></td></tr><tr><th scope="row">0.80</th><td><bdi dir="ltr">1.8476</bdi></td><td><bdi dir="ltr">0.5310</bdi></td><td><bdi dir="ltr">3.1860</bdi></td><td><bdi dir="ltr">0.7244</bdi></td></tr><tr><th scope="row">0.90</th><td><bdi dir="ltr">1.5032</bdi></td><td><bdi dir="ltr">0.7136</bdi></td><td><bdi dir="ltr">4.2816</bdi></td><td><bdi dir="ltr">1.8484</bdi></td></tr></tbody></table>
+<p>إذا نسخنا بِتًّا واحدًا متساوي الاحتمالين إلى عشرة مواضع أحصينا تسعين زوجًا مرتّبًا، وبقيت الإنتروبيا المشتركة بِتًّا واحدًا. وقد تفوتنا علاقة حتميّة أيضًا. لنأخذ بِتّين مستقلّين متساويَي الاحتمالين، ولنجعل الثالث واحدًا إذا اختلفا وصفرًا إذا اتّفقا. كلّ اثنين مستقلّان، ومع ذلك تكفي معرفة أيّ اثنين لتحديد الثالث. لا يكشف المقياس هذا القيد.</p>
+</section>
+<section id="transitions"><h2>التحوّلات الطورية وأثر الحجم المحدود ومعايير الاستقرار المستقلّة</h2>
+<h3>نموذج كوري وفايس</h3><p>في نموذج كوري وفايس المغناطيسي، من دون مجال خارجي ومع الاحتفاظ بالتناظر بين الاتجاهين، يمكن تحديد التحوّل بمعزل عن مقياس النظرية. تقع النقطة الحرجة عند <bdi dir="ltr">β = 1</bdi> في الوحدات المختارة حين يؤول عدد العناصر إلى ما لا نهاية. ومع زيادة العدد، يقترب موضع عبور كلّ مستوى ثابت أكبر من <bdi dir="ltr">−1</bdi> من النقطة نفسها.</p><table><caption>درجة الحرارة العكسيّة β التي يبلغ عندها المقياس كلّ قيمة مرجعيّة c.</caption><thead><tr><th scope="col">N</th><th scope="col"><bdi dir="ltr">c = 0.6</bdi></th><th scope="col"><bdi dir="ltr">c = 1.5</bdi></th><th scope="col"><bdi dir="ltr">c = 1.8</bdi></th></tr></thead><tbody><tr><th scope="row">16</th><td><bdi dir="ltr">1.16174</bdi></td><td><bdi dir="ltr">1.24506</bdi></td><td><bdi dir="ltr">1.26689</bdi></td></tr><tr><th scope="row">64</th><td><bdi dir="ltr">1.05816</bdi></td><td><bdi dir="ltr">1.09585</bdi></td><td><bdi dir="ltr">1.10546</bdi></td></tr><tr><th scope="row">256</th><td><bdi dir="ltr">1.02456</bdi></td><td><bdi dir="ltr">1.04283</bdi></td><td><bdi dir="ltr">1.04742</bdi></td></tr><tr><th scope="row">1,024</th><td><bdi dir="ltr">1.01126</bdi></td><td><bdi dir="ltr">1.02029</bdi></td><td><bdi dir="ltr">1.02254</bdi></td></tr><tr><th scope="row">4,096</th><td><bdi dir="ltr">1.00539</bdi></td><td><bdi dir="ltr">1.00988</bdi></td><td><bdi dir="ltr">1.01100</bdi></td></tr></tbody></table><p>هذا يبيّن إمكان الاستدلال على موضع التحوّل في هذا النموذج. لكنّه لا يرجّح عتبة بعينها. فقيمة المقياس عند النقطة الحرجة نفسها تؤول إلى <bdi dir="ltr">−0.01115</bdi> تقريبًا.</p>
+<h3>سلسلة إيزينغ أحاديّة البعد</h3><p>وفي سلسلة إيزينغ أحاديّة البعد ذات التآثر بين الجيران فقط، ومن دون مجال خارجي، يعبر المقياس المستويات الثلاثة أيضًا مع أنّ السلسلة لا تشهد تحوّلًا إلى النظام المغناطيسي عند أيّ درجة حرارة موجبة، حتى في حدّ السلسلة اللانهائية.</p><p>فمثلًا، حين يرتفع الارتباط بين الجيران من <bdi>0.60</bdi> إلى <bdi>0.80</bdi> ترتفع قيمة المقياس في السلسلة اللانهائية من <bdi>0.1818</bdi> إلى <bdi>4.9341</bdi>، وتظلّ الطاقة الحرّة دالّة ملساء في هذا النطاق.</p>
+</section>
+<section id="fields"><h2>الكميّات القابلة للرصد في الفيزياء النسبيّة وسلوك الحقول عند المسافات القصيرة واستقرار الفراغ</h2><p>في مثال محدّد لحقل ديراك عديم الكتلة، تبقى المعلومات المتبادلة بين فترتين مكانيّتين منفصلتين محدودة، في حين تتباعد إنتروبيا اتّحادهما عند إزالة حدّ المسافات القصيرة. عندئذ تؤول النسبة بعد طرح الواحد إلى <bdi dir="ltr">−1</bdi> مهما كانت المسافة الفاصلة الثابتة الموجبة. أمّا إذا استُخدمت إنتروبيا حالة نقيّة للنظام بأسره، فالمقام صفر.</p>
+<p>ويمكن، ضمن شروط محدّدة، استعادة توزيع العناصر الثلاثة من إشارات ثلاث قراءات لحقل قياسيّ حرّ، تُؤخذ في مناطق متباعدة مكانيًّا بحيث لا تصل إشارة ضوئية من إحداها إلى الأخرى خلال القياس. يصف ذلك توزيع نتائج القياس، وتبقى علاقة هذه النتائج بعمر الفراغ مسألة مفتوحة.</p>
+<p>في محاكاة <bdi>K84</bdi> اختارت الشيفرة <bdi dir="ltr">2,642</bdi> حالة من <bdi dir="ltr">10,000</bdi> باستخدام نسبة أخرى وعتبة <bdi>1.8</bdi>. ولم تُقَس أعمار تلك الحالات بقياس مستقلّ. يتطلّب اختبار الاستقرار تحديد الحقول ومعادلاتها ثم حساب نموّ الاضطرابات أو معدّل اضمحلال الفراغ، بحسب الادّعاء المراد اختباره.</p></section>
+<section id="falsification"><h2>الأمثلة المضادّة وشروط التفنيد والتنبّؤات التي لم تُحسم</h2>
+<h3>هل تدلّ القيمة على استمرار الحالة؟</h3><p>لنأخذ نظامين يتّفقان في توزيع الحالات في أيّ لحظة. في الأوّل نعيد السحب بصورة مستقلّة في كلّ خطوة. وفي الثاني نحتفظ بالحالة السابقة باحتمال <bdi>99%</bdi> ونعيد السحب في سائر الحالات. تبقى قيمة المقياس <bdi>0.7244</bdi> في كليهما عند ثلاثة عناصر و<bdi dir="ltr">p = 0.8</bdi>، بينما يبلغ الارتباط بين خطوتين متتاليتين صفرًا في الأوّل و<bdi>0.99</bdi> في الثاني. لذلك لا يكفي هذا القياس اللحظي لإثبات استمرار الحالة.</p>
+<h3>كيف نختبر الادّعاء؟</h3><p>يُحدَّد مسبقًا ما يُعَدّ عنصرًا مستقلًّا، وكيف تُقاس الإشارة، وما الذي يثبت الاستقرار، ومتى يُرصد. ثم يُختبر التنبّؤ بأحجام وآليّات جديدة. فإذا ظهر الاستقرار قبل بلوغ العتبة المطلوبة انتفى شرط اللزوم لذلك الادّعاء. وإذا بُلغت العتبة وغابت النتيجة التي يُفترض أن تترتّب عليها انتفى شرط الكفاية.</p>
+<p>لم يُحسم بعد ما إذا كان أحد مقاييس النظرية يتفوّق في التنبّؤ بالاستمرار على حجم النظام أو الارتباط بين عنصرين أو مَعْلَمة النظام المعتادة. ويقتضي كلّ اختبار قياس النتيجة على نحو مستقلّ وتحديد العتبة قبل البدء.</p>
+<h3 id="proofs">البراهين والشيفرة</h3>
+<p class="note">أمثلة رياضيّة وفحوص عدديّة أُعدّت بمساعدة الذكاء الاصطناعي. لا تتضمّن المراجعة إثباتًا تجريبيًّا أو تغييرًا للمعادلات الأصليّة. البراهين التفصيليّة بالإنجليزية.</p>
+<ul>
+<li><a href="https://doi.org/10.5281/zenodo.17517075">المخطوطة المرجعيّة للنظرية · K84 v4.8</a> · <a href="paper-status-ar.html#P-5ef9f38efb">ملاحظات القراءة</a></li>
+<li><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/README.md">الاشتقاق والحدود والمعادلات الأصليّة</a></li>
+<li><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/controls.md">برهانا نموذج كوري وفايس وسلسلة إيزينغ</a></li>
+<li><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/fields.md">الحقول الكموميّة ومحاكاة الفراغ والجاذبيّة</a></li>
+<li><a href="docs/threshold-limits-2026-12-26/results.json">السجلّ العددي والبيانات الوصفيّة (JSON)</a> · <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/threshold-limits-2026-12-26/verify.py">شيفرة التحقّق (Python)</a></li>
+</ul></section></main>
+<footer><a href="ar.html">الصفحة الرئيسيّة</a> · <a href="paper-status-ar.html">حالة الأوراق البحثيّة</a> · <a href="https://doi.org/10.5281/zenodo.17517075">K84 v4.8</a></footer>
+</body></html>

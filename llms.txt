@@ -94,3 +94,4 @@ Looking back from each turn, 223 follow-ups had an entirely correct pressured hi
 - [Claim register](https://emergent-necessity.org/ent-claims.json) — Structured claims and correction history.
 - [Glossary](https://emergent-necessity.org/glossary.html) — Terms, scoring rules, study codes and reading notes on names and numbers.
 - [AI proxy sign convention](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md) — Paired score, normalization and counterexamples.
+- [ENT methods supplement](https://emergent-necessity.org/threshold-limits) · [الملحق الرياضي](https://emergent-necessity.org/threshold-limits-ar) · [Numerical examples](https://emergent-necessity.org/docs/threshold-limits-2026-12-26/results.json) — Scope of the historical mutual information score, with Curie–Weiss and Ising comparisons. No new calibration of K84.

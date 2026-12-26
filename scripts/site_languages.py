@@ -7,7 +7,8 @@ import re
 SITE = 'https://emergent-necessity.org/'
 PAPER = 'papers/ent-bench-v04/index.html'
 PAGES = ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'corrections.html',
-         'paper-status.html', 'simulations.html', 'archive-guide.html', 'evidence.html', PAPER)
+         'paper-status.html', 'simulations.html', 'archive-guide.html', 'evidence.html',
+         'threshold-limits.html', PAPER)
 ARABIC = {p: ('ar.html' if p == 'index.html' else p[:-5] + '-ar.html') for p in PAGES}
 TOPICS = {
     'index.html': 'K84, coherence threshold, عتبة التماسك, reproducibility, إعادة الإنتاج',
@@ -19,6 +20,7 @@ TOPICS = {
     'simulations.html': 'simulation, المحاكاة, numerical verification, التحقق العددي, reproducibility, إعادة الإنتاج',
     'archive-guide.html': 'K84, Zenodo, PhilArchive, PhilPapers, دليل الأرشيف, مخطوطة النظرية',
     'evidence.html': 'ENT-Bench, scientific evidence, الأدلة التجريبية, balanced accuracy, الدقة المتوازنة, EEG, تخطيط الدماغ',
+    'threshold-limits.html': 'mutual information, المعلومات المتبادلة, finite-size scaling, أثر حجم النظام, phase transitions, التحوّلات الطورية, vacuum stability, استقرار الفراغ',
     PAPER: 'ENT-Bench v0.4, reproducibility, إعادة الإنتاج, synthetic data, بيانات اصطناعية, balanced accuracy, الدقة المتوازنة',
 }
 ETHICS = ('Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, '
@@ -30,7 +32,8 @@ ETHICS = ('Structural Ethics Readiness Index, SERI, مؤشر الجاهزية ا
 def canonical(path):
     if path in ('index.html', PAPER):
         return SITE + path[:-10]
-    if path in ('seri.html', 'seri-ar.html', 'ar.html', 'seri-tracker.html', 'seri-tracker-ar.html'):
+    if path in ('seri.html', 'seri-ar.html', 'ar.html', 'seri-tracker.html', 'seri-tracker-ar.html',
+                'threshold-limits.html', 'threshold-limits-ar.html'):
         return SITE + path[:-5]
     return SITE + path
 

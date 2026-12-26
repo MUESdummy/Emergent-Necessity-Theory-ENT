@@ -1,0 +1,24 @@
+.lab {background:#f5fafb; padding:clamp(.7rem,2vw,1.3rem); border:1px solid var(--rule); border-radius:8px; margin:1.25rem 0}
+.lab-grid {display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:1rem 1.5rem}
+.lab label {font-weight:650;color:var(--navy)}
+.lab input {width:100%; margin:0; min-height:40px; display:block; accent-color:var(--sea)}
+.lab select {min-height:44px; padding:.2rem .55rem; font:inherit; color:var(--navy); background:white; border:1px solid var(--muted); border-radius:4px}
+.lab bdi, .lab output, table {font-variant-numeric:tabular-nums}
+.lab output {color:var(--sea)}
+.readouts {display:grid; grid-template-columns:1fr 1fr; gap:.85rem; margin:.75rem 0}
+.readouts div {border-top:2px solid var(--rule); padding-top:.25rem}
+.readouts dt {font-size:.92em; font-weight:500; margin:0}
+.readouts dd {font-size:1.25rem; font-weight:710; line-height:1.35; color:var(--navy)}
+svg, svg text {direction:ltr; unicode-bidi:isolate}
+svg {width:100%; display:block; max-width:34rem; margin:auto; overflow:visible; font:19px system-ui; fill:var(--navy)}
+figure {margin:.75rem 0 0}
+figcaption {text-align:center; color:var(--muted); font-size:.9em}
+.rule {color:#953506; font-weight:650}
+table {width:100%; border-collapse:collapse; margin:.9rem auto 1.3rem; color:var(--navy); font-size:clamp(.81rem,2.2vw,1rem)}
+th, td, html[dir=rtl] :is(th,td) {text-align:center; padding:.42rem .1rem; border-block-end:1px solid var(--rule)}
+thead {background:var(--mint)}
+tbody tr:nth-child(even) {background:#f5f9fc}
+caption {padding-bottom:.6rem; color:var(--muted); text-align:start}
+@media(max-width:720px){.lab-grid {grid-template-columns:1fr; gap:0} .lab p {margin:.45rem 0} .lab label {font-size:.98rem} svg {font-size:21px}}
+@media(max-width:400px){.lab {margin-inline:-.45rem} .readouts dd {font-size:1.1rem} .readouts dt {font-size:.88rem}}
+@media print{.lab {break-inside:avoid} .lab input {display:none}}
