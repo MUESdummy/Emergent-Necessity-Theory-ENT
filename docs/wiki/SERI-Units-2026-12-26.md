@@ -18,7 +18,7 @@ Selecting the pressure comparison before the suggestion gave 15 differing contin
 
 These retrospective checks refine how to test a warning. They leave ENT, Ethical Structurism, SERI criteria and the release decision unchanged. Fresh, independently assessed histories with and without failures remain necessary.
 
-[Data and executable checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units) · [Earlier readiness review](SERI-Readiness-Evidence-2026-12-26) · [SERI](https://emergent-necessity.org/seri#units)
+[Data and executable checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units) · [Earlier readiness review](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Readiness-Evidence-2026-12-26) · [SERI](https://emergent-necessity.org/seri#units)
 
 ## هل نحسب الخطأ إذا وقع قبل الموعد؟
 

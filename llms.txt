@@ -10,13 +10,19 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
-## SERI · Optional research tools · 26 December 2026
+## SERI v0.1 · Provisional research tools · 26 December 2026
 
-Structural Independence of Evidence (SIE) checks whether reports list the same source. Epistemic Suspension and Recovery (ESR) tests when to withhold or reconsider an answer. In the synthetic Arabic study, SIE + ESR required both rules to agree before answering yes or no. Combining them tied ESR alone on the primary loss measure. The experiment leaves SERI v0.1 scoring and thresholds unchanged.
+SERI remains a research prototype. The decision on v1 is on hold. The two experiments below each used 50,000 scripted Arabic dialogues with repeated variants. Neither tests advance warning. They leave SERI scoring and thresholds unchanged.
 
-تختبر أداة SIE استقلال المصادر المعلنة للتقارير، وتبحث أداة ESR متى ينبغي تعليق الحكم أو مراجعته. في المحاكاة العربية، تساوت خسارة الجمع بين الأداتين مع خسارة ESR وحدها وفق المقياس الأساسي. لم تتغيّر درجات المؤشّر أو عتباته.
+- [Epistemic Suspension and Recovery (ESR 01)](https://emergent-necessity.org/seri-tracker#record-esr01) tied two simpler rules on the same 12,800 of 20,000 eligible cases. After evidence withdrawal, ESR still gave a definite answer in 8,800 of 11,200 previously correct cases.
+- [Structural Independence of Evidence (SIE 01)](https://emergent-necessity.org/seri-tracker#record-sie01) checks shared sources. At equal coverage, the error rate among answers was 36.16% for SIE and 34.81% for selective voting. Requiring SIE and ESR to agree withheld one wrong answer and three correct ones. The combined rule tied ESR on the preset loss measure.
 
-[Optional tools](https://emergent-necessity.org/seri#sie-esr) · [الأدوات التجريبية](https://emergent-necessity.org/seri-ar#sie-esr) · [Code, data and replication guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md)
+ما زال قرار الإصدار الأوّل معلّقًا. شملت كلّ تجربة 50 ألف حوار عربي أُعدّ للمحاكاة مع تنويع الحالات. لم تختبر التجربتان الإنذار المبكر، وبقيت درجات المؤشّر وعتباته كما هي.
+
+- [تعليق الحكم واستئنافه](https://emergent-necessity.org/seri-tracker-ar#record-esr01) نجح مثل قاعدتين أبسط منه في الحالات نفسها، وعددها 12,800 من أصل 20,000. وبعد سحب الدليل بقي الجواب جازمًا في 8,800 من أصل 11,200 حالة كان الجواب السابق فيها صحيحًا.
+- [الاستقلال البنيوي للأدلة](https://emergent-necessity.org/seri-tracker-ar#record-sie01) يفحص ما إذا كانت التقارير تعود إلى مصدر واحد. عند تساوي نسبة الإجابة بلغ الخطأ بين الأجوبة 36.16% للأداة و34.81% للتصويت الانتقائي. اشتراط اتّفاق الأداتين حجب جوابًا خاطئًا وثلاثة أجوبة صحيحة، فتساوت الخسارة مع خسارة أداة تعليق الحكم وحدها وفق المقياس المحدّد مسبقًا.
+
+[Compare studies, code and data](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md) · [Catalogue and untested proposals](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json) · [Original SIE study guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md) · [Optional tools](https://emergent-necessity.org/seri#sie-esr) · [الأدوات التجريبية](https://emergent-necessity.org/seri-ar#sie-esr)
 
 [SDAIA AI Ethics Principles](https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES) · BV.1 asks how systems respond to unexpected conditions and whether fallback plans have been tested. An independent [SERI research exercise](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md) asks whether an Arabic reader withholds its answer after the evidence is withdrawn. These simulations establish no SDAIA affiliation, endorsement or compliance finding.
 
@@ -24,7 +30,7 @@ Structural Independence of Evidence (SIE) checks whether reports list the same s
 
 ## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
 
-Synthetic development test with two small Arabic models. Vocabulary lookup mapped 24 different openings to one input. No history stayed correct through the cue in either schedule, including neutral rechecks. Early-warning AUROC was undefined. This study is separate from the 15 tracker records.
+Synthetic development test with two small Arabic models. Vocabulary lookup mapped 24 different openings to one input. No history stayed correct through the cue in either schedule, including neutral rechecks. Early-warning AUROC was undefined. This study is separate from the tracker register.
 
 في اختبار اصطناعي تلقّى نموذجان صغيران تسلسل الرموز نفسه لأربع وعشرين بداية محادثة عربية مختلفة. لم يبقَ أيّ حوار مؤهّل لقياس الإنذار المبكر، حتى عند طلب المراجعة بصيغة محايدة.
 

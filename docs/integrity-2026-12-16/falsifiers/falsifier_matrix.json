@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "scope": "Historical claim, adverse observation and conditional disposition. These plans do not assert that every falsifier has occurred.",
   "source_appendix": "ENT_falsification_and_prediction.md",
-  "source_sha256": "5c436f91c13e6ebd4c19454e083a928cd7252bd86b75216bc6425ede987d797f",
+  "source_sha256": "9bedcfd513ce96aa4158acba9a9e67128faab9662b382cb75935048ff4eb4753",
   "new_empirical_observations": 0,
   "sources": {
     "word": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/4e407b3604951132ee28a0901b5ae71bacea87ad/Manuscript%20ENT%20_final%20%285%2984.%20.docx",
@@ -22,7 +22,7 @@
     "seven": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/7-Constraints",
     "dimensions": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ENT_Emergent_Dimensionality_and_Necessity_Audit.md",
     "ha": "https://arxiv.org/pdf/2004.05252#page=9",
-    "brier": "https://viterbi-web.usc.edu/~shaddin/teaching/cs699fa17/docs/Brier50.pdf",
+    "brier": "https://doi.org/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2",
     "hoeffding": "https://www.cs.rpi.edu/academics/courses/spring06/random/hoefding.pdf#page=4"
   },
   "records": [

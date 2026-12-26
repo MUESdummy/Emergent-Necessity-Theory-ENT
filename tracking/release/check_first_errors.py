@@ -1,4 +1,4 @@
-"""Replay the 24 December 2026 publication checks without network access."""
+"""Verify the 24 December archive and 26 December extensions without network access."""
 import hashlib
 import html
 import json
@@ -11,6 +11,9 @@ HERE = Path(__file__).resolve().parent
 PARENT = '16580277da03408fe7eea1881ec7006ac7d3d963'
 AUDIT = '3cd980197723c47b35342818aa33a4817a54f475'
 GUIDE = '4c2068d286b14ea5aa0d3800608e3e70eb43aaad'
+BEFORE_EXTENSIONS = '242d3e268040390ad28394ed32a36d21bf0440b9'
+EXTENSIONS = ('https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/'
+              'a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/')
 
 
 def check(ok, name):
@@ -18,9 +21,9 @@ def check(ok, name):
         raise ValueError(name)
 
 
-def prior(path):
+def prior(path, revision=PARENT):
     return subprocess.check_output(['git', '--no-replace-objects', '-C', ROOT,
-                                    'cat-file', 'blob', PARENT + ':' + path])
+                                    'cat-file', 'blob', revision + ':' + path])
 
 
 def publication():
@@ -55,12 +58,26 @@ def publication():
           and s1['two_code_gain_omitting']['SmolLM2_AR'] < 0, 'separate S1 outcome')
     name = 'seri-tracker-records.json'
     old = json.loads(prior(name))
+    december24 = json.loads(prior(name, BEFORE_EXTENSIONS))
+    earlier = december24.pop('records')
+    check(earlier[2:] == old.pop('records') and december24 == old, 'previous observations and rules')
+    check(len(earlier) == 15 and len({r['key'] for r in earlier}) == 15, '24 December register')
+    for row, expected in zip(earlier[:2], (AUDIT, GUIDE)):
+        check(expected in row['source'] and row['status'] == 'progress', 'source or status')
     current = json.loads((ROOT / name).read_bytes())
     rows = current.pop('records')
-    check(rows[2:] == old.pop('records') and current == old, 'previous observations and rules')
-    check(len(rows) == 15 and len({r['key'] for r in rows}) == 15, 'register')
-    for row, expected in zip(rows[:2], (AUDIT, GUIDE)):
-        check(expected in row['source'] and row['status'] == 'progress', 'source or status')
+    check(current.pop('edition') == '2026-12-26' and december24.pop('edition') == '2026-12-24',
+          'register edition')
+    check(rows[2:] == earlier and current == december24, 'unchanged observations and paired data')
+    check(len(rows) == 17 and len({r['key'] for r in rows}) == 17, '26 December register')
+    for row, (key, path) in zip(rows[:2], [('esr01', 'esr-01/README.md'), ('sie01', 'study/REPORT.md')]):
+        check(row['key'] == key and row['source'] == EXTENSIONS + path
+              and row['type'] == 'synthetic' and row['kind'] == 'experiment'
+              and row['status'] == 'progress' and row['date'] == '2026-12-26', 'scope ' + key)
+        check(all(len(row[k]) == 2 and all(row[k]) for k in ('title', 'detail', 'method', 'limit')),
+              'missing language ' + key)
+    for kind, count in {'empirical': 8, 'synthetic': 4, 'protocol': 2, 'method': 3}.items():
+        check(sum(row['type'] == kind for row in rows) == count, 'chart counts ' + kind)
     for n, suffix in enumerate(('', '-ar')):
         page = (ROOT / ('seri' + suffix + '.html')).read_text(encoding='utf-8')
         check(page.count('id="first-errors"') == 1 and AUDIT in page and GUIDE in page,
@@ -76,7 +93,7 @@ def publication():
                      'href="'+row['source']+'"']
             check(all(v in text for v in fields) and all(v in block for v in attrs),
                   'language or source mismatch ' + row['key'] + suffix)
-    print('SERI first-error counts, scope, prior sources and both 15-record registers agree.')
+    print('SERI first-error counts, both extensions and both 17-record registers agree.')
 
 
 if __name__ == '__main__':

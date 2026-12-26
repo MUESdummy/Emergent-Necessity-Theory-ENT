@@ -21,14 +21,36 @@ def check(root):
         return (root / name).read_text(encoding="utf-8")
 
     claims = json.loads(read("ent-claims.json"))
-    original = next(x for x in claims["findings"] if x["finding_id"] == "WEB-012")
-    require(OLD in original["external_primary_sources"], "Original source pointer missing")
+    record = next(x for x in claims["findings"] if x["finding_id"] == "WEB-012")
+    update = claims["reference_updates"]["WEB-012"]
+    archive = update["archived_reference"]
+    require(archive["origin"] + archive["superseded_path"] == OLD, "Original source pointer missing")
+    require(record["external_primary_sources"][0] == CURRENT and OLD not in read("ent-claims.json"),
+            "The live register must direct readers to the working Cambridge article")
+    require([row["source"] for row in update["annotations"]] == [
+        "https://nmr.mgh.harvard.edu/publications/journal_articles/1887",
+        "https://www.mdpi.com/2306-5729/10/6/81",
+        "https://arxiv.org/pdf/2402.15733v2",
+        "https://arxiv.org/abs/2402.15733v3",
+    ], "Check the four dated source annotations and the two distinct paper versions")
+    for name in ("simulations", "archive-guide", "corrections", "paper-status"):
+        page = read(name + ".html")
+        expected = "https://emergent-necessity.org/" + name + ".html"
+        require(f'<link rel="canonical" href="{expected}">' in page and
+                page.count(f'<meta property="og:url" content="{expected}">') == 1,
+                name + " Open Graph and canonical addresses")
     md = read("docs/ENT_Paper_Status_2026-12-13.md")
     require(OLD not in md and f"]({CURRENT})" in md, "Cambridge Markdown target")
     for suffix in ("", "-ar"):
         status = read(f"paper-status{suffix}.html")
         record = status.split('id="WEB-012"', 1)[1].split("</article>", 1)[0]
         require(OLD not in status and record.count(f'href="{CURRENT}"') == 1, "Cambridge link " + suffix)
+        visible = unescape(re.sub("<[^>]*>", "", record))
+        for row in update["annotations"]:
+            require(f'href="{row["source"]}"' in record and row["source"] in md, "Source notes link")
+            require(row["note_ar" if suffix else "note"] in visible, "Source note text " + suffix)
+        for value in ("74.8%", "4.9", "97.25%"):
+            require(value in visible, "Missing EEG qualification " + value)
         phrases = ("time zero", "no observed exceedance", "integrity pause remains in force")
         if suffix:
             phrases = ("الزمن صفر", "عدم رصد أيّ تجاوز", "معلّقًا")

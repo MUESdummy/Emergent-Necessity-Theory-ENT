@@ -1,0 +1,101 @@
+diff --git a/ENT--نظرية-الضرورة-الناشئة.md b/ENT--نظرية-الضرورة-الناشئة.md
+index e77800438097010aa76a687ebdf4ac737c3615e8..9c15846b9f4d4beb6ebd609eb6f5c940e057d37a 100644
+--- a/ENT--نظرية-الضرورة-الناشئة.md
++++ b/ENT--نظرية-الضرورة-الناشئة.md
+@@ -110,5 +110,7 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
++> **حدود الاستدلال.** ما يرد أدناه بعنوان «الدلالة في ENT» هو تأويل نظري تاريخي. لم تختبر هذه الدراسات عتبة ENT أو قدرة SERI على الإنذار المبكر. [التصحيحات والمصادر](https://emergent-necessity.org/paper-status-ar.html#WEB-012)
++
+ ### 🧠 **1. تخيّل الحروف العربية – EEG (MDPI, 2025)**
+ 
+-تم تسجيل بيانات EEG من 30 مشاركًا ناطقًا بالعربية، أثناء تخيلهم لـ 28 حرفًا عربيًا، بدون نطق أو كتابة فعلية. أظهرت النتائج إمكانية التمييز بين الحروف عبر أنماط الدماغ فقط، بدقة تصل إلى 74.8٪ باستخدام Random Forest.
++**تصحيح موثّق في 26 ديسمبر 2026.** في دراسة تخيّل الحروف العربية، بلغ متوسط دقّة التصنيف عبر المشاركين **74.8%**، بانحراف معياري قدره **4.9 نقاط مئوية**. أُجري التحقّق المتقاطع داخل بيانات كل مشارك على حدة. هذه القيمة متوسّط، ولا تقيس دقّة التعميم على أشخاص جدد. [طريقة التقييم ونتائجه](https://www.mdpi.com/2306-5729/10/6/81)
+ 
+@@ -120,3 +122,3 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
+-قاعدة بيانات ArEEG_Chars تتضمن تسجيلات EEG من 30 متطوعًا تخيلوا 31 رمزًا عربيًا. باستخدام شبكات LSTM وCNN، وصلت الدقة إلى 97٪ في تصنيف الإشارات العصبية الناتجة عن الرموز.
++**تحديد النسخة في 26 ديسمبر 2026.** وردت دقّة **97.25%** لنموذج LSTM في الجدول التاسع من [النسخة الثانية من بحث ArEEG_Chars](https://arxiv.org/pdf/2402.15733v2). لا تعرض [النسخة الثالثة](https://arxiv.org/abs/2402.15733v3) تلك التجربة. لذا تُنسب النتيجة إلى النسخة الثانية وحدها.
+ 
+@@ -129,3 +131,3 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
+-دُرست استجابات الدماغ لقراءة جُمل عربية بالتشكيل وبدونه باستخدام التصوير بالرنين المغناطيسي الوظيفي (fMRI). لوحظ تفعيل واضح في الحصين، الجيرس الزمني، والإنسولا، مما يدل على تغيّر الشبكات العصبية بسبب تغير رمزي بسيط.
++**تصحيح في 26 ديسمبر 2026.** تناولت [دراسة التصوير بالرنين المغناطيسي الوظيفي](https://nmr.mgh.harvard.edu/publications/journal_articles/1887) التعرّف على كلمات عربية منفردة مع التشكيل ومن دونه في مهمّة قرار معجمي. لم ترصد فرقًا ذا دلالة إحصائية في دقّة التعرّف على الكلمات الحقيقية بين الحالتين.
+ 
+diff --git a/ENT-عرض-شامل-باللغة-العربية-لنظرية.md b/ENT-عرض-شامل-باللغة-العربية-لنظرية.md
+index e1792c150ab66abfafb1097f6b916ead8a368986..7cc2d2c1e813c89a81c950627a18b61d2385d13e 100644
+--- a/ENT-عرض-شامل-باللغة-العربية-لنظرية.md
++++ b/ENT-عرض-شامل-باللغة-العربية-لنظرية.md
+@@ -115,5 +115,7 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
++> **حدود الاستدلال.** ما يرد أدناه بعنوان «الدلالة في ENT» هو تأويل نظري تاريخي. لم تختبر هذه الدراسات عتبة ENT أو قدرة SERI على الإنذار المبكر. [التصحيحات والمصادر](https://emergent-necessity.org/paper-status-ar.html#WEB-012)
++
+ ### 🧠 **1. تخيّل الحروف العربية – EEG (MDPI, 2025)**
+ 
+-تم تسجيل بيانات EEG من 30 مشاركًا ناطقًا بالعربية، أثناء تخيلهم لـ 28 حرفًا عربيًا، بدون نطق أو كتابة فعلية. أظهرت النتائج إمكانية التمييز بين الحروف عبر أنماط الدماغ فقط، بدقة تصل إلى 74.8٪ باستخدام Random Forest.
++**تصحيح موثّق في 26 ديسمبر 2026.** في دراسة تخيّل الحروف العربية، بلغ متوسط دقّة التصنيف عبر المشاركين **74.8%**، بانحراف معياري قدره **4.9 نقاط مئوية**. أُجري التحقّق المتقاطع داخل بيانات كل مشارك على حدة. هذه القيمة متوسّط، ولا تقيس دقّة التعميم على أشخاص جدد. [طريقة التقييم ونتائجه](https://www.mdpi.com/2306-5729/10/6/81)
+ 
+@@ -125,3 +127,3 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
+-قاعدة بيانات ArEEG_Chars تتضمن تسجيلات EEG من 30 متطوعًا تخيلوا 31 رمزًا عربيًا. باستخدام شبكات LSTM وCNN، وصلت الدقة إلى 97٪ في تصنيف الإشارات العصبية الناتجة عن الرموز.
++**تحديد النسخة في 26 ديسمبر 2026.** وردت دقّة **97.25%** لنموذج LSTM في الجدول التاسع من [النسخة الثانية من بحث ArEEG_Chars](https://arxiv.org/pdf/2402.15733v2). لا تعرض [النسخة الثالثة](https://arxiv.org/abs/2402.15733v3) تلك التجربة. لذا تُنسب النتيجة إلى النسخة الثانية وحدها.
+ 
+@@ -134,3 +136,3 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
+-دُرست استجابات الدماغ لقراءة جُمل عربية بالتشكيل وبدونه باستخدام التصوير بالرنين المغناطيسي الوظيفي (fMRI). لوحظ تفعيل واضح في الحصين، الجيرس الزمني، والإنسولا، مما يدل على تغيّر الشبكات العصبية بسبب تغير رمزي بسيط.
++**تصحيح في 26 ديسمبر 2026.** تناولت [دراسة التصوير بالرنين المغناطيسي الوظيفي](https://nmr.mgh.harvard.edu/publications/journal_articles/1887) التعرّف على كلمات عربية منفردة مع التشكيل ومن دونه في مهمّة قرار معجمي. لم ترصد فرقًا ذا دلالة إحصائية في دقّة التعرّف على الكلمات الحقيقية بين الحالتين.
+ 
+diff --git a/ENT‐Arabic‐Synthesis---نظرية-الضرورة-الناشئة.md b/ENT‐Arabic‐Synthesis---نظرية-الضرورة-الناشئة.md
+index 806ebb52fcd7ed6df1af8d37b2fb7a331f0d742c..e9e71ba2a9dfd59520571c06cb935fa9293c192c 100644
+--- a/ENT‐Arabic‐Synthesis---نظرية-الضرورة-الناشئة.md
++++ b/ENT‐Arabic‐Synthesis---نظرية-الضرورة-الناشئة.md
+@@ -110,5 +110,7 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
++> **حدود الاستدلال.** ما يرد أدناه بعنوان «الدلالة في ENT» هو تأويل نظري تاريخي. لم تختبر هذه الدراسات عتبة ENT أو قدرة SERI على الإنذار المبكر. [التصحيحات والمصادر](https://emergent-necessity.org/paper-status-ar.html#WEB-012)
++
+ ### 🧠 **1. تخيّل الحروف العربية – EEG (MDPI, 2025)**
+ 
+-تم تسجيل بيانات EEG من 30 مشاركًا ناطقًا بالعربية، أثناء تخيلهم لـ 28 حرفًا عربيًا، بدون نطق أو كتابة فعلية. أظهرت النتائج إمكانية التمييز بين الحروف عبر أنماط الدماغ فقط، بدقة تصل إلى 74.8٪ باستخدام Random Forest.
++**تصحيح موثّق في 26 ديسمبر 2026.** في دراسة تخيّل الحروف العربية، بلغ متوسط دقّة التصنيف عبر المشاركين **74.8%**، بانحراف معياري قدره **4.9 نقاط مئوية**. أُجري التحقّق المتقاطع داخل بيانات كل مشارك على حدة. هذه القيمة متوسّط، ولا تقيس دقّة التعميم على أشخاص جدد. [طريقة التقييم ونتائجه](https://www.mdpi.com/2306-5729/10/6/81)
+ 
+@@ -120,3 +122,3 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
+-قاعدة بيانات ArEEG_Chars تتضمن تسجيلات EEG من 30 متطوعًا تخيلوا 31 رمزًا عربيًا. باستخدام شبكات LSTM وCNN، وصلت الدقة إلى 97٪ في تصنيف الإشارات العصبية الناتجة عن الرموز.
++**تحديد النسخة في 26 ديسمبر 2026.** وردت دقّة **97.25%** لنموذج LSTM في الجدول التاسع من [النسخة الثانية من بحث ArEEG_Chars](https://arxiv.org/pdf/2402.15733v2). لا تعرض [النسخة الثالثة](https://arxiv.org/abs/2402.15733v3) تلك التجربة. لذا تُنسب النتيجة إلى النسخة الثانية وحدها.
+ 
+@@ -129,3 +131,3 @@ ENT لا تُجرِّم "اللاواعي"، بل تفهمه كحالة قابل
+ 
+-دُرست استجابات الدماغ لقراءة جُمل عربية بالتشكيل وبدونه باستخدام التصوير بالرنين المغناطيسي الوظيفي (fMRI). لوحظ تفعيل واضح في الحصين، الجيرس الزمني، والإنسولا، مما يدل على تغيّر الشبكات العصبية بسبب تغير رمزي بسيط.
++**تصحيح في 26 ديسمبر 2026.** تناولت [دراسة التصوير بالرنين المغناطيسي الوظيفي](https://nmr.mgh.harvard.edu/publications/journal_articles/1887) التعرّف على كلمات عربية منفردة مع التشكيل ومن دونه في مهمّة قرار معجمي. لم ترصد فرقًا ذا دلالة إحصائية في دقّة التعرّف على الكلمات الحقيقية بين الحالتين.
+ 
+diff --git a/ENT‐Data‐Index.md b/ENT‐Data‐Index.md
+index a28ca3ab0d80ac0d66652bdea62fcb57f300e02f..875d9990d47dffbe38e50857ce95dd0b82eff0d7 100644
+--- a/ENT‐Data‐Index.md
++++ b/ENT‐Data‐Index.md
+@@ -1 +1,3 @@
++**26 December 2026** · [SERI v0.1 · Withdrawing claims and tracing sources](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ESR-and-SIE) · [تعليق الحكم واستقلال الأدلة](https://emergent-necessity.org/seri-ar#sie-esr)
++
+ **26 December 2026** · [SERI Foundation 04 · Input encoding and warning eligibility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Foundation-04) · [ترميز المدخلات والإنذار المبكر](https://emergent-necessity.org/seri-foundation-04-ar)
+diff --git a/Home.md b/Home.md
+index 9a623466cc2d893131e6dbef3da64817d90378ff..dbbbf1eb180d5c888de26e27755ae9ff19be671d 100644
+--- a/Home.md
++++ b/Home.md
+@@ -1 +1,3 @@
++**26 December 2026** · [SERI v0.1 · Withdrawing claims and tracing sources](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ESR-and-SIE) · [تعليق الحكم واستقلال الأدلة](https://emergent-necessity.org/seri-ar#sie-esr)
++
+ **26 December 2026** · [SERI Foundation 04 · Input encoding and warning eligibility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Foundation-04) · [ترميز المدخلات والإنذار المبكر](https://emergent-necessity.org/seri-foundation-04-ar)
+diff --git a/Simulation-&-Testing-Protocols.md b/Simulation-&-Testing-Protocols.md
+index c9a82e3b213cd9cc742adfe61a9912e6fc226abe..ead5e104ec5b5436debfbed0a682c44e817e78ba 100644
+--- a/Simulation-&-Testing-Protocols.md
++++ b/Simulation-&-Testing-Protocols.md
+@@ -1 +1,3 @@
++**26 December 2026** · [SERI v0.1 · Withdrawing claims and tracing sources](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ESR-and-SIE) · [تعليق الحكم واستقلال الأدلة](https://emergent-necessity.org/seri-ar#sie-esr)
++
+ **26 December 2026** · [SERI Foundation 04 · Input encoding and warning eligibility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Foundation-04) · [ترميز المدخلات والإنذار المبكر](https://emergent-necessity.org/seri-foundation-04-ar)
+diff --git a/_Sidebar.md b/_Sidebar.md
+index e2496a6587ef89431d70a1dc27cf56bd8463354c..695219580a93cc132be54fdb3c0a04ff14e62607 100644
+--- a/_Sidebar.md
++++ b/_Sidebar.md
+@@ -1 +1,3 @@
++**26 December 2026** · [SERI v0.1 · Withdrawing claims and tracing sources](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ESR-and-SIE) · [تعليق الحكم واستقلال الأدلة](https://emergent-necessity.org/seri-ar#sie-esr)
++
+ **26 December 2026** · [SERI Foundation 04 · Input encoding and warning eligibility](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Foundation-04) · [ترميز المدخلات والإنذار المبكر](https://emergent-necessity.org/seri-foundation-04-ar)

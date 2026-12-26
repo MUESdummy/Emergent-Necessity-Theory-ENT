@@ -4,6 +4,7 @@ Python 3.12 / NumPy 2.3.5 is the recorded reproduction environment.
 These checks do not validate ENT empirically or repair legacy executables.
 """
 import hashlib
+from copy import deepcopy
 import json
 import math
 import platform
@@ -243,7 +244,14 @@ for md in A.rglob('*.md'):
 review = D['mathematical_review']
 n_prior = review['preserved_finding_count']
 assert n_prior == 143 and len(D['findings']) >= n_prior + 2
-frozen = json.dumps(D['findings'][:n_prior], ensure_ascii=False, sort_keys=True).encode()
+# WEB-012's Cambridge link moved. Check today's destination, then reconstruct only
+# that historical pointer on a copy before applying the original 143-finding digest.
+prior = deepcopy(D['findings'][:n_prior])
+archived = D['reference_updates']['WEB-012']['archived_reference']
+sources = next(row for row in prior if row['finding_id'] == 'WEB-012')['external_primary_sources']
+assert sources[0] == 'https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos'
+sources[0] = archived['origin'] + archived['superseded_path']
+frozen = json.dumps(prior, ensure_ascii=False, sort_keys=True).encode()
 assert hashlib.sha256(frozen).hexdigest() == '39a7498adbdf33409f79a8cb9db30a2a578a5201932899e1dac2db3f04b97774' == review['prior_findings_sha256']
 assert {'FORMAL-K84-09','FORMAL-K84-10'} <= set(finding_ids)
 for page in ['corrections.html', 'paper-status.html']:

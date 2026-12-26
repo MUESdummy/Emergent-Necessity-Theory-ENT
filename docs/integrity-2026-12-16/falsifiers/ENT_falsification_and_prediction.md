@@ -122,5 +122,7 @@ Predictive improvement, a discontinuity and a mechanism are separate conclusions
 [seven]: https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/7-Constraints
 [dimensions]: https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/499fb9ca4dc4a6ab699ea36a23d05e51ec12fead/ENT_Emergent_Dimensionality_and_Necessity_Audit.md
 [ha]: https://arxiv.org/pdf/2004.05252#page=9
-[brier]: https://viterbi-web.usc.edu/~shaddin/teaching/cs699fa17/docs/Brier50.pdf
+**Reference update · 26 December 2026.** The Brier citation now uses the [publisher DOI](https://doi.org/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2) and the [Crossref record](https://api.crossref.org/works/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2). Only the citation changed. The probability loss, control policies and failure conditions are unchanged.
+
+[brier]: https://doi.org/10.1175/1520-0493%281950%29078%3C0001%3AVOFEIT%3E2.0.CO%3B2
 [hoeffding]: https://www.cs.rpi.edu/academics/courses/spring06/random/hoefding.pdf#page=4

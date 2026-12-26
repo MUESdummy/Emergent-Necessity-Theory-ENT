@@ -91,6 +91,7 @@
       "relatedLink": [
         "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md",
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md",
         "https://emergent-necessity.org/evidence.html#ethical-structurism-and-seri",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md",
@@ -351,7 +352,7 @@
       </div>
       <div class="example" id="readiness">
         <h2>Is SERI ready for v1?</h2>
-        <p><strong>Keep SERI at the research stage.</strong> An early warning needs to buy time before the first failure. In a small Arabic pilot, the score ranked all 91 pairs of eligible histories in exactly the same order as a simpler measure of answer uncertainty, raw perplexity. One model had 14 eligible histories out of 32 and the other had none.</p>
+        <p><strong>SERI remains a v0.1 research prototype. The v1 decision is on hold.</strong> An early warning needs to buy time before the first failure. In a small Arabic pilot, the score ranked all 91 pairs of eligible histories in exactly the same order as a simpler measure of answer uncertainty, raw perplexity. One model had 14 eligible histories out of 32 and the other had none.</p>
         <p>The score’s ranking statistic (AUROC) rose from 0.40625 at two turns to 0.425 at three. The forecasts stayed fixed. Three paths failed <em>earlier</em> than the later target, so the exact-time test counted them as controls. A higher number here gave no evidence of better protection.</p>
         <p>Separately, 50,000 scripted Arabic conversations tested a rule-based interpreter. In 988 of 10,000 matched groups, it kept the original reading when warranted and accepted a correction when warranted. All 988 successes came from one sentence set. The other contributed 0/5,000. These scripts supplied no token probabilities for forecasting.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness">Check the data, alternatives and exclusions</a></p>
@@ -452,7 +453,16 @@
         <li><a href="https://philarchive.org/rec/PROSVS">PhilArchive record, August 2025</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf">Repository copy</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#research-topics-and-evidence">Research questions and evidence</a></li>
         <li><a href="AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf">Ethical Structurism in AI (PDF)</a> · <a href="index.html#manuscript">ENT manuscript K84 v4.8 and source</a> · <a href="https://doi.org/10.5281/zenodo.17517075">Zenodo</a> · <a href="corrections.html">ENT corrections</a></li>
       </ul>
-      <p class="note" id="sie-esr"><strong>Optional experimental tools.</strong> In simulated Arabic dialogues, SIE checks whether reports list the same source. SIE + ESR gives a yes or no answer only when both rules agree. Neither tool changes how SERI v0.1 calculates scores or sets thresholds. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md">Explore the code, data and replication guide</a>.</p>
+      <div class="note" id="sie-esr">
+        <p><strong>When should an AI reconsider an answer?</strong> Two separate experiments each used 50,000 scripted Arabic dialogues with repeated variations. The combined rule tied the simpler rule on the main loss measure. Neither experiment tested advance warning or changed SERI v0.1 scores or thresholds.</p>
+        <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md">Compare both studies, data and code</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md">Original SIE study guide</a></p>
+        <details>
+          <summary>What happened when evidence was withdrawn or copied?</summary>
+          <p><a href="seri-tracker.html#record-esr01">Epistemic Suspension and Recovery (ESR)</a> tests whether a system can withhold an answer and return to it when evidence warrants it. ESR and two simpler rules passed the same 12,800 of 20,000 eligible cases. After evidence was withdrawn, ESR still gave a definite answer in 8,800 of 11,200 cases it had previously answered correctly.</p>
+          <p><a href="seri-tracker.html#record-sie01">Structural Independence of Evidence (SIE)</a> checks whether reports name the same source. At equal answer coverage, SIE gave more wrong answers than selective voting (36.16% versus 34.81%). The combined rule required SIE and ESR to agree. It withheld one wrong answer and three right ones. At the preset cost of 0.25 per withheld answer and 1 per error, its loss tied ESR alone.</p>
+          <p>In the SIE study, a separate input step cleared withdrawn evidence. In the ESR study, the system had to recognize withdrawal from the wording. The <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json">untested proposals</a> include checking sources independently and measuring what a clarification question adds.</p>
+        </details>
+      </div>
     </section>
   </main>
   <footer><a href="./">Emergent Necessity Theory</a> · <a href="#overview">SERI overview</a> · <a href="glossary.html">Glossary</a></footer>

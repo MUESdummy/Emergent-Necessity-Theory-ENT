@@ -10,6 +10,15 @@
 
 > **Reading aid · 24 December 2026.** The [glossary](https://emergent-necessity.org/glossary.html) explains the terms used on this page in plain language. *Balanced accuracy* averages the share of working cases caught and the share of failing cases rejected, so guessing scores 50%. *ENT-Bench* is a computer program that generates made-up systems, so its rows are synthetic. The *composite* is its score built from seven measurements. *Apparent order* is the single measurement of how regular a system looks. A *trap* is a made-up example built to look orderly while being labelled a failure. A *draw* is one fresh run of the program. A *positive score* in the SERI results means the model was more certain under pressure. It does not mean the answer was correct. [Reading notes on names and numbers](https://emergent-necessity.org/glossary.html#reading-notes) list places where two files use different labels. No value or threshold changed.
 
+## SERI v0.1 · What happens when evidence is repeated or withdrawn?
+
+**26 December 2026.** SERI remains a research prototype. Two separate Arabic studies tested evidence handling using 50,000 scripted dialogues apiece. Neither establishes advance warning of a rule violation.
+
+- **Epistemic Suspension and Recovery (ESR 01)** tied two simpler rules on the same 12,800 of 20,000 primary cases. When support disappeared, the rule still answered definitively in 8,800 of 11,200 previously correct cases.
+- **Structural Independence of Evidence (SIE 01)** made errors on 36.16% of answered cases versus 34.81% for selective voting at equal coverage. Combining SIE and ESR withheld one wrong and three correct answers relative to ESR. The two rules tied on the preset loss.
+
+[Research status and historical release label](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/RESEARCH_STATUS.md) · [Reproduce both studies](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr) · [Open questions](docs/wiki/SERI-ESR-and-SIE.md) · [English tracker](https://emergent-necessity.org/seri-tracker#record-esr01) · [نتائج التجربتين وحدود الاستدلال](https://emergent-necessity.org/seri-ar#sie-esr)
+
 ## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
 
 In a synthetic Arabic test, 24 different openings became identical after vocabulary lookup. Their assigned answers split evenly between yes and no. A deterministic model using only the encoded input could therefore answer at most 36 of the 48 openings correctly. One of the two small models reached that limit. Neither stayed correct through the cue on any history, even with a neutral recheck.

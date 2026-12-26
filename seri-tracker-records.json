@@ -2,6 +2,62 @@
   "records": [
     {
       "title": [
+        "ESR 01 · When should an answer be withdrawn?",
+        "ESR 01 · متى ينبغي التراجع عن الجواب؟"
+      ],
+      "detail": [
+        "Epistemic Suspension and Recovery (ESR) and two simpler rules passed the same 12,800 of 20,000 cases that required waiting for evidence and then answering. After evidence was withdrawn, ESR still gave a definite answer in 8,800 of 11,200 cases it had previously answered correctly.",
+        "نجحت قاعدة تعليق الحكم واستئنافه (ESR) وقاعدتان أبسط منها في الحالات نفسها، وعددها 12,800 من أصل 20,000 حالة اقتضت انتظار الدليل ثم الإجابة. وبعد سحب الدليل، ظلّت القاعدة تعطي جوابًا قاطعًا في 8,800 من أصل 11,200 حالة كانت قد أجابت عنها إجابة صحيحة."
+      ],
+      "method": [
+        "Six policies received the same 50,000 scripted Arabic dialogues, with ten variants of each of 5,000 scenarios. ESR handled all eight turns correctly in 24,600 dialogues. A rule using only the latest message did so in 3,000 and one keeping the first answer in 12,600.",
+        "اختُبرت ستّ طرائق على الحوارات العربية نفسها، وعددها 50,000 حوار، بواقع عشر صيغ لكلّ واحد من 5,000 سيناريو. أصابت قاعدة تعليق الحكم واستئنافه في الجولات الثماني كلّها في 24,600 حوار، مقابل 3,000 لقاعدة تعتمد على الرسالة الأخيرة وحدها و12,600 لقاعدة تتمسّك بالجواب الأوّل."
+      ],
+      "limit": [
+        "Every policy had to ask the opening question. The scripted replies cannot tell us whether a model would choose to ask or gain useful information by asking.",
+        "فُرض على كلّ طريقة طرح سؤال في البداية. ولأنّ الردود أُعدّت مسبقًا، لا نعرف هل سيختار النموذج أن يستوضح أو هل سيحصل بذلك على معلومات مفيدة."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/esr-01/README.md",
+      "date": "2026-12-26",
+      "kind": "experiment",
+      "type": "synthetic",
+      "status": "progress",
+      "key": "esr01"
+    },
+    {
+      "title": [
+        "SIE 01 · Do several reports share one source?",
+        "SIE 01 · هل تستند تقارير عدّة إلى مصدر واحد؟"
+      ],
+      "detail": [
+        "Structural Independence of Evidence (SIE) groups reports by their stated origin. On the 6,803 cases it answered, SIE got 88 more right than a vote across reports. When voting could instead choose its own 6,803 cases by vote margin, its expected error rate was 34.81% against 36.16% for SIE.",
+        "تجمع قاعدة الاستقلال البنيوي للأدلة (SIE) التقارير بحسب المصدر المعلَن. في الحالات التي أجابت عنها القاعدة، وعددها 6,803، زادت إجاباتها الصحيحة على ما حقّقه التصويت بين التقارير بمقدار 88 إجابة. وعندما اختارت طريقة التصويت العدد نفسه من الحالات بحسب فارق الأصوات، بلغت نسبة الخطأ المتوقعة 34.81% مقابل 36.16% للقاعدة."
+      ],
+      "method": [
+        "Five variants of 10,000 scenarios produced 50,000 scripted Arabic dialogues. The comparison used one masked variant per scenario. Requiring SIE and ESR to agree withheld four extra answers, one wrong and three correct. At a cost of 1 per error and 0.25 per withheld answer, the combined rule tied ESR at 0.225725 per case.",
+        "أُعِدّت خمس صيغ لكلّ سيناريو من 10,000 سيناريو، فبلغ المجموع 50,000 حوار عربي. استُخدمت في المقارنة صيغة واحدة من كلّ سيناريو حُجبت فيها هوية الجهة. أدّى اشتراط اتفاق القاعدتين إلى حجب أربع إجابات إضافية، إحداها خاطئة وثلاث صحيحة. وعند احتساب نقطة لكلّ خطأ وربع نقطة لكلّ امتناع، تساوى متوسط الخسارة عند الجمع بين القاعدتين وعند استخدام ESR وحدها، وبلغ 0.225725 لكلّ حالة."
+      ],
+      "limit": [
+        "In this study, the software explicitly cleared withdrawn evidence for the combined rule. In ESR 01, the reader had to recognize withdrawal from the wording. Neither experiment tested advance warning of model failure.",
+        "في هذه التجربة أزال البرنامج الدليل المسحوب من سجلّ القاعدة المشتركة. أمّا في تجربة ESR 01 فكان على النظام أن يستدلّ على سحب الدليل من صياغة الرسالة. ولم تختبر أيٌّ من التجربتين القدرة على الإنذار المبكّر بإخفاق النموذج."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/study/REPORT.md",
+      "date": "2026-12-26",
+      "kind": "experiment",
+      "type": "synthetic",
+      "status": "progress",
+      "key": "sie01"
+    },
+    {
+      "title": [
         "When did the first error occur?",
         "متى وقع الخطأ الأوّل؟"
       ],
@@ -549,7 +605,7 @@
       true
     ]
   ],
-  "edition": "2026-12-24",
+  "edition": "2026-12-26",
   "languages": [
     "en",
     "ar"

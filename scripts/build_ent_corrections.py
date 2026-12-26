@@ -15,9 +15,8 @@ REPO = 'https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT'
 DATE = DATA['assessment_date']
 E = html.escape
 
-# Presentation corrections leave the original WEB-012 finding and simulation record intact.
-CAMBRIDGE_ARCHIVED = 'https://www.cam.ac.uk/research/news/human-brain-is-on-the-edge-of-chaos'
-CAMBRIDGE_CURRENT = 'https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos'
+# The dated source annotations are separate from the original scientific assessment.
+WEB_UPDATE = DATA['reference_updates']['WEB-012']
 CAMBRIDGE_NOTE = ('Reference update · 24 December 2026. The Cambridge link now points to the '
                   'original article of 23 March 2009. The archived assessment is unchanged.')
 REPAIR = f'{REPO}/blob/a26b26ed41619ae184454f7fdb4daccd043944c9'
@@ -29,14 +28,6 @@ QUANTUM_NOTE = (
     f'The <a href="{REPAIR}/docs/python-repair-2026-12-24/branch-review.md">tests</a> used constructed inputs. '
     'No quantum hardware was tested. The quantum integrity pause remains in force.</p>'
 )
-
-
-def primary_references(finding):
-    for url in finding['external_primary_sources']:
-        if finding['finding_id'] == 'WEB-012' and url == CAMBRIDGE_ARCHIVED:
-            yield CAMBRIDGE_CURRENT
-        else:
-            yield url
 
 
 INTRO = DATA['public_intro']
@@ -98,11 +89,13 @@ def page(title, name, body):
         schema['dateModified'] = '2026-12-19'
     if NOTES:
         schema['dateModified'] = NOTES['added']
+    if name == 'paper-status.html':
+        schema['dateModified'] = WEB_UPDATE['date']
     schema_text = json.dumps(schema, ensure_ascii=False).replace('</', '<\\/')
     view = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{E(title)}</title><meta name="description" content="{E(description)}">
-{alternate}<link rel="canonical" href="{SITE}/{name}"><link rel="alternate" type="application/json" href="{SITE}/ent-claims.json" title="ENT claim-status register">
+{alternate}<link rel="canonical" href="{SITE}/{name}"><meta property="og:url" content="{SITE}/{name}"><link rel="alternate" type="application/json" href="{SITE}/ent-claims.json" title="ENT claim-status register">
 <script type="application/ld+json">{schema_text}</script>
 <style>
 body{{font:17px/1.65 system-ui,sans-serif;color:#1e293b;background:#fff;margin:0}}header{{background:#102b46;color:#fff;padding:1.5rem max(1rem,calc((100vw - 1080px)/2))}}header a{{color:#d5f3ff}}nav{{display:flex;gap:1.25rem;flex-wrap:wrap}}main{{max-width:1080px;margin:auto;padding:1.5rem}}h1{{line-height:1.2}}h2,h3{{line-height:1.3}}a{{color:#005b94;overflow-wrap:anywhere}}a:focus-visible{{outline:3px solid #d88b00;outline-offset:3px}}.notice{{border-left:5px solid #b86b00;background:#fff8eb;padding:1rem}}.claim,.paper{{border-top:1px solid #cbd5e1;padding-top:1rem;margin-top:2rem;scroll-margin-top:1rem}}.badge{{font-size:.9rem;background:#eef2f6;padding:.2rem .5rem}}.table-wrap{{overflow-x:auto}}table{{border-collapse:collapse;width:100%;font-size:.94rem}}th,td{{border:1px solid #cbd5e1;padding:.65rem;vertical-align:top;text-align:left}}th{{background:#eef4f8}}code{{white-space:normal;overflow-wrap:anywhere}}footer{{padding:1.5rem;background:#f1f5f9}}small{{font-size:.88rem}}dt{{font-weight:650;margin-top:.75rem}}dd{{margin-left:0}}blockquote{{margin-left:0;padding-left:1rem;border-left:3px solid #cbd5e1}}li{{margin:.35rem 0}}
@@ -147,9 +140,13 @@ def finding_html(f):
                  'At β = 0 the factor vanishes for every finite real τ, so nonnegativity alone '
                  'places no restriction on τ in that case.</p>')
     if f['external_primary_sources']:
-        body += '<p>Primary reference records: ' + ' · '.join(f'<a href="{E(u, quote=True)}">{E(u)}</a>' for u in primary_references(f)) + '</p>'
+        body += '<p>Primary reference records: ' + ' · '.join(f'<a href="{E(u, quote=True)}">{E(u)}</a>' for u in f['external_primary_sources']) + '</p>'
     if f['finding_id'] == 'WEB-012':
         body += f'<p>{CAMBRIDGE_NOTE}</p>'
+        body += f'<p><strong>Source notes · {long_date(WEB_UPDATE["date"])}</strong></p><ul>'
+        for item in WEB_UPDATE['annotations']:
+            body += f'<li><a href="{E(item["source"])}">{E(item["label"])}</a>. {E(item["note"])}</li>'
+        body += '</ul>'
     return body + '</article>'
 
 def numerical_html():
@@ -344,9 +341,13 @@ def main():
             md += [f'> **{RATIO_TITLE}.** {RATIO_NOTE} The earlier FORMAL-UNITY-01 basis is retained below.', '']
         md += [f'**Status:** {f["classification"]}. **Assessment:** {f["status_date"]}.', '', '**Locations:** ' + json.dumps(f['locations'], ensure_ascii=False), '', '**Historical source:** ' + f['historical_statement_or_source_evidence'], '', '**Basis:** ' + f['basis'], '', '**Current annotation:** ' + f['current_annotation'], '', '**Possible future update:** ' + f['future_update_rule'], '']
         if f['external_primary_sources']:
-            md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in primary_references(f)), '']
+            md += ['**Primary reference records:** ' + ' · '.join(f'[{u}]({u})' for u in f['external_primary_sources']), '']
         if f['finding_id'] == 'WEB-012':
             md += [CAMBRIDGE_NOTE, '']
+            md += [f'**Source notes · {long_date(WEB_UPDATE["date"])}**', '']
+            for item in WEB_UPDATE['annotations']:
+                md.append(f'- [{item["label"]}]({item["source"]}). {item["note"]}')
+            md.append('')
     (ROOT / 'paper-status.html').write_text(page('ENT paper-by-paper corrections and evidence status', 'paper-status.html', paper_body))
     (ROOT / 'docs/ENT_Paper_Status_2026-12-13.md').write_text('\n'.join(md) + '\n')
     overview = ['# ENT public corrections — 13 December 2026 · updated 16 December 2026', '', NOTICE, *[x + '\n' for x in INTRO], *notes_md(), '## Current numerical disposition', '', '| Claim | Historical statement | Current disposition |', '|---|---|---|']

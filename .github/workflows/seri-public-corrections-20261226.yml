@@ -1,0 +1,48 @@
+name: Publish SERI research status and the corrected ENT wiki sources
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seri-public-corrections-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  wiki:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/wiki
+      - name: Verify the reviewed parent and complete tree before publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          parent=16f6e1a31b7abd7f3e4655961a3b0a60500e8b0f
+          expected=2f22a55a966a06c370f614c58510f7e172d6139a
+          pages=(SERI-ESR-and-SIE.md SERI-Units-2026-12-26.md)
+          git clone --branch master --single-branch https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT.wiki.git "$wiki"
+          if test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$expected"; then exit 0; fi
+          test "$(git -C "$wiki" rev-parse HEAD)" = "$parent"
+          git -C "$wiki" apply --index "$GITHUB_WORKSPACE/docs/wiki/seri-public-clarifications.patch"
+          for page in "${pages[@]}"; do cp "docs/wiki/$page" "$wiki/$page"; done
+          git -C "$wiki" add -- "${pages[@]}"
+          test "$(git -C "$wiki" write-tree)" = "$expected"
+          export GIT_AUTHOR_DATE='2026-12-26T20:31:43Z' GIT_COMMITTER_DATE='2026-12-26T20:31:43Z'
+          git -C "$wiki" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Explain the two SERI prototypes, repair readiness navigation and annotate the Arabic study references'
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$expected"
+      - name: Publish only the checked wiki successor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          if test "$(git -C "$wiki" rev-parse HEAD)" = "$(git -C "$wiki" rev-parse origin/master)"; then exit 0; fi
+          test "$(git -C "$wiki" rev-parse HEAD)" = ab708bdc1ff4c1f70b95f5c144ea2a3e128c38b8
+          test "$(git -C "$wiki" rev-parse HEAD^)" = 16f6e1a31b7abd7f3e4655961a3b0a60500e8b0f
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = 2f22a55a966a06c370f614c58510f7e172d6139a
+          git -C "$wiki" -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          test "$(git -C "$wiki" ls-remote origin refs/heads/master | cut -f1)" = "$(git -C "$wiki" rev-parse HEAD)"

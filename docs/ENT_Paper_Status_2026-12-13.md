@@ -2086,6 +2086,13 @@ This register records corrections to the historical papers up to 16 December 202
 
 Reference update · 24 December 2026. The Cambridge link now points to the original article of 23 March 2009. The archived assessment is unchanged.
 
+**Source notes · 26 December 2026**
+
+- [Arabic word recognition](https://nmr.mgh.harvard.edu/publications/journal_articles/1887). The researchers presented isolated words with and without diacritics in a lexical decision task. They found no significant difference in accuracy for real words. The task did not use sentences.
+- [Imagined Arabic letters](https://www.mdpi.com/2306-5729/10/6/81). The EEG classifier achieved a mean accuracy of 74.8% across participants, with a standard deviation of 4.9 percentage points. Each participant’s data underwent separate tenfold cross-validation. This mean gives no measure of performance on a new participant.
+- [ArEEG_Chars v2, Table 9](https://arxiv.org/pdf/2402.15733v2). The 97.25% accuracy figure belongs to one LSTM experiment in version 2.
+- [ArEEG_Chars v3](https://arxiv.org/abs/2402.15733v3). Version 3 describes the dataset and omits that experiment. None of these studies establishes an ENT threshold or tests SERI’s ability to predict a failure.
+
 ### WEB-013 — Wiki graphics are conceptual illustrations with unresolved measurement equivalence
 
 **Status:** unresolved_definition. **Assessment:** 2026-12-13.

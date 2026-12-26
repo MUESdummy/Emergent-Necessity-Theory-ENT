@@ -5312,7 +5312,7 @@
       "basis": "The Cambridge article is dated 23 March 2009; the quoted phrase is Quran 13:8. The inspected Arabic EEG publications concern classification, not calibrated ENT thresholds.",
       "current_annotation": "Correct the article date to 2009 and the quotation reference to 13:8. Preserve external EEG results with their own task and validation design; do not treat their accuracy as ENT validation. Philosophical or scriptural parallels are interpretations, not empirical evidence.",
       "external_primary_sources": [
-        "https://www.cam.ac.uk/research/news/human-brain-is-on-the-edge-of-chaos",
+        "https://www.cam.ac.uk/research/news/the-human-brain-is-on-the-edge-of-chaos",
         "https://quran.com/13/8",
         "https://www.mdpi.com/2306-5729/10/6/81",
         "https://arxiv.org/abs/2402.15733"
@@ -5838,5 +5838,47 @@
     "paper_status_url": "https://emergent-necessity.org/paper-status.html#P-5ef9f38efb",
     "corrections_url": "https://emergent-necessity.org/corrections.html",
     "rule": "Use the version-specific DOI for K84. Verify the SHA-256 for exact PDF identity. A grouped catalogue result or a shared title alone cannot identify this text. A different hash requires a version comparison."
+  },
+  "reference_updates": {
+    "WEB-012": {
+      "date": "2026-12-26",
+      "scope": "Correct the active Cambridge link and identify the tasks, denominators and versions of the cited studies. The original findings and thresholds remain on record.",
+      "archived_reference": {
+        "source_revision": "242d3e268040390ad28394ed32a36d21bf0440b9",
+        "source_path": "ent-claims.json",
+        "origin": "https://www.cam.ac.uk",
+        "superseded_path": "/research/news/human-brain-is-on-the-edge-of-chaos"
+      },
+      "annotations": [
+        {
+          "source": "https://nmr.mgh.harvard.edu/publications/journal_articles/1887",
+          "label": "Arabic word recognition",
+          "label_ar": "تعرّف الكلمات العربية",
+          "note": "The researchers presented isolated words with and without diacritics in a lexical decision task. They found no significant difference in accuracy for real words. The task did not use sentences.",
+          "note_ar": "عرض الباحثون كلمات منفردة، بعضها مشكول وبعضها غير مشكول، وطلبوا من المشاركين تحديد ما إذا كانت الكلمة حقيقية. لم يجدوا فرقًا دالًّا إحصائيًّا في دقّة التعرّف على الكلمات الحقيقية بين الحالتين. لم تستخدم التجربة جملًا."
+        },
+        {
+          "source": "https://www.mdpi.com/2306-5729/10/6/81",
+          "label": "Imagined Arabic letters",
+          "label_ar": "تخيّل أشكال الحروف العربية",
+          "note": "The EEG classifier achieved a mean accuracy of 74.8% across participants, with a standard deviation of 4.9 percentage points. Each participant’s data underwent separate tenfold cross-validation. This mean gives no measure of performance on a new participant.",
+          "note_ar": "بلغ متوسّط دقّة تصنيف الحروف من إشارات تخطيط الدماغ 74.8% بين المشاركين، بانحراف معياري قدره 4.9 نقاط مئوية. قُسّمت بيانات كلّ مشارك على حدة إلى عشرة أجزاء للتحقّق المتقاطع. ولا يقيس هذا المتوسّط أداء النموذج لدى مشارك جديد."
+        },
+        {
+          "source": "https://arxiv.org/pdf/2402.15733v2",
+          "label": "ArEEG_Chars v2, Table 9",
+          "label_ar": "الجدول التاسع من النسخة الثانية لدراسة ArEEG_Chars",
+          "note": "The 97.25% accuracy figure belongs to one LSTM experiment in version 2.",
+          "note_ar": "تخصّ دقّة التصنيف البالغة 97.25% تجربة واحدة بنموذج LSTM في النسخة الثانية."
+        },
+        {
+          "source": "https://arxiv.org/abs/2402.15733v3",
+          "label": "ArEEG_Chars v3",
+          "label_ar": "النسخة الثالثة من دراسة ArEEG_Chars",
+          "note": "Version 3 describes the dataset and omits that experiment. None of these studies establishes an ENT threshold or tests SERI’s ability to predict a failure.",
+          "note_ar": "تصف النسخة الثالثة مجموعة البيانات ولا تتضمّن تلك التجربة. ولا تُثبت أيّ من هذه الدراسات عتبةً لنظرية الضرورة الناشئة، ولم تختبر قدرة مؤشّر SERI على التنبّؤ بالإخفاق."
+        }
+      ]
+    }
   }
 }
