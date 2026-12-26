@@ -20,6 +20,10 @@ body.tracking{background:#f1f5f7;color:#173346;--line:#d9e4e9;--teal:#006563;--i
 .tracking h2{font-size:1.32rem;color:var(--ink);font-weight:690}
 .tracking main p{font-size:1rem;color:#375568;line-height:1.6}
 .tracking p.fine,.fine,time,small{color:var(--sub);font-size:.895rem}
+@media screen{
+.tracking .guide-head .fine{color:#d4e6f1}
+.tracking .guide-head .fine a{text-decoration:underline}
+}
 .tracking button,.tracking input{font:inherit;font-size:.91rem;line-height:1.4;color:var(--ink);border-radius:.55rem;padding:.55rem .8rem;border:1px solid #cbdbe1;background:white;cursor:pointer}
 .tracking button:hover{background:#f2faf9;border-color:#84c6c3}
 .tracking button:disabled{opacity:.7}
