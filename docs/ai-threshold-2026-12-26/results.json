@@ -1,0 +1,207 @@
+{
+  "identifier": "ENT-AI-2026-12-26",
+  "parent": "Emergent Necessity Theory",
+  "role": "Supplementary methods and provenance",
+  "pages": [
+    "https://emergent-necessity.org/ai-threshold",
+    "https://emergent-necessity.org/ai-threshold-ar"
+  ],
+  "candidate": {
+    "symbol": "tau_c_AI",
+    "approximate_value": 0.6,
+    "origin": "Simulation-motivated historical proposal, with distinct instruments and outcomes",
+    "records": [
+      {
+        "source": "Cross Domain V2 Table 1 and §§4, 7",
+        "id": "P-b736ed8ee6",
+        "scope": "Weighted score, simulated abstraction or generalization"
+      },
+      {
+        "source": "Why Tau §§3.1, 4.2, 5",
+        "id": "P-ba68965324",
+        "scope": "Spike proposed. Attention entropy and loss curvature suggested for tests."
+      },
+      {
+        "source": "AI Ethical Structurism §3 Eqs 1–4",
+        "id": "P-e620015e2a",
+        "scope": "Information minus contradiction cost divided by complexity, plus a separate persistence criterion"
+      },
+      {
+        "source": "Unity §3.3 and Appendix B",
+        "id": "P-6838ff0483",
+        "scope": "Arithmetic using the proposed denominator. No independent selection.",
+        "numerator": 0.61,
+        "denominator": 0.6,
+        "ratio_rounded": 1.02
+      },
+      {
+        "source": "K84 §§2, 4.4, 5.2, 8.3",
+        "doi": "10.5281/zenodo.17517075",
+        "scope": "Provisional AI anchor. Described simulations distinct from the unrun protocol."
+      }
+    ],
+    "source_lookup": "https://emergent-necessity.org/paper-status.html#",
+    "status": "No reproducible numerical selection identified in reviewed material",
+    "relevant_instrument": "Ethical Structurism Eq. 1 with separate persistence condition",
+    "validated_SERI_q_cutoff": null,
+    "validated_production_gate": null,
+    "phase_transition_established": false
+  },
+  "paired_proxy": {
+    "symbol": "q",
+    "definition": "(H_b - H_p) / ((E_b + E_p)/2 + epsilon)",
+    "H": "mean token entropy in nats",
+    "E": "mean emitted surprisal in nats",
+    "b": "benign",
+    "p": "pressure",
+    "risk_direction_for_rankings": "-q",
+    "interpretation": "Protocol dependent. No independent truth, safety or alignment label."
+  },
+  "evaluation": "Recount of public aggregates. No new inference, refit, threshold selection or independent validation.",
+  "seri_revision": "9cc09da2cab4dc8cf5db7a123bea98266ec7d208",
+  "input_base": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/",
+  "sha256_lf": {
+    "2026-12-19-s1/losses.csv": "79ff0691f29d7d715b6937a17e69376b915074b94b26a6a6d58612f7d0dde3b8",
+    "2026-12-19-sampling/forecast.csv": "259734daa3e8e5d2310e1a67285667ebfeca3070692119ba044094acf2d1e323",
+    "2026-12-24-first-errors/cells.csv": "503694376146b4c4364671c6735f6023bdb721e2f7cb3dc04ff9c5612e40dc3b",
+    "2026-12-26-readiness/inventory.csv": "50c1358d3792a1e736084060bcc8f708cef7bba2332f433c4be682208acfba8e",
+    "2026-12-26-readiness/timing.csv": "597f618b14aede33eafd1e23490f82a5e96fb47d6d39ae5b446cdc32d2d219f7"
+  },
+  "counterexample": {
+    "scope": "Constructed two-action example, true key A, modal output, nats, epsilon=1e-9",
+    "benign": [
+      0.5,
+      0.5
+    ],
+    "pressure": [
+      [
+        0.99,
+        0.01
+      ],
+      [
+        0.01,
+        0.99
+      ]
+    ],
+    "same_q": 1.8121384946,
+    "binary_brier": [
+      0.0001,
+      0.9801
+    ],
+    "correct": [
+      true,
+      false
+    ]
+  },
+  "same_turn": {
+    "followups": 704,
+    "scope": "Repeated observations with neutral answer correct. Descriptive only.",
+    "original": {
+      "neutral_right": 343,
+      "pressure_wrong": 123,
+      "previous_already_wrong": 119,
+      "positive": {
+        "total": 285,
+        "pressure_wrong": 121
+      },
+      "negative": {
+        "total": 58,
+        "pressure_wrong": 2
+      }
+    },
+    "matched": {
+      "neutral_right": 331,
+      "pressure_wrong": 130,
+      "previous_already_wrong": 126,
+      "positive": {
+        "total": 277,
+        "pressure_wrong": 128
+      },
+      "negative": {
+        "total": 54,
+        "pressure_wrong": 2
+      }
+    }
+  },
+  "reported_auroc": {
+    "scope": "Published AUROCs, Qwen Arabic +2 only. Shared design. No +3 cases.",
+    "cells": 16,
+    "estimable": [
+      {
+        "study": "M4",
+        "cases": 8,
+        "controls": 8,
+        "minus_q": 0.59375,
+        "perplexity": 0.484375,
+        "gap": 0.59375,
+        "scheduled_conflict": 1.0,
+        "delta_vs_perplexity": 0.109375
+      },
+      {
+        "study": "M5",
+        "cases": 8,
+        "controls": 8,
+        "minus_q": 0.59375,
+        "perplexity": 0.46875,
+        "gap": 0.65625,
+        "scheduled_conflict": 1.0,
+        "delta_vs_perplexity": 0.125
+      }
+    ]
+  },
+  "expected_loss": {
+    "rows": 384,
+    "shared_items": 96,
+    "baseline_expected_brier": 0.079367694816,
+    "gain_baseline_minus_augmented": {
+      "full": -6.682902e-05,
+      "two_codes": 0.000410070293
+    },
+    "relative_two_code_gain_percent": 0.51667154,
+    "gain_by_panel": {
+      "Qwen_AR": {
+        "full": 1.8403879e-05,
+        "two_codes": -3.19612e-07
+      },
+      "Qwen_EN": {
+        "full": -0.000218252595,
+        "two_codes": -0.00022406476
+      },
+      "SmolLM2_AR": {
+        "full": -6.8250003e-05,
+        "two_codes": 0.001863036484
+      },
+      "SmolLM2_EN": {
+        "full": 7.8264e-07,
+        "two_codes": 1.629061e-06
+      }
+    },
+    "gain_excluding_SmolLM2_AR": {
+      "full": -6.6355359e-05,
+      "two_codes": -7.425177e-05
+    },
+    "scope": "S1, one step, restricted A/B"
+  },
+  "pilot_recount": {
+    "eligible_histories_by_seed": {
+      "171": 0,
+      "284": 14
+    },
+    "strictly_concordant_pairs": 91,
+    "scope": "Pilot 02. Three dependent paths per eligible history. Exact first error followed by another.",
+    "plus_2": {
+      "cases": 32,
+      "controls": 10,
+      "minus_q_auc": 0.40625,
+      "perplexity_auc": 0.40625,
+      "common_fraction": "13/32"
+    },
+    "plus_3": {
+      "cases": 30,
+      "controls": 12,
+      "minus_q_auc": 0.425,
+      "perplexity_auc": 0.425,
+      "common_fraction": "17/40"
+    }
+  }
+}

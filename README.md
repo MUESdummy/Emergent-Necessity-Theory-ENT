@@ -218,6 +218,8 @@ Where:
 
 In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial next-token entropy. The denominator is the mean per-token cost of the two conditions plus ε. With benign entropy and this denominator fixed, increasing adversarial entropy lowers the score. A model can become consistently wrong at the same entropy. Behavioral interpretation and any SERI cutoff require independent calibration. The historical AI value 0.6 belongs to its original instrument. [Measurement definitions, source evidence and falsifiers](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md).
 
+[AI threshold methods supplement](docs/ai-threshold-2026-12-26/README.md) · [English](https://emergent-necessity.org/ai-threshold) · [العربية](https://emergent-necessity.org/ai-threshold-ar) · [Data](docs/ai-threshold-2026-12-26/results.json)
+
 **Reading note · 24 December 2026.** "Benign" and "adversarial" are the conditions that the study pages call neutral and pressure. A positive score means the model was more certain under pressure. It does not mean the answer was correct. Forecast tables use the reversed score, −q, and call it the risk score or `minus_q`. ε is 10⁻⁸ in the wording study and the older Qwen pilot and 10⁻⁹ in the S-R1 pilot, the forecasts and the ENT-Bench report's SERI check. Because the bottom of the fraction is positive either way, that choice cannot change the sign of any score. [Sign wording](https://emergent-necessity.org/glossary.html#note-sign) · [The constant ε](https://emergent-necessity.org/glossary.html#note-epsilon) · [Model names](https://emergent-necessity.org/glossary.html#note-model-names).
 
 ### Window-averaged resilience (historically called hysteresis-corrected)
