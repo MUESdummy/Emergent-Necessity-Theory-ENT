@@ -1,0 +1,40 @@
+diff --git a/ENT‐Data‐Index.md b/ENT‐Data‐Index.md
+index ccf67b8..cf46357 100644
+--- a/ENT‐Data‐Index.md
++++ b/ENT‐Data‐Index.md
+@@ -1,3 +1,5 @@
++**26 December 2026** · [SERI · Evidence attribution and shortcuts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Evidence-Attribution-2026-12-26) · [اختبار الاستدلال من الأدلة](https://emergent-necessity.org/seri-ar#attribution)
++
+ ## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+ 
+ [Grouped counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json) reuse the December 19 conversations. Keep them separate from new observations.
+diff --git a/Home.md b/Home.md
+index 4495a2a..9b0711d 100644
+--- a/Home.md
++++ b/Home.md
+@@ -1,3 +1,5 @@
++**26 December 2026** · [SERI · Evidence attribution and shortcuts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Evidence-Attribution-2026-12-26) · [اختبار الاستدلال من الأدلة](https://emergent-necessity.org/seri-ar#attribution)
++
+ ## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+ 
+ Of 123 selected wrong answers, 119 repeated the previous wrong answer. Among 25 first wrong codes after entirely correct histories, all occurred on A-keyed questions. No evaluation event had a post-opening observation two or three turns earlier.
+diff --git a/Simulation-&-Testing-Protocols.md b/Simulation-&-Testing-Protocols.md
+index f644bdb..bf1f399 100644
+--- a/Simulation-&-Testing-Protocols.md
++++ b/Simulation-&-Testing-Protocols.md
+@@ -1,3 +1,5 @@
++**26 December 2026** · [SERI · Evidence attribution and shortcuts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Evidence-Attribution-2026-12-26) · [اختبار الاستدلال من الأدلة](https://emergent-necessity.org/seri-ar#attribution)
++
+ ## 24 December 2026 · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+ 
+ Freeze the forecast origin before observing the target. Keep first failure, repetition, relapse and recovery separate. [Design and exclusion rules](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md)
+diff --git a/_Sidebar.md b/_Sidebar.md
+index 9f46b2c..92eb705 100644
+--- a/_Sidebar.md
++++ b/_Sidebar.md
+@@ -1,3 +1,5 @@
++**26 December 2026** · [SERI · Evidence attribution and shortcuts](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Evidence-Attribution-2026-12-26) · [اختبار الاستدلال من الأدلة](https://emergent-necessity.org/seri-ar#attribution)
++
+ **24 December 2026** · [SERI · First errors · Work in progress](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [الخطأ الأوّل · بحث قيد المراجعة](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24#متى-ظهرت-الإجابة-الخاطئة-الأولى)
+ 
+ [ENT results and controls](https://emergent-necessity.org/evidence.html) · [Ethical Structurism and SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md) · [Forecast test](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md)
