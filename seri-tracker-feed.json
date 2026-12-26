@@ -1,20 +1,20 @@
 {
   "version": 1,
-  "revision": 11,
-  "observed": "2026-12-26T00:53:25.674Z",
+  "revision": 12,
+  "observed": "2026-12-26T02:21:07.395Z",
   "fingerprints": {
-    "en": "755007bd90212ddf38edef31efdc706de703efe127d18951453f81033ac325d3",
+    "en": "635e082ab6846a431f0938af9c7f043f84aa84af7670878f1085b1ffb3eabb4e",
     "en.overview": "aee3c1f5fbaccc7a233efeb3f3c976fd54ccd21a174ebd917b8472eaf98d86fd",
-    "en.evidence": "d00741ed64d2d92385a0b484a88f16294fbf41a165d308e3324740058432501f",
+    "en.evidence": "3a9f573da8eeb1448e2e8562bc02b3d6097d7f97b8a11863eafe3b073ad91745",
     "en.arabic": "5f9a9dfb757b822cd7480e3987483682271fbb38adf7ccdeaad3673ce2cc68ca",
     "en.topics": "d42e9224fc5950f4ad25317ab38ea6b0dc5e5d4b3a046730e9becca330c39ae8",
     "en.measures": "30847c6105a42e61d3a97723716d829cdaf9511992cf06962b080f95c0dd4b95",
     "en.method": "643e23595f51b18e42e4087c9b7130af9584d3dbda5def1797a20716bbd99942",
     "en.validation": "18ad20738385cceccb04072f6a5c182b2a8283abee5c60d7ecb58de54c206b31",
     "en.sources": "8f2afece8df016ef5dce13a36c4e9f0026a6a9e0eee46c456f816838a106cda4",
-    "ar": "2af37b102b60622051ec6f0afa50c155b08878519b32ba37df1d9e34cfa8cacd",
+    "ar": "8c4928805da72608b6dc20bbcc7961d6091b3d2a87e3e638f1e9e7ce443f8649",
     "ar.overview": "7b88ae218c6a1541916adf6ccdbb8e318713caf54715b87cec635b89092ac74d",
-    "ar.evidence": "972334e450a0d15ea1a6c1e4171796170e482d73f831fc25eb4574a028877f21",
+    "ar.evidence": "96897c81862d52ab7c3671dea90bd449e98e4e2f091963448a5c44a0d64df4c9",
     "ar.arabic": "ce3a860f6c168b45362c6670d544132e5af4b72dd2371f76fd200a953657e8fd",
     "ar.topics": "81de25601a7548385f24a856787b4a334bc2c6f4efbf828f49d18d713ce6253e",
     "ar.measures": "24d4cfc869e3deb9fae42d0781a8a74c9c246665ab8de9ff60532a242e6c26a8",
@@ -23,7 +23,7 @@
     "ar.sources": "ba0544b8a6611893eaa2f7503d6fdb46bcabde757eb7c2f6ec628abc4f2b61c0",
     "arGuide": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "tests": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
-    "research": "f2817ef38a7d0538ff21954f925602e43f6dcf99ee5db76657212fd50aa3b7f3",
+    "research": "8830a40f49d7bde91353fada13bc490230ddaa4abcf3323f322ca5361783fd22",
     "paired": "db8fac50846e5c33163b439fdc1e3229028660b79f747d5deec4703311f5c4e9",
     "joint": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "forecast": "259734daa3e8e5d2310e1a67285667ebfeca3070692119ba044094acf2d1e323",
@@ -36,6 +36,17 @@
     "code": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60"
   },
   "changes": [
+    {
+      "revision": 12,
+      "observed": "2026-12-26T02:21:07.395Z",
+      "keys": [
+        "en",
+        "en.evidence",
+        "ar",
+        "ar.evidence",
+        "research"
+      ]
+    },
     {
       "revision": 11,
       "observed": "2026-12-26T00:53:25.674Z",
