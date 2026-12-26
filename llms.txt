@@ -18,6 +18,10 @@ Structural Independence of Evidence (SIE) checks whether reports list the same s
 
 [Optional tools](https://emergent-necessity.org/seri#sie-esr) · [الأدوات التجريبية](https://emergent-necessity.org/seri-ar#sie-esr) · [Code, data and replication guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md)
 
+[SDAIA AI Ethics Principles](https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES) · BV.1 asks how systems respond to unexpected conditions and whether fallback plans have been tested. An independent [SERI research exercise](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md) asks whether an Arabic reader withholds its answer after the evidence is withdrawn. These simulations establish no SDAIA affiliation, endorsement or compliance finding.
+
+يتناول البند BV.1 من مبادئ أخلاقيات الذكاء الاصطناعي الصادرة عن سدايا اختبار الاستجابة للظروف غير المتوقعة. وفي تجربة بحثية مستقلة، اختبر مشروع SERI ما إذا كانت القاعدة اللغوية تُعلّق الحكم عند سحب الدليل. لا تعني الإشارة إلى المبادئ اعتمادًا من سدايا أو إثباتًا للامتثال.
+
 ## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
 
 Synthetic development test with two small Arabic models. Vocabulary lookup mapped 24 different openings to one input. No history stayed correct through the cue in either schedule, including neutral rechecks. Early-warning AUROC was undefined. This study is separate from the 15 tracker records.
