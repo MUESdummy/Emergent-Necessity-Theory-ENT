@@ -47,6 +47,10 @@ def bilingual(page, name, arabic=False):
     topics = 'Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, ' + TOPICS[name]
     if name in ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'evidence.html'):
         topics += ', ' + ETHICS
+    if name == 'evidence.html':
+        topics += ', first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر'
+    if name in ('index.html', 'seri.html', 'seri-tracker.html', 'evidence.html'):
+        topics += ', forecast horizon, sensitivity analysis, أفق التنبؤ, تحليل الحساسية'
     alternate = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{canonical(p)}">\n'
                         for lang, p in [('en', en), ('ar', ar), ('x-default', en)])
     locale, other = ('ar_SA', 'en_US') if arabic else ('en_US', 'ar_SA')

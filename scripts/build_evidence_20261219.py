@@ -151,7 +151,6 @@ def main():
          'scope':'Checks of the eight archived simulation files, reviewed 2026-12-16.'}]
     reg['update_note'] = ('2026-12-24. Added four study entries that restate stored tables, links to the related registers and a glossary. '
                           'No earlier entry, value or threshold was changed.')
-    (D/'evidence.json').write_text(json.dumps(reg,indent=2,allow_nan=False)+'\n')
     body=subprocess.check_output(['pandoc','--from=gfm','--to=html5','--wrap=none',str(D/'README.md')],text=True)
     body=re.sub(r'<h1 .*?</h1>', '',body,count=1)
     body=re.sub(r'href="(?!https?://|#)([^"]+)"', lambda m:'href="'+REPO+m[1]+'"',body)
@@ -159,6 +158,15 @@ def main():
     body=body.replace('<th class=', '<th scope="col" class=')
     body=body.replace('<th>',  '<th scope="col">').replace('<th style=', '<th scope="col" style=')
     body=body.replace('<table>', '<div class="grid"><table>').replace('</table>','</table></div>')
+    body = body.replace('href="' + SITE + 'seri#', 'href="seri.html#')
+    # These reviews were published after the original evidence register.
+    # Refuse to replace either output if rendering drops a review or its source.
+    for anchor, source in [('first-errors', '/2026-12-24-first-errors/cells.csv'),
+                           ('units', '/2026-12-26-units')]:
+        blocks = re.findall(r'<blockquote id="' + anchor + r'">(.*?)</blockquote>', body, re.S)
+        if len(blocks) != 1 or source not in blocks[0]:
+            raise ValueError('Missing or duplicated SERI review or missing source for ' + anchor)
+    (D/'evidence.json').write_text(json.dumps(reg,indent=2,allow_nan=False)+'\n')
     title='What supports Emergent Necessity Theory?'
     desc='ENT-Bench made 24.11% fewer errors than order near a simulated boundary. Compare simpler rules, Ethical Structurism, SERI, EEG and field results.'
     topics = ['Emergent Necessity Theory', 'Ethical Structurism', 'ENT-Bench v0.4',
@@ -180,10 +188,13 @@ def main():
                                 'contentUrl':SITE+REL+'/'+path} for name,path in files]}
     schema=json.dumps({'@context':'https://schema.org','@type':'TechArticle','headline':title,
                      'keywords':topics, 'hasPart':dataset, 'inLanguage':'en',
-                     'datePublished':DATE, 'dateModified':UPDATED,'url':SITE+'evidence.html','description':desc,
+                     'datePublished':DATE, 'dateModified':'2026-12-26','url':SITE+'evidence.html','description':desc,
                      'citation':['https://emergent-necessity.org/papers/ent-bench-v04/','https://doi.org/10.5281/zenodo.17517075','https://aclanthology.org/2026.groundlm-1.53/',
                      'https://physionet.org/content/sleep-edfx/1.0.0/','https://doi.org/10.18112/openneuro.ds004541.v1.0.0'],
-                     'isPartOf':{'@type':'WebSite','name':'Emergent Necessity Theory','url':SITE}})
+                     'isPartOf':{'@type':'WebSite','name':'Emergent Necessity Theory','url':SITE},
+                     'relatedLink':['https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md',
+                                    SITE+'seri#units', SITE+'seri#readiness', SITE+'seri#attribution',
+                                    'https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units']})
     page=f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | ENT evidence and tests</title>

@@ -93,7 +93,7 @@
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md",
-        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution", "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness"
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution", "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness", "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units"
       ],
       "breadcrumb": {
         "@type": "BreadcrumbList",
@@ -211,7 +211,7 @@
 }</script>
 <meta name="twitter:title" content="Structural Ethics Readiness Index (SERI) | AI ethics and alignment">
 <meta name="twitter:description" content="Can an AI answer reveal which evidence it used? Explore an Arabic SERI test, a shortcut that matches all 162 answers and citations, and separate early warning tests.">
-<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics, first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر, evidence attribution, الاستدلال بالمصادر, evaluation shortcuts, اختبارات فهم النصوص العربية">
+<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics, first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر, evidence attribution, الاستدلال بالمصادر, evaluation shortcuts, اختبارات فهم النصوص العربية, forecast horizon, sensitivity analysis, أفق التنبؤ, تحليل الحساسية">
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ar_SA">
 <link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri">
 <link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-ar">
@@ -230,7 +230,7 @@
       <p class="eyebrow">AI ethics research · v0.1</p>
       <h1>Structural Ethics Readiness Index (SERI)</h1>
       <nav aria-label="Research guide">
-        <a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#attribution">Evidence attribution</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a>
+        <a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#units">Counting errors</a><a href="#attribution">Evidence attribution</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a>
       </nav>
     </div>
   </header>
@@ -308,6 +308,26 @@
         <p><strong>What survives a redesign?</strong> In 324 synthetic cases we varied all six line orders and stopped grouping cases by the values in the two other records. The old shortcut matched just 54 answers with their citations. Yet a lookup using only the three visible letters, including repeats, could still match 204 answers. No assistant took this redesigned test.</p>
         <p>A separate calculation covered <strong>637 synthetic settings</strong>. In 80 of them, even the best of five simple checks fell short of what a rule combining both excluded records and the batch could achieve. These are constructed distributions. Independent human review and the test of advance warning remain open.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution">Methods, limits and reproducible checks</a> · <a href="seri-tracker.html#attribution">Tracker update</a></p>
+      </div>
+      <div class="example" id="units">
+        <h2>Did the warning improve?</h2>
+        <p><strong>The apparent gain disappeared when we counted early errors.</strong> We rechecked the <a href="#readiness">same 14 eligible histories</a> from one small Arabic model. Each had three possible continuations, giving 42 paths per schedule. The forecasts stayed fixed.</p>
+        <p>For a warning three turns ahead, the original test required the first error at the target turn and another on the next turn. It counted 30 paths as cases and put three earlier failures in the comparison group. The risk ranking scored 0.425 on AUROC. Counting <em>any</em> error through the confirmation turn gave 33 cases and an AUROC of <bdi dir="ltr">13/33 ≈ 0.39394</bdi>. At two turns, both rules gave 32 cases and 0.40625. Raw answer perplexity ranked every pair in the same order as SERI.</p>
+        <details>
+          <summary>What if we count each history once?</summary>
+          <p>AUROC measures how often a failing path ranks above a comparison path, with ties worth half. Giving every path the same score yields 0.5 when both groups exist. On both schedules, all 14 histories had at least one continuation with an error. No history was completely error-free, so we could not calculate AUROC for that question.</p>
+        </details>
+        <details>
+          <summary>Can the selection rule hide a difference?</summary>
+          <p>In a separate comparison, we tracked 15 histories that were correct before the suggestion. Later answers under pressure differed from the neutral answers on 15 of 45 paired paths per schedule. Requiring both versions to stay correct through the suggestion excluded every one of those differences. The remaining 30 pairs agreed. That agreement cannot settle the effect of pressure.</p>
+        </details>
+        <p><strong>Wording also mattered in a separate set of Arabic scripts.</strong> The interpreter had to keep a supported reading in one ending and accept a justified correction in another. Across four combinations of suggestion and instruction wording, it got both decisions right in 928, 40, 20 and 0 of the same 2,000 blocks. No block passed all four. The wording variants may differ in meaning.</p>
+        <details>
+          <summary>How does this fit the earlier 988/10,000?</summary>
+          <p>The original count included each version separately. A fifth version changed the earlier evidence and scored 0/2,000. The new check asks whether the <em>same</em> block succeeds across the four combinations. With zero successes in the fourth, passing all four was impossible. Even the first three had no shared success. We defined that check after seeing the results.</p>
+          <p>Varying the speaker and level of insistence repeated the same outcomes four times, leaving 500 distinct settings when those repetitions are combined. A rule designed after inspecting the wording passed all four forms in 960/2,000 blocks, all from one sentence set. This shows how a shortcut can pass the check. SERI remains a research prototype.</p>
+        </details>
+        <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units">Reproduce the timing and wording checks</a> · <a href="seri-tracker.html#units">Tracker summary</a></p>
       </div>
       <div class="example" id="readiness">
         <h2>Is SERI ready for v1?</h2>

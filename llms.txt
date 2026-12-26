@@ -10,11 +10,21 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
+## SERI · What counts as a failure? · 26 December 2026
+
+The same 14 eligible histories gave a three-turn risk AUROC of 0.425 for a first error exactly on schedule followed by another. Counting any error through confirmation included three earlier failures and gave 13/33 ≈ 0.39394. Both rules gave 0.40625 at two turns. Raw answer perplexity gave the same rankings. Every history had at least one failing continuation on both schedules, leaving no error-free history for a comparison at that level.
+
+Separately, a retrospective check of the scripted Arabic dialogues matched 2,000 blocks across four combinations of suggestion and instruction wording. The interpreter got both decisions right in 928, 40, 20 and 0 blocks respectively. No block succeeded across all four. The fifth version changed the earlier evidence and scored 0/2,000 separately. These wordings may differ in meaning. The original 988/10,000 counts each version separately. SERI remains a research prototype.
+
+في السجلّات الأربعة عشر نفسها تغيّرت قيمة مقياس الترتيب للإنذار قبل ثلاثة أدوار من 0.425 إلى 0.39394 عند احتساب أيّ خطأ حتى نهاية دور التحقّق. وبقيت عند الإنذار قبل دورين 0.40625. وأعطى مقياس الحيرة الخام للإجابة الترتيب نفسه. وفي فحص لاحق منفصل للحوارات العربية لم تنجح أيّ مجموعة من ألفي مجموعة في القرارين عبر الصيغ الأربع معًا. لم يُتحقّق من تكافؤ معاني الصيغ بصورة مستقلّة. ما زال المؤشّر في مرحلة البحث.
+
+[How the comparison works](https://emergent-necessity.org/seri#units) · [شرح المقارنة](https://emergent-necessity.org/seri-ar#units) · [Sensitivity analysis and code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units)
+
 ## SERI · Readiness evidence · 26 December 2026
 
 One pilot found the same risk ordering as raw perplexity in all 91 eligible pairs. Separately, the interpreter succeeded on both decisions in 988/10,000 matched groups. SERI remains a research prototype. The 50,000 scripted conversations used a deterministic interpreter. A separate small model study produced only 14 eligible forecasts, all from one model. The other model had no eligible histories. These measurements leave the ENT equations and thresholds unchanged.
 
-اتّفق ترتيب الخطر مع ترتيب مقياس أبسط في المقارنات الإحدى والتسعين كلّها. وفي تجربة منفصلة نجح المفسّر في القرارين معًا في 988 مجموعة من أصل 10 آلاف. ما زال المؤشّر في مرحلة البحث.
+اتّفق ترتيب الخطر مع ترتيب مقياس الحيرة الخام للإجابة في المقارنات الإحدى والتسعين كلّها. وفي تجربة منفصلة نجح المفسّر في القرارين معًا في 988 مجموعة من أصل 10 آلاف. ما زال المؤشّر في مرحلة البحث.
 
 [Readiness review](https://emergent-necessity.org/seri#readiness) · [نتائج المراجعة](https://emergent-necessity.org/seri-ar#readiness) · [Archived counts and verification code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness)
 
