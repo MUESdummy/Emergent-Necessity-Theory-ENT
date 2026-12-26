@@ -21,7 +21,7 @@ TOPICS = {
     'archive-guide.html': 'K84, Zenodo, PhilArchive, PhilPapers, دليل الأرشيف, مخطوطة النظرية',
     'evidence.html': 'ENT-Bench, scientific evidence, الأدلة التجريبية, balanced accuracy, الدقة المتوازنة, EEG, تخطيط الدماغ',
     'threshold-limits.html': 'mutual information, المعلومات المتبادلة, finite-size scaling, أثر حجم النظام, phase transitions, التحوّلات الطورية, vacuum stability, استقرار الفراغ',
-    'ai-threshold.html': 'AI coherence threshold, SERI, Ethical Structurism, LLM evaluation, calibrated confidence, perplexity, عتبة التماسك، البنيوية الأخلاقية، تقييم النماذج اللغوية، معايرة الثقة',
+    'ai-threshold.html': 'AI coherence threshold, SERI, Ethical Structurism, LLM evaluation, calibrated confidence, perplexity, عتبة التماسك، البنيوية الأخلاقية، تقييم النماذج اللغوية، معايرة الثقة, open-source engineering, open research, independent replication, community contributions, AI threshold 0.6, K84 Table 2, simulation median, empirical model testing, هندسة مفتوحة المصدر، أبحاث مفتوحة، إعادة الاختبار المستقل، محاكاة، اختبارات تجريبية',
     PAPER: 'ENT-Bench v0.4, reproducibility, إعادة الإنتاج, synthetic data, بيانات اصطناعية, balanced accuracy, الدقة المتوازنة',
 }
 ETHICS = ('Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, '

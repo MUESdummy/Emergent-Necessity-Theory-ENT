@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-26-ai-threshold",
+  "edition": "2026-12-26-ai-retention",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -29,10 +29,10 @@
     "docs/wiki/SERI-First-Errors-2026-12-24.md": "74618d93593f6a07308be76e4bde7cab7d0e4abee4de6e2a56192e279f87f7c3",
     "docs/wiki/first-errors-nav.patch": "36d49909cd6e5ae08f6cc5ed6798a8283f7b572739ddb8880c276b8dfc66d388",
     "tracking/release/edition-2026-12-24-before-chart-guide.json": "89b57146dc75dcc5a02d36cd43bebc7afff64ee2ac419d02e8d220ad934033cc",
-    "README.md": "386e1d2ef1425f879a6bddc5b660d30b8dc74d4e3f69446921001f009584c2a9",
+    "README.md": "aeae4501848a6023bffc15e5a5f5f3e0eaad663b9a7d76fa939bebc9f1e56ab6",
     "ar.html": "6aa783f5d2cc5cfe199d5f6fd410f6ce77f387c19ac54d82a6b770623fd1a85e",
     "index.html": "8611353263e2625c164b6ea9ad7e299f2ee1377a433abeb0fbf6917b372baa15",
-    "llms.txt": "8db078af04ab0964af8f0f2ea1685a97def92604aac1911c6f01752521ab0bd1",
+    "llms.txt": "d32a205a231557e8234c5db2b2ffcf8aee0fb2c01aa0f320027fd5f4da6b56c7",
     "sitemap.xml": "c257ca9883b38ac12a402a99d31e3a9b4148e0969d85d73ea7534f4dae2aad29",
     "tracking/release/edition-2026-12-26-before-website-attribution.json": "a4767ca06e940ea62b1d3f558a06a26400f0d6acc651d9c5d3b8eacf24875852",
     ".github/workflows/seri-readiness-wiki-20261226.yml": "3aa181ffc93d8c9d6ee20bffdc3c8f8bb44b5e86e6941376653cce549c0191bd",
@@ -46,7 +46,7 @@
     "evidence-ar.html": "64385d50975d46934366d4a8a2c735af2fa3ef65f631bb26cfb592de68fafb11",
     "evidence.html": "57d2b7224d6b35f5b6a0b1228fd0aa263bf34c5983d1025e55382248b23a5320",
     "scripts/build_evidence_20261219.py": "bc74c6289dfb4832d9ecea55c3a88bbc8d3c485fcba023e1821eab5c7359807c",
-    "scripts/site_languages.py": "44d15ec94d4bfe57f1b72a209580f834e266f92100630644b95de6cd059d6d6c",
+    "scripts/site_languages.py": "9d0021af1b6eadb7a895c4d8c931bd452f8e17add3c4cb6b32466c3429ddd2a0",
     "tracking/release/edition-2026-12-26-before-website-units.json": "95fe73b8a3693716f77d1eb729ce4ed6f7b7f03be4853624e9c224bb2f18a9c7",
     "docs/threshold-limits-2026-12-26/README.md": "b0644e201565dd60c1ccfd5c9d978d91e29196e14df7e1d62dd3d9e468f21ff8",
     "docs/threshold-limits-2026-12-26/controls.md": "ab0957ee47a2d15636e4e5a80989a664ea4892bcc8f6bacf290d6ad8a150a37c",
@@ -59,21 +59,22 @@
     "threshold-limits.js": "4b1e55e0cd9996f525ecfad3a1977c32a5835a0651f5c27bb2cb7133310d34fd",
     "tracking/release/edition-2026-12-26-before-math-supplement.json": "670862a716635bb9ea3972882ef81c9fa692893989b027689ee55d79aefd617b",
     "tracking/release/edition-2026-12-26-before-math-controls.json": "0ce67dd30f471e1e3db89dbda8add089d6b07b0c1c13d739abf1b94a126b597c",
-    "ai-threshold-ar.html": "a40b19f298085bc6882ddaa47d792380e8183238514d22a2f430fc6ec7d842ac",
-    "ai-threshold.html": "2ec670299599c728d2a8c0dd9dc9f323576c09233c511742fa7c604da369b910",
-    "docs/ai-threshold-2026-12-26/README.md": "8f70dfe723d25bd99b507d4d5e41802690cbb272718754cb7baa760952f3a2f6",
-    "docs/ai-threshold-2026-12-26/results.json": "edb108ac94b65dbe9b165637aefa9c5dc3c28ec591cb03982f15db6273de5bf8",
-    "docs/ai-threshold-2026-12-26/verify.py": "488859b569b1e4664ab84f4d3cee4172da2638b8b813f6629f61314a537f753c",
-    "tracking/release/edition-2026-12-26-before-ai-threshold.json": "d79a862eec5bce8e50ec0806daae1bf66a05f7a44da624a86db0d2cad282f707"
+    "ai-threshold-ar.html": "77e0f4f6f9953001bceeb882bcccb9e9dcff1966ba5488383e82273a7686ce3b",
+    "ai-threshold.html": "3d1164907a21c54050c9eb72e48675ec953f434b4bf28197913b1c4546d401ba",
+    "docs/ai-threshold-2026-12-26/README.md": "c17175233bd5d10305af640ada55c2122e408a45e9a761a36b00f7c7547d1b54",
+    "docs/ai-threshold-2026-12-26/results.json": "294bb7b72e8daf1f368076fcc678610354f3d4cf8da5e636aaff7ea9933a9602",
+    "docs/ai-threshold-2026-12-26/verify.py": "e2237893aa0f755288f8f14700887f5a1a7e6be93befd682c72f83ea8f635770",
+    "tracking/release/edition-2026-12-26-before-ai-threshold.json": "d79a862eec5bce8e50ec0806daae1bf66a05f7a44da624a86db0d2cad282f707",
+    "tracking/release/edition-2026-12-26-before-ai-retention.json": "8babb6f5a59a8edc73350828f494a558dc1cf5eb793a7ab38141e79c17318218"
   },
   "wiki_commit": "c09af60f649f20764e9a5e08e978cb752e127cff",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-26-before-ai-threshold.json",
-    "sha256": "d79a862eec5bce8e50ec0806daae1bf66a05f7a44da624a86db0d2cad282f707",
-    "source_revision": "606ed896217ea29aa1c83ba769892b09b7e82b4a"
+    "path": "tracking/release/edition-2026-12-26-before-ai-retention.json",
+    "sha256": "8babb6f5a59a8edc73350828f494a558dc1cf5eb793a7ab38141e79c17318218",
+    "source_revision": "57314f5ebbf0488227b238d479dfab385714bfd9"
   },
   "wiki_parent": "285e0772de376c4751beec3bbaf306235650638e",
   "wiki_tree": "d842038a3d6020c558bd5a9c50b20d7ed03d405d",
@@ -89,5 +90,6 @@
   "seri_units_commit": "6bd618831f8e174408877b80a3085417e3ca4f20",
   "math_supplement_scope": "Supplement on the historical information score, finite-size controls and field observables. The source equations, numerical anchors and empirical status are unchanged.",
   "math_controls_scope": "Make the chart explicitly non-focusable and keep one form control per label in both languages. Calculations unchanged.",
-  "ai_threshold_scope": "Supplementary history and evidence for the provisional AI threshold. Original equations, thresholds and release status unchanged."
+  "ai_threshold_scope": "Supplementary history and evidence for the provisional AI threshold. Original equations, thresholds and release status unchanged.",
+  "ai_retention_scope": "Document the retained approximate AI threshold, the published K84 simulation summary and the open invitation to independent tests. No change to the equations, cutoffs or release status."
 }

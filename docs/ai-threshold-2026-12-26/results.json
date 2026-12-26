@@ -2,6 +2,25 @@
   "identifier": "ENT-AI-2026-12-26",
   "parent": "Emergent Necessity Theory",
   "role": "Supplementary methods and provenance",
+  "participation": {
+    "project": "Emergent Necessity Theory",
+    "type": "Open-source research and engineering",
+    "type_ar": "مشروع بحث وتطوير هندسي مفتوح المصدر",
+    "software_license": "MIT",
+    "repository": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT",
+    "request_trial": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/issues/new?title=ENT%20AI%20threshold%20trial%20request",
+    "discuss": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/discussions",
+    "contribute": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/docs/ai-threshold-2026-12-26/README.md#contribute",
+    "welcome": [
+      "requests for simulations",
+      "independent model trials",
+      "reproducible code",
+      "original run records",
+      "null results",
+      "counterexamples"
+    ],
+    "review_scope": "Open invitation. Independent replication and peer review of this comparison remain open."
+  },
   "pages": [
     "https://emergent-necessity.org/ai-threshold",
     "https://emergent-necessity.org/ai-threshold-ar"
@@ -9,6 +28,84 @@
   "candidate": {
     "symbol": "tau_c_AI",
     "approximate_value": 0.6,
+    "retention": {
+      "reviewed": "2026-12-26",
+      "decision": "Retain approximately 0.6 as a historical simulation-based candidate for independent tests.",
+      "chronology": [
+        {
+          "date": "2025-07-06",
+          "record": "Cross Domain V2, Table 1",
+          "role": "Earlier proposal"
+        },
+        {
+          "date": "2025-08-08",
+          "record": "Ethical Structurism, Eq. 2",
+          "role": "Model-dependent working hypothesis"
+        },
+        {
+          "date": "2025-11-01",
+          "record": "K84 v4.8, section 5.5",
+          "role": "Later reported simulation summary"
+        }
+      ],
+      "k84": {
+        "doi": "10.5281/zenodo.17517075",
+        "locator": "Section 5.5, Table 2, AI (LLM Drift), PDF p. 9 and note",
+        "pdf": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf",
+        "docx": "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/Manuscript%20ENT%20_final%20%285%2984.%20.docx",
+        "docx_sha256": "ec31779676f43a501dc5118629a235f6d946cab646d8226097ddf6db01528b46",
+        "evidence_type": "reported simulation summary",
+        "reported_median": 0.59,
+        "printed_brackets": [
+          0.57,
+          0.61
+        ],
+        "row_n": 20,
+        "note": {
+          "trials_per_domain": 10000,
+          "seed": 42,
+          "bootstrap_resamples": 2000,
+          "summary": "Median and IQR. No 95% confidence interval inferred from the brackets."
+        },
+        "trial_to_row_mapping": null,
+        "run_level_data_recovered": false,
+        "independent_threshold_generation_verified": false
+      },
+      "descriptive_comparison": {
+        "candidates": [
+          0.55,
+          0.6,
+          0.65
+        ],
+        "absolute_distances": [
+          0.04,
+          0.01,
+          0.06
+        ],
+        "nearest": 0.6,
+        "tie_points": [
+          0.575,
+          0.625
+        ],
+        "scope": "Proximity to a reported median only. No inference about the origin of the earlier proposal."
+      },
+      "conditional_test": {
+        "instrument": "Ethical Structurism, Eqs. 1, 3 and 4",
+        "assumptions": [
+          "Two discrete components, all ordered pairs including self-pairs",
+          "E = H(X) > 0, eta = I(X1;X2)/H(X), u = C/H(X)",
+          "K = (nu_s/nu_star)*(T_p/T_star) > 0",
+          "Factors constant within each qualifying window longer than T_star",
+          "K and u fixed across the sweep, eta attainable on both sides of 1/K"
+        ],
+        "identity": "tau = 1 + 3*eta - u",
+        "resilience": "kappa_eff = K*eta",
+        "boundary": "b = 1 + 3/K - u",
+        "condition_for_b_0_60": "u - 3/K = 0.40",
+        "limit": "At this equality the strict gate implies tau > 0.60. Joint 0.55 and 0.60 decisions coincide.",
+        "status": "Conditional algebra. No independent estimate of u or K, behavioral onset or calibration."
+      }
+    },
     "origin": "Simulation-motivated historical proposal, with distinct instruments and outcomes",
     "records": [
       {
@@ -35,13 +132,13 @@
         "ratio_rounded": 1.02
       },
       {
-        "source": "K84 §§2, 4.4, 5.2, 8.3",
+        "source": "K84 §§2, 4.4, 5.2, 5.5, 8.3",
         "doi": "10.5281/zenodo.17517075",
         "scope": "Provisional AI anchor. Described simulations distinct from the unrun protocol."
       }
     ],
     "source_lookup": "https://emergent-necessity.org/paper-status.html#",
-    "status": "No reproducible numerical selection identified in reviewed material",
+    "status": "Nearest to the reported K84 median. Independent selection and predictive advantage remain unverified.",
     "relevant_instrument": "Ethical Structurism Eq. 1 with separate persistence condition",
     "validated_SERI_q_cutoff": null,
     "validated_production_gate": null,

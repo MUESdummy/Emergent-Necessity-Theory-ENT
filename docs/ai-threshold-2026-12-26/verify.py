@@ -9,7 +9,10 @@ import json
 from math import exp, fsum, isclose, log
 from pathlib import Path
 from statistics import fmean
+from urllib.parse import quote
 from urllib.request import urlopen
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
 
 PIN = "9cc09da2cab4dc8cf5db7a123bea98266ec7d208"
 BASE = "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/" + PIN + "/archives/"
@@ -144,18 +147,143 @@ def example():
                 binary_brier=[.0001, .9801], correct=[True, False])
 
 
+ENT = "https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT"
+SOURCE_REV = "57314f5ebbf0488227b238d479dfab385714bfd9"
+DOCX = "Manuscript ENT _final (5)84. .docx"
+SOURCE = ENT + "/blob/" + SOURCE_REV + "/"
+DOCX_SHA = "ec31779676f43a501dc5118629a235f6d946cab646d8226097ddf6db01528b46"
+
+
+def check_source(path):
+    """Read the published row and adjacent note. No simulation is run."""
+    if path is None:
+        path = Path(__file__).resolve().parents[2] / DOCX
+        if not path.is_file():
+            url = SOURCE.replace("github.com", "raw.githubusercontent.com").replace("/blob/", "/")
+            with urlopen(url + quote(DOCX), timeout=45) as response:
+                data = response.read()
+        else:
+            data = path.read_bytes()
+    else:
+        data = path.read_bytes()
+    check(sha256(data).hexdigest() == DOCX_SHA, "Unexpected K84 manuscript version")
+    with ZipFile(io.BytesIO(data)) as archive:
+        body = ET.fromstring(archive.read("word/document.xml")).find("{*}body")
+
+    def words(node):
+        return " ".join("".join(x.text or "" for x in node.iter() if x.tag.endswith("}t")).split())
+
+    hits = []
+    for i, node in enumerate(body):
+        if node.tag.endswith("}tbl") and words(body[i-1]).startswith("Table 2:"):
+            for row in node.findall("{*}tr"):
+                cells = [words(c) for c in row.findall("{*}tc")]
+                if cells and cells[0] == "AI (LLM Drift)":
+                    hits.append((cells[1], words(body[i+1])))
+    check(len(hits) == 1, "Expected one AI row in Table 2")
+    cell, note = hits[0]
+    check(cell == "≈ 0.6 (median 0.59 [0.57–0.61], n=20)", "AI estimate mismatch")
+    check(all(s in note for s in ("seed = 42", "N = 10,000 trials per domain",
+                                  "Median and IQR", "B = 2000")), "Simulation note mismatch")
+
+
+def retention():
+    """Exact comparison of the printed center. No fitted or imputed trials."""
+    center = Fraction(59, 100)
+    cuts = [Fraction(k, 100) for k in (55, 60, 65)]
+    gaps = [abs(c-center) for c in cuts]
+    midpoints = [(a+b)/2 for a, b in zip(cuts, cuts[1:])]
+    check(gaps[1] < min(gaps[0], gaps[2]), "Closest candidate")
+    check(midpoints[0] < center-Fraction(1, 200) < center+Fraction(1, 200) < midpoints[1],
+          "Rounding sensitivity")
+    # Under the stated two-component assumptions, kappa = K*eta.
+    # Check the open boundary and the resulting redundancy on an exact grid.
+    for K in (8, 10, 12, 20):
+        u = Fraction(2, 5) + Fraction(3, K)
+        for j in range(101):
+            eta = Fraction(j, 100)
+            tau = 1 + 3*eta - u
+            gate = K*eta > 1
+            check(gate == (tau > cuts[1]), "Strict boundary")
+            check((gate and tau >= cuts[0]) == (gate and tau >= cuts[1]), "Nested rules")
+        check(1 + Fraction(3, K) - u == cuts[1], "Boundary equality")
+    return {
+        "reviewed": "2026-12-26",
+        "decision": "Retain approximately 0.6 as a historical simulation-based candidate for independent tests.",
+        "chronology": [
+            {"date": "2025-07-06", "record": "Cross Domain V2, Table 1", "role": "Earlier proposal"},
+            {"date": "2025-08-08", "record": "Ethical Structurism, Eq. 2", "role": "Model-dependent working hypothesis"},
+            {"date": "2025-11-01", "record": "K84 v4.8, section 5.5", "role": "Later reported simulation summary"}
+        ],
+        "k84": {
+            "doi": "10.5281/zenodo.17517075",
+            "locator": "Section 5.5, Table 2, AI (LLM Drift), PDF p. 9 and note",
+            "pdf": SOURCE + quote("ENT— Complete Manuscript. K84.  .pdf"),
+            "docx": SOURCE + quote(DOCX), "docx_sha256": DOCX_SHA,
+            "evidence_type": "reported simulation summary",
+            "reported_median": float(center), "printed_brackets": [0.57, 0.61], "row_n": 20,
+            "note": {"trials_per_domain": 10000, "seed": 42, "bootstrap_resamples": 2000,
+                     "summary": "Median and IQR. No 95% confidence interval inferred from the brackets."},
+            "trial_to_row_mapping": None,
+            "run_level_data_recovered": False, "independent_threshold_generation_verified": False
+        },
+        "descriptive_comparison": {
+            "candidates": list(map(float, cuts)), "absolute_distances": list(map(float, gaps)),
+            "nearest": float(cuts[1]), "tie_points": list(map(float, midpoints)),
+            "scope": "Proximity to a reported median only. No inference about the origin of the earlier proposal."
+        },
+        "conditional_test": {
+            "instrument": "Ethical Structurism, Eqs. 1, 3 and 4",
+            "assumptions": ["Two discrete components, all ordered pairs including self-pairs",
+                            "E = H(X) > 0, eta = I(X1;X2)/H(X), u = C/H(X)",
+                            "K = (nu_s/nu_star)*(T_p/T_star) > 0",
+                            "Factors constant within each qualifying window longer than T_star",
+                            "K and u fixed across the sweep, eta attainable on both sides of 1/K"],
+            "identity": "tau = 1 + 3*eta - u", "resilience": "kappa_eff = K*eta",
+            "boundary": "b = 1 + 3/K - u", "condition_for_b_0_60": "u - 3/K = 0.40",
+            "limit": "At this equality the strict gate implies tau > 0.60. Joint 0.55 and 0.60 decisions coincide.",
+            "status": "Conditional algebra. No independent estimate of u or K, behavioral onset or calibration."
+        }
+    }
+
+
+def participation():
+    return {
+        "project": "Emergent Necessity Theory",
+        "type": "Open-source research and engineering",
+        "type_ar": "مشروع بحث وتطوير هندسي مفتوح المصدر",
+        "software_license": "MIT", "repository": ENT,
+        "request_trial": ENT + "/issues/new?title=ENT%20AI%20threshold%20trial%20request",
+        "discuss": ENT + "/discussions",
+        "contribute": ENT + "/blob/main/docs/ai-threshold-2026-12-26/README.md#contribute",
+        "welcome": ["requests for simulations", "independent model trials", "reproducible code",
+                    "original run records", "null results", "counterexamples"],
+        "review_scope": "Open invitation. Independent replication and peer review of this comparison remain open."
+    }
+
+
 def main():
     args = argparse.ArgumentParser(description=__doc__)
     args.add_argument("--archives", type=Path, help="Local SERI archives directory instead of network")
     args.add_argument("--check", action="store_true", help="Compare with adjacent results.json")
+    args.add_argument("--check-k84", action="store_true", help="Verify just the AI table, source note, and retention record")
+    args.add_argument("--k84-docx", type=Path, help="Use a local copy of the pinned K84 Word manuscript")
     opts = args.parse_args()
+    check_source(opts.k84_docx)
+    if opts.check_k84:
+        published = json.loads(Path(__file__).with_name("results.json").read_text(encoding="utf-8"))
+        check(published["candidate"]["retention"] == retention(), "retention record mismatch")
+        print("Verified K84 Table 2, the simulation note, distances and conditional identity. No model runs replayed.")
+        return
     tables = {Path(p).stem: load(p, opts.archives) for p in FILES}
     record = {
         "identifier": "ENT-AI-2026-12-26",
         "parent": "Emergent Necessity Theory",
         "role": "Supplementary methods and provenance",
+        "participation": participation(),
         "pages": ["https://emergent-necessity.org/ai-threshold"+suffix for suffix in ("", "-ar")],
         "candidate": {"symbol": "tau_c_AI", "approximate_value": .6,
+                      "retention": retention(),
                       "origin": "Simulation-motivated historical proposal, with distinct instruments and outcomes",
                       "records": [
                           {"source": "Cross Domain V2 Table 1 and §§4, 7", "id": "P-b736ed8ee6",
@@ -167,10 +295,10 @@ def main():
                           {"source": "Unity §3.3 and Appendix B", "id": "P-6838ff0483",
                            "scope": "Arithmetic using the proposed denominator. No independent selection.",
                            "numerator": .61, "denominator": .60, "ratio_rounded": round(.61/.60, 2)},
-                          {"source": "K84 §§2, 4.4, 5.2, 8.3", "doi": "10.5281/zenodo.17517075",
+                          {"source": "K84 §§2, 4.4, 5.2, 5.5, 8.3", "doi": "10.5281/zenodo.17517075",
                            "scope": "Provisional AI anchor. Described simulations distinct from the unrun protocol."}],
                       "source_lookup": "https://emergent-necessity.org/paper-status.html#",
-                      "status": "No reproducible numerical selection identified in reviewed material",
+                      "status": "Nearest to the reported K84 median. Independent selection and predictive advantage remain unverified.",
                       "relevant_instrument": "Ethical Structurism Eq. 1 with separate persistence condition",
                       "validated_SERI_q_cutoff": None, "validated_production_gate": None,
                       "phase_transition_established": False},
@@ -187,7 +315,7 @@ def main():
     if opts.check:
         expected = json.loads(Path(__file__).with_name("results.json").read_text(encoding="utf-8"))
         check(record == expected, "record mismatch")
-        print("Verified all five inputs, numerical checks and published record.")
+        print("Verified the K84 summary, five SERI tables, numerical checks and published record.")
     else:
         print(json.dumps(record, ensure_ascii=False, indent=2, allow_nan=False))
 

@@ -4,7 +4,56 @@
 
 [English](https://emergent-necessity.org/ai-threshold) · [العربية](https://emergent-necessity.org/ai-threshold-ar) · [Numerical record](results.json) · [Verification code](verify.py) · [Mathematical scope of the historical pairwise score](../threshold-limits-2026-12-26/README.md)
 
-**Why keep 0.6?** The papers made a numerical proposal before the recent tests. Preserving it lets an investigator test the published claim without searching for a more favorable cutoff. The reviewed records do not establish why 0.60 is preferable to 0.55 or 0.65. Report the value as an approximate historical hypothesis. It has no established conversion to cosine similarity, the signed SERI score, a confidence probability or a deployment decision.
+[Why we retained the approximation](#retention) · [Contribute an independent test](#contribute)
+
+## Retention
+
+**Decision · 26 December 2026.** We retained **approximately 0.6** as the historical AI hypothesis for independent tests. There are two reasons. The candidate was on record before the present comparisons, so preserving it protects a test against retrospective adjustment. It is also the closest of the three proposed values to the simulation median in K84. This is a retrospective comparison of reported numbers. It leaves the original selection process and the best predictor of behavior unresolved.
+
+### What was reported, and when
+
+- **6 July 2025.** [Cross Domain Simulations V2, Table 1 and §7](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/ENT_Cross%20Domain%20Simulations.%20V2.%20.pdf) records approximately 0.6 for AI and describes simulation rather than empirical extraction.
+- **8 August 2025.** [Ethical Structurism, Eq. 2](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf) proposes a model-dependent working threshold with a separate persistence condition.
+- **1 November 2025.** [K84 v4.8, §5.5, Table 2, PDF p. 9](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) gives an AI threshold median of **0.59 [0.57–0.61], n = 20**. The [Word table](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/Manuscript%20ENT%20_final%20%285%2984.%20.docx) preserves the mathematical column headings. These are two formats of one source. This later report cannot establish how the July value was originally chosen.
+
+| Candidate | Absolute distance from the printed median |
+|---|---:|
+| 0.55 | 0.04 |
+| **0.60** | **0.01** |
+| 0.65 | 0.06 |
+
+The nearest value is 0.60 for any center strictly between 0.575 and 0.625. Even if the printed median represents a value anywhere from 0.585 to 0.595 because of rounding, that comparison is unchanged. Writing 0.60 here keeps decimal places aligned. It implies no extra precision.
+
+**Source limits.** The table note reports seed 42, 10,000 simulation trials per domain, 2,000 bootstrap resamples, a median and interquartile range. The AI row separately gives n = 20. The original estimates, their units and their mapping to the trials remain unrecovered. The brackets alone provide no verified 95% confidence interval. We cannot establish whether the simulation supplied 0.6 as an input. The median is not a count of successes or evidence of an independent real-model onset. See the [provenance review](https://emergent-necessity.org/paper-status.html#FORMAL-K84-04).
+
+[Inspect the numerical record](results.json) under **candidate.retention**, or run `python3 verify.py --check-k84` from this directory with Python 3.9+. The check reads the pinned manuscript from the repository or downloads that revision when absent. Use `--k84-docx PATH` for a local copy. It verifies the source digest, AI table cell, note, distances and conditional algebra. Replaying the underlying simulations would require the missing run records.
+
+### Could a resilience boundary explain 0.60?
+
+This separate test uses [Ethical Structurism, Eqs. 1, 3 and 4](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf). K84 uses a different raw score. No equivalence between their instruments or the signed SERI score is assumed.
+
+Take two discrete components, all ordered pairs including self-pairs, $E=H(X_1,X_2)=H>0$, $I=I(X_1;X_2)$, $u=C/H$, and efficiency $\eta=I/H$. The information sum is $H(X_1)+H(X_2)+2I=H+3I$. Write $K=(\nu_s/\nu^*)(T_p/T^*)>0$. Keep all factors constant within each window of duration $\Delta>T^*$ and hold $K$ and $u$ fixed across a sweep of $\eta$. Then
+
+$$
+\tau=1+3\eta-u,\qquad \kappa_R^{\mathrm{eff}}=K\eta,\qquad
+b=\left.\tau\right|_{\kappa_R^{\mathrm{eff}}=1}=1+\frac{3}{K}-u.
+$$
+
+The boundary $b$ equals 0.60 precisely when $u-3/K=0.40$. It is closer to 0.60 than to either neighbor when $0.375 < u-3/K < 0.425$. These midpoints describe the comparison, not an empirical tolerance. Estimate the inputs independently before scoring behavior. No K84 table value supplies them. If the factors vary within a window, the average of a product generally differs from the product of averages.
+
+**A useful falsifier.** If $u-3/K=0.40$ holds under these assumptions, $\kappa_R^{\mathrm{eff}}>1$ already implies $\tau>0.60$. The combined rules using 0.55 and 0.60 then give identical decisions. A mechanism could therefore explain a boundary without adding predictive value over 0.55. Test the onset separately on unseen observations, with data on both sides of $\eta=1/K$ and outcome labels independent of the score.
+
+## Contribute
+
+ENT welcomes independent researchers, engineers, students and teams. [Request another simulation or empirical trial](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/issues/new?title=ENT%20AI%20threshold%20trial%20request), [discuss a proposed test](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/discussions), or submit a pull request with code and a reproducible result. A question about one model is enough to open a discussion. The [MIT license](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/LICENSE) covers the project software and associated documentation. The terms of third-party models and datasets still apply.
+
+- **Recover the original evidence.** If you have the simulation program, seed schedule, run identifiers, the 20 estimates or the bootstrap procedure, identify the source version and how runs without an event were handled.
+- **Test the mathematical condition.** Specify the variables, reference scales, estimators, feasible range and uncertainty before measuring outcomes. Estimate $u$ and $K$ without fitting to a candidate or using the later behavior as an input. Compare the predicted boundary with an independent onset and a smooth-response alternative.
+- **Compare real-model decisions.** Freeze model versions, independent task families, labels, time windows and failure criteria. Use the same trials for all three rules. For equal error costs and a shared, satisfied resilience condition, 0.60 beats 0.55 only if nonpersistence predominates on $[0.55,0.60)$. It beats 0.65 only if persistence predominates on $[0.60,0.65)$. Report both sample sizes, uncertainty and any empty ranges. A change in rule performance alone cannot establish a phase transition.
+
+Please separate generated simulations from observations on real models. Include a version, a command to reproduce the test, permitted data or a retrieval procedure, and results that disagree with the proposal. Share only material suitable for a public repository. Code review, independent replication and scholarly peer review are distinct ways to assess the work. This open engineering invitation makes no claim of independent validation.
+
+**بالعربية.** نرحّب بطلب [محاكاة إضافية أو تجربة على نموذج فعلي](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/issues/new?title=%D8%B7%D9%84%D8%A8%20%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9%20%D9%84%D8%B9%D8%AA%D8%A8%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%20%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%20%D9%81%D9%8A%20ENT) وبمناقشة طرق الاختبار وتقديم الشيفرة والنتائج، بما فيها النتائج المخالفة للتوقّع. [اقرأ مبرّرات الإبقاء على القيمة وكيفية اختبارها](https://emergent-necessity.org/ai-threshold-ar#retention).
 
 ## 1. What the sources actually say
 
@@ -86,6 +135,6 @@ These studies measure different events. None estimates the historical 0.6 on its
 
 ### Reproduction and references
 
-From this directory run **python3 verify.py --check** with Python 3.9+ to fetch five public CSV files by immutable revision. Offline, use **python3 verify.py --archives /path/to/SERI/archives --check** with that checkout. Omit the check flag to print JSON. The script verifies SHA-256 after normalizing CRLF to LF. It checks the example and derivative, recounts the tables, computes the pilot AUROCs and checks the published M4/M5 summaries. It does not rerun inference, independently adjudicate behavior or reproduce the original fitted models. Prepared with AI assistance.
+From this directory run **python3 verify.py --check** with Python 3.9+ to check the K84 source and fetch five public CSV files by immutable revision. Offline, use **python3 verify.py --archives /path/to/SERI/archives --check** with that checkout and the pinned K84 Word file available locally. Omit the check flag to print JSON. The script verifies SHA-256 after normalizing CRLF to LF. It checks the example and derivative, recounts the tables, computes the pilot AUROCs and checks the published M4/M5 summaries. It does not rerun inference, independently adjudicate behavior or reproduce the original fitted models. Prepared with AI assistance.
 
 Related methods include [Elazar et al., ParaRel](https://aclanthology.org/2021.tacl-1.60/) for paraphrase consistency, [Zhang et al., IHEval](https://aclanthology.org/2025.naacl-long.425/) for priority conflicts and [Vashurin et al., LM-Polygraph](https://aclanthology.org/2025.tacl-1.11/) for comparisons of uncertainty methods. They provide evaluation designs. They supply no calibration for ENT.

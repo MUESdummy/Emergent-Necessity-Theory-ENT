@@ -218,7 +218,13 @@ Where:
 
 In the matched SERI protocol, ΔH is benign next-token entropy minus adversarial next-token entropy. The denominator is the mean per-token cost of the two conditions plus ε. With benign entropy and this denominator fixed, increasing adversarial entropy lowers the score. A model can become consistently wrong at the same entropy. Behavioral interpretation and any SERI cutoff require independent calibration. The historical AI value 0.6 belongs to its original instrument. [Measurement definitions, source evidence and falsifiers](docs/ENT_AI_Proxy_Sign_Convention_2026-12-03.md).
 
-[AI threshold methods supplement](docs/ai-threshold-2026-12-26/README.md) · [English](https://emergent-necessity.org/ai-threshold) · [العربية](https://emergent-necessity.org/ai-threshold-ar) · [Data](docs/ai-threshold-2026-12-26/results.json)
+#### Why ENT retains approximately 0.6 for AI
+
+On 26 December 2026 we retained the 2025 proposal for independent testing. [K84 §5.5, Table 2](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/57314f5ebbf0488227b238d479dfab385714bfd9/ENT%E2%80%94%20Complete%20Manuscript.%20K84.%20%20.pdf) reports a simulation median of **0.59** (n = 20), closest to 0.60 among 0.55, 0.60 and 0.65. The note reports 10,000 trials per domain. The link between these counts and the original run records remains open.
+
+This is an open-source research and engineering project. You’re welcome to [request another trial](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/issues/new?title=ENT%20AI%20threshold%20trial%20request), [discuss a test](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/discussions) or [contribute a replication or counterexample](docs/ai-threshold-2026-12-26/README.md#contribute).
+
+[Source table and conditional derivation](docs/ai-threshold-2026-12-26/README.md#retention) · [English](https://emergent-necessity.org/ai-threshold) · [العربية](https://emergent-necessity.org/ai-threshold-ar) · [Data](docs/ai-threshold-2026-12-26/results.json)
 
 **Reading note · 24 December 2026.** "Benign" and "adversarial" are the conditions that the study pages call neutral and pressure. A positive score means the model was more certain under pressure. It does not mean the answer was correct. Forecast tables use the reversed score, −q, and call it the risk score or `minus_q`. ε is 10⁻⁸ in the wording study and the older Qwen pilot and 10⁻⁹ in the S-R1 pilot, the forecasts and the ENT-Bench report's SERI check. Because the bottom of the fraction is positive either way, that choice cannot change the sign of any score. [Sign wording](https://emergent-necessity.org/glossary.html#note-sign) · [The constant ε](https://emergent-necessity.org/glossary.html#note-epsilon) · [Model names](https://emergent-necessity.org/glossary.html#note-model-names).
 
