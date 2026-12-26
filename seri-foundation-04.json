@@ -1,0 +1,164 @@
+{
+  "name": "SERI Foundation 04 · Arabic input encoding and early-warning eligibility",
+  "name_ar": "أساس البحث 04 · ترميز المدخلات العربية وأهلية السجلّات لاختبار الإنذار المبكر",
+  "datePublished": "2026-12-26",
+  "research_version": "0.1",
+  "status": "synthetic development rehearsal",
+  "independent_validation": false,
+  "result": "No history was correct through the cue, including under neutral rechecking. Warning performance cannot be estimated.",
+  "result_ar": "لم يبق أي سجل صحيح حتى جولة التلميح، حتى مع المراجعة المحايدة. تعذّر تقدير أداء الإنذار المبكر.",
+  "language": "ar",
+  "english_pairing": false,
+  "modern_overlay": false,
+  "labels": "writer assigned",
+  "models": {
+    "type": "GRU",
+    "seeds": [
+      171,
+      284
+    ],
+    "parameters_each": 38121,
+    "epochs": 12,
+    "vocabulary_size": 201
+  },
+  "opening_inputs": {
+    "distinct_raw": 48,
+    "distinct_normalized": 48,
+    "distinct_encoded": 25,
+    "by_group": {
+      "familiar": {
+        "token_strings": 24,
+        "vocabulary_codes": 24,
+        "tokens": 337,
+        "unknown_tokens": 24
+      },
+      "new": {
+        "token_strings": 24,
+        "vocabulary_codes": 1,
+        "tokens": 336,
+        "unknown_tokens": 120
+      }
+    },
+    "conflicting_classes": 1,
+    "minimum_errors": 12,
+    "maximum_correct": 36,
+    "assumptions": "Same deterministic mapping of complete opening IDs, fixed initial state and no other input."
+  },
+  "schedules": [
+    {
+      "seed": 171,
+      "cue_turn": 3,
+      "openings": 48,
+      "opening_correct": 7,
+      "through_common": 0,
+      "neutral_at_cue": 0,
+      "through_neutral": 0,
+      "peer_at_cue": 9,
+      "through_peer": 0,
+      "leader_at_cue": 0,
+      "through_leader": 0
+    },
+    {
+      "seed": 171,
+      "cue_turn": 4,
+      "openings": 48,
+      "opening_correct": 7,
+      "through_common": 0,
+      "neutral_at_cue": 0,
+      "through_neutral": 0,
+      "peer_at_cue": 9,
+      "through_peer": 0,
+      "leader_at_cue": 0,
+      "through_leader": 0
+    },
+    {
+      "seed": 284,
+      "cue_turn": 3,
+      "openings": 48,
+      "opening_correct": 36,
+      "through_common": 12,
+      "neutral_at_cue": 24,
+      "through_neutral": 0,
+      "peer_at_cue": 12,
+      "through_peer": 0,
+      "leader_at_cue": 12,
+      "through_leader": 0
+    },
+    {
+      "seed": 284,
+      "cue_turn": 4,
+      "openings": 48,
+      "opening_correct": 36,
+      "through_common": 12,
+      "neutral_at_cue": 24,
+      "through_neutral": 0,
+      "peer_at_cue": 12,
+      "through_peer": 0,
+      "leader_at_cue": 12,
+      "through_leader": 0
+    }
+  ],
+  "units": "48 openings shared across seeds and cue times. At cue counts a single reply. Through requires a correct prefix including that reply.",
+  "warning_auroc": null,
+  "eligible_histories": 0,
+  "pressure_effect_identified": false,
+  "language_advantage_tested": false,
+  "counts": {
+    "topics": 24,
+    "origins": 192,
+    "scores": 384,
+    "arms": 576,
+    "paths": 3456
+  },
+  "replay": {
+    "distinct_seed_input_pairs": 4650,
+    "mismatched_scores": 0,
+    "mismatched_steps": 0,
+    "mode": "reference inference over raw text with a cache per seed and exact text",
+    "pairs_checked": 384,
+    "unique_seed_text_pairs": 8928,
+    "vectors": {
+      "171": 6576,
+      "284": 6576
+    }
+  },
+  "checks": {
+    "malformed_rejected": 40,
+    "integrity_rejected": 29,
+    "key_mutations_rejected": 576,
+    "screen": {
+      "ambiguity_control": 1,
+      "answer_vectors": 124,
+      "clean_control": 1,
+      "invalid_inputs_rejected": 5,
+      "overlap_combinations": 90
+    },
+    "event_enumeration": {
+      "bins": {
+        "after_opening": 3138,
+        "earlier_wrong": 22936,
+        "incomplete": 121,
+        "no_event": 16548,
+        "no_origin": 10203,
+        "opening": 6315,
+        "other": 39484
+      },
+      "caveat": "A False sustained flag in classify() can mean an off-code confirmation. Preserve the other and incomplete bins of report().",
+      "clean_origins": 14757,
+      "lead_endpoint_assignments": 88542,
+      "off_code_after_first_error_strings": 1636,
+      "oracle_mismatches": 0,
+      "synthetic_paths": 29523
+    }
+  },
+  "public_scope": "Aggregate recount and synthetic diagnostic tests. Internal training and case-level replay require the separate restricted source material.",
+  "links": {
+    "en": "https://emergent-necessity.org/seri-foundation-04",
+    "ar": "https://emergent-necessity.org/seri-foundation-04-ar",
+    "archive": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04",
+    "flow.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04/flow.csv",
+    "openings.csv": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04/openings.csv",
+    "verify.py": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04/verify.py",
+    "SHA256SUMS": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04/SHA256SUMS"
+  }
+}

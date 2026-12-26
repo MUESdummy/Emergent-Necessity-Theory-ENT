@@ -10,6 +10,14 @@
 
 > **Reading aid · 24 December 2026.** The [glossary](https://emergent-necessity.org/glossary.html) explains the terms used on this page in plain language. *Balanced accuracy* averages the share of working cases caught and the share of failing cases rejected, so guessing scores 50%. *ENT-Bench* is a computer program that generates made-up systems, so its rows are synthetic. The *composite* is its score built from seven measurements. *Apparent order* is the single measurement of how regular a system looks. A *trap* is a made-up example built to look orderly while being labelled a failure. A *draw* is one fresh run of the program. A *positive score* in the SERI results means the model was more certain under pressure. It does not mean the answer was correct. [Reading notes on names and numbers](https://emergent-necessity.org/glossary.html#reading-notes) list places where two files use different labels. No value or threshold changed.
 
+## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
+
+In a synthetic Arabic test, 24 different openings became identical after vocabulary lookup. Their assigned answers split evenly between yes and no. A deterministic model using only the encoded input could therefore answer at most 36 of the 48 openings correctly. One of the two small models reached that limit. Neither stayed correct through the cue on any history, even with a neutral recheck.
+
+**Early-warning AUROC was undefined.** This rehearsal could not isolate the effect of pressure. The [earlier pilot](https://emergent-necessity.org/seri#readiness) used different tasks and timing, so the results do not measure a change in performance.
+
+[Study and limits](https://emergent-necessity.org/seri-foundation-04) · [النتائج وحدودها](https://emergent-necessity.org/seri-foundation-04-ar) · [Machine-readable results](https://emergent-necessity.org/seri-foundation-04.json) · [Code and data](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04)
+
 ## SERI · What counts as a failure? · 26 December 2026
 
 The same 14 eligible histories gave a three-turn risk AUROC of 0.425 for a first error exactly on schedule followed by another. Counting any error through confirmation included three earlier failures and gave 13/33 ≈ 0.39394. Both rules gave 0.40625 at two turns. Raw answer perplexity gave the same rankings. Every history had at least one failing continuation on both schedules, leaving no error-free history for a comparison at that level.

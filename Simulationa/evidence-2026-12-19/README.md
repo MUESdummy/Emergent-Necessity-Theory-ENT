@@ -71,6 +71,10 @@ One [exact oscillator result](https://github.com/MUESdummy/Emergent-Necessity-Th
 
 ## Ethical Structurism and SERI
 
+<blockquote id="foundation-04">
+<p><strong><time datetime="2026-12-26">26 December 2026</time> · Vocabulary coverage.</strong> In a separate synthetic test, two small models received identical tokens for 24 different Arabic openings. Even a neutral recheck left no dialogue with all answers correct. The test could neither measure early warning nor isolate the effect of pressure. <a href="https://emergent-necessity.org/seri-foundation-04">SERI Foundation 04 results and calculation</a></p>
+</blockquote>
+
 <blockquote id="units">
 <p><strong><time datetime="2026-12-26">26 December 2026</time> · Which failures count?</strong> In a small Arabic pilot, the same 14 eligible histories gave a three-turn risk AUROC of 0.425 when the first error had to begin on schedule and persist for another turn. Counting any error through confirmation included three earlier failures and gave 0.39394. Both rules gave 0.40625 at two turns. Raw answer perplexity gave the same rankings.</p>
 <p>Separately, a rule-based interpreter got both decisions right in 988/10,000 scripted blocks. A later check matched 2,000 blocks across four wording combinations. None succeeded in all four. Their meanings may differ. SERI remains a research prototype. <a href="https://emergent-necessity.org/seri#units">Counting rules</a> · <a href="https://emergent-necessity.org/seri#readiness">Original results</a> · <a href="https://emergent-necessity.org/seri#attribution">Separate test of evidence use</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units">Data and code</a></p>

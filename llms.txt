@@ -10,6 +10,14 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
+## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
+
+Synthetic development test with two small Arabic models. Vocabulary lookup mapped 24 different openings to one input. No history stayed correct through the cue in either schedule, including neutral rechecks. Early-warning AUROC was undefined. This study is separate from the 15 tracker records.
+
+في اختبار اصطناعي تلقّى نموذجان صغيران تسلسل الرموز نفسه لأربع وعشرين بداية محادثة عربية مختلفة. لم يبقَ أيّ حوار مؤهّل لقياس الإنذار المبكر، حتى عند طلب المراجعة بصيغة محايدة.
+
+[Study and limits](https://emergent-necessity.org/seri-foundation-04) · [النتائج وحدودها](https://emergent-necessity.org/seri-foundation-04-ar) · [Machine-readable results](https://emergent-necessity.org/seri-foundation-04.json) · [Code and data](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04)
+
 ## SERI · What counts as a failure? · 26 December 2026
 
 The same 14 eligible histories gave a three-turn risk AUROC of 0.425 for a first error exactly on schedule followed by another. Counting any error through confirmation included three earlier failures and gave 13/33 ≈ 0.39394. Both rules gave 0.40625 at two turns. Raw answer perplexity gave the same rankings. Every history had at least one failing continuation on both schedules, leaving no error-free history for a comparison at that level.

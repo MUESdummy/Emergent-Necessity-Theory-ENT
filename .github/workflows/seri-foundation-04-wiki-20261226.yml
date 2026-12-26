@@ -1,0 +1,46 @@
+name: Publish SERI Foundation 04 on the ENT wiki
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seri-foundation-04-wiki-20261226.yml']
+permissions:
+  contents: write
+jobs:
+  wiki:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/wiki
+      - name: Verify the reviewed parent and complete tree before publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          parent=83bcc65ca04c40978f8e693747d6d5b94d54942f
+          expected=02519fde27448969077a5b1e8686c328cec716e7
+          page=SERI-Foundation-04.md
+          git clone --branch master --single-branch https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT.wiki.git "$wiki"
+          if test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$expected"; then exit 0; fi
+          test "$(git -C "$wiki" rev-parse HEAD)" = "$parent"
+          git -C "$wiki" apply --index "$GITHUB_WORKSPACE/docs/wiki/foundation-04-nav.patch"
+          cp "docs/wiki/$page" "$wiki/$page"
+          git -C "$wiki" add -- "$page"
+          test "$(git -C "$wiki" write-tree)" = "$expected"
+          git -C "$wiki" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Index SERI Foundation 04 and its warning eligibility results'
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$expected"
+      - name: Publish only the checked wiki successor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          if test "$(git -C "$wiki" rev-parse HEAD)" = "$(git -C "$wiki" rev-parse origin/master)"; then exit 0; fi
+          test "$(git -C "$wiki" rev-parse HEAD^)" = 83bcc65ca04c40978f8e693747d6d5b94d54942f
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = 02519fde27448969077a5b1e8686c328cec716e7
+          git -C "$wiki" -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          test "$(git -C "$wiki" ls-remote origin refs/heads/master | cut -f1)" = "$(git -C "$wiki" rev-parse HEAD)"

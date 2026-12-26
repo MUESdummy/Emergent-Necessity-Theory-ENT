@@ -1,0 +1,31 @@
+/* Keep the Arabic statements legible in either reading direction. */
+.contrast {
+  margin: 1.4rem 0;
+  background: var(--mint);
+  color: var(--navy);
+  text-align: center;
+  border-block: 1px solid var(--rule);
+  padding: 1rem;
+}
+.contrast figcaption { color: var(--sea); font-size: 1rem; font-weight: 650; }
+.question { font-weight: 700; font-size: 1.6rem; margin: .2rem 0 .7rem; }
+.pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .55rem; }
+.pair > div { background: white; padding: .65rem .4rem; border: 1px solid var(--rule); }
+.pair strong { display: block; font-size: 1.24rem; line-height: 1.75; }
+.outcome { margin-top: .8rem; font-weight: 620; }
+table { width: 100%; border-collapse: collapse; margin: 1.25rem 0 .3rem; font-variant-numeric: tabular-nums; }
+caption { text-align: start; font-weight: 650; padding-block-end: .55rem; color: var(--navy); }
+th, td { text-align: center; padding: .55rem .7rem; border-block-end: 1px solid var(--rule); }
+th:first-child { text-align: start; }
+thead { background: var(--mint); color: var(--sea); }
+tbody th { font-weight: 500; }
+td { color: var(--navy); font-weight: 680; }
+@media (max-width: 42rem) {
+  .pair { grid-template-columns: 1fr; }
+  th, td { padding: .4rem .3rem; }
+  table { font-size: .94rem; }
+  .contrast { padding: .8rem; }
+}
+@media print {
+  .contrast, table { break-inside: avoid; }
+}

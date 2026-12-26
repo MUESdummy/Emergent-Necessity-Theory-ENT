@@ -6,11 +6,12 @@ import re
 
 SITE = 'https://emergent-necessity.org/'
 PAPER = 'papers/ent-bench-v04/index.html'
-PAGES = ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'corrections.html',
+PAGES = ('index.html', 'seri.html', 'seri-foundation-04.html', 'seri-tracker.html', 'glossary.html', 'corrections.html',
          'paper-status.html', 'simulations.html', 'archive-guide.html', 'evidence.html',
          'threshold-limits.html', 'ai-threshold.html', PAPER)
 ARABIC = {p: ('ar.html' if p == 'index.html' else p[:-5] + '-ar.html') for p in PAGES}
 TOPICS = {
+    'seri-foundation-04.html': 'SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات, synthetic inputs, مدخلات اصطناعية',
     'index.html': 'K84, coherence threshold, عتبة التماسك, reproducibility, إعادة الإنتاج',
     'seri.html': 'token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير',
     'seri-tracker.html': 'SERI Validation Tracker, AI ethics, AI alignment, behavioral drift, Arabic–English LLM evaluation, paired experiments, falsification, reproducibility, synthetic and empirical evidence, تتبّع التحقّق من المؤشر, تقييم النماذج اللغوية بالعربية والإنجليزية, الانجراف السلوكي, التجارب المقترنة, قابلية التفنيد, إعادة إنتاج النتائج',
@@ -33,7 +34,8 @@ ETHICS = ('Structural Ethics Readiness Index, SERI, مؤشر الجاهزية ا
 def canonical(path):
     if path in ('index.html', PAPER):
         return SITE + path[:-10]
-    if path in ('seri.html', 'seri-ar.html', 'ar.html', 'seri-tracker.html', 'seri-tracker-ar.html',
+    if path in ('seri-foundation-04.html', 'seri-foundation-04-ar.html',
+                'seri.html', 'seri-ar.html', 'ar.html', 'seri-tracker.html', 'seri-tracker-ar.html',
                 'threshold-limits.html', 'threshold-limits-ar.html', 'ai-threshold.html', 'ai-threshold-ar.html'):
         return SITE + path[:-5]
     return SITE + path
@@ -49,12 +51,19 @@ def bilingual(page, name, arabic=False):
         rel = posixpath.relpath(dest, folder)
         return './' if rel == 'index.html' else rel
     topics = 'Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, ' + TOPICS[name]
-    if name in ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'evidence.html'):
+    if name in ('index.html', 'seri.html', 'seri-tracker.html', 'glossary.html', 'evidence.html',
+                'seri-foundation-04.html'):
         topics += ', ' + ETHICS
-    if name == 'evidence.html':
+    if name in ('index.html', 'seri.html', 'evidence.html'):
         topics += ', first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر'
+    if name == 'seri-tracker.html':
+        topics += (', الخطأ الأوّل، تكرار الخطأ، السياق العربي، اختبار التفنيد' if arabic else
+                   ', first error, repeated errors, Arabic context, SERI falsification')
+    if name in ('index.html', 'seri.html', 'seri-tracker.html'):
+        topics += ', evidence attribution, الاستدلال بالمصادر, evaluation shortcuts, اختبارات فهم النصوص العربية'
     if name in ('index.html', 'seri.html', 'seri-tracker.html', 'evidence.html'):
         topics += ', forecast horizon, sensitivity analysis, أفق التنبؤ, تحليل الحساسية'
+        topics += ', SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات'
     alternate = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{canonical(p)}">\n'
                         for lang, p in [('en', en), ('ar', ar), ('x-default', en)])
     locale, other = ('ar_SA', 'en_US') if arabic else ('en_US', 'ar_SA')

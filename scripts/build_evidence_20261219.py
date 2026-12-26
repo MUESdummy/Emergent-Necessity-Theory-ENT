@@ -159,10 +159,12 @@ def main():
     body=body.replace('<th>',  '<th scope="col">').replace('<th style=', '<th scope="col" style=')
     body=body.replace('<table>', '<div class="grid"><table>').replace('</table>','</table></div>')
     body = body.replace('href="' + SITE + 'seri#', 'href="seri.html#')
+    body = body.replace('href="' + SITE + 'seri-foundation-04"', 'href="seri-foundation-04.html"')
     # These reviews were published after the original evidence register.
     # Refuse to replace either output if rendering drops a review or its source.
     for anchor, source in [('first-errors', '/2026-12-24-first-errors/cells.csv'),
-                           ('units', '/2026-12-26-units')]:
+                           ('units', '/2026-12-26-units'),
+                           ('foundation-04', 'href="seri-foundation-04.html"')]:
         blocks = re.findall(r'<blockquote id="' + anchor + r'">(.*?)</blockquote>', body, re.S)
         if len(blocks) != 1 or source not in blocks[0]:
             raise ValueError('Missing or duplicated SERI review or missing source for ' + anchor)
@@ -194,7 +196,8 @@ def main():
                      'isPartOf':{'@type':'WebSite','name':'Emergent Necessity Theory','url':SITE},
                      'relatedLink':['https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md',
                                     SITE+'seri#units', SITE+'seri#readiness', SITE+'seri#attribution',
-                                    'https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units']})
+                                    'https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units',
+                                    SITE+'seri-foundation-04', SITE+'seri-foundation-04.json']})
     page=f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} | ENT evidence and tests</title>

@@ -29,6 +29,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri"/>
   </url>
   <url>
+    <loc>https://emergent-necessity.org/seri-foundation-04</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri-foundation-04"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-foundation-04-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri-foundation-04"/>
+  </url>
+  <url>
+    <loc>https://emergent-necessity.org/seri-foundation-04-ar</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri-foundation-04"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-foundation-04-ar"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://emergent-necessity.org/seri-foundation-04"/>
+  </url>
+  <url>
     <loc>https://emergent-necessity.org/glossary.html</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://emergent-necessity.org/glossary.html"/>
