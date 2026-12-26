@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-26-public-clarifications",
+  "edition": "2026-12-26-source-checksums",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -29,10 +29,10 @@
     "docs/wiki/SERI-First-Errors-2026-12-24.md": "74618d93593f6a07308be76e4bde7cab7d0e4abee4de6e2a56192e279f87f7c3",
     "docs/wiki/first-errors-nav.patch": "36d49909cd6e5ae08f6cc5ed6798a8283f7b572739ddb8880c276b8dfc66d388",
     "tracking/release/edition-2026-12-24-before-chart-guide.json": "89b57146dc75dcc5a02d36cd43bebc7afff64ee2ac419d02e8d220ad934033cc",
-    "README.md": "6abda319df7180f593ad8e18d7b2eaf805a34dc7ef38c38e1f7f6a7b8e798067",
+    "README.md": "6d6fd51888cbff94270161a1dea6208b25c3f2fa55cb0ce4a9c92735d3c4a485",
     "ar.html": "401327fde9f07e9bf17b6ce49934d1e8a85d10d2e28bf5a4cbbf5e0ab2cf3948",
     "index.html": "63f308faa3205d79050fafcd3e4a109dedc316acbab3d484f3a8d80e733a9621",
-    "llms.txt": "a0905ff1a4a2a740acf2f90c2d532462f47e1817b7ed0b60446c54da53c5d22c",
+    "llms.txt": "0d1d4f6b93a8dd64c450b15d0c5b6019193fbc024e4f5da5fa5eb78108ea5bc0",
     "sitemap.xml": "90dbdbcf5e05010500aad41b3dabb8bcc845591751042adb41e36e5ac43b53bb",
     "tracking/release/edition-2026-12-26-before-website-attribution.json": "a4767ca06e940ea62b1d3f558a06a26400f0d6acc651d9c5d3b8eacf24875852",
     ".github/workflows/seri-readiness-wiki-20261226.yml": "3aa181ffc93d8c9d6ee20bffdc3c8f8bb44b5e86e6941376653cce549c0191bd",
@@ -40,11 +40,11 @@
     "docs/wiki/readiness-nav.patch": "fa293031e4a672c8b5768fd1a87ba425ecfeead1d179839f5ca760fcbe8a6f03",
     "tracking/release/edition-2026-12-26-before-website-readiness.json": "7834885554969fc5c017eeaf0aa83d3a330b3c7897b5735eeabffcc784a1284a",
     ".github/workflows/seri-units-wiki-20261226.yml": "f841f15d55e3a67d35522f196b16d3dc89af44773d5c54cbb16b64f2584d1405",
-    "Simulationa/evidence-2026-12-19/README.md": "03bdfae17e55c0050dc78ca084052303f04b54791ba226e2d094b7fa383cf087",
+    "Simulationa/evidence-2026-12-19/README.md": "c6598e289b46b342f47fb81599d9ac30502f66d74165e8456604fe4ad64437ad",
     "docs/wiki/SERI-Units-2026-12-26.md": "f8771e57e9b1f7577ba433f8ef16181e0facc0e37df312971a978e8c6d0bfd82",
     "docs/wiki/units-nav.patch": "84f4657b6b759f96a3e3ff3f36585ed8cf9d3be3559b6aa5f00966e13c04606c",
-    "evidence-ar.html": "17982a99663245fa8f58c1560c2be121c8eeefd91bc4e3452b4543bcf7c4dae5",
-    "evidence.html": "a2096eb2332d0ef56f3c53a1c6bb99b400b3747e8bc4436a6ce6ff8a97370344",
+    "evidence-ar.html": "6903fdfc02bcb6992971d6277ab2aad7ef4c9c8bbe9834116cc513c6628fb482",
+    "evidence.html": "35ec928f04e1fd614b233b794f0d880285bcb07bdc3868faac980a201e66e94a",
     "scripts/build_evidence_20261219.py": "ba6238d092794bfce330a61a47d36861fcb65869f637c8380da21e295932cdda",
     "scripts/site_languages.py": "1d08c40cf08fe7739844528b587f13ddfb65eef3701d8107aca257a20dee7878",
     "tracking/release/edition-2026-12-26-before-website-units.json": "95fe73b8a3693716f77d1eb729ce4ed6f7b7f03be4853624e9c224bb2f18a9c7",
@@ -102,16 +102,17 @@
     "scripts/check_public_views.py": "1eb2b5343bdd45158bb96ced0baaff93c1949f529d79de226bf2945c1722ef2e",
     "scripts/verify_ent_corrections.py": "ecf4ad1f3b9c2e835e4ace4e92b09e51a020e0881dda38369fccf5d8b29f646f",
     "simulations.html": "abb5aed25a9f7f93245aae2c30c37af977a07c844289daf7ded01f2b03f1882a",
-    "tracking/release/edition-2026-12-26-before-public-clarifications.json": "e7a1c78b7527e29eadf9d51396a26896451f800ba46074a7ad60357be548e7ac"
+    "tracking/release/edition-2026-12-26-before-public-clarifications.json": "e7a1c78b7527e29eadf9d51396a26896451f800ba46074a7ad60357be548e7ac",
+    "tracking/release/edition-2026-12-26-before-checksum-note.json": "fb1d1683c9e444118d365bd9bbb2f5c298c09c884dd5437cba6d5412febe90b6"
   },
   "wiki_commit": "ab708bdc1ff4c1f70b95f5c144ea2a3e128c38b8",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-26-before-public-clarifications.json",
-    "sha256": "e7a1c78b7527e29eadf9d51396a26896451f800ba46074a7ad60357be548e7ac",
-    "source_revision": "242d3e268040390ad28394ed32a36d21bf0440b9"
+    "path": "tracking/release/edition-2026-12-26-before-checksum-note.json",
+    "sha256": "fb1d1683c9e444118d365bd9bbb2f5c298c09c884dd5437cba6d5412febe90b6",
+    "source_revision": "61062e5e00cc8be5e40ec61a6af11d16b76e183e"
   },
   "wiki_parent": "16f6e1a31b7abd7f3e4655961a3b0a60500e8b0f",
   "wiki_tree": "2f22a55a966a06c370f614c58510f7e172d6139a",
@@ -167,5 +168,18 @@
     "previous_commit": "242d3e268040390ad28394ed32a36d21bf0440b9",
     "previous_source_digest": "5c436f91c13e6ebd4c19454e083a928cd7252bd86b75216bc6425ede987d797f",
     "scope": "Replace the unavailable mirror with the DOI and metadata. No change to loss, protocol or results."
+  },
+  "ent_bench_checksums": {
+    "scope": "source files",
+    "source_revision": "61062e5e00cc8be5e40ec61a6af11d16b76e183e",
+    "path": "papers/ent-bench-v04/SHA256SUMS",
+    "manifest_sha256": "51c06aab3303c7e096f84a99ff5101e85a832b1722adcf32c44982e75d0bac20",
+    "verified_source_files": 29,
+    "identical_http_downloads": 27,
+    "html_with_rewritten_links": [
+      "index.html",
+      "index-ar.html"
+    ],
+    "check_date": "2026-12-26"
   }
 }
