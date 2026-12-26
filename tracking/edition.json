@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-26-website-foundation-04",
+  "edition": "2026-12-26-website-sie-esr-01",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -11,7 +11,7 @@
   "operational_tables_at_review": 5,
   "scope": "Counts and names matched during the review. No row data captured or compared. ENT refers only to the SERI collector.",
   "files": {
-    "seri-ar.html": "290842a572c66ad496527d4b59ee4972baaf838af3d4ea0f6e52a0150f3ff788",
+    "seri-ar.html": "f4ea3f2d25793398a6b4a8b986493706336f7bd19713188341792766b23e3ce4",
     "seri-tracker-ar.html": "ae2831e146c3f50bbcc3e2c5c19245113094478e14d69ca437b82438d30d1055",
     "seri-tracker-pairs.json": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "seri-tracker-records.json": "7b48221d66559899d9dfdb9ea8a094119a741c40390cb167e65ab48fc3f61823",
@@ -20,7 +20,7 @@
     "seri-tracker.js": "73d6b98899fd386a148996673d5abb587119b7cdccc7643ee96e7779c61e33fb",
     "seri-window.css": "a3ab3338f6e7f4259d44133e4b400770fb9db7ecc13e7272b0cfac398138b2ff",
     "seri-window.js": "1bb4d3ec023447dcf1b4743b3f548de494a3240ba99c2e72eee7b113e8c8970f",
-    "seri.html": "cba9f17e6cf455272555ddcc1abad5bef37e4b091bfcf65f2bfbeba3c343cc0e",
+    "seri.html": "ed00403563bcd658936081f09324e58b5590f8d5db080670fc17e3c16833d30d",
     "tracking/formal/Boundary.lean": "d174fb21b13951f691f49bc6e394f1325779219f0541a519182b5cd6994eee2c",
     "tracking/meaning/meaning.json": "5dd9b3380c5f549061f1efe209e512c3474547c3316ba117902ca2e624fdc4ca",
     "tracking/release/edition-2026-12-24-before-first-errors.json": "644c0b5b38e1fe6b0dcad8ea8312fa7feec161ce8dc4628c61d5c4bddfc381ff",
@@ -32,7 +32,7 @@
     "README.md": "50ad08da61bf30a694a275077fa39e22306eea1945733672f2556a1cc360800e",
     "ar.html": "401327fde9f07e9bf17b6ce49934d1e8a85d10d2e28bf5a4cbbf5e0ab2cf3948",
     "index.html": "63f308faa3205d79050fafcd3e4a109dedc316acbab3d484f3a8d80e733a9621",
-    "llms.txt": "41ba2bde42913e6f796f0cd5642644dcc0b5dec1a201f0d81ad6aa4a8aa93c7a",
+    "llms.txt": "d4d3dcf882285e47356635c27512d61d4534c83354757053847471cab12bfa99",
     "sitemap.xml": "893d187b2bfb6fb40ac4ca25e6a50f40b786d286f710198d0028bd3759f3b837",
     "tracking/release/edition-2026-12-26-before-website-attribution.json": "a4767ca06e940ea62b1d3f558a06a26400f0d6acc651d9c5d3b8eacf24875852",
     ".github/workflows/seri-readiness-wiki-20261226.yml": "3aa181ffc93d8c9d6ee20bffdc3c8f8bb44b5e86e6941376653cce549c0191bd",
@@ -46,7 +46,7 @@
     "evidence-ar.html": "17982a99663245fa8f58c1560c2be121c8eeefd91bc4e3452b4543bcf7c4dae5",
     "evidence.html": "a2096eb2332d0ef56f3c53a1c6bb99b400b3747e8bc4436a6ce6ff8a97370344",
     "scripts/build_evidence_20261219.py": "ba6238d092794bfce330a61a47d36861fcb65869f637c8380da21e295932cdda",
-    "scripts/site_languages.py": "5fd51513674737dd8dadd07ba063183029e2df9e4297cef4db8990d11246ad6f",
+    "scripts/site_languages.py": "79ce3d0b7433e035851420cd388674d4583d04a5f607552ff486704361e89104",
     "tracking/release/edition-2026-12-26-before-website-units.json": "95fe73b8a3693716f77d1eb729ce4ed6f7b7f03be4853624e9c224bb2f18a9c7",
     "docs/threshold-limits-2026-12-26/README.md": "b0644e201565dd60c1ccfd5c9d978d91e29196e14df7e1d62dd3d9e468f21ff8",
     "docs/threshold-limits-2026-12-26/controls.md": "ab0957ee47a2d15636e4e5a80989a664ea4892bcc8f6bacf290d6ad8a150a37c",
@@ -83,16 +83,17 @@
     "seri-foundation-04.css": "2e9e9bf101421c57f9c28fb6680650b3bdd74fef2e6c8e54ba9303b62438d65f",
     "seri-foundation-04.html": "a0a4318b2dc4fc3519dc7ce9a00feb10b520353f709f38a559e65af0eeacfd00",
     "seri-foundation-04.json": "e8d64c90df63212bfb3b2d4479d74a0c1751fc5f23e8c7e27449045cabdf7fef",
-    "tracking/release/edition-2026-12-26-before-website-foundation-04.json": "d1fd2b221a450f73a27938104a2817b9021f713f3fa1043224ddb2ccc9a0fed9"
+    "tracking/release/edition-2026-12-26-before-website-foundation-04.json": "d1fd2b221a450f73a27938104a2817b9021f713f3fa1043224ddb2ccc9a0fed9",
+    "tracking/release/edition-2026-12-26-before-website-sie-esr-01.json": "34a02f1cea821bdee75913d9dcfb86c436de453d25f59cd7c280535384367f8c"
   },
   "wiki_commit": "c09af60f649f20764e9a5e08e978cb752e127cff",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-26-before-website-foundation-04.json",
-    "sha256": "d1fd2b221a450f73a27938104a2817b9021f713f3fa1043224ddb2ccc9a0fed9",
-    "source_revision": "78d2c12d6daaa17f9d5e3a75705751c8c53f6a41"
+    "path": "tracking/release/edition-2026-12-26-before-website-sie-esr-01.json",
+    "sha256": "34a02f1cea821bdee75913d9dcfb86c436de453d25f59cd7c280535384367f8c",
+    "source_revision": "ff9dc6c9ac7034f342e2d10bd37bce5cbfaf3e1e"
   },
   "wiki_parent": "285e0772de376c4751beec3bbaf306235650638e",
   "wiki_tree": "d842038a3d6020c558bd5a9c50b20d7ed03d405d",
@@ -112,5 +113,7 @@
   "ai_retention_scope": "Document the retained approximate AI threshold, the published K84 simulation summary and the open invitation to independent tests. No change to the equations, cutoffs or release status.",
   "k84_ai_sources_scope": "Documentary recovery review, evidence inventory and source location for K84 Table 2 AI estimates. No new observations, cutoffs or changes to historical results.",
   "foundation_04_scope": "Arabic synthetic development rehearsal of input encoding and warning eligibility. No changes to scoring, eligibility or release criteria.",
-  "seri_foundation_04_commit": "dbe34de311e78a031939906fab6ed64e47bc6632"
+  "seri_foundation_04_commit": "dbe34de311e78a031939906fab6ed64e47bc6632",
+  "sie_esr_scope": "Optional SIE and SIE + ESR research extension. Synthetic evidence only. No changes to SERI scores, criteria or methods.",
+  "seri_sie_esr_commit": "4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a"
 }

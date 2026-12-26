@@ -64,6 +64,8 @@ def bilingual(page, name, arabic=False):
     if name in ('index.html', 'seri.html', 'seri-tracker.html', 'evidence.html'):
         topics += ', forecast horizon, sensitivity analysis, أفق التنبؤ, تحليل الحساسية'
         topics += ', SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات'
+    if name == 'seri.html':
+        topics += ', Structural Independence of Evidence (SIE), Epistemic Suspension and Recovery (ESR), SIE + ESR, source provenance, استقلال الأدلة, تعليق الحكم ومراجعته'
     alternate = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{canonical(p)}">\n'
                         for lang, p in [('en', en), ('ar', ar), ('x-default', en)])
     locale, other = ('ar_SA', 'en_US') if arabic else ('en_US', 'ar_SA')

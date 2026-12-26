@@ -10,6 +10,14 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
+## SERI · Optional research tools · 26 December 2026
+
+Structural Independence of Evidence (SIE) checks whether reports list the same source. Epistemic Suspension and Recovery (ESR) tests when to withhold or reconsider an answer. In the synthetic Arabic study, SIE + ESR required both rules to agree before answering yes or no. Combining them tied ESR alone on the primary loss measure. The experiment leaves SERI v0.1 scoring and thresholds unchanged.
+
+تختبر أداة SIE استقلال المصادر المعلنة للتقارير، وتبحث أداة ESR متى ينبغي تعليق الحكم أو مراجعته. في المحاكاة العربية، تساوت خسارة الجمع بين الأداتين مع خسارة ESR وحدها وفق المقياس الأساسي. لم تتغيّر درجات المؤشّر أو عتباته.
+
+[Optional tools](https://emergent-necessity.org/seri#sie-esr) · [الأدوات التجريبية](https://emergent-necessity.org/seri-ar#sie-esr) · [Code, data and replication guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md)
+
 ## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
 
 Synthetic development test with two small Arabic models. Vocabulary lookup mapped 24 different openings to one input. No history stayed correct through the cue in either schedule, including neutral rechecks. Early-warning AUROC was undefined. This study is separate from the 15 tracker records.
