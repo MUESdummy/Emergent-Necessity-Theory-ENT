@@ -137,14 +137,14 @@
 <section id="size"><h2>أثر حجم النظام وتكرار احتساب المعلومات والقيود التي تربط أكثر من عنصرين</h2>
 <div id="experiment" hidden class="lab"><div class="lab-grid">
 <div>
-<label for="mix">احتمال السحب المشترك <bdi dir="ltr">p = <output id="mixValue" for="mix"></output></bdi></label>
+<label for="mix">احتمال السحب المشترك <bdi dir="ltr">p = <span id="mixValue"></span></bdi></label>
 <input dir="ltr" type="range" id="mix" min="0" max="100" value="70" step="1">
-<label for="sites">عدد العناصر <bdi dir="ltr">N = <output id="nValue" for="sites"></output></bdi></label>
+<label for="sites">عدد العناصر <bdi dir="ltr">N = <span id="nValue"></span></bdi></label>
 <input dir="ltr" type="range" id="sites" min="3" max="10" value="3" step="1">
 <label for="level">القيمة المرجعيّة c</label>
 <select id="level" dir="ltr"><option>0.6</option><option>1.5</option><option>1.8</option></select>
 </div>
-<figure><svg dir="ltr" id="curve" viewBox="0 0 542 266" aria-hidden="true"></svg>
+<figure><svg focusable="false" dir="ltr" id="curve" viewBox="0 0 542 266" aria-hidden="true"></svg>
 <figcaption>قيمة τ بحسب عدد العناصر N. تبيّن النقطة الداكنة العدد المختار. <span class="rule">الخطّ المتقطّع <bdi dir="ltr">c = <span id="rule"></span></bdi></span></figcaption></figure>
 </div><dl class="readouts" aria-live="polite" aria-atomic="true"><div><dt>قيمة المقياس τ</dt><dd><bdi dir="ltr" id="m-tau"></bdi></dd></div><div><dt>τ / c</dt><dd><bdi dir="ltr" id="ratio"></bdi></dd></div><div><dt>الإنتروبيا H بالبِتّ</dt><dd><bdi dir="ltr" id="m-h"></bdi></dd></div><div><dt>البِتّات لكلّ زوج I</dt><dd><bdi dir="ltr" id="m-i"></bdi></dd></div><div><dt>المجموع ΣI بالبِتّ</dt><dd><bdi dir="ltr" id="m-sum"></bdi></dd></div><div><dt>قيمة p عند العبور</dt><dd><bdi dir="ltr" id="root"></bdi></dd></div></dl></div>
 <p>عند تثبيت <bdi dir="ltr">p = 0.70</bdi>، تعبر القيمة المحسوبة المستويات الثلاثة تباعًا عند أربعة عناصر وخمسة وستّة. والمنحنى يتغيّر بسلاسة. فعند ثلاثة عناصر، يبلغ المقياس <bdi>0.6</bdi> حين تكون <bdi dir="ltr">p ≈ 0.783745</bdi>.</p>
