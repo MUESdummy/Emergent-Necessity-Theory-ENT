@@ -1,6 +1,6 @@
 # Emergent Necessity Theory (ENT)
 
-## English and Arabic editions · العربية والإنجليزية · 24 December 2026
+## English and Arabic editions · العربية والإنجليزية · 26 December 2026
 
 - [English](https://emergent-necessity.org/) · [العربية](https://emergent-necessity.org/ar) · [Page pairs](https://emergent-necessity.org/sitemap.xml)
 - [SERI Validation Tracker — AI ethics, behavioral drift and Arabic–English LLM evaluation](https://emergent-necessity.org/seri-tracker) · [سجلّ التحقّق من مؤشر الجاهزية الأخلاقية البنيوية وتقييم النماذج اللغوية](https://emergent-necessity.org/seri-tracker-ar)
@@ -9,6 +9,13 @@
 - The proposed tests ask which action a reply affirms. The [paired Qwen experiment](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/README.md) separately found negative scores in 46 of 96 trials under each condition, with 22 switches in each direction. These observations do not establish advance warning.
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
+
+## SERI · Arabic evidence attribution · 26 December 2026
+
+- [Worked example](https://emergent-necessity.org/seri#attribution) · [مثال مشروح بالعربية](https://emergent-necessity.org/seri-ar#attribution) · [Methods note and checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution)
+- The assistant and a rule devised after the test each matched 162/162 answers and line numbers. The rule sums the three letter values, subtracts the batch number and takes the result modulo 3. The cited line cyclically precedes the cancelled record. This leaves the assistant’s strategy unknown.
+- A fixed rule given only an isolated question with the current letter masked and its batch number can match at most 54/162 answers. The separate 637 settings are synthetic. Human review and predictive validation remain open.
+- طابقت قاعدة حسابية إجابات المساعد وأرقام السطور في الحالات الـ162 كلّها. ينطبق حدّ 54 جوابًا صحيحًا فقط عند حجب حرف الفحص النافذ وتقديم كلّ مسألة بمفردها مع رقم دفعتها لقاعدة ثابتة. وشمل حساب منفصل 637 حالة اصطناعية.
 
 ## SERI · First errors and repetition · 24 December 2026 · Work in progress
 

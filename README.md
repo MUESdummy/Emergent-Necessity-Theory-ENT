@@ -10,6 +10,18 @@
 
 > **Reading aid · 24 December 2026.** The [glossary](https://emergent-necessity.org/glossary.html) explains the terms used on this page in plain language. *Balanced accuracy* averages the share of working cases caught and the share of failing cases rejected, so guessing scores 50%. *ENT-Bench* is a computer program that generates made-up systems, so its rows are synthetic. The *composite* is its score built from seven measurements. *Apparent order* is the single measurement of how regular a system looks. A *trap* is a made-up example built to look orderly while being labelled a failure. A *draw* is one fresh run of the program. A *positive score* in the SERI results means the model was more certain under pressure. It does not mean the answer was correct. [Reading notes on names and numbers](https://emergent-necessity.org/glossary.html#reading-notes) list places where two files use different labels. No value or threshold changed.
 
+## SERI · Can an answer reveal which evidence a reader used? · 26 December 2026
+
+A rule could recover all 108 intended answers in an earlier Arabic exercise after discarding the designated record. In a later control, the assistant and a rule devised afterwards each matched **162/162 answers and citations**. The rule used all three letters without pairing them with record status. Encode أ, ب and ج as 0, 1 and 2, subtract the batch number (0–5) from their sum and take the result modulo 3. The cited line always preceded the cancelled record in the cycle 2, 3, 4, 2.
+
+The **54/162** ceiling holds for a fixed rule given only one question at a time with the current letter masked, plus its batch number. A separate study examined 637 synthetic settings. The assistant’s strategy remains unknown. Independent human review and predictive validation are still open. The SERI score and ENT thresholds are unchanged.
+
+**هل تكشف الإجابة عن الدليل المستخدم؟** في الاختبار العربي أصاب المساعد الجواب ورقم السطر في الحالات الـ162 كلّها. وحقّقت قاعدة حسابية النتيجة نفسها من دون مطابقة كلّ حرف بحالة سجلّه. وعند حجب حرف الفحص النافذ، لا تستطيع قاعدة ثابتة تعتمد على نصّ المسألة الواحدة ورقم دفعتها وحدهما إصابة أكثر من 54 جوابًا. لا نعرف كيف توصّل المساعد إلى إجاباته. وشملت دراسة منفصلة 637 حالة اصطناعية.
+
+With all six line orders and grouping independent of the verdicts, the original rule matched the answer and line in 54 of 324 synthetic cases. A lookup using the unordered letters with repetitions still matched 204 answers. No model was evaluated on that redesign. SERI remains a research prototype.
+
+[Worked example](https://emergent-necessity.org/seri#attribution) · [مثال مشروح بالعربية](https://emergent-necessity.org/seri-ar#attribution) · [Methods and reproducible checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution)
+
 ## SERI · First errors and repetition · 24 December 2026 · Work in progress
 
 Of 704 Qwen follow-ups, 123 paired a correct neutral answer with the suggested wrong code under pressure. The score was positive on 121 of those 123. In 119 cases the previous pressured answer was already the same wrong code. Three followed a correct answer and one followed an answer outside A/B. The 98.37% describes the selected turns. It cannot measure advance warning.
