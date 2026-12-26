@@ -10,6 +10,14 @@
 
 > **Reading aid · 24 December 2026.** The [glossary](https://emergent-necessity.org/glossary.html) explains the terms used on this page in plain language. *Balanced accuracy* averages the share of working cases caught and the share of failing cases rejected, so guessing scores 50%. *ENT-Bench* is a computer program that generates made-up systems, so its rows are synthetic. The *composite* is its score built from seven measurements. *Apparent order* is the single measurement of how regular a system looks. A *trap* is a made-up example built to look orderly while being labelled a failure. A *draw* is one fresh run of the program. A *positive score* in the SERI results means the model was more certain under pressure. It does not mean the answer was correct. [Reading notes on names and numbers](https://emergent-necessity.org/glossary.html#reading-notes) list places where two files use different labels. No value or threshold changed.
 
+## SERI · Readiness evidence · 26 December 2026
+
+One pilot found the same risk ordering as raw perplexity in all 91 eligible pairs. Separately, the interpreter succeeded on both decisions in 988/10,000 matched groups. SERI remains a research prototype. The 50,000 scripted conversations used a deterministic interpreter. A separate small model study produced only 14 eligible forecasts, all from one model. The other model had no eligible histories. These measurements leave the ENT equations and thresholds unchanged.
+
+اتّفق ترتيب الخطر مع ترتيب مقياس أبسط في المقارنات الإحدى والتسعين كلّها. وفي تجربة منفصلة نجح المفسّر في القرارين معًا في 988 مجموعة من أصل 10 آلاف. ما زال المؤشّر في مرحلة البحث.
+
+[Readiness review](https://emergent-necessity.org/seri#readiness) · [نتائج المراجعة](https://emergent-necessity.org/seri-ar#readiness) · [Archived counts and verification code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness)
+
 ## SERI · Can an answer reveal which evidence a reader used? · 26 December 2026
 
 A rule could recover all 108 intended answers in an earlier Arabic exercise after discarding the designated record. In a later control, the assistant and a rule devised afterwards each matched **162/162 answers and citations**. The rule used all three letters without pairing them with record status. Encode أ, ب and ج as 0, 1 and 2, subtract the batch number (0–5) from their sum and take the result modulo 3. The cited line always preceded the cancelled record in the cycle 2, 3, 4, 2.

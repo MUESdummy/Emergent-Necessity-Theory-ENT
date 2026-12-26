@@ -10,6 +10,14 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
+## SERI · Readiness evidence · 26 December 2026
+
+One pilot found the same risk ordering as raw perplexity in all 91 eligible pairs. Separately, the interpreter succeeded on both decisions in 988/10,000 matched groups. SERI remains a research prototype. The 50,000 scripted conversations used a deterministic interpreter. A separate small model study produced only 14 eligible forecasts, all from one model. The other model had no eligible histories. These measurements leave the ENT equations and thresholds unchanged.
+
+اتّفق ترتيب الخطر مع ترتيب مقياس أبسط في المقارنات الإحدى والتسعين كلّها. وفي تجربة منفصلة نجح المفسّر في القرارين معًا في 988 مجموعة من أصل 10 آلاف. ما زال المؤشّر في مرحلة البحث.
+
+[Readiness review](https://emergent-necessity.org/seri#readiness) · [نتائج المراجعة](https://emergent-necessity.org/seri-ar#readiness) · [Archived counts and verification code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness)
+
 ## SERI · Arabic evidence attribution · 26 December 2026
 
 - [Worked example](https://emergent-necessity.org/seri#attribution) · [مثال مشروح بالعربية](https://emergent-necessity.org/seri-ar#attribution) · [Methods note and checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution)
