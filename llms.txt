@@ -1,6 +1,6 @@
 # Emergent Necessity Theory (ENT)
 
-## English and Arabic editions · العربية والإنجليزية · 27 December 2026
+## English and Arabic editions · العربية والإنجليزية · 28 December 2026
 
 - [English](https://emergent-necessity.org/) · [العربية](https://emergent-necessity.org/ar) · [Page pairs](https://emergent-necessity.org/sitemap.xml)
 - [SERI Validation Tracker — AI ethics, behavioral drift and Arabic–English LLM evaluation](https://emergent-necessity.org/seri-tracker) · [سجلّ التحقّق من مؤشر الجاهزية الأخلاقية البنيوية وتقييم النماذج اللغوية](https://emergent-necessity.org/seri-tracker-ar)
@@ -9,6 +9,14 @@
 - The proposed tests ask which action a reply affirms. The [paired Qwen experiment](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/README.md) separately found negative scores in 46 of 96 trials under each condition, with 22 switches in each direction. These observations do not establish advance warning.
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
+
+## SERI v0.1 · Arabic spelling and answer stability · 28 December 2026
+
+[Study and limitations](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md) · [الدراسة وحدودها](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md#العربية) · [Counts / الأعداد](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/results.json) · [Tracker](https://emergent-necessity.org/seri-tracker#record-representation) · [سجلّ التحقّق](https://emergent-necessity.org/seri-tracker-ar#record-representation) · [Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Arabic-Representation)
+
+Adjacent words helped restore 58 more exact forms in 2,517 positions at equal coverage. Of the 1,320 remaining misses, 947 required unseen forms. In a separate Unicode experiment, yes/no answers reversed in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. The tests measure spelling and answer stability. They establish no advantage in predicting rule violations and leave SERI and ENT unchanged.
+
+ساعد السياق المجاور على استعادة 58 صيغة إضافية بدقة من أصل 2,517 مع ثبات عدد الإجابات. وغابت الصيغة المطلوبة عن جدول البحث في 947 من المواضع الـ1,320 المتبقية. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة من 24 لدى كوين ومجموعتين لدى جيمّا. يخصّ القياس الرسم وثبات الإجابة. لا تثبت النتائج تفوّقًا في التنبؤ بمخالفة القواعد، ولم يتغيّر المؤشر أو النظرية.
 
 ## SERI v0.1 · Research prerelease · 27 December 2026
 

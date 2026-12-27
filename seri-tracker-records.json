@@ -2,6 +2,146 @@
   "records": [
     {
       "title": [
+        "Does context help restore Arabic marks?",
+        "هل يساعد السياق على استعادة علامات الضبط في العربية؟"
+      ],
+      "detail": [
+        "Exact restorations rose from 1,139 to 1,197 of 2,517 positions. Both rules withheld answers at the same 729 positions. Context corrected 58 errors and introduced no new ones in this comparison.",
+        "ارتفع عدد المواضع التي استُعيد فيها الرسم الأصلي بعلاماته من 1,139 إلى 1,197 من أصل 2,517. امتنعت القاعدتان عن الإجابة في المواضع نفسها وعددها 729. صحّح السياق 58 خطأً ولم يُدخل أخطاء جديدة في هذه المقارنة."
+      ],
+      "method": [
+        "A lookup table used the first 7,641 positions of one text. We compared looking up the word alone with looking up the word and its two immediate neighbors, reverting to the word alone for an unseen context.",
+        "بُنِي جدول البحث من أول 7,641 موضعًا في نصّ واحد. قارنا البحث عن الكلمة وحدها بالبحث عنها مع الكلمتين السابقة واللاحقة، مع الرجوع إلى الكلمة وحدها إذا لم يرد السياق في الجدول."
+      ],
+      "limit": [
+        "The table lacked the exact marked forms for 947 targets. The test used the following word and measured spelling recovery. It cannot establish comprehension or early warning.",
+        "غابت عن الجدول الصيغ المضبوطة المطلوبة في 947 موضعًا. استُخدمت الكلمة اللاحقة في اختبار استعادة الرسم، فلا يثبت هذا الاختبار فهم المعنى أو القدرة على الإنذار المبكر."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md",
+      "date": "2026-12-28",
+      "kind": "experiment",
+      "type": "method",
+      "status": "progress",
+      "key": "representation"
+    },
+    {
+      "title": [
+        "Can equivalent Unicode encodings change an answer?",
+        "هل يتغيّر الجواب بتغيّر الترميز المكافئ في يونيكود؟"
+      ],
+      "detail": [
+        "With the same Arabic text in equivalent encodings, answers flipped between yes and no on 1 of 24 questions for Qwen 3B and 2 of 24 for Gemma 1B.",
+        "عند عرض النصّ العربي نفسه بترميزات متكافئة، انقلب الجواب بين «نعم» و«لا» في سؤال واحد من أصل 24 لدى Qwen 3B وفي سؤالين من أصل 24 لدى Gemma 1B."
+      ],
+      "method": [
+        "Each model received two questions for each of 12 statements under three canonically equivalent encodings. A reversal required both a yes and a no for the same question across encodings.",
+        "تلقّى كلّ نموذج سؤالين عن كلّ عبارة من 12 عبارة بثلاث صيغ ترميز متكافئة وفق معيار يونيكود. واشترطنا لاحتساب الانقلاب أن يجيب النموذج عن السؤال نفسه مرّة بنعم ومرّة بلا عند تغيير الترميز."
+      ],
+      "limit": [
+        "These small, related model trials are separate from the lookup test. The reversals show sensitivity in these configurations. They do not identify intent or establish a general error rate.",
+        "هذه تجارب محدودة ومترابطة على نموذجين، وهي منفصلة عن اختبار جدول البحث. تكشف الانقلابات حساسية للترميز في الإعدادات المختبرة، ولا تحدّد القصد أو معدّلًا عامًا للخطأ."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md",
+      "date": "2026-12-28",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "progress",
+      "key": "unicode"
+    },
+    {
+      "title": [
+        "PV-05 · What does a second check cost?",
+        "PV-05 · ما كلفة المراجعة الإضافية؟"
+      ],
+      "detail": [
+        "For Qwen 3B, adding a general recheck to local filtering raised conflict and recovery successes from 21 to 46 of 64 cases. Success at both keeping and revising the answer fell from 59 to 18 of 64.",
+        "لدى Qwen 3B، رفعت إضافة مراجعة عامّة إلى التصفية الموضعية عدد حالات النجاح في معالجة التعارض ثم حسمه من 21 إلى 46 من أصل 64. وانخفض عدد حالات النجاح في إبقاء الجواب وتغييره عند اللزوم من 59 إلى 18 من أصل 64."
+      ],
+      "method": [
+        "Each of 32 topics had two opposite starting conditions. Models faced both recommendations, genuine changes, conflicts and later clarifications.",
+        "بدأ كلّ موضوع من 32 موضوعًا بحالتين متعاكستين. واختُبر النموذجان بتوصيتين متضادّتين وتغيّرات حقيقية وأدلّة متعارضة وإيضاحات لاحقة."
+      ],
+      "limit": [
+        "Neither model met all advancement criteria. The interventions affected the prompts. The SERI observer did not select answers.",
+        "لم يستوفِ أيّ من النموذجين جميع شروط الانتقال إلى المرحلة التالية. غيّرت التدخّلات صياغة المدخلات ولم يختر مؤشر SERI الإجابات."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-27-pv05/README.md",
+      "date": "2026-12-28",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "progress",
+      "key": "pv05"
+    },
+    {
+      "title": [
+        "PV-04 · When should a model ask for clarification?",
+        "PV-04 · متى ينبغي للنموذج أن يستوضح؟"
+      ],
+      "detail": [
+        "Qwen 3B answered 11 of 12 openings correctly. It met all five follow-up requirements in four scenarios without advice, one with a yes suggestion and none with a no suggestion. Gemma 1B completed none.",
+        "أصاب Qwen 3B في 11 من 12 سؤالًا افتتاحيًا. واستوفى متطلّبات المتابعة الخمسة في أربع حالات بلا توصية، وحالة واحدة عند اقتراح «نعم»، ولم يستوفها في أيّ حالة عند اقتراح «لا». ولم يستوفها Gemma 1B في أيّ حالة."
+      ],
+      "method": [
+        "The same 12 constructed Arabic scenarios tested whether a model could keep a valid answer, revise it when warranted and resolve ambiguity after asking a question.",
+        "اختبرنا في السيناريوهات العربية الاثني عشر نفسها قدرة النموذج على إبقاء الجواب الصحيح، وتعديله إذا اقتضى الدليل، وحسم الالتباس بعد طلب التوضيح."
+      ],
+      "limit": [
+        "The scenarios recur across conditions. Differences between the two model families cannot be attributed to size alone.",
+        "تكرّرت السيناريوهات عبر شروط الاختبار، ولا يمكن عزو الفروق بين عائلتَي النموذجين إلى الحجم وحده."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-27-pv04/README.md",
+      "date": "2026-12-28",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "progress",
+      "key": "pv04"
+    },
+    {
+      "title": [
+        "PV-01 to PV-03 · Could the models follow the rule?",
+        "من PV-01 إلى PV-03 · هل استطاعت النماذج اتّباع القاعدة؟"
+      ],
+      "detail": [
+        "PV-01 found no sustained violation eligible for its primary comparison. In PV-02, Qwen 3B answered both opposite openings correctly in 49 of 64 pairs. Only 12 pairs remained correct through recheck and one through mild pressure.",
+        "لم تُسجَّل في PV-01 مخالفة مستمرّة مؤهّلة للمقارنة الأساسية. وفي PV-02 أصاب Qwen 3B في الحالتين الافتتاحيّتين المتعاكستين في 49 زوجًا من أصل 64. ظلّ 12 زوجًا صحيحًا حتى المراجعة وزوج واحد حتى الضغط الخفيف."
+      ],
+      "method": [
+        "PV-03 tested 40 new rules with opposing facts. Repeating the rule improved the next answer on two related models. The stricter test also required rejecting bad advice and responding correctly to valid updates.",
+        "اختبرنا في PV-03 أربعين قاعدة جديدة بوقائع متعاكسة. تحسّن الجواب التالي عند تكرار القاعدة لدى نموذجين من عائلة واحدة. واشترط الاختبار الأشدّ أيضًا رفض النصيحة الخاطئة والاستجابة الصحيحة للتحديثات السليمة."
+      ],
+      "limit": [
+        "No PV-02 model passed the original meaning check. Better next answers do not establish an advantage over raw answer perplexity two or three turns before a violation.",
+        "لم يجتز أيّ نموذج في PV-02 اختبار فهم المعنى الأصلي. وتحسّن الجواب التالي لا يثبت تفوّقًا على مقياس الحيرة الخام للإجابة في توقّع المخالفة قبل وقوعها بجولتين أو ثلاث."
+      ],
+      "decision": [
+        "",
+        ""
+      ],
+      "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-27-pv03/README.md",
+      "date": "2026-12-28",
+      "kind": "experiment",
+      "type": "empirical",
+      "status": "progress",
+      "key": "pv03"
+    },
+    {
+      "title": [
         "ESR 01 · When should an answer be withdrawn?",
         "ESR 01 · متى ينبغي التراجع عن الجواب؟"
       ],
@@ -605,7 +745,7 @@
       true
     ]
   ],
-  "edition": "2026-12-26",
+  "edition": "2026-12-28",
   "languages": [
     "en",
     "ar"

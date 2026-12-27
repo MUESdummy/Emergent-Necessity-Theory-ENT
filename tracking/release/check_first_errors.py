@@ -1,4 +1,4 @@
-"""Verify the 24 December archive and 26 December extensions without network access."""
+"""Verify the 24, 26 and 28 December research registers without network access."""
 import hashlib
 import html
 import json
@@ -66,18 +66,42 @@ def publication():
         check(expected in row['source'] and row['status'] == 'progress', 'source or status')
     current = json.loads((ROOT / name).read_bytes())
     rows = current.pop('records')
-    check(current.pop('edition') == '2026-12-26' and december24.pop('edition') == '2026-12-24',
+    # Preserve every field of the prior register, including the original 17 records.
+    additions, historical = rows[:5], rows[5:]
+    previous_register = dict(current, records=historical, edition='2026-12-26')
+    payload = json.dumps(previous_register, sort_keys=True, separators=(',', ':')).encode()
+    check(hashlib.sha256(payload).hexdigest() ==
+          '2ea52b4b3f845741ef9b7a2c556d5520c69cbb10b783613394467ef5084fc2b7',
+          'previous bilingual register changed')
+    check(current.pop('edition') == '2026-12-28' and december24.pop('edition') == '2026-12-24',
           'register edition')
-    check(rows[2:] == earlier and current == december24, 'unchanged observations and paired data')
-    check(len(rows) == 17 and len({r['key'] for r in rows}) == 17, '26 December register')
-    for row, (key, path) in zip(rows[:2], [('esr01', 'esr-01/README.md'), ('sie01', 'study/REPORT.md')]):
+    check(historical[2:] == earlier and current == december24, 'unchanged observations and paired data')
+    check(len(historical) == 17 and len({r['key'] for r in historical}) == 17, '26 December register')
+    for row, (key, path) in zip(historical[:2], [('esr01', 'esr-01/README.md'), ('sie01', 'study/REPORT.md')]):
         check(row['key'] == key and row['source'] == EXTENSIONS + path
               and row['type'] == 'synthetic' and row['kind'] == 'experiment'
               and row['status'] == 'progress' and row['date'] == '2026-12-26', 'scope ' + key)
         check(all(len(row[k]) == 2 and all(row[k]) for k in ('title', 'detail', 'method', 'limit')),
               'missing language ' + key)
     for kind, count in {'empirical': 8, 'synthetic': 4, 'protocol': 2, 'method': 3}.items():
-        check(sum(row['type'] == kind for row in rows) == count, 'chart counts ' + kind)
+        check(sum(row['type'] == kind for row in historical) == count, 'chart counts ' + kind)
+    check(len(rows) == 22 and len({r['key'] for r in rows}) == 22, '28 December register')
+    representation = '2026-12-28-arabic-representation'
+    entries = [('representation', representation), ('unicode', representation),
+               ('pv05', '2026-12-27-pv05'), ('pv04', '2026-12-27-pv04'), ('pv03', '2026-12-27-pv03')]
+    for row, (key, archive) in zip(additions, entries):
+        source = r'https://github[.]com/MUESdummy/SERI-ENT-Structural-Ethics/blob/(main|[a-f0-9]{40})/'
+        check(row['key'] == key and row['kind'] == 'experiment' and row['status'] == 'progress'
+              and row['type'] == ('method' if key == 'representation' else 'empirical')
+              and row['date'] == '2026-12-28'
+              and re.fullmatch(source + 'archives/' + archive + '/README[.]md', row['source']),
+              'entry scope ' + key)
+        for field in ('title', 'detail', 'method', 'limit'):
+            values = row[field]
+            check(len(values) == 2 and all(values) and values[0] != values[1]
+                  and re.search('[ء-ي]', values[1]), 'missing language ' + key + ' ' + field)
+    for kind, count in {'empirical': 12, 'synthetic': 4, 'protocol': 2, 'method': 4}.items():
+        check(sum(row['type'] == kind for row in rows) == count, '28 December chart counts ' + kind)
     for n, suffix in enumerate(('', '-ar')):
         page = (ROOT / ('seri' + suffix + '.html')).read_text(encoding='utf-8')
         check(page.count('id="first-errors"') == 1 and AUDIT in page and GUIDE in page,
@@ -85,6 +109,9 @@ def publication():
         page = (ROOT / ('seri-tracker' + suffix + '.html')).read_text(encoding='utf-8')
         blocks = re.findall(r'<details class="record" (.*?)</details>', page, flags=re.S)
         check(len(blocks) == len(rows), 'record count ' + suffix)
+        for key, _ in entries:
+            check(page.count('id="record-' + key + '"') == 1 and 'href="#record-' + key + '"' in page,
+                  'missing register link ' + key + suffix)
         for row, block in zip(rows, blocks):
             text = html.unescape(re.sub(r'<[^>]+>', ' ', block))
             fields = [row[k][n] for k in ('title','detail','limit','method','decision')]
@@ -93,7 +120,7 @@ def publication():
                      'href="'+row['source']+'"']
             check(all(v in text for v in fields) and all(v in block for v in attrs),
                   'language or source mismatch ' + row['key'] + suffix)
-    print('SERI first-error counts, both extensions and both 17-record registers agree.')
+    print('SERI first-error counts, extensions and both 22-record registers agree.')
 
 
 if __name__ == '__main__':
