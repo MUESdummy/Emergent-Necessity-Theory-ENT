@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-28-arabic-representation",
+  "edition": "2026-12-28-restore-reviewed-guide",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -110,16 +110,17 @@
     ".github/workflows/seri-arabic-representation-20261228.yml": "820d0a0fd9f89f9ba4fbc7ea917c9839e6b4aca407ac528222ff20274a1aa9ac",
     "docs/wiki/SERI-Arabic-Representation.md": "ae0139f445f4dbe5c93c4031464bf0ebd318697e5d6641ab8e23aee519c6b0a4",
     "docs/wiki/seri-arabic-representation-20261228.patch": "65fa7de46f13b17f003947e6efbb789ae4bc5e06a335df7914592354348a3484",
-    "tracking/release/edition-2026-12-28-before-arabic-representation.json": "46b7799b975edc4c4d0e7a45f2fbfa2d8a0de40acb4ae68627f30b1ffe212c35"
+    "tracking/release/edition-2026-12-28-before-arabic-representation.json": "46b7799b975edc4c4d0e7a45f2fbfa2d8a0de40acb4ae68627f30b1ffe212c35",
+    "tracking/release/edition-2026-12-28-before-guide-restoration.json": "1e5c24496d2840120f43528bdc21e8b385078af8f7cf4549f8faaa4dbde73253"
   },
   "wiki_commit": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-arabic-representation.json",
-    "sha256": "46b7799b975edc4c4d0e7a45f2fbfa2d8a0de40acb4ae68627f30b1ffe212c35",
-    "source_revision": "cbd5b1e3e53549fab53dc009b708e6aa8176f126"
+    "path": "tracking/release/edition-2026-12-28-before-guide-restoration.json",
+    "sha256": "1e5c24496d2840120f43528bdc21e8b385078af8f7cf4549f8faaa4dbde73253",
+    "source_revision": "6e414e6a36187f2f0ee61d7fc14980523380a97e"
   },
   "wiki_parent": "64e72f4397d5e83478ca4c26e8e3ba090c577b2a",
   "wiki_tree": "b6ea912dcdfbcb03beec17d97a6592d14ca0835e",
@@ -148,8 +149,8 @@
   "current_register": {
     "records": 22,
     "separate_scripts_per_extension": 50000,
-    "feed_revision": 18,
-    "feed_sha256": "76155990a55f4352ac2101532d004db72c0f94bd1928059f49c4f88461434018"
+    "feed_revision": 19,
+    "feed_sha256": "d7d5f6ad20d926905d073d5bce7092a53c4aa3f04dbabfb7987fb54f4fa31049"
   },
   "historical_wiki_note": "Older wiki and study commits identify their original releases. See wiki_publication for the current edition.",
   "wiki_publication": {
@@ -214,6 +215,12 @@
     "release": "v0.1-research",
     "protected_inputs_published": false,
     "source_commit": "42aa302a2efb735167e9a9878cb19fd6d9070fd2",
-    "results_sha256": "0f0a33225948f4520ad1a242a562de454db7bdd133c1218b5722d13ef3d57613"
+    "results_sha256": "0f0a33225948f4520ad1a242a562de454db7bdd133c1218b5722d13ef3d57613",
+    "verified_guide_commit": "846072aa5a26a7f8f0d3e3617067d728439bb5be",
+    "guide_sha256": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d"
+  },
+  "guide_restoration": {
+    "en": "The reviewed Arabic guide remains byte-for-byte identical to its historical version. Study links are maintained in the research indexes.",
+    "ar": "بقي دليل العربية مطابقًا لنسخته التاريخية حرفيًا. ترد روابط الدراسة في فهارس البحث."
   }
 }
