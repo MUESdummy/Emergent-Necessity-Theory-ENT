@@ -40,7 +40,7 @@
       "name": "مؤشر الجاهزية الأخلاقية البنيوية (SERI) | أخلاقيات الذكاء الاصطناعي",
       "description": "هل تكشف الإجابة عن الدليل الذي اعتمد عليه النموذج؟ يشرح بحث SERI كيف طابقت قاعدة بسيطة الأجوبة وأرقام السطور في 162 حالة عربية، ويعرض اختبارات الإنذار المبكر.",
       "inLanguage": "ar",
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-27",
       "mainEntity": {
         "@id": "https://emergent-necessity.org/seri#framework"
       },
@@ -83,6 +83,7 @@
         "الاستدلال بالمصادر العربية"
       ],
       "relatedLink": [
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research",
         "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json",
@@ -164,6 +165,21 @@
         }
       ],
       "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research#research-edition",
+          "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research",
+          "name": "SERI v0.1 Research & Reproducibility Edition",
+          "version": "0.1",
+          "datePublished": "2026-12-27",
+          "creativeWorkStatus": "Research prerelease",
+          "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
+          "encoding": {
+            "@type": "MediaObject",
+            "contentUrl": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip",
+            "encodingFormat": "application/zip"
+          }
+        },
         {
           "@type": "SoftwareSourceCode",
           "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
@@ -298,6 +314,7 @@
         <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf">الورقة البحثية</a>
         <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#seri-research-archive">أرشيف الأبحاث</a>
       </div>
+      <p id="research-edition"><strong><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research"><bdi dir="ltr">SERI v0.1</bdi> · نسخة البحث وإعادة إنتاج النتائج</a></strong> · إصدار تجريبي في <time datetime="2026-12-27">27 ديسمبر 2026</time>. تجمع الحزمة الاختبارات والنتائج المنشورة. ولا تزال قدرة المؤشر على الإنذار المبكر بحاجة إلى اختبار مستقلّ. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip">تنزيل حزمة البحث (<bdi dir="ltr">ZIP</bdi>)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json">قائمة الملفات (<bdi dir="ltr">JSON</bdi>)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS">قيمة التحقّق (<bdi dir="ltr">SHA-256</bdi>)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md">دليل إعادة الاختبار</a></p>
       <p class="note"><strong>حالة البحث في <time datetime="2026-12-26">26 ديسمبر 2026</time>.</strong> تعرض الورقة الأصلية نتائج محاكاة توضيحية، ويوثّق الأرشيف اختبارات قابلة لإعادة التنفيذ وأمثلة مضادّة. ما زال تحديد عتبة موثوقة للاستخدام الفعلي مسألة بحثية مفتوحة.</p>
     </section>
     <section id="evidence">
@@ -453,7 +470,7 @@
         <details>
           <summary>ماذا حدث عند سحب الدليل أو نقل الخبر عن مصدر واحد؟</summary>
           <p>تختبر أداة <a href="seri-tracker-ar.html#record-esr01">تعليق الحكم واستئنافه (<bdi dir="ltr">ESR</bdi>)</a> قدرة النظام على الامتناع عن الجواب ثم الإجابة حين يتوافر ما يبرّرها. نجحت الأداة وقاعدتان أبسط منها في الحالات نفسها، وعددها 12,800 من أصل 20,000 حالة استوفت شروط الاختبار. وبعد سحب الدليل، ظلّت الأداة تجزم بالجواب في 8,800 من أصل 11,200 حالة كانت قد أجابت عنها إجابة صحيحة.</p>
-          <p>تفحص أداة <a href="seri-tracker-ar.html#record-sie01">الاستقلال البنيوي للأدلة (<bdi dir="ltr">SIE</bdi>)</a> ما إذا كانت التقارير تنسب معلوماتها إلى مصدر واحد. وعند تساوي نسبة الحالات التي صدر فيها جواب، بلغت نسبة الخطأ بين الأجوبة <bdi dir="ltr">36.16%</bdi> للأداة و<bdi dir="ltr">34.81%</bdi> للتصويت الانتقائي. اشترطت القاعدة المركّبة اتّفاق الأداتين، فحجبت جوابًا خاطئًا وثلاثة أجوبة صحيحة. وعند احتساب ربع نقطة خسارة لكل امتناع ونقطة لكل خطأ، وفق ما حُدّد مسبقًا، تساوت خسارتها مع خسارة <bdi dir="ltr">ESR</bdi> وحدها.</p>
+          <p>تفحص أداة <a href="seri-tracker-ar.html#record-sie01">الاستقلال البنيوي للأدلة (<bdi dir="ltr">SIE</bdi>)</a> ما إذا كانت التقارير تنسب معلوماتها إلى مصدر واحد. عند تساوي عدد الإجابات، بلغت نسبة الخطأ في الأداة <bdi dir="ltr">36.16%</bdi>، وبلغت النسبة المتوقّعة للتصويت الانتقائي <bdi dir="ltr">34.81%</bdi>. حُسب هذا التوقّع بتوزيع الإجابات المتبقّية بالتساوي بين الحالات التي تساوت في فارق الأصوات عند حدّ الاختيار. اشترطت القاعدة المركّبة اتّفاق الأداتين، فحجبت جوابًا خاطئًا وثلاثة أجوبة صحيحة. وعند احتساب ربع نقطة خسارة لكل امتناع ونقطة لكل خطأ، وفق ما حُدّد مسبقًا، تساوت خسارتها مع خسارة <bdi dir="ltr">ESR</bdi> وحدها.</p>
           <p>في تجربة <bdi dir="ltr">SIE</bdi> حذفت خطوة مستقلة الدليل المسحوب من المدخلات. أمّا في تجربة <bdi dir="ltr">ESR</bdi> فكان على النظام أن يفهم من الصياغة أنّ الدليل قد سُحب. ومن <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json">المقترحات التي لم تُختبر بعد</a> التحقّق المستقل من المصادر وقياس ما يضيفه طلب التوضيح من معلومات.</p>
         </details>
       </div>

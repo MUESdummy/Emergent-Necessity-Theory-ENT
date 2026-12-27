@@ -12,10 +12,12 @@
 
 ## SERI v0.1 · What happens when evidence is repeated or withdrawn?
 
+**[SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research) · Prerelease, 27 December 2026.** The package brings the existing tests and results together. Predictive validity and independent replication remain open. [Research package (ZIP)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip) · [File inventory (JSON)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json) · [SHA-256](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS) · [Reproduction guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md) · [النسخة البحثية التجريبية](https://emergent-necessity.org/seri-ar#research-edition)
+
 **26 December 2026.** SERI remains a research prototype. Two separate Arabic studies tested evidence handling using 50,000 scripted dialogues apiece. Neither establishes advance warning of a rule violation.
 
 - **Epistemic Suspension and Recovery (ESR 01)** tied two simpler rules on the same 12,800 of 20,000 primary cases. When support disappeared, the rule still answered definitively in 8,800 of 11,200 previously correct cases.
-- **Structural Independence of Evidence (SIE 01)** made errors on 36.16% of answered cases versus 34.81% for selective voting at equal coverage. Combining SIE and ESR withheld one wrong and three correct answers relative to ESR. The two rules tied on the preset loss.
+- **Structural Independence of Evidence (SIE 01)** tested whether reports shared a source. At equal coverage, SIE had a 36.16% error rate. Selective voting had an expected error rate of 34.81% after weighting cases with tied vote margins proportionally at the cutoff. Combining SIE and ESR withheld one wrong and three correct answers relative to ESR. The two rules tied on the preset loss.
 
 [Research status and historical release label](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/RESEARCH_STATUS.md) · [Reproduce both studies](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr) · [Open questions](docs/wiki/SERI-ESR-and-SIE.md) · [English tracker](https://emergent-necessity.org/seri-tracker#record-esr01) · [نتائج التجربتين وحدود الاستدلال](https://emergent-necessity.org/seri-ar#sie-esr)
 

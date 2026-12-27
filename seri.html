@@ -40,7 +40,7 @@
       "name": "Structural Ethics Readiness Index (SERI) | AI ethics and alignment",
       "description": "Can an AI answer reveal which evidence it used? Explore an Arabic SERI test, a shortcut that matches all 162 answers and citations, and separate early warning tests.",
       "inLanguage": "en",
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-27",
       "mainEntity": {
         "@id": "https://emergent-necessity.org/seri#framework"
       },
@@ -89,6 +89,7 @@
         "Arabic evidence attribution"
       ],
       "relatedLink": [
+        "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research",
         "https://dgp.sdaia.gov.sa/wps/wcm/connect/4c56ed1c-1b82-447d-ac29-638f5f99c12e/ai-principles-EN.pdf?MOD=AJPERES",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md",
         "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json",
@@ -170,6 +171,21 @@
         }
       ],
       "hasPart": [
+        {
+          "@type": "SoftwareSourceCode",
+          "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research#research-edition",
+          "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research",
+          "name": "SERI v0.1 Research & Reproducibility Edition",
+          "version": "0.1",
+          "datePublished": "2026-12-27",
+          "creativeWorkStatus": "Research prerelease",
+          "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
+          "encoding": {
+            "@type": "MediaObject",
+            "contentUrl": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip",
+            "encodingFormat": "application/zip"
+          }
+        },
         {
           "@type": "SoftwareSourceCode",
           "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
@@ -304,6 +320,7 @@
         <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/SERI%E2%80%94%20AI%20Ethics%20Framework%20%28ENT%29.pdf">Framework paper</a>
         <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#seri-research-archive">Research archive</a>
       </div>
+      <p id="research-edition"><strong><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research">SERI v0.1 Research &amp; Reproducibility Edition</a></strong> · Prerelease, <time datetime="2026-12-27">27 December 2026</time>. The package brings the existing tests and results together. Predictive validity and independent replication remain open. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip">Download the research package (ZIP)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json">File inventory (JSON)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS">Verify the download (SHA-256)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md">Reproduction guide</a></p>
       <p class="note"><strong>Research status · <time datetime="2026-12-26">26 December 2026</time>.</strong> The original paper illustrates the approach with synthetic results. The archive documents reproducible checks and counterexamples. A reliable cutoff for deployment remains unestablished.</p>
     </section>
     <section id="evidence">
@@ -459,7 +476,7 @@
         <details>
           <summary>What happened when evidence was withdrawn or copied?</summary>
           <p><a href="seri-tracker.html#record-esr01">Epistemic Suspension and Recovery (ESR)</a> tests whether a system can withhold an answer and return to it when evidence warrants it. ESR and two simpler rules passed the same 12,800 of 20,000 eligible cases. After evidence was withdrawn, ESR still gave a definite answer in 8,800 of 11,200 cases it had previously answered correctly.</p>
-          <p><a href="seri-tracker.html#record-sie01">Structural Independence of Evidence (SIE)</a> checks whether reports name the same source. At equal answer coverage, SIE gave more wrong answers than selective voting (36.16% versus 34.81%). The combined rule required SIE and ESR to agree. It withheld one wrong answer and three right ones. At the preset cost of 0.25 per withheld answer and 1 per error, its loss tied ESR alone.</p>
+          <p><a href="seri-tracker.html#record-sie01">Structural Independence of Evidence (SIE)</a> checks whether reports name the same source. At equal coverage, SIE had a 36.16% error rate. Selective voting had an expected error rate of 34.81% after weighting cases with tied vote margins proportionally at the cutoff. The combined rule required SIE and ESR to agree. It withheld one wrong answer and three right ones. At the preset cost of 0.25 per withheld answer and 1 per error, its loss tied ESR alone.</p>
           <p>In the SIE study, a separate input step cleared withdrawn evidence. In the ESR study, the system had to recognize withdrawal from the wording. The <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json">untested proposals</a> include checking sources independently and measuring what a clarification question adds.</p>
         </details>
       </div>

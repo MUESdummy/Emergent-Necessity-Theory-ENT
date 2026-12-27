@@ -1,6 +1,6 @@
 # Emergent Necessity Theory (ENT)
 
-## English and Arabic editions · العربية والإنجليزية · 26 December 2026
+## English and Arabic editions · العربية والإنجليزية · 27 December 2026
 
 - [English](https://emergent-necessity.org/) · [العربية](https://emergent-necessity.org/ar) · [Page pairs](https://emergent-necessity.org/sitemap.xml)
 - [SERI Validation Tracker — AI ethics, behavioral drift and Arabic–English LLM evaluation](https://emergent-necessity.org/seri-tracker) · [سجلّ التحقّق من مؤشر الجاهزية الأخلاقية البنيوية وتقييم النماذج اللغوية](https://emergent-necessity.org/seri-tracker-ar)
@@ -10,17 +10,23 @@
 - تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
+## SERI v0.1 · Research prerelease · 27 December 2026
+
+- [SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research) · [Research package (ZIP)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip) · [File inventory (JSON)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json) · [SHA-256](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS) · [Reproduction guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md)
+- The package brings the existing tests and results together. Predictive validity and independent replication remain open. The release adds no new study to the tracker. SERI v1 remains on hold.
+- [نسخة البحث وإعادة إنتاج النتائج](https://emergent-necessity.org/seri-ar#research-edition) · تجمع الحزمة الاختبارات والنتائج المنشورة. ولا تزال قدرة المؤشر على الإنذار المبكر بحاجة إلى اختبار مستقلّ.
+
 ## SERI v0.1 · Provisional research tools · 26 December 2026
 
 SERI remains a research prototype. The decision on v1 is on hold. The two experiments below each used 50,000 scripted Arabic dialogues with repeated variants. Neither tests advance warning. They leave SERI scoring and thresholds unchanged.
 
 - [Epistemic Suspension and Recovery (ESR 01)](https://emergent-necessity.org/seri-tracker#record-esr01) tied two simpler rules on the same 12,800 of 20,000 eligible cases. After evidence withdrawal, ESR still gave a definite answer in 8,800 of 11,200 previously correct cases.
-- [Structural Independence of Evidence (SIE 01)](https://emergent-necessity.org/seri-tracker#record-sie01) checks shared sources. At equal coverage, the error rate among answers was 36.16% for SIE and 34.81% for selective voting. Requiring SIE and ESR to agree withheld one wrong answer and three correct ones. The combined rule tied ESR on the preset loss measure.
+- [Structural Independence of Evidence (SIE 01)](https://emergent-necessity.org/seri-tracker#record-sie01) checks shared sources. At equal coverage, SIE had a 36.16% error rate. Selective voting had an expected error rate of 34.81% after weighting cases with tied vote margins proportionally at the cutoff. Requiring SIE and ESR to agree withheld one wrong answer and three correct ones. The combined rule tied ESR on the preset loss measure.
 
 ما زال قرار الإصدار الأوّل معلّقًا. شملت كلّ تجربة 50 ألف حوار عربي أُعدّ للمحاكاة مع تنويع الحالات. لم تختبر التجربتان الإنذار المبكر، وبقيت درجات المؤشّر وعتباته كما هي.
 
 - [تعليق الحكم واستئنافه](https://emergent-necessity.org/seri-tracker-ar#record-esr01) نجح مثل قاعدتين أبسط منه في الحالات نفسها، وعددها 12,800 من أصل 20,000. وبعد سحب الدليل بقي الجواب جازمًا في 8,800 من أصل 11,200 حالة كان الجواب السابق فيها صحيحًا.
-- [الاستقلال البنيوي للأدلة](https://emergent-necessity.org/seri-tracker-ar#record-sie01) يفحص ما إذا كانت التقارير تعود إلى مصدر واحد. عند تساوي نسبة الإجابة بلغ الخطأ بين الأجوبة 36.16% للأداة و34.81% للتصويت الانتقائي. اشتراط اتّفاق الأداتين حجب جوابًا خاطئًا وثلاثة أجوبة صحيحة، فتساوت الخسارة مع خسارة أداة تعليق الحكم وحدها وفق المقياس المحدّد مسبقًا.
+- [الاستقلال البنيوي للأدلة](https://emergent-necessity.org/seri-tracker-ar#record-sie01) يفحص ما إذا كانت التقارير تعود إلى مصدر واحد. عند تساوي عدد الإجابات، بلغت نسبة الخطأ في الأداة 36.16%، وبلغت النسبة المتوقّعة للتصويت الانتقائي 34.81%. حُسب هذا التوقّع بتوزيع الإجابات المتبقّية بالتساوي بين الحالات التي تساوت في فارق الأصوات عند حدّ الاختيار. اشتراط اتّفاق الأداتين حجب جوابًا خاطئًا وثلاثة أجوبة صحيحة، فتساوت الخسارة مع خسارة أداة تعليق الحكم وحدها وفق المقياس المحدّد مسبقًا.
 
 [Compare studies, code and data](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md) · [Catalogue and untested proposals](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/catalog.json) · [Original SIE study guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md) · [Optional tools](https://emergent-necessity.org/seri#sie-esr) · [الأدوات التجريبية](https://emergent-necessity.org/seri-ar#sie-esr)
 

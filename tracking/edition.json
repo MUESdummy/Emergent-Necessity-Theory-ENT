@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-26-source-checksums",
+  "edition": "2026-12-27-seri-research",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -11,16 +11,16 @@
   "operational_tables_at_review": 5,
   "scope": "Counts and names matched during the review. No row data captured or compared. ENT refers only to the SERI collector.",
   "files": {
-    "seri-ar.html": "66cf1180e79dac35aebc8d5a9ff0c6d39806a57ce0afdd5d8b82323e1fcdad69",
-    "seri-tracker-ar.html": "9c79f08f77965c2441fe37f1bc27e38640f7ed00ce7882756b85b63e1629aa45",
+    "seri-ar.html": "9367cf5724fcd926a4dedd2bdcccf16a24e9a2ec93ab52e9a50b91d0b347cc99",
+    "seri-tracker-ar.html": "af96ba11fc4523027a38d21960000a939e353d7c93c5b8581bf73bb5347011b4",
     "seri-tracker-pairs.json": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "seri-tracker-records.json": "6276bbf832ec1150812d7c2a413c7227c0c31fb6ea79fd5a5ad641a5e791635e",
     "seri-tracker.css": "33b98db1d381209612732d780ee1e63ee6db1df3543995c750a3cb10566f2584",
-    "seri-tracker.html": "b1a8108f1dee8ab16279bebf92100600f92f8f6b35cbb7da3823e916afa99eff",
+    "seri-tracker.html": "7c120bc7de9a05427280ccbda1822c93e510818464f67381605ba369b3850e2e",
     "seri-tracker.js": "73d6b98899fd386a148996673d5abb587119b7cdccc7643ee96e7779c61e33fb",
     "seri-window.css": "a3ab3338f6e7f4259d44133e4b400770fb9db7ecc13e7272b0cfac398138b2ff",
     "seri-window.js": "1bb4d3ec023447dcf1b4743b3f548de494a3240ba99c2e72eee7b113e8c8970f",
-    "seri.html": "93c63ec7b989b49e2969d0c8524be6e53418e16468071176bd3cad0a93be0a81",
+    "seri.html": "3a07501bbd751f9c65b65bb4bfd5e61a303d3376c9bf48b3a9dd28197048e870",
     "tracking/formal/Boundary.lean": "d174fb21b13951f691f49bc6e394f1325779219f0541a519182b5cd6994eee2c",
     "tracking/meaning/meaning.json": "5dd9b3380c5f549061f1efe209e512c3474547c3316ba117902ca2e624fdc4ca",
     "tracking/release/edition-2026-12-24-before-first-errors.json": "644c0b5b38e1fe6b0dcad8ea8312fa7feec161ce8dc4628c61d5c4bddfc381ff",
@@ -29,11 +29,11 @@
     "docs/wiki/SERI-First-Errors-2026-12-24.md": "74618d93593f6a07308be76e4bde7cab7d0e4abee4de6e2a56192e279f87f7c3",
     "docs/wiki/first-errors-nav.patch": "36d49909cd6e5ae08f6cc5ed6798a8283f7b572739ddb8880c276b8dfc66d388",
     "tracking/release/edition-2026-12-24-before-chart-guide.json": "89b57146dc75dcc5a02d36cd43bebc7afff64ee2ac419d02e8d220ad934033cc",
-    "README.md": "6d6fd51888cbff94270161a1dea6208b25c3f2fa55cb0ce4a9c92735d3c4a485",
-    "ar.html": "401327fde9f07e9bf17b6ce49934d1e8a85d10d2e28bf5a4cbbf5e0ab2cf3948",
-    "index.html": "63f308faa3205d79050fafcd3e4a109dedc316acbab3d484f3a8d80e733a9621",
-    "llms.txt": "0d1d4f6b93a8dd64c450b15d0c5b6019193fbc024e4f5da5fa5eb78108ea5bc0",
-    "sitemap.xml": "90dbdbcf5e05010500aad41b3dabb8bcc845591751042adb41e36e5ac43b53bb",
+    "README.md": "68b5dbc52c09664e52736b5108629db9a6d8be8c33760f35ee2f3953fdcbca36",
+    "ar.html": "20cbc3a8e8db28fee51c0d0f215d26b51515fdfb50088b689d74b59770bbc9c6",
+    "index.html": "fb2813398c1333de4f123838d963f67c7ee43552ecf959240d9d1ef9f0959d71",
+    "llms.txt": "91aac75af7c03d775784be517333ddf3dac7686b57859e096318e8638edf4f86",
+    "sitemap.xml": "e546c864aa4d0add5841d67f0ae0378c81df11e9b3f7c1b9b16227fb8cfb105f",
     "tracking/release/edition-2026-12-26-before-website-attribution.json": "a4767ca06e940ea62b1d3f558a06a26400f0d6acc651d9c5d3b8eacf24875852",
     ".github/workflows/seri-readiness-wiki-20261226.yml": "3aa181ffc93d8c9d6ee20bffdc3c8f8bb44b5e86e6941376653cce549c0191bd",
     "docs/wiki/SERI-Readiness-Evidence-2026-12-26.md": "3bf75180ee663ddba471faefde3f591c62485d6cb6ced7a7b96e92487dac4f33",
@@ -93,7 +93,7 @@
     "docs/ENT_Paper_Status_2026-12-13.md": "0846684c90bd179c01b58718657e2bd441bb8070bed8c873e4eb340474e1a266",
     "docs/integrity-2026-12-16/falsifiers/ENT_falsification_and_prediction.md": "9bedcfd513ce96aa4158acba9a9e67128faab9662b382cb75935048ff4eb4753",
     "docs/integrity-2026-12-16/falsifiers/falsifier_matrix.json": "c568a4d9c574b0e8255955cacaa43e27a6d43f2f0884385ac72e10a72e39ca35",
-    "docs/wiki/SERI-ESR-and-SIE.md": "b5efca21021917aea410a6659a46cc772432c8828ee91987836be639c2662745",
+    "docs/wiki/SERI-ESR-and-SIE.md": "c4930b00254fef891080252ba29951c2f126002db4a01dfbd97ad920667418ff",
     "docs/wiki/seri-public-clarifications.patch": "df843bbf9c323cb111e4c71dc05841be27878c6229e9de872cd9669a40f27ea3",
     "ent-claims.json": "f91630bfc1fc77dd4a890e2bfeffce3d66fc847b0b615155057bb4088bfa6fe5",
     "paper-status-ar.html": "7d98f3f0388a62359be66a8a71e72565b23b7fd00c632c0087ffc02378c53c47",
@@ -103,19 +103,22 @@
     "scripts/verify_ent_corrections.py": "ecf4ad1f3b9c2e835e4ace4e92b09e51a020e0881dda38369fccf5d8b29f646f",
     "simulations.html": "abb5aed25a9f7f93245aae2c30c37af977a07c844289daf7ded01f2b03f1882a",
     "tracking/release/edition-2026-12-26-before-public-clarifications.json": "e7a1c78b7527e29eadf9d51396a26896451f800ba46074a7ad60357be548e7ac",
-    "tracking/release/edition-2026-12-26-before-checksum-note.json": "fb1d1683c9e444118d365bd9bbb2f5c298c09c884dd5437cba6d5412febe90b6"
+    "tracking/release/edition-2026-12-26-before-checksum-note.json": "fb1d1683c9e444118d365bd9bbb2f5c298c09c884dd5437cba6d5412febe90b6",
+    ".github/workflows/seri-research-edition-20261227.yml": "814c38b7978faec42bc6377d61d43db762639c917c7ce1056dd5adfe035804ed",
+    "docs/wiki/seri-research-edition-20261227.patch": "f7851782ff1c19d7027622eab5f205f1143aa15068dbbdf2c964a6cc880f59c9",
+    "tracking/release/edition-2026-12-27-before-seri-research.json": "e3d405d3a00d2bbcdfd719cb84b23fbdc04bf09370fa49fe6d90fc058f9f14e6"
   },
-  "wiki_commit": "ab708bdc1ff4c1f70b95f5c144ea2a3e128c38b8",
+  "wiki_commit": "64e72f4397d5e83478ca4c26e8e3ba090c577b2a",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-26-before-checksum-note.json",
-    "sha256": "fb1d1683c9e444118d365bd9bbb2f5c298c09c884dd5437cba6d5412febe90b6",
-    "source_revision": "61062e5e00cc8be5e40ec61a6af11d16b76e183e"
+    "path": "tracking/release/edition-2026-12-27-before-seri-research.json",
+    "sha256": "e3d405d3a00d2bbcdfd719cb84b23fbdc04bf09370fa49fe6d90fc058f9f14e6",
+    "source_revision": "23c3f7fde20824d10390d56c39bc870a06fd4017"
   },
-  "wiki_parent": "16f6e1a31b7abd7f3e4655961a3b0a60500e8b0f",
-  "wiki_tree": "2f22a55a966a06c370f614c58510f7e172d6139a",
+  "wiki_parent": "ab708bdc1ff4c1f70b95f5c144ea2a3e128c38b8",
+  "wiki_tree": "96bbb8677cf49363baf6c246bb4dee7420693375",
   "seri_audit": "3cd980197723c47b35342818aa33a4817a54f475",
   "seri_arabic_verification": "79a14932d78fa04a591b8db2b6c69e0002e2322b",
   "research_scope": "Retrospective first errors and proposed Arabic context controls. No change to equations, thresholds, prior records or forecast decisions.",
@@ -141,26 +144,22 @@
   "current_register": {
     "records": 17,
     "separate_scripts_per_extension": 50000,
-    "feed_revision": 16,
-    "feed_sha256": "29d81e8f6fb2ccc775b8c70e5784f7eae994e0126e20cb41ce5a22ff6ce5caa1"
+    "feed_revision": 17,
+    "feed_sha256": "ba10473c348242c6349cb9d3ff98fe2f563c2f2301f15c1d463db9dfa1a16cb2"
   },
   "historical_wiki_note": "Older wiki and study commits identify their original releases. See wiki_publication for the current edition.",
   "wiki_publication": {
-    "parent": "16f6e1a31b7abd7f3e4655961a3b0a60500e8b0f",
-    "tree": "2f22a55a966a06c370f614c58510f7e172d6139a",
+    "parent": "ab708bdc1ff4c1f70b95f5c144ea2a3e128c38b8",
+    "tree": "96bbb8677cf49363baf6c246bb4dee7420693375",
     "pages": [
-      "ENT--نظرية-الضرورة-الناشئة.md",
-      "ENT-عرض-شامل-باللغة-العربية-لنظرية.md",
-      "ENT‐Arabic‐Synthesis---نظرية-الضرورة-الناشئة.md",
       "ENT‐Data‐Index.md",
       "Home.md",
       "SERI-ESR-and-SIE.md",
-      "SERI-Units-2026-12-26.md",
       "Simulation-&-Testing-Protocols.md",
       "_Sidebar.md"
     ],
-    "commit": "ab708bdc1ff4c1f70b95f5c144ea2a3e128c38b8",
-    "stamp": "2026-12-26T20:31:43Z"
+    "commit": "64e72f4397d5e83478ca4c26e8e3ba090c577b2a",
+    "stamp": "2026-12-27T01:22:04Z"
   },
   "wiki_snapshot_scope": "The predecessor retains all past pins. The wiki successor has an exact parent, a precomputed tree and a non-forced publication check.",
   "seri_version_notice": "f0cc1e8824b3257441b41a98437ce6a7f128d374",
@@ -181,5 +180,25 @@
       "index-ar.html"
     ],
     "check_date": "2026-12-26"
+  },
+  "seri_research_edition": {
+    "release": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research",
+    "tag": "v0.1-research",
+    "version": "0.1",
+    "prerelease": true,
+    "asset": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip",
+    "manifest": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json",
+    "verification": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS",
+    "instructions": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md",
+    "date": "2026-12-27",
+    "scope": "Existing research with reproducibility tools. No score changes, new trials or independent validation. Original register and paired observations preserved.",
+    "readme_git_blob": "84a07843639d84ec1a3fb6594ea685f804747df7",
+    "vote_comparison": {
+      "matched_answers": 6803,
+      "sie_observed_errors": 2460,
+      "selective_vote_expected_errors": "8185644/3457",
+      "method": "Proportional allocation of vote margins tied at the cutoff."
+    },
+    "tag_commit": "93f9edeff550ac5ac3711e4df55db98740d218d9"
   }
 }
