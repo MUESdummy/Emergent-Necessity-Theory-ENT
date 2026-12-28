@@ -116,3 +116,9 @@ html[dir="rtl"] .tracking .row h2{font-size:1.4rem}
 .bar .pairs-35{width:36.4583%}
 .bar .pairs-44{width:45.8333%}
 .bar .pairs-26{width:27.0833%}
+
+#source-updates,#source-list{max-height:15rem;overflow:auto;overflow-wrap:anywhere}
+#source-index summary{cursor:pointer}
+#source-updates:not(:empty){border-top:1px solid var(--line)}
+#source-list a,#source-updates a{unicode-bidi:isolate;text-align:start}
+#source-list a{display:block;padding:.38rem 0}

@@ -1,5 +1,4 @@
-/* Public SERI charts. Only the reviewed register, the pinned paired observations
-   and the fingerprint feed are read. No request goes to the research workspace. */
+/* Public charts and publication status. No research workspace requests. */
 (() => {
 'use strict';
 const box=document.getElementById('seri-insights');
@@ -23,14 +22,34 @@ function revision(n){
  badge.hidden=false;
 }
 document.addEventListener('seri:revision',e=>revision(e.detail));
+// Refresh displays that were already open when a new approved version arrived.
+// An unchanged feed or a background-only source change must not reset filters.
+let displayed;
+function watchSnapshot(info){
+ if(info.schema!==1||!info.index)throw Error('snapshot');
+ const names=['seri-tracker-records.json','seri-tracker-pairs.json',
+  'seri'+(ar?'-ar':'')+'.html','seri-tracker'+(ar?'-ar':'')+'.html'];
+ const ids=names.map(x=>info.index['e/blob/'+x]);
+ if(!ids.every(x=>/^[a-f0-9]{40}$/.test(x)))throw Error('incomplete');
+ const next=ids.join('.');
+ if(displayed && displayed!==next){
+  displayed=next;
+  location.reload();
+  return;
+ }
+ displayed=next;
+}
+document.addEventListener('seri:snapshot',e=>watchSnapshot(e.detail));
 let refreshing=false;
 async function refresh(){
  if(document.hidden||refreshing)return;
  if(tracker){document.dispatchEvent(new Event('seri:check'));return}
  refreshing=true;
  try{
-  const report=await file('seri-tracker-feed.json');
-  if(report.version===1)revision(report.revision);
+  const [report,info]=await Promise.all([file('seri-tracker-feed.json'),file('seri-tracker-sources.json')]);
+  if(report.version!==1||report.revision!==info.revision)throw Error('snapshot');
+  watchSnapshot(info);
+  revision(report.revision);
  }catch{inside('.si-rev').hidden=true}
  finally{refreshing=false}
 }

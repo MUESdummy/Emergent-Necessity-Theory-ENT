@@ -1,0 +1,101 @@
+"""Offline acceptance and falsification checks for the six-hour SERI publisher."""
+import copy
+from pathlib import Path
+import runpy
+import unittest
+
+sync = runpy.run_path(str(Path(__file__).with_name('sync_tracker.py')))
+root = Path(__file__).resolve().parents[2]
+read = lambda k: sync['parse']((root/k).read_bytes())
+transition = sync['transition']
+advance = sync['advance']
+
+
+class Publication(unittest.TestCase):
+    def setUp(self):
+        self.f = read(sync['FEED'])
+        self.i = read(sync['SOURCES'])
+        self.now = sync['datetime'].now(sync['timezone'].utc).isoformat(timespec='milliseconds').replace('+00:00','Z')
+        self.pins = dict(s='a'*40,e='b'*40)
+
+    def test_published(self):
+        sync['validate'](self.f)
+        sync['check_index'](self.i)
+        meta = read(sync['EDITION'])['current_register']
+        self.assertEqual(self.i['revision'], self.f['revision'])
+        self.assertEqual(meta['feed_revision'], self.f['revision'])
+        for name,k in [('feed_sha256','FEED'),('sources_sha256','SOURCES')]:
+            self.assertEqual(meta[name], sync['digest']((root/sync[k]).read_bytes()))
+        docs = {p:(root/p).read_bytes() for p in sync['PAGES']}
+        sync['reviewed'](read(sync['REG']),docs)
+        for p in sync['PAGES'][2:]:
+            altered = dict(docs)
+            altered[p] = docs[p].replace(b'id="record-representation"',b'id="record-broken"')
+            with self.assertRaises(ValueError):
+                sync['reviewed'](read(sync['REG']),altered)
+
+    def test_no_duplicate(self):
+        transition(self.f,copy.deepcopy(self.f),self.f['fingerprints'])
+        self.assertIs(advance(self.i,self.i['index'],self.pins,self.i['revision'],self.now),self.i)
+
+    def test_real_change_and_conflicts(self):
+        previous = copy.deepcopy(self.f)
+        previous['revision'] = 2
+        previous['observed'] = '2025-01-01T00:00:00.000Z'
+        previous['changes'] = [dict(keys=['research'],revision=2,observed=previous['observed'])]
+        nxt = copy.deepcopy(previous)
+        nxt['revision'] = 3
+        nxt['observed'] = '2025-01-01T06:00:00.000Z'
+        nxt['fingerprints']['joint'] = 'e'*64
+        nxt['changes'].insert(0,dict(keys=['joint'],revision=3,observed=nxt['observed']))
+        transition(previous,nxt,nxt['fingerprints'])
+        for mutate in (
+            lambda r:r.update(revision=True), lambda r:r.update(version=True),
+            lambda r:r.update(extra='unsafe'),lambda r:r.update(revision=2),
+            lambda r:r['changes'][1].update(keys=['code']),
+            lambda r:r['changes'][0].update(keys=['research']),
+            lambda r:r['changes'][0].update(keys=['joint','joint']),
+            lambda r:r['changes'][0].update(extra=0),lambda r:r['changes'].pop(),
+            lambda r:r['fingerprints'].pop('research'),
+            lambda r:r['fingerprints'].update(joint='b'*64),
+            lambda r:r.update(observed='2999-01-01T00:00:00.000Z')):
+            trial=copy.deepcopy(nxt)
+            mutate(trial)
+            with self.assertRaises(ValueError):
+                transition(previous,trial,nxt['fingerprints'])
+        with self.assertRaises(ValueError):
+            transition(nxt,previous,previous['fingerprints'])
+
+    def test_new_study_update_deletion(self):
+        key = 's/tree/archives/2025-01-01-fixture'
+        add = dict(self.i['index'], **{key:'c'*40})
+        def step(old,items):
+            return advance(old,items,self.pins,self.i['revision'],self.now)
+        n = step(self.i,add)
+        self.assertEqual(n['recent'][0]['action'],'added')
+        n = step(n,dict(add,**{key:'d'*40}))
+        self.assertEqual(n['recent'][0]['action'],'modified')
+        n = step(n,self.i['index'])
+        self.assertEqual(n['recent'][0]['action'],'removed')
+        self.assertEqual(n['recent'][0]['ref'],self.pins['s'])
+        self.assertEqual(n['revision'],self.i['revision'])
+
+    def test_protected_and_unrecognized(self):
+        for p in ('archives/restricted','archives/.hidden','archives/2025-01-01-../file',
+                  'archives/2026-01-01-a/private','archive/recovery','../README.md'):
+            for kind in ('blob','tree'):
+                self.assertFalse(sync['selected']('s',p,kind))
+        with self.assertRaises(ValueError):
+            sync['parse']('{"revision":1,"revision":2}')
+        with self.assertRaises(ValueError):
+            advance(self.i,{'s/tree/archives/restricted':'0'*40},self.pins,self.i['revision'],self.now)
+
+    def test_route_normalization(self):
+        fn=sync['normalize']
+        self.assertEqual(fn(b'<a id="x" href="seri.html#guide">x</a>'),
+                         fn(b"<a href='/seri#guide' id='x'>x</a>"))
+        self.assertNotEqual(fn(b'<a href="/seri">x</a>'),fn(b'<a href="/seri-ar">x</a>'))
+
+
+if __name__=='__main__':
+    unittest.main()

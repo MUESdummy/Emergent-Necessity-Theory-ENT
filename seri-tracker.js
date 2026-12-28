@@ -81,6 +81,37 @@ function show(data){
  list.replaceChildren(box);
  status.textContent=(data.revision===1?t('Baseline recorded · ','أُثبت المرجع في '):t('Last change observed · ','آخر تغيير مرصود · '))+time;
 }
+// The reviewed register and the wider Git index have different purposes.
+const updates=$('#source-updates'),indexList=$('#source-list');
+const project={s:'SERI-ENT-Structural-Ethics',e:'Emergent-Necessity-Theory-ENT'};
+const actions={added:t('Added','إضافة'),modified:t('Edited','تعديل'),removed:t('Removed','حذف')};
+function sourceLink(parent,key,ref){
+ const [repo,kind,...parts]=key.split('/');
+ if(!Object.hasOwn(project,repo)||!['blob','tree'].includes(kind)||!parts.length||
+    parts.some(s=>!/^[a-zA-Z0-9][a-zA-Z0-9_.-]*$/.test(s))||!/^[a-f0-9]{40}$/.test(ref))throw Error('source');
+ const a=create(parent,'a',(repo==='s'?'SERI':'ENT')+' · '+parts.join('/'));
+ a.href='https://github.com/MUESdummy/'+project[repo]+'/'+kind+'/'+ref+'/'+parts.join('/');
+ a.dir='ltr';
+ return a;
+}
+function showIndex(data,feed){
+ if(data.schema!==1||data.revision!==feed.revision||!data.index||!Array.isArray(data.recent)||
+    data.recent.length>60||!Object.keys(data.index).length)throw Error('index');
+ const entries=document.createDocumentFragment(),links=document.createDocumentFragment();
+ for(const item of data.recent){
+  if(!Object.hasOwn(actions,item.action))throw Error('action');
+  const line=create(entries,'div','');line.className='event';
+  create(line,'small',actions[item.action]+' · '+stamp(item.at));
+  sourceLink(line,item.key,item.ref);
+ }
+ for(const key of Object.keys(data.index)){
+  if(!/^[a-f0-9]{40}$/.test(data.index[key]))throw Error('hash');
+  sourceLink(links,key,data.pins[key[0]]);
+ }
+ updates.replaceChildren(entries);
+ indexList.replaceChildren(links);
+}
+
 let active=false;
 async function update(){
  if(active)return;
@@ -89,8 +120,16 @@ async function update(){
  try{
   const r=await fetch('seri-tracker-feed.json',{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(13000)});
   if(!r.ok)throw new Error('http');
-  show(await r.json());
- }catch{status.textContent=t('Update unavailable. Open the revision history to check the published files.','تعذّر جلب التحديث. راجع سجلّ الإصدارات للتحقق من الملفات المنشورة.')}
+  const feed=await r.json();
+  const res=await fetch('seri-tracker-sources.json',{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(13000)});
+  if(!res.ok)throw Error('http');
+  const index=await res.json();
+  showIndex(index,feed);
+  show(feed);
+  document.dispatchEvent(new CustomEvent('seri:snapshot',{detail:index}));
+ }catch{
+  document.querySelector('.si-rev').hidden=true;
+  status.textContent=t('Update unavailable. Previously displayed data may be stale. Check the revision history.','تعذّر التحديث. قد تكون البيانات السابقة قديمة. راجع سجلّ الإصدارات.')}
  finally{active=false;refresh.disabled=false;refresh.textContent=t('Refresh','تحديث')}
 }
 refresh.addEventListener('click',update);

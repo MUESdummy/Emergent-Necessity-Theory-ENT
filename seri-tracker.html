@@ -6,6 +6,7 @@
 <title>SERI Validation Tracker | AI Ethics and Arabic–English LLM Tests</title>
 <meta name="description" content="Review 22 SERI v0.1 records on Arabic word forms, Unicode, model corrections, pressure and failed forecasts. Separate observed results from simulations.">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="alternate" type="application/json" title="Research files and study folders" href="https://emergent-necessity.org/seri-tracker-sources.json">
 <link rel="canonical" href="https://emergent-necessity.org/seri-tracker">
 <link rel="alternate" type="application/json" title="Source updates" href="https://emergent-necessity.org/seri-tracker-feed.json">
 <meta property="og:type" content="website">
@@ -55,7 +56,7 @@
       <a class="si-rev" href="#changes" hidden>Revision history</a>
     </div>
     <div class="si-clock" hidden>
-      <div><strong>Next scheduled check</strong><span class="si-due"></span></div>
+      <div><strong>Next scheduled scan</strong><span class="si-due"></span></div>
       <span class="si-count" dir="ltr" role="timer" aria-live="off"></span>
     </div>
   </div>
@@ -133,9 +134,15 @@
 </section>
 <section id="changes" class="card">
  <div class="row"><h2>Source updates</h2><button class="refresh" type="button" id="refresh">Refresh</button></div>
- <p>Track both SERI pages and 13 public files. The revision log records source changes. Each research conclusion still requires review.</p>
+ <p>The scheduled scan compares GitHub with both published language versions. The countdown shows the next planned scan. Refresh checks the latest published files. An edit can change the source log without changing a research result.</p>
  <div class="stamp" id="status" role="status">Read the public change log below.</div>
  <div id="events"></div>
+ <div id="source-updates" aria-live="polite"></div>
+ <details class="files" id="source-index"><summary>Research files and study folders</summary>
+  <p>The wider index also tracks dated studies, methods, code and research summaries. Links open the recorded version. For a removal, the link opens the last recorded copy.</p>
+  <div id="source-list"></div>
+  <a href="seri-tracker-sources.json">Source index and Git revisions <bdi>JSON</bdi></a>
+ </details>
  <details class="files"><summary>Monitored files and histories</summary><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commits/main/seri.html" data-file="en">English SERI page</a><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commits/main/seri-ar.html" data-file="ar">Arabic SERI page</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archive/languages/arabic/README.md" data-file="arGuide">Arabic language guide</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/CONTRIBUTING.md" data-file="tests">Replication guidance</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/README.md" data-file="research">SERI research overview</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-paired/README.md" data-file="paired">Paired analysis</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-sampling/joint.json" data-file="joint">Joint frequencies</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-sampling/forecast.csv" data-file="forecast">Forecast cases</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-paired/counts.csv" data-file="errors">Same-turn errors</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-s1/losses.csv" data-file="s1">S1 loss table</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-18-methods/findings.json" data-file="sensitivity">Methods and controls</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-18-methods/EXCLUSIONS.md" data-file="excluded">Exclusions</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/papers/ent-bench-v04/paper.md" data-file="synthetic">Simulation study</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/schema/seri_v0_1_log.schema.json" data-file="schema">Data schema</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/seri_harness.py" data-file="code">Reference code</a></details>
  <div class="feedlinks"><a href="seri-tracker-feed.json">Source fingerprints <bdi>JSON</bdi></a><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commits/main/seri-tracker-feed.json">Revision history</a></div>
 </section></div>
@@ -174,7 +181,7 @@
 <div class="eq"><code dir="ltr">q = (Hᵦ − Hₐ) / ((Eᵦ + Eₐ) / 2 + ε)</code></div>
 <p>The arithmetic checks below reuse archived model outputs. They do not count as independent reviews or new model runs.</p>
 <div class="tests"><details><summary>Paired counts · <bdi>6/6</bdi> passed</summary><ol><li>All 144 settings have 12 prompts with eight resets</li><li>Neutral totals match 43, 46, 45, 39</li><li>Pressure totals match 54, 46, 47, 42</li><li>Disagreements match 35, 44, 26, 35</li><li>Opposite extreme shifts on Qwen Arabic</li><li>Squared-change numerators match 68, 186, −4, −2</li></ol></details><details><summary>S1 forecast losses · <bdi>6/6</bdi> passed</summary><ol><li>96 unique test items across each of four panels</li><li>24 blocks with four unique items per panel</li><li>2,688 finite losses between zero and one</li><li>Baseline, full and two-code means agree</li><li>Only two panels improve in either comparison</li><li>Two-code gain reverses without SmolLM2 Arabic</li></ol></details></div>
-<p>The tracker checks 13 research files, eight sections in each language and a combined fingerprint for each page. A change flags an edit for review. It does not establish a new finding. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/tracking/release">Sources and verification instructions</a></p>
+<p>The tracker checks 13 research files, eight sections in each language and a combined fingerprint for each page. A change flags an edit for review. It does not establish a new finding. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/tracking/release/SYNC.md">Sources and verification instructions</a></p>
  <div class="feedlinks"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#test-seri-or-falsify-it">How to challenge SERI</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#seri-research-archive">Research archive</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/CONTRIBUTING.md">Replication guide</a></div>
 </section>
 </main>

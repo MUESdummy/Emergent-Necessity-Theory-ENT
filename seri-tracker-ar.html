@@ -6,6 +6,7 @@
 <title>سجلّ التحقّق من SERI | أخلاقيات الذكاء الاصطناعي وتقييم النماذج</title>
 <meta name="description" content="راجع 22 سجلًا بحثيًا لمؤشر SERI v0.1 عن ضبط الكلمات والترميز وتصحيح الإجابات والضغط وإخفاقات التنبؤ. تميّز السجلات بين المشاهدات والمحاكاة.">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="alternate" type="application/json" title="ملفات البحث ومجلدات الدراسات" href="https://emergent-necessity.org/seri-tracker-sources.json">
 <link rel="canonical" href="https://emergent-necessity.org/seri-tracker-ar">
 <link rel="alternate" type="application/json" title="تغييرات المصادر" href="https://emergent-necessity.org/seri-tracker-feed.json">
 <meta property="og:type" content="website">
@@ -55,7 +56,7 @@
       <a class="si-rev" href="#changes" hidden>سجلّ التغييرات</a>
     </div>
     <div class="si-clock" hidden>
-      <div><strong>الفحص المجدول التالي</strong><span class="si-due"></span></div>
+      <div><strong>موعد الفحص التالي</strong><span class="si-due"></span></div>
       <span class="si-count" dir="ltr" role="timer" aria-live="off"></span>
     </div>
   </div>
@@ -133,9 +134,15 @@
 </section>
 <section id="changes" class="card">
  <div class="row"><h2>تغييرات المصادر</h2><button class="refresh" type="button" id="refresh">تحديث</button></div>
- <p>تابع صفحتَي المؤشر و13 ملفًا منشورًا. يرصد السجلّ تغيّر المصادر، وتبقى كلّ نتيجة بحثية خاضعة للمراجعة.</p>
+ <p>يقارن الفحص المجدول بين GitHub والصفحتين المنشورتين بالعربية والإنجليزية. يشير العدّ التنازلي إلى موعد الفحص المقبل. يجلب زر التحديث آخر الملفات المنشورة. وقد يتغيّر سجلّ المصادر من دون أن تتغيّر نتيجة البحث.</p>
  <div class="stamp" id="status" role="status">اطّلع على سجلّ التغييرات المنشور أدناه.</div>
  <div id="events"></div>
+ <div id="source-updates" aria-live="polite"></div>
+ <details class="files" id="source-index"><summary>ملفات البحث ومجلدات الدراسات</summary>
+  <p>يتابع الفهرس الأوسع أيضًا الدراسات المؤرخة والمناهج والبرمجيات وملخّصات البحوث. تفتح الروابط النسخة المرصودة، وعند حذف ملف يفتح الرابط آخر نسخة مسجّلة منه.</p>
+  <div id="source-list"></div>
+  <a href="seri-tracker-sources.json">فهرس المصادر وإصدارات Git <bdi>JSON</bdi></a>
+ </details>
  <details class="files"><summary>الملفات المتابَعة وسجلّاتها</summary><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commits/main/seri.html" data-file="en">صفحة المؤشر الإنجليزية</a><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commits/main/seri-ar.html" data-file="ar">صفحة المؤشر العربية</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archive/languages/arabic/README.md" data-file="arGuide">دليل فهم العربية</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/CONTRIBUTING.md" data-file="tests">دليل إعادة الاختبار</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/README.md" data-file="research">نبذة عن أبحاث المؤشر</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-paired/README.md" data-file="paired">تحليل الأزواج</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-sampling/joint.json" data-file="joint">التكرارات المشتركة</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-sampling/forecast.csv" data-file="forecast">حالات التنبؤ</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-paired/counts.csv" data-file="errors">أخطاء الجولة نفسها</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-19-s1/losses.csv" data-file="s1">جدول خسائر S1</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-18-methods/findings.json" data-file="sensitivity">المنهج والضوابط</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/archives/2026-12-18-methods/EXCLUSIONS.md" data-file="excluded">الاستبعادات</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/papers/ent-bench-v04/paper.md" data-file="synthetic">دراسة المحاكاة</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/schema/seri_v0_1_log.schema.json" data-file="schema">مخطط البيانات</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commits/main/seri_harness.py" data-file="code">الشيفرة المرجعية</a></details>
  <div class="feedlinks"><a href="seri-tracker-feed.json">بصمات المصادر <bdi>JSON</bdi></a><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/commits/main/seri-tracker-feed.json">سجلّ الإصدارات</a></div>
 </section></div>
@@ -174,7 +181,7 @@
 <div class="eq"><code dir="ltr">q = (Hᵦ − Hₐ) / ((Eᵦ + Eₐ) / 2 + ε)</code></div>
 <p>تعيد الفحوص الحسابية أدناه استخدام مخرجات مؤرشفة. لا تُحتسب مراجعاتٍ مستقلة ولا تجارب جديدة للنماذج.</p>
 <div class="tests"><details><summary>الأعداد المقترنة · <bdi>6/6</bdi> اجتازت الفحص</summary><ol><li>في كل إعداد من الـ144 اثنا عشر سؤالًا وثماني إعادات</li><li>تطابق مجاميع الحياد 43، 46، 45، 39</li><li>تطابق مجاميع الضغط 54، 46، 47، 42</li><li>تطابق أعداد الاختلاف 35، 44، 26، 35</li><li>التغيّران المتعاكسان في Qwen بالعربية</li><li>تطابق بسط التغيّر التربيعي 68، 186، ‎−4، ‎−2</li></ol></details><details><summary>خسائر التنبؤ في S1 · <bdi>6/6</bdi> اجتازت الفحص</summary><ol><li>96 مفردة اختبار مختلفة لكل من المجموعات الأربع</li><li>24 كتلة تضمّ كلّ منها أربع مفردات لكل مجموعة</li><li>2688 قيمة خسارة بين الصفر والواحد</li><li>تطابق متوسطات الأساس والمفردات الكاملة والرمزين</li><li>تحسّن مجموعتين فقط في كلتا المقارنتين</li><li>انعكاس التحسّن بعد استبعاد SmolLM2 بالعربية</li></ol></details></div>
-<p>يتتبّع السجل ١٣ ملفًا بحثيًا وثمانية أقسام في كل لغة وبصمةً إجمالية لكل صفحة. يشير التغيّر إلى تعديل في المصدر، وتحتاج دلالته العلمية إلى مراجعة. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/tracking/release">مصادر السجل وطريقة التحقّق</a></p>
+<p>يتتبّع السجل ١٣ ملفًا بحثيًا وثمانية أقسام في كل لغة وبصمةً إجمالية لكل صفحة. يشير التغيّر إلى تعديل في المصدر، وتحتاج دلالته العلمية إلى مراجعة. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/tracking/release/SYNC.md">مصادر السجل وطريقة التحقّق</a></p>
  <div class="feedlinks"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#test-seri-or-falsify-it">كيف نختبر ادّعاءات المؤشر؟</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics#seri-research-archive">أرشيف البحث</a><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/CONTRIBUTING.md">دليل إعادة الاختبار</a></div>
 </section>
 </main>
