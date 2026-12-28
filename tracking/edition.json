@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-28-automatic-sync",
+  "edition": "2026-12-28-sync-time-compatibility",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -114,18 +114,19 @@
     "tracking/release/edition-2026-12-28-before-guide-restoration.json": "1e5c24496d2840120f43528bdc21e8b385078af8f7cf4549f8faaa4dbde73253",
     "tracking/release/edition-2026-12-28-before-archive-links.json": "2418348c891c52c7a030afc0a37cdb20c7267f83f66949dd093246fdaeb5d8a6",
     "tracking/release/edition-2026-12-28-before-automatic-sync.json": "18b9307fed20f1e0bf85d9c17436007941734fb90016bf8f913b371f527c830d",
-    "tracking/release/sync_tracker.py": "6fd8fc0d8a789658129a699751e8772ac9a56e2632a452d774869668b6c40c78",
+    "tracking/release/sync_tracker.py": "2fd74a0b9fff0de61ff1134aa249ad699ef9a355efb476f73d2c807191b095fa",
     "tracking/release/test_sync_tracker.py": "5c9694fa101cdde6ed1bc43f5eaf519264dfbd368d4f2af93d3bd3206722db17",
-    "tracking/release/SYNC.md": "a1be583958ce68cee9cd7cdca209412dea2712c2779da27889e50d996a1e6db5"
+    "tracking/release/SYNC.md": "a1be583958ce68cee9cd7cdca209412dea2712c2779da27889e50d996a1e6db5",
+    "tracking/release/edition-2026-12-28-before-time-compatibility.json": "f711ffb29635fb1bf917f5b37f7be2dad0321374f8e460fda5be89d017331589"
   },
   "wiki_commit": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-automatic-sync.json",
-    "sha256": "18b9307fed20f1e0bf85d9c17436007941734fb90016bf8f913b371f527c830d",
-    "source_revision": "b1a6bc4541146df3386c0a5cbe726a59d620d414"
+    "path": "tracking/release/edition-2026-12-28-before-time-compatibility.json",
+    "sha256": "f711ffb29635fb1bf917f5b37f7be2dad0321374f8e460fda5be89d017331589",
+    "source_revision": "abd7c0430123cd79d38173b6365aea7a19763eb5"
   },
   "wiki_parent": "64e72f4397d5e83478ca4c26e8e3ba090c577b2a",
   "wiki_tree": "b6ea912dcdfbcb03beec17d97a6592d14ca0835e",

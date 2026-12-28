@@ -75,7 +75,7 @@ def oid(x):
 
 
 def instant(s):
-    dt = datetime.fromisoformat(s)
+    dt = datetime.fromisoformat(s.replace('Z', '+00:00'))
     require(dt.tzinfo and dt.isoformat(timespec='milliseconds').replace('+00:00','Z') == s and
             s.endswith('Z') and dt <= datetime.now(timezone.utc), 'invalid observation time')
     return dt
