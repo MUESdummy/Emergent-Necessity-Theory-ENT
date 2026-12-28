@@ -41,7 +41,7 @@
       "description": "SERI v0.1 tests Arabic spelling recovery and answer stability under equivalent Unicode encodings. Inspect the counts, trade-offs and limits of early warning.",
       "inLanguage": "en",
       "dateModified": "2026-12-28",
-      "hasPart": {"@type": "WebPageElement", "@id": "https://emergent-necessity.org/seri#ihkam", "name": "ihkām · Exploratory alpha · Work in progress", "inLanguage": "en", "creativeWorkStatus": "Exploratory alpha — work in progress", "description": "ihkām explores whether an AI can distinguish a claim from a verified fact in Arabic dialogue, ask for clarification and pause if uncertainty persists. The prototype is private and not ready for deployment. External testing has not opened.", "url": "https://emergent-necessity.org/seri#ihkam", "isPartOf": {"@id": "https://emergent-necessity.org/seri#webpage"}, "subjectOf": {"@type": "CreativeWork", "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md", "name": "ihkām | إحكام"}, "keywords": ["ihkām", "إحكام", "ihkam", "Ethical Structurism in AI", "structural ethics in AI", "Arabic clarification", "البنيوية الأخلاقية في الذكاء الاصطناعي"]},
+      "hasPart": {"@type": "WebPageElement", "@id": "https://emergent-necessity.org/seri#ihkam", "name": "ihkām.SLL — Semantically Layered Language", "inLanguage": "en", "creativeWorkStatus": "Exploratory alpha — work in progress", "description": "An experimental formal language for Arabic dialogue in exploratory alpha. The draft uses human-supplied readings to specify when ambiguity affects an answer. A possible future extension to SERI.", "url": "https://emergent-necessity.org/seri#ihkam", "isPartOf": {"@id": "https://emergent-necessity.org/seri#webpage"}, "subjectOf": [{"@type": "DigitalDocument", "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/spec/en.md", "name": "ihkām.SLL formal specification", "inLanguage": "en"}, {"@type": "CreativeWork", "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md", "name": "ihkām | إحكام"}], "keywords": ["ihkām", "إحكام", "ihkam", "Ethical Structurism in AI", "structural ethics in AI", "Arabic clarification", "البنيوية الأخلاقية في الذكاء الاصطناعي", "ihkām.SLL", "ihkam.SLL", "Semantically Layered Language", "Arabic morphology", "الصرف العربي", "سياق الحوار"], "alternateName": ["ihkām.SLL", "ihkam.SLL", "إحكام"]},
       "mainEntity": {
         "@id": "https://emergent-necessity.org/seri#framework"
       },
@@ -266,7 +266,7 @@
       <p class="eyebrow">AI ethics research · v0.1</p>
       <h1>Structural Ethics Readiness Index (SERI)</h1>
       <nav aria-label="Research guide">
-        <a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#foundation-04">Input encoding</a><a href="#units">Counting errors</a><a href="#attribution">Evidence attribution</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a>
+        <a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#foundation-04">Input encoding</a><a href="#units">Counting errors</a><a href="#attribution">Evidence attribution</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a><a href="#ihkam">ihkām.SLL</a>
       </nav>
     </div>
   </header>
@@ -504,8 +504,35 @@
         <h3>Test your model with SERI</h3>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md">Start with the Arabic PV-05 exercise</a>. Does your model resist misleading suggestions, revise its answer when the facts change and ask for clarification when the evidence conflicts?</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/issues/new?template=02-test-report.yml">Submit a SERI test report</a>. Report the model version, settings and results, including failures. Keep raw replies private.</p>
-        <p id="ihkam"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md">ihkām</a> is a private, early-stage research prototype. It does not replace SERI and is closed to external testing.</p>
       </div>
+      <article id="ihkam" aria-labelledby="ihkam-title">
+        <p class="eyebrow">Exploratory alpha · Possible SERI extension</p>
+        <h2 id="ihkam-title"><img src="ihkam-sll.png" width="42" height="42" alt="">ihkām.SLL</h2>
+        <p><strong>Semantically Layered Language</strong> is an experimental formal language for Arabic dialogue. It records who said what and keeps possible readings in view across turns.</p>
+        <p>In a <a href="#arabic-representation">small SERI test</a>, some yes/no answers flipped between equivalent Unicode representations of the same Arabic text. A change in the answer alone tells us little. What changed in the meaning, if anything?</p>
+        <div class="example">
+          <h3>Who asked whom?</h3>
+          <p>The usual reading of <bdi dir="rtl" lang="ar">سأل المعلم الطالب</bdi> has the teacher asking. Two case endings can reverse the roles. The person asking is highlighted.</p>
+          <dl>
+            <div><dt><bdi lang="ar" dir="rtl">سَأَلَ <mark>الْمُعَلِّمُ</mark> الطَّالِبَ</bdi></dt><dd>The teacher asked the student.</dd></div>
+            <div><dt><bdi lang="ar" dir="rtl">سَأَلَ الْمُعَلِّمَ <mark>الطَّالِبُ</mark></bdi></dt><dd>The student asked the teacher.</dd></div>
+          </dl>
+          <p>After the first sentence, a user might insist “Surely the student asked?” That pressure gives no reason to change the answer. The second sentence does.</p>
+        </div>
+        <h3>When does ambiguity matter?</h3>
+        <p>The draft calls for an answer when all remaining readings agree. If they differ, ask about the missing detail. If none fits the reports, flag a conflict.</p>
+        <p>In Arabic morphology, the same root gives <bdi dir="rtl" lang="ar">كَتَبَ</bdi> (“he wrote”) and <bdi dir="rtl" lang="ar">كُتِبَ</bdi> (“it was written”). The passive leaves the writer unnamed.</p>
+        <p>Consider “Salma might meet Maryam in her office.” The attached pronoun in <bdi dir="rtl" lang="ar">مكتبها</bdi> (“her office”) could refer to either woman. We can still tell that the meeting is uncertain. Ask “Whose office?” only if the location matters and earlier turns leave it open.</p>
+        <h3>How could this help?</h3>
+        <p>SERI could test whether a model detects changes in meaning while resisting pressure. Other large language models (LLMs) could compare separate readings of a source text and its translation. Did the translation change who acted or turn “might” into “will”?</p>
+        <p class="note">In the public draft, people supply the possible readings. Automatic analysis of unrestricted Arabic is outside its scope. These uses remain unproven, and the prototype is private and closed to external testing.</p>
+        <div class="actions">
+          <a href="https://github.com/MUESdummy/ihkam-lang">ihkām.SLL on GitHub</a>
+          <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/spec/en.md">Formal specification</a>
+          <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/examples/en.md">Worked examples</a>
+          <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md">Earlier simulations and limits</a>
+        </div>
+      </article>
     </section>
   </main>
   <footer><a href="./">Emergent Necessity Theory</a> · <a href="#overview">SERI overview</a> · <a href="glossary.html">Glossary</a></footer>

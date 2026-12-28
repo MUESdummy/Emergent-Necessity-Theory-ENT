@@ -121,3 +121,25 @@ html[lang="ar"] main { font-size: 1.15rem; }
   .priority .eyebrow { font-size: .72rem; letter-spacing: .05em; }
   .priority h2 { font-size: 1.42rem; }
 }
+
+/* The bilingual ihkām.SLL example in the SERI guides. */
+.guide #sources > article#ihkam {
+  border-block-start: 1px solid var(--rule);
+  margin-block-start: 2.35rem;
+  padding-block-start: 1.8rem;
+}
+#ihkam-title { display: flex; align-items: center; }
+#ihkam-title img { flex: none; margin-inline-end: .5em; }
+#ihkam .example h3 { margin-block-start: 0; }
+#ihkam dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  padding: .65rem 0;
+  border-block-start: 1px solid #bedad7;
+}
+#ihkam dl > div:last-child { border-block-end: 1px solid #bedad7; }
+#ihkam dt { margin: 0; font-size: 1.32rem; line-height: 1.85; }
+#ihkam dd { flex: 1 1 17rem; }
+@media (min-width: 40rem) { #ihkam dt { margin-inline-end: 1.5rem; } }
+#ihkam mark { color: var(--navy); background: #afe7db; border-radius: .18em; }

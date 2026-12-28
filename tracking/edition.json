@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-28-seri-tester-guide",
+  "edition": "2026-12-28-seri-ihkam-sll",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -11,7 +11,7 @@
   "operational_tables_at_review": 5,
   "scope": "Counts and names matched during the review. No row data captured or compared. ENT refers only to the SERI collector.",
   "files": {
-    "seri-ar.html": "aca612ff5e79723ff5a8a81d2385dd1482a0d3beab677adc55827f9c82db24ef",
+    "seri-ar.html": "d27ed0489ae0ad3298b4ccf649e4e00a7f3c95179ca8383d1292a61f865336ae",
     "seri-tracker-ar.html": "53eaff7d11abd163511ff1b0b3b1d44ade4f3202e1478d309f3d09990f4b2d06",
     "seri-tracker-pairs.json": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "seri-tracker-records.json": "0a8a195947e695e3e32a9b2d375dd7c5f53a2c9f1b2bb39415383a178a6ce086",
@@ -20,7 +20,7 @@
     "seri-tracker.js": "2c8dd7a9e432817a541e0502ea8da644de4363a881b0ef0dfe5d5fda235cf5fa",
     "seri-window.css": "a3ab3338f6e7f4259d44133e4b400770fb9db7ecc13e7272b0cfac398138b2ff",
     "seri-window.js": "b203d33e3ee7f142bff97d6e06c6e6bc251650f2b62e3fb69438c01fc5123146",
-    "seri.html": "6c5e4aa0e060cd2b6abf8fa24c3da04990ca972020f75ca989bae5c607dc7c48",
+    "seri.html": "3d7fd0d8595394a1ce618a377a0e3b48365329cdc9459bc0cca20239051096ad",
     "tracking/formal/Boundary.lean": "d174fb21b13951f691f49bc6e394f1325779219f0541a519182b5cd6994eee2c",
     "tracking/meaning/meaning.json": "5dd9b3380c5f549061f1efe209e512c3474547c3316ba117902ca2e624fdc4ca",
     "tracking/release/edition-2026-12-24-before-first-errors.json": "644c0b5b38e1fe6b0dcad8ea8312fa7feec161ce8dc4628c61d5c4bddfc381ff",
@@ -121,16 +121,19 @@
     "tracking/release/edition-2026-12-28-before-ihkam-notice.json": "0646264f6aedc4cea1a602689889abc162c5f2399e2c3ce56c6b8f5b4d7c74f0",
     "languages.js": "e5b8646c5fcaddd3f9d41ae91c3710f1bfacba0cf20c552b7c09931af1f61ea4",
     "tracking/release/edition-2026-12-28-before-seri-routing.json": "0dbe0ee73268c683f252f11cf690d68b896a849f056c03fc908e263bcfa07f92",
-    "tracking/release/edition-2026-12-28-before-seri-tester-guide.json": "7921fa81f9097d255c1e4706e8aa52638b5e79800b7000642f219bc4eef72343"
+    "tracking/release/edition-2026-12-28-before-seri-tester-guide.json": "7921fa81f9097d255c1e4706e8aa52638b5e79800b7000642f219bc4eef72343",
+    "tracking/release/edition-2026-12-28-before-ihkam-sll.json": "d1f189a51c3e1ff75a445100f37aab13f37d43e2ccdffa33278cd8e7e9e44ad4",
+    "ent-research.css": "7907abbfd4fefdfe0ad442cdd0e416859bf49c52beda1551eb1b12313339a351",
+    "ihkam-sll.png": "4320b4b23bc0be163b67a3f5ce6630efd021f6d83fcf73c454774bda2b3ddc80"
   },
   "wiki_commit": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-seri-tester-guide.json",
-    "sha256": "7921fa81f9097d255c1e4706e8aa52638b5e79800b7000642f219bc4eef72343",
-    "source_revision": "d416b1c150caa51f0b7378b08d5f360c4628c2b2"
+    "path": "tracking/release/edition-2026-12-28-before-ihkam-sll.json",
+    "sha256": "d1f189a51c3e1ff75a445100f37aab13f37d43e2ccdffa33278cd8e7e9e44ad4",
+    "source_revision": "298f3dab1292d03e38dc617d3f4bc4972886e7a5"
   },
   "wiki_parent": "64e72f4397d5e83478ca4c26e8e3ba090c577b2a",
   "wiki_tree": "b6ea912dcdfbcb03beec17d97a6592d14ca0835e",
@@ -253,7 +256,12 @@
     "public_testing_target": "SERI / PV-05",
     "status_url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/status.json",
     "evidence_register_changed": false,
-    "seri_scoring_changed": false
+    "seri_scoring_changed": false,
+    "name": "ihkām.SLL",
+    "public_draft": "https://github.com/MUESdummy/ihkam-lang",
+    "public_draft_commit": "57eae54d8219453c61665a0168291dcaf27b5839",
+    "guide_anchor": "#ihkam",
+    "proposed_extension": true
   },
   "seri_routing": {
     "english": "/seri",
