@@ -162,9 +162,9 @@
   "current_register": {
     "records": 22,
     "separate_scripts_per_extension": 50000,
-    "feed_revision": 23,
-    "feed_sha256": "c5d9388befa30a15646f7d123ed3b8867da6e27ab9b296990415af24fba3e86e",
-    "sources_sha256": "6718958811cea7ef28732bae58dba8fb09889dd6748ba616838d9ed06442cc29"
+    "feed_revision": 24,
+    "feed_sha256": "ce3e028e0620c20dbfb727cc5e7cf9b64c74a6fd901cf097596d73cf1e6384f4",
+    "sources_sha256": "6337f0b000a41fc06524c34c7863decc8933e3c117e2f94ae31dabdad1d00941"
   },
   "historical_wiki_note": "Older wiki and study commits identify their original releases. See wiki_publication for the current edition.",
   "wiki_publication": {
