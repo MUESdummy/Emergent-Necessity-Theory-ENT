@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-28-ihkam-notice",
+  "edition": "2026-12-28-seri-routing",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -30,8 +30,8 @@
     "docs/wiki/first-errors-nav.patch": "36d49909cd6e5ae08f6cc5ed6798a8283f7b572739ddb8880c276b8dfc66d388",
     "tracking/release/edition-2026-12-24-before-chart-guide.json": "89b57146dc75dcc5a02d36cd43bebc7afff64ee2ac419d02e8d220ad934033cc",
     "README.md": "228ea52e9ca0d02617868c0c988cae83a6885b63c06a9bc75f5ec3bf9d1692a1",
-    "ar.html": "f255e7dc02fbbf238931b7f0b136f8d38ee80dc61cd5c8af55592462484cd9d6",
-    "index.html": "e338f66a6e63c41dc38c3923a05beb0a4bad0c49f8b3e245925d328d38199b4e",
+    "ar.html": "fbf9d073f5419a4f1a0eb291d3fe0dc30e071e33c27205da4c8dda15be1034cd",
+    "index.html": "9fa92737fd0beb9152f018afae2bf46307073e56da472ad93143cfe14f6c987a",
     "llms.txt": "3d6ffaca97164ee6a1fe49231da543dfc6a31b9db86a66569beebeea41ffc8f2",
     "sitemap.xml": "4715b82c1ce4270c59c03d3f394385973756d096335f1f0d5b09e742e497243c",
     "tracking/release/edition-2026-12-26-before-website-attribution.json": "a4767ca06e940ea62b1d3f558a06a26400f0d6acc651d9c5d3b8eacf24875852",
@@ -118,16 +118,18 @@
     "tracking/release/test_sync_tracker.py": "5c9694fa101cdde6ed1bc43f5eaf519264dfbd368d4f2af93d3bd3206722db17",
     "tracking/release/SYNC.md": "a1be583958ce68cee9cd7cdca209412dea2712c2779da27889e50d996a1e6db5",
     "tracking/release/edition-2026-12-28-before-time-compatibility.json": "f711ffb29635fb1bf917f5b37f7be2dad0321374f8e460fda5be89d017331589",
-    "tracking/release/edition-2026-12-28-before-ihkam-notice.json": "0646264f6aedc4cea1a602689889abc162c5f2399e2c3ce56c6b8f5b4d7c74f0"
+    "tracking/release/edition-2026-12-28-before-ihkam-notice.json": "0646264f6aedc4cea1a602689889abc162c5f2399e2c3ce56c6b8f5b4d7c74f0",
+    "languages.js": "e5b8646c5fcaddd3f9d41ae91c3710f1bfacba0cf20c552b7c09931af1f61ea4",
+    "tracking/release/edition-2026-12-28-before-seri-routing.json": "0dbe0ee73268c683f252f11cf690d68b896a849f056c03fc908e263bcfa07f92"
   },
   "wiki_commit": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-28-before-ihkam-notice.json",
-    "sha256": "0646264f6aedc4cea1a602689889abc162c5f2399e2c3ce56c6b8f5b4d7c74f0",
-    "source_revision": "886b6c8001fcf56bf243d70236ce5768335a93f5"
+    "path": "tracking/release/edition-2026-12-28-before-seri-routing.json",
+    "sha256": "0dbe0ee73268c683f252f11cf690d68b896a849f056c03fc908e263bcfa07f92",
+    "source_revision": "97a9c84e82ee01d49dc354551c00204ef6374cd4"
   },
   "wiki_parent": "64e72f4397d5e83478ca4c26e8e3ba090c577b2a",
   "wiki_tree": "b6ea912dcdfbcb03beec17d97a6592d14ca0835e",
@@ -251,5 +253,10 @@
     "status_url": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/extensions/ihkam/status.json",
     "evidence_register_changed": false,
     "seri_scoring_changed": false
+  },
+  "seri_routing": {
+    "english": "/seri",
+    "arabic": "/seri-ar",
+    "scope": "Home menus link to the full guides. With JavaScript, the exact #seri homepage shortcut also opens the corresponding guide. The summary and glossary anchors remain available."
   }
 }
