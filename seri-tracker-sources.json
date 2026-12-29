@@ -3,7 +3,7 @@
   "revision": 25,
   "pins": {
     "s": "956e49dd816ea1d7d502bf461c8a75a98d285b9a",
-    "e": "8b52064cf7ce3f2cbcd14a50f88b7b87be5dc8e2",
+    "e": "478a4325e9f95ec597ad029160c580a27eee15b7",
     "i": "80867caa2d853d1650d13b4cce4f89bd61219227"
   },
   "index": {
@@ -19,10 +19,11 @@
     "e/blob/seri-foundation-04-ar.html": "ba77958e83023624877e6b2832709349e9aa8e36",
     "e/blob/seri-foundation-04.html": "4d02b9e152c22bf0ef626968e3b4802b5cdaaa07",
     "e/blob/seri-foundation-04.json": "5223dafdd2e7b831446e80e7be2a33590f706ed8",
-    "e/blob/seri-tracker-ar.html": "8ff7d0ba929df70e22ec76ee3f8ef4541f0f17a0",
+    "e/blob/seri-reader-13.json": "b6148529c379a846f1ed8d60ac5746de3e1892dc",
+    "e/blob/seri-tracker-ar.html": "d2b192ca4bfd5b615c4e577d949b5eb63edb6bbc",
     "e/blob/seri-tracker-pairs.json": "5be1f7d66b71a2542362a420ed52150f56601be3",
     "e/blob/seri-tracker-records.json": "d768097a8100d3d156fbe5cac86a181c223750ac",
-    "e/blob/seri-tracker.html": "fa50be2b462b72960ef72030d7f974fd258f65bb",
+    "e/blob/seri-tracker.html": "7ec88c4ebe7cebdfc1b1377cb6ac6d5307ab967e",
     "e/blob/seri.html": "7803dc57907b7d19acaaf137d874353b10bcad2f",
     "i/blob/.github/workflows/publication.yml": "f1a4c65049a684332f7456517e1e8532e1cc988c",
     "i/blob/CITATION.cff": "50168aa54bb3253eee0c9f590601370f0a0a62ec",
@@ -79,6 +80,24 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "e/blob/seri-reader-13.json",
+      "ref": "478a4325e9f95ec597ad029160c580a27eee15b7",
+      "action": "added",
+      "at": "2026-12-29T23:17:20.496Z"
+    },
+    {
+      "key": "e/blob/seri-tracker-ar.html",
+      "ref": "478a4325e9f95ec597ad029160c580a27eee15b7",
+      "action": "modified",
+      "at": "2026-12-29T23:17:20.496Z"
+    },
+    {
+      "key": "e/blob/seri-tracker.html",
+      "ref": "478a4325e9f95ec597ad029160c580a27eee15b7",
+      "action": "modified",
+      "at": "2026-12-29T23:17:20.496Z"
+    },
     {
       "key": "i/blob/CITATION.cff",
       "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
