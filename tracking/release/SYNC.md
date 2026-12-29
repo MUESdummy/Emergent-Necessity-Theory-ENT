@@ -12,6 +12,8 @@ The 31 fingerprints represent 13 [specified research files](../../seri-tracker-r
 
 The index covers the public SERI status documents, study index, dated study directories, language materials, extensions, paper and release folders, test code, schemas and selected ENT pages and SERI wiki mirrors. The exact selection is in [the builder](sync_tracker.py). A directory ID changes even if only a nested file changes. Coverage is limited to the named repositories' main branches and selected paths. External release assets, unmerged work, protected material and edits reverted between checks are outside this comparison. The paired charts use the study version named in the register. New source changes do not replace historical observations. Conclusions and additions to the reviewed register require a separate evidence review.
 
+The [public ihkām.SLL draft](https://github.com/MUESdummy/ihkam-lang) has a separate source pin. Its first snapshot records a baseline without assigning publication dates to existing documents. Later comparisons cover the English and Arabic introductions, citation and discovery files, checksums, specification, examples, schema, visual identity, reference materials, review folder, metadata and publication checks. Only approved Git object IDs enter the index. One edit can change both a file and a parent directory. These entries describe source changes and give no additional evidence for a SERI score or linguistic claim. If a required draft source disappears, the check stops for review.
+
 ## قراءة السجل
 
 تبدأ مواعيد الفحص في الرياض عند 00:30 و06:30 و12:30 و18:30. قد يتأخر التنفيذ. يعرض العدّ التنازلي الموعد التالي. ويشير وقت التغيير إلى آخر اختلاف مرصود في المصادر المتابَعة. إذا نجح الفحص ولم يظهر اختلاف، يبقى رقم المراجعة ووقتها كما هما. يمكن التحقق من التنفيذ في سجلّ التشغيل.
@@ -19,6 +21,8 @@ The index covers the public SERI status documents, study index, dated study dire
 تقرأ الصفحتان البيانات المنشورة نفسها. تتحقق الصفحة الظاهرة من التحديث كل 15 دقيقة وعند العودة إليها. عند تعذّر التحديث أو اختلاف الإصدارات يظهر تنبيه. يتابع السجل 13 ملفًا وثمانية أقسام في كل لغة وبصمة إجمالية لكل صفحة. ويتابع الفهرس الأوسع ملفات ومجلدات إضافية تشمل الدراسات المؤرخة وأدوات الاختبار والوثائق. تفتح الروابط النسخة المرصودة، أو آخر نسخة مسجّلة عند الحذف. قد يتغيّر الفهرس من دون تغيّر رقم مراجعة البصمات. لا يشمل الفحص المواد المحمية أو الفروع الأخرى أو التعديلات التي تراجع عنها أصحابها بين فحصين.
 
 تبقى بيانات الرسم البياني مرتبطة بنسخة الدراسة المحدّدة. ظهور تعديل في المصدر لا يكفي لإثبات نتيجة علمية. يظلّ إدراج النتائج في السجل البحثي خاضعًا لمراجعة الأدلة.
+
+يسجّل الفهرس نسخة مستقلة من [مسوّدة إحكام العامة](https://github.com/MUESdummy/ihkam-lang). يشكّل الرصد الأول خط أساس من دون افتراض تاريخ نشر الوثائق الموجودة. تشمل المقارنات اللاحقة التعريفين العربي والإنجليزي وملفات الاستشهاد والفهرسة وبصمات التحقّق والمواصفة والأمثلة والمخطط والهوية البصرية والمراجع ومجلّد المراجعة والبيانات الوصفية وفحوص النشر. يقتصر الرصد على معرّفات Git للمسارات المحدّدة. قد يغيّر تعديل واحد معرّف الملف ومعرّف المجلّد الذي يحتويه. لا تضيف هذه التغييرات دليلاً على درجة للمؤشر أو على صحّة ادّعاء لغوي. يتوقف الفحص للمراجعة إذا غاب مصدر إلزامي من المسوّدة.
 
 ## Reproduce or diagnose
 
@@ -29,6 +33,18 @@ python3 -IB tracking/release/sync_tracker.py
 python3 -IB tracking/release/test_sync_tracker.py
 ```
 
-The public verifier expects the latest deployment to match GitHub. A pending change, a stale deployment, a denied source read or a moving branch causes a failed check. The script has no GitHub write access. Only the linked task can initiate scheduled collection. Publication requires independent agreement on the public report, a matching base revision and a second read of both branch heads. The only automatic publication paths are the two public JSON files for changes and sources, and the corresponding digests in [tracking metadata](../edition.json). The reviewed register, historical source files and model settings are outside the writer.
+The public verifier expects the latest deployment to match GitHub. A pending change, a stale deployment, a denied source read or a moving branch causes a failed check. The script has no GitHub write access. Only the linked task can initiate scheduled collection. Publication requires independent agreement on the public report, a matching base revision and a second read of all three branch heads. The only automatic publication paths are the two public JSON files for changes and sources, and the corresponding digests and revision in [tracking metadata](../edition.json). The reviewed register, historical source files and model settings are outside the writer.
 
-If direct GitHub reads fail, the builder accepts a local folder with pins.json mapping s and e to SERI and ENT commit IDs, s.json and e.json mapping the allowed Git paths to type, mode and sha at those commits, and the corresponding input blobs under s/ and e/. Use the GitHub connector for fresh objects at the pinned revisions. Supply the folder with --cache and recheck both heads independently. Never place credentials, restricted records or private logs in that folder or in this repository.
+If direct GitHub reads fail, use the GitHub connector to confirm that all three repositories are public and obtain fresh, complete trees for the pinned main commits. In a local folder, map the following keys to commit IDs in `pins.json`. Each tree file maps eligible paths to `type`, `mode` and `sha` at that commit.
+
+| Key | Public repository | Tree file | Required file contents |
+| --- | --- | --- | --- |
+| `s` | `MUESdummy/SERI-ENT-Structural-Ethics` | `s.json` | The 13 files in `WATCH` under `s/` |
+| `e` | `MUESdummy/Emergent-Necessity-Theory-ENT` | `e.json` | The public inputs listed in `run` and tracking metadata under `e/` |
+| `i` | `MUESdummy/ihkam-lang` | `i.json` | None. Supply only the selected file and directory IDs. |
+
+Supply the folder with `--cache` and recheck all three heads independently. This option still checks the live website. Never place credentials, restricted records or private logs in that folder or in this repository.
+
+## إعادة الفحص
+
+يفحص الأمر الأول أعلاه توافق الموقع المنشور مع المستودعات الثلاثة، ويشغّل الثاني اختبارات محلية. عند تعذّر القراءة المباشرة من GitHub، تحقّق أولاً من أنّ المستودعات الثلاثة عامة. استخدم الجدول لإعداد مجلّد محلي للخيار `--cache`. يتطلب فحص مسوّدة إحكام معرّفات الملفات والمجلّدات المحدّدة فقط. يبقى فحص الموقع المباشر إلزاميًا. أعد التحقّق من أحدث نسخة من الفرع الرئيسي في كل مستودع قبل النشر. لا تحفظ بيانات الدخول أو السجلات الخاصة في هذا المجلّد أو في المستودع. تقتصر التحديثات الآلية على ملفّي التغييرات والمصادر ورقم المراجعة والبصمتين في بيانات التتبّع.

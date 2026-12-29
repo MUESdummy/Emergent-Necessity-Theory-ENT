@@ -14,6 +14,8 @@ import time
 
 S = 'MUESdummy/SERI-ENT-Structural-Ethics'
 E = 'MUESdummy/Emergent-Necessity-Theory-ENT'
+I = 'MUESdummy/ihkam-lang'
+REPOS = {'s':S, 'e':E, 'i':I}
 WEB = 'https://emergent-necessity.org/'
 FEED = 'seri-tracker-feed.json'
 SOURCES = 'seri-tracker-sources.json'
@@ -40,6 +42,10 @@ WATCH = {
 ROOTS = {'CONTRIBUTING.md','README.md','CITATION.cff','REPRODUCE.md','RESEARCH_STATUS.md',
          'TRACKING.md','codemeta.json','llms.txt','requirements.txt','seri_harness.py','archives/README.md'}
 GROUPS = {'archive/languages','extensions','papers','release','schema','scripts','examples','tests'}
+DRAFT_FILES = {'README.md','README.ar.md','CITATION.cff','CONTRIBUTING.md','llms.txt',
+               'metadata.jsonld','SHA256SUMS','reference/metadata.jsonld','reference/integrity.json',
+               'reference/SHA256SUMS','tools/verify_publication.py','.github/workflows/publication.yml'}
+DRAFT_GROUPS = {'spec','reference','reference/review','schema','examples','brand'}
 KEYS = set(WATCH) | {'en','ar'} | {lang+'.'+x for lang in ('en','ar') for x in SECTIONS}
 
 
@@ -137,53 +143,62 @@ def selected(repo, path, kind):
     if repo=='s':
         if kind=='tree':
             return path in GROUPS or bool(re.fullmatch(r'archives/20\d\d-\d\d-\d\d-[a-z][a-z0-9-]{0,85}',path))
-        return path in ROOTS
-    return kind=='blob' and (path in (REG, PAIRS, *PAGES, 'seri-foundation-04.json',
+        return kind=='blob' and path in ROOTS
+    if repo=='i':
+        return (kind=='tree' and path in DRAFT_GROUPS) or (kind=='blob' and path in DRAFT_FILES)
+    return repo=='e' and kind=='blob' and (path in (REG, PAIRS, *PAGES, 'seri-foundation-04.json',
         'seri-foundation-04.html','seri-foundation-04-ar.html','llms.txt') or
         bool(re.fullmatch(r'docs/wiki/SERI-[A-Za-z0-9-]+\.md',path)))
 
 
-def inventory(tree_s, tree_e):
+def inventory(tree_s, tree_e, tree_i):
     index = {}
-    for repo, tree in (('s',tree_s),('e',tree_e)):
+    for repo, tree in (('s',tree_s),('e',tree_e),('i',tree_i)):
         for p,item in tree.items():
             kind = item['type']
             if not selected(repo,p,kind):
                 continue
-            require(oid(item['sha']) and item['mode'] in ('040000','100644','100755'), 'invalid source')
+            modes = ('040000',) if kind=='tree' else ('100644','100755')
+            require(oid(item['sha']) and item['mode'] in modes, 'invalid source')
             index[repo+'/'+kind+'/'+p]=item['sha']
     require(all('s/blob/'+p in index for p in ROOTS) and 's/tree/extensions' in index
             and 'e/blob/'+REG in index and any(k.startswith('s/tree/archives/') for k in index),'incomplete index')
+    require({'i/blob/README.md','i/blob/README.ar.md','i/blob/metadata.jsonld',
+             'i/tree/spec','i/tree/reference'} <= index.keys(), 'incomplete public draft')
     return dict(sorted(index.items()))
 
 
 def check_index(obj):
     require(set(obj)=={'schema','revision','pins','index','recent'} and type(obj['schema']) is int
             and obj['schema']==1 and type(obj['revision']) is int and obj['revision']>0, 'index format')
-    require(set(obj['pins'])=={'s','e'} and all(oid(v) for v in obj['pins'].values()), 'index pins')
+    require(set(obj['pins']) in ({'s','e'},set(REPOS)) and all(oid(v) for v in obj['pins'].values()), 'index pins')
     for key,v in obj['index'].items():
         repo,kind,p = key.split('/',2)
-        require(repo in ('s','e') and kind in ('tree','blob') and selected(repo,p,kind) and oid(v),'index source')
+        require(repo in obj['pins'] and selected(repo,p,kind) and oid(v),'index source')
     require(isinstance(obj['recent'],list) and len(obj['recent'])<=60,'index length')
     for change in obj['recent']:
         require(set(change)=={'key','ref','action','at'} and oid(change['ref']) and
                 change['action'] in ('added','modified','removed'), 'index event')
         instant(change['at'])
         repo,kind,p = change['key'].split('/',2)
-        require(repo in ('s','e') and kind in ('tree','blob') and selected(repo,p,kind),'index destination')
+        require(repo in obj['pins'] and selected(repo,p,kind),'index destination')
 
 
 def advance(old, new_index, pins, revision, stamp):
     check_index(old)
+    require(set(pins)==set(REPOS) and all(oid(v) for v in pins.values()), 'invalid pins')
     require(revision>=old['revision'], 'index rollback')
     events = []
     for key in sorted(set(old['index']) | set(new_index)):
         if old['index'].get(key)==new_index.get(key):
             continue
+        # Introducing coverage is a baseline, not a claim about when a document appeared.
+        if 'i' not in old['pins'] and key.startswith('i/'):
+            continue
         action = 'removed' if key not in new_index else 'added' if key not in old['index'] else 'modified'
         ref = (old if action=='removed' else {'pins':pins})['pins'][key[0]]
         events.append(dict(key=key, ref=ref, action=action, at=stamp))
-    if not events and revision==old['revision']:
+    if new_index==old['index'] and revision==old['revision']:
         return old
     obj = dict(schema=1,revision=revision,pins=pins,index=new_index,recent=(events+old['recent'])[:60])
     check_index(obj)
@@ -214,11 +229,12 @@ def head(repo):
 
 
 def get_tree(repo, pin):
+    key = next(k for k,r in REPOS.items() if r==repo)
     r=api(repo,'/git/trees/'+pin+'?recursive=1')
     require(not r['truncated'] and oid(r['sha']), 'incomplete Git tree')
-    return {x['path']:x for x in r['tree'] if x['path'] in WATCH.values() or
-            selected('s' if repo==S else 'e',x['path'],x['type']) or
-            x['path'] in (FEED,SOURCES,EDITION,'seri-tracker.js','seri-window.js')}
+    return {x['path']:x for x in r['tree'] if selected(key,x['path'],x['type']) or
+            (repo==S and x['path'] in WATCH.values()) or
+            (repo==E and x['path'] in (FEED,SOURCES,EDITION,'seri-tracker.js','seri-window.js'))}
 
 
 def fetch_file(repo,pin,path,tree):
@@ -288,6 +304,11 @@ def prepare(public, seri, live, index, pins, candidate):
     prev=parse(public[SOURCES])
     validate(prior)
     require(parse(live[FEED])==prior, 'production feed diverged')
+    require(public[SOURCES]==live[SOURCES], 'production source index diverged')
+    details=meta['current_register']
+    require(details['feed_revision']==prior['revision']==prev['revision'] and
+            details['feed_sha256']==digest(public[FEED]) and
+            details['sources_sha256']==digest(public[SOURCES]), 'unreviewed base snapshot')
     for k in (REG,PAIRS,'seri-tracker.js','seri-window.js'):
         require(public[k]==live[k], 'production asset diverged '+k)
     for k in (*PAGES,REG,PAIRS,'seri-window.js','seri-tracker.js'):
@@ -309,7 +330,6 @@ def prepare(public, seri, live, index, pins, candidate):
     index_now=advance(prev,index,pins,candidate['revision'],datetime.now(timezone.utc).isoformat(timespec='milliseconds').replace('+00:00','Z'))
     if index_now!=prev:
         changed[SOURCES]=encode(index_now)
-    details=meta['current_register']
     wanted={'feed_revision':candidate['revision'],'feed_sha256':digest(changed.get(FEED,public[FEED])),
             'sources_sha256':digest(changed.get(SOURCES,public[SOURCES]))}
     if any(details.get(k)!=v for k,v in wanted.items()):
@@ -320,33 +340,35 @@ def prepare(public, seri, live, index, pins, candidate):
 
 def run(report, out, cache=None):
     # In restricted runners, a verified GitHub connector can supply the same
-    # two pinned trees and files. The caller rechecks both branches externally.
+    # public object IDs and files. The caller rechecks all three branches externally.
     if cache is None:
-        pins={'s':head(S),'e':head(E)}
-        trees={k:get_tree(repo,pins[k]) for k,repo in [('s',S),('e',E)]}
+        pins={k:head(repo) for k,repo in REPOS.items()}
+        trees={k:get_tree(repo,pins[k]) for k,repo in REPOS.items()}
     else:
         pins=parse((cache/'pins.json').read_bytes())
-        trees={k:parse((cache/(k+'.json')).read_bytes()) for k in ('s','e')}
-    require(set(pins)=={'s','e'} and all(oid(v) for v in pins.values()),'invalid pins')
-    index=inventory(trees['s'],trees['e'])
+        trees={k:parse((cache/(k+'.json')).read_bytes()) for k in REPOS}
+    require(set(pins)==set(REPOS) and all(oid(v) for v in pins.values()),'invalid pins')
+    index=inventory(trees['s'],trees['e'],trees['i'])
     def inputs(repo,k,paths):
         if cache is None:
             return capture(repo,pins[k],trees[k],paths)
         files={p:(cache/k/p).read_bytes() for p in paths}
         for p,b in files.items():
-            require(git_id(b)==trees[k][p]['sha'],'cached blob mismatch '+p)
+            item=trees[k][p]
+            require(item['type']=='blob' and item['mode'] in ('100644','100755') and
+                    git_id(b)==item['sha'],'cached blob mismatch '+p)
         return files
-    web=[FEED,REG,PAIRS,'seri-window.js','seri-tracker.js',*PAGES]
-    public=inputs(E,'e',web+[SOURCES,EDITION])
+    web=[FEED,SOURCES,REG,PAIRS,'seri-window.js','seri-tracker.js',*PAGES]
+    public=inputs(E,'e',web+[EDITION])
     seri=inputs(S,'s',list(WATCH.values()))
     with ThreadPoolExecutor(5) as pool:
         live=dict(zip(web,pool.map(lambda p:download(WEB+p.removesuffix('.html')),web)))
     candidate=parse(report.read_bytes()) if report else parse(public[FEED])
     changes=prepare(public,seri,live,index,pins,candidate)
     if cache is None:
-        require(pins=={'s':head(S),'e':head(E)},'branch moved, discard and repeat')
+        require(pins=={k:head(repo) for k,repo in REPOS.items()},'branch moved, discard and repeat')
     if not report:
-        require(not changes and download(WEB+SOURCES)==public[SOURCES],'pending changes or stale sources')
+        require(not changes,'pending changes')
     if changes:
         require(out is not None and report is not None,'choose a new output directory')
         out.mkdir(exist_ok=False)

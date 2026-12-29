@@ -16,7 +16,7 @@ class Publication(unittest.TestCase):
         self.f = read(sync['FEED'])
         self.i = read(sync['SOURCES'])
         self.now = sync['datetime'].now(sync['timezone'].utc).isoformat(timespec='milliseconds').replace('+00:00','Z')
-        self.pins = dict(s='a'*40,e='b'*40)
+        self.pins = dict(s='a'*40,e='b'*40,i='c'*40)
 
     def test_published(self):
         sync['validate'](self.f)
@@ -37,6 +37,20 @@ class Publication(unittest.TestCase):
     def test_no_duplicate(self):
         transition(self.f,copy.deepcopy(self.f),self.f['fingerprints'])
         self.assertIs(advance(self.i,self.i['index'],self.pins,self.i['revision'],self.now),self.i)
+
+    def test_mixed_snapshots_cannot_be_published(self):
+        public = {sync[k]:(root/sync[k]).read_bytes() for k in ('REG','FEED','SOURCES','EDITION')}
+        live = dict(public)
+        live[sync['SOURCES']] = b'{}'
+        with self.assertRaisesRegex(ValueError,'production source index diverged'):
+            sync['prepare'](public,{},live,{},self.pins,self.f)
+        live = dict(public)
+        for field in ('feed_revision','feed_sha256','sources_sha256'):
+            m = read(sync['EDITION'])
+            m['current_register'][field] = None
+            public[sync['EDITION']] = sync['encode'](m)
+            with self.assertRaisesRegex(ValueError,'unreviewed base snapshot'):
+                sync['prepare'](public,{},live,{},self.pins,self.f)
 
     def test_real_change_and_conflicts(self):
         previous = copy.deepcopy(self.f)
@@ -79,6 +93,68 @@ class Publication(unittest.TestCase):
         self.assertEqual(n['recent'][0]['action'],'removed')
         self.assertEqual(n['recent'][0]['ref'],self.pins['s'])
         self.assertEqual(n['revision'],self.i['revision'])
+
+    def test_public_draft_baseline_and_change(self):
+        old = copy.deepcopy(self.i)
+        old['pins'].pop('i', None)
+        old['index'] = {k:v for k,v in old['index'].items() if not k.startswith('i/')}
+        old['recent'] = [x for x in old['recent'] if not x['key'].startswith('i/')]
+        items = dict(old['index'])
+        for kind,paths in [('blob',sync['DRAFT_FILES']),('tree',sync['DRAFT_GROUPS'])]:
+            for p in paths:
+                items['i/'+kind+'/'+p]='d'*40
+        def step(base,values,pins):
+            return advance(base,values,pins,old['revision'],self.now)
+        baseline = step(old,items,self.pins)
+        self.assertEqual(baseline['recent'],old['recent'])
+        self.assertEqual(baseline['pins'],self.pins)
+        moved = dict(self.pins,i='e'*40)
+        self.assertIs(step(baseline,items,moved),baseline)
+        key = 'i/tree/reference/review'
+        edited = step(baseline,dict(items,**{key:'f'*40}),moved)
+        self.assertEqual(edited['recent'][0],dict(key=key,ref=moved['i'],action='modified',at=self.now))
+        removed = step(edited,{k:v for k,v in items.items() if k!=key},self.pins)
+        self.assertEqual(removed['recent'][0],dict(key=key,ref=moved['i'],action='removed',at=self.now))
+        restored = step(removed,items,self.pins)
+        self.assertEqual(restored['recent'][0],dict(key=key,ref=self.pins['i'],action='added',at=self.now))
+        self.assertEqual(restored['revision'],old['revision'])
+        for pins in (old['pins'],dict(self.pins,i='bad'),dict(self.pins,x='e'*40)):
+            with self.assertRaises(ValueError):
+                step(baseline,items,pins)
+        with self.assertRaises(ValueError):
+            sync['check_index'](dict(baseline,pins=old['pins']))
+
+    def test_public_draft_scope(self):
+        self.assertEqual(sync['REPOS']['i'],'MUESdummy/ihkam-lang')
+        selected = sync['selected']
+        for p in ('README.md','README.ar.md','metadata.jsonld','CITATION.cff','llms.txt',
+                  'reference/metadata.jsonld','reference/SHA256SUMS','reference/integrity.json',
+                  '.github/workflows/publication.yml','tools/verify_publication.py'):
+            self.assertTrue(selected('i',p,'blob'))
+            self.assertFalse(selected('i',p,'tree'))
+        for p in ('reference','reference/review','spec','examples','schema'):
+            self.assertTrue(selected('i',p,'tree'))
+            self.assertFalse(selected('i',p,'blob'))
+        for path in ('reference/review/notes.txt','private','reference/.scratch',
+                     '../README.md','reference/../README.md','.github/workflows/other.yml','seri.html'):
+            for kind in ('tree','blob'):
+                self.assertFalse(selected('i',path,kind))
+        self.assertFalse(selected('x','seri.html','blob'))
+        trees = {k:{} for k in self.pins}
+        for key,sha in self.i['index'].items():
+            repo,kind,path = key.split('/',2)
+            trees[repo][path] = dict(type=kind,sha=sha,mode='040000' if kind=='tree' else '100644')
+        with self.assertRaises(ValueError):
+            sync['inventory'](trees['s'],trees['e'],{})
+        for kind,paths in [('blob',sync['DRAFT_FILES']),('tree',sync['DRAFT_GROUPS'])]:
+            for path in paths:
+                trees['i'][path] = dict(type=kind,sha='a'*40,mode='040000' if kind=='tree' else '100644')
+        index = sync['inventory'](trees['s'],trees['e'],trees['i'])
+        self.assertIn('i/blob/.github/workflows/publication.yml',index)
+        for mode in ('120000','160000','040000'):
+            trees['i']['README.md']['mode'] = mode
+            with self.assertRaises(ValueError):
+                sync['inventory'](trees['s'],trees['e'],trees['i'])
 
     def test_protected_and_unrecognized(self):
         for p in ('archives/restricted','archives/.hidden','archives/2025-01-01-../file',

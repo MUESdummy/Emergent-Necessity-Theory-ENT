@@ -83,13 +83,15 @@ function show(data){
 }
 // The reviewed register and the wider Git index have different purposes.
 const updates=$('#source-updates'),indexList=$('#source-list');
-const project={s:'SERI-ENT-Structural-Ethics',e:'Emergent-Necessity-Theory-ENT'};
+const project={s:'SERI-ENT-Structural-Ethics',e:'Emergent-Necessity-Theory-ENT',i:'ihkam-lang'};
+const projectLabel={s:'SERI',e:'ENT',i:t('ihkām.SLL','إحكام · ihkām.SLL')};
 const actions={added:t('Added','إضافة'),modified:t('Edited','تعديل'),removed:t('Removed','حذف')};
 function sourceLink(parent,key,ref){
  const [repo,kind,...parts]=key.split('/');
+ const workflow=key==='i/blob/.github/workflows/publication.yml';
  if(!Object.hasOwn(project,repo)||!['blob','tree'].includes(kind)||!parts.length||
-    parts.some(s=>!/^[a-zA-Z0-9][a-zA-Z0-9_.-]*$/.test(s))||!/^[a-f0-9]{40}$/.test(ref))throw Error('source');
- const a=create(parent,'a',(repo==='s'?'SERI':'ENT')+' · '+parts.join('/'));
+    (!workflow&&parts.some(s=>!/^[a-zA-Z0-9][a-zA-Z0-9_.-]*$/.test(s)))||!/^[a-f0-9]{40}$/.test(ref))throw Error('source');
+ const a=create(parent,'a',projectLabel[repo]+' · '+parts.join('/'));
  a.href='https://github.com/MUESdummy/'+project[repo]+'/'+kind+'/'+ref+'/'+parts.join('/');
  a.dir='ltr';
  return a;

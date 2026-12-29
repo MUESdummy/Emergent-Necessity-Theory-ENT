@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-29",
+  "design": "known_synthetic_development_cases",
+  "draft_version": "0.1.0",
+  "reference_version": "1.1",
+  "external_testing_open": false,
+  "independent_validation": false,
+  "seri_scoring_changed": false,
+  "raw_inputs_public": false,
+  "protected_semantics_used": false,
+  "protected_comparisons": {
+    "held": 8,
+    "adjudicated": 0
+  },
+  "source_checks": [
+    {
+      "id": "M02-1",
+      "method": "printed_scan_and_digital_text",
+      "url": "https://qurangallery.com/maktabah/book/12825/p/1"
+    },
+    {
+      "id": "M02-223",
+      "method": "printed_scan_and_digital_text",
+      "url": "https://qurangallery.com/maktabah/book/12825/p/223"
+    },
+    {
+      "id": "M02-445",
+      "method": "printed_scan_and_digital_text",
+      "url": "https://qurangallery.com/maktabah/book/12825/p/445"
+    },
+    {
+      "id": "M04-1518",
+      "method": "rendered_consultant_opinion",
+      "url": "https://almustashar.ksaa.gov.sa/bank/1518"
+    },
+    {
+      "id": "M04-52",
+      "method": "rendered_consultant_opinion",
+      "url": "https://almustashar.ksaa.gov.sa/bank/52"
+    }
+  ],
+  "return_check": {
+    "cases": 28,
+    "families": 14,
+    "forced_binary_agreement_bound": true,
+    "measured_accuracy": null,
+    "original_only_ceiling": 14,
+    "original_english": {
+      "singletons": 24,
+      "opposed_pairs": 2,
+      "ceiling": 26,
+      "minimum_errors": 2,
+      "conditional_bits": "1/7"
+    },
+    "unique_returns": 28,
+    "text_only_holds": 28,
+    "isolated_originals_accepted": 1
+  },
+  "topic_sets": {
+    "examples": 50,
+    "topics": 12,
+    "exact": 27,
+    "multi": 12,
+    "multi_exact": 4,
+    "tp": 37,
+    "fp": 19,
+    "fn": 17,
+    "tn": 527
+  },
+  "history": {
+    "dialogues": 9,
+    "unchanged_responses": 38,
+    "histories_with_gap": 3
+  },
+  "review": {
+    "examined": 39000,
+    "withheld": 21068,
+    "proposed": 17932,
+    "original_type_errors": 400,
+    "additional_value_errors": 400,
+    "incorrect_proposals": 800
+  },
+  "earlier_simulation": {
+    "controlled": 700000,
+    "controlled_target_all_turns": 620000,
+    "controlled_texts": 1414,
+    "controlled_families": 3,
+    "incomplete_sets": {
+      "dialect": 200000,
+      "english": 200000,
+      "mixed": 300000,
+      "research": 400000
+    },
+    "complete_in_each": 0,
+    "per_mutation_test": 400000,
+    "numerical_changes_detected": 400000,
+    "unsupported_claims_passed": 360000,
+    "relocated_claims_passed": 400000
+  }
+}

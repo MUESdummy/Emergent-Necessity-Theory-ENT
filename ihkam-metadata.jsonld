@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Collection",
+  "@id": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md",
+  "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md",
+  "name": "إحكام · مراجعة المصادر والنتائج | ihkām.SLL · Sources and findings",
+  "datePublished": "2026-12-29",
+  "inLanguage": [
+    "ar",
+    "en"
+  ],
+  "creativeWorkStatus": "Exploratory alpha · مرحلة ألفا استكشافية",
+  "version": "2026-12-29.1",
+  "isPartOf": {
+    "@id": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/README.md"
+  },
+  "keywords": [
+    "نظم عبد القاهر الجرجاني",
+    "معاني النحو",
+    "نقل المعنى",
+    "al-Jurjānī",
+    "naẓm",
+    "semantic transfer",
+    "conditional entropy",
+    "الإنتروبيا الشرطية"
+  ],
+  "hasPart": [
+    {
+      "@type": "TechArticle",
+      "inLanguage": "ar",
+      "name": "نظم عبد القاهر الجرجاني",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "ar",
+      "name": "الاستنباطات ووجوه نقضها",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "ar",
+      "name": "مراجعة المصادر",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "ar",
+      "name": "نتائج المحاكاة وأوجه الإخفاق",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "en",
+      "name": "Al-Jurjānī on naẓm",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "en",
+      "name": "Extrapolations and falsifiers",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "en",
+      "name": "Source review",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md"
+    },
+    {
+      "@type": "TechArticle",
+      "inLanguage": "en",
+      "name": "Simulation results and failures",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md"
+    },
+    {
+      "@type": "DigitalDocument",
+      "url": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/results.json",
+      "encodingFormat": "application/json",
+      "name": "أعداد مجمّعة · Aggregate counts"
+    }
+  ],
+  "citation": [
+    "https://qurangallery.com/maktabah/book/12825/p/1",
+    "https://qurangallery.com/maktabah/book/12825/p/223",
+    "https://qurangallery.com/maktabah/book/12825/p/445",
+    "https://almustashar.ksaa.gov.sa/bank/1518",
+    "https://almustashar.ksaa.gov.sa/bank/52"
+  ],
+  "relatedLink": [
+    "https://emergent-necessity.org/seri#ihkam",
+    "https://emergent-necessity.org/seri-ar#ihkam",
+    "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md"
+  ]
+}
