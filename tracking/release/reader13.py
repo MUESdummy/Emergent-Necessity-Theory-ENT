@@ -19,7 +19,9 @@ def plot(lines, ar):
         out.append(f'<path d="M34 {y(v):g}H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="{y(v)+5:g}" text-anchor="end" font-size="14">{v}</text>')
     for key in reversed(lines):
         color, dash, weight = STYLES[key]
-        coords = list(zip(x, map(y,lines[key]), strict=True))
+        if len(lines[key]) != len(x):
+            raise ValueError('Each reader series must contain four turns')
+        coords = [(turn, y(value)) for turn, value in zip(x, lines[key])]
         points = ' '.join(f'{i},{j:g}' for i,j in coords)
         out.append(f'<polyline data-reader="{key}" points="{points}" fill="none" stroke="{color}" stroke-linejoin="round" stroke-linecap="round" stroke-width="{weight}" stroke-dasharray="{dash}"/>')
         for i,j in coords:

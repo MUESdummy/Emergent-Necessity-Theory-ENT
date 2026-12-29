@@ -192,7 +192,8 @@ class Publication(unittest.TestCase):
                     continue
                 strict=t['strict_through_turn']
                 self.assertEqual(strict,sorted(strict,reverse=True))
-                self.assertTrue(all(0<=x<=y for x,y in zip(strict,dec,strict=True)))
+                self.assertEqual(len(strict),len(dec))
+                self.assertTrue(all(0<=x<=y for x,y in zip(strict,dec)))
                 self.assertEqual(dec[-1],sum(f[name] for f in p['complete_by_family']))
             delta=third['decisions_through_turn'][-1]-prev['decisions_through_turn'][-1]
             self.assertEqual(delta,p['complete_gained']-p['complete_lost'])
@@ -200,6 +201,12 @@ class Publication(unittest.TestCase):
             self.assertEqual(len(left),6)
             self.assertEqual([min(left),max(left)],p['omit_one_net_range'])
             self.assertEqual(p['repair_changed_decisions'],0)
+
+    def test_reader13_rejects_wrong_turn_count(self):
+        spec=runpy.run_path(str(Path(__file__).with_name('reader13.py')))
+        for count in (0,3,5):
+            with self.subTest(count=count), self.assertRaisesRegex(ValueError,'four turns'):
+                spec['plot']({'third':[5]*count},False)
 
     def test_reader13_source_coverage(self):
         for path in ('research','research/reader-13'):

@@ -131,9 +131,9 @@
     "tracking/release/edition-2026-12-29-before-ihkam-review.json": "3c294648d0d3daaa4d89dc0f40cddd4a303f7b62d4497a6349c7ea11d62cdaf4",
     "tracking/release/edition-2026-12-30-before-ihkam-reader.json": "c1c3320c32b806d1f908a75e10f5b8205bae7e7a6f237f2d537ecc71e348404b",
     "tracking/release/first-errors-2026-12-24.json": "a96c16b136562331f801255fd585672081ef3f222cb7d844572c552dbaa813bd",
-    "tracking/release/reader13.py": "031b9af946efb135157a9e1d56d0513ab19e72707008011c8003d2aff3047a1f",
+    "tracking/release/reader13.py": "6c1cca1516fc52669fbf5bc0d1b98418f5df890fbbf4fc9b487e1c10932021c4",
     "tracking/release/sync_tracker.py": "0f5b49ada88f56ff81a291c202b9b9a082f8c301fd680fb4655064ce009c1c82",
-    "tracking/release/test_sync_tracker.py": "044396557634e15409f1694071ba7039c61e9224ba6505e9fc80146f02678e28"
+    "tracking/release/test_sync_tracker.py": "1ca3ec161c04f1d866e52d3c099e7bb2ae5a660bfb19980dbec52f3d62482da8"
   },
   "wiki_commit": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
