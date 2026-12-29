@@ -45,7 +45,7 @@ GROUPS = {'archive/languages','extensions','papers','release','schema','scripts'
 DRAFT_FILES = {'README.md','README.ar.md','CITATION.cff','CONTRIBUTING.md','llms.txt',
                'metadata.jsonld','SHA256SUMS','reference/metadata.jsonld','reference/integrity.json',
                'reference/SHA256SUMS','tools/verify_publication.py','.github/workflows/publication.yml'}
-DRAFT_GROUPS = {'spec','reference','reference/review','schema','examples','brand'}
+DRAFT_GROUPS = {'spec','reference','reference/review','schema','examples','brand','research','research/reader-13'}
 KEYS = set(WATCH) | {'en','ar'} | {lang+'.'+x for lang in ('en','ar') for x in SECTIONS}
 
 
@@ -146,7 +146,7 @@ def selected(repo, path, kind):
         return kind=='blob' and path in ROOTS
     if repo=='i':
         return (kind=='tree' and path in DRAFT_GROUPS) or (kind=='blob' and path in DRAFT_FILES)
-    return repo=='e' and kind=='blob' and (path in (REG, PAIRS, *PAGES, 'seri-foundation-04.json',
+    return repo=='e' and kind=='blob' and (path in (REG, PAIRS, 'seri-reader-13.json', *PAGES, 'seri-foundation-04.json',
         'seri-foundation-04.html','seri-foundation-04-ar.html','llms.txt') or
         bool(re.fullmatch(r'docs/wiki/SERI-[A-Za-z0-9-]+\.md',path)))
 

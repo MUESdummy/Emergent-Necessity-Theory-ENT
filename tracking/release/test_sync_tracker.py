@@ -166,6 +166,52 @@ class Publication(unittest.TestCase):
         with self.assertRaises(ValueError):
             advance(self.i,{'s/tree/archives/restricted':'0'*40},self.pins,self.i['revision'],self.now)
 
+    def test_reader13(self):
+        spec=runpy.run_path(str(Path(__file__).with_name('reader13.py')))
+        data=read(spec['NAME'])
+        self.assertEqual(data['source_counts_sha256'], '004312916d9360e1acbe4adbdc6212b7392a61f4c847977a87461258ddd7a2b0')
+        self.assertFalse(any(data[k] for k in ('change_to_SERI','human_adjudication','model_inference_under_test')))
+        self.assertIsNone(data['fresh_mixed_language'])
+        for lang,suffix in [('en',''),('ar','-ar')]:
+            page=(root/f'seri-tracker{suffix}.html').read_text(encoding='utf-8')
+            self.assertEqual(page.count(spec['START']),1)
+            self.assertIn(spec['render'](data,lang),page)
+            self.assertLess(page.index('id="seri-insights"'),page.index(spec['START']))
+            self.assertIn('href="seri-reader-13.css"',page)
+            p=data['panels'][lang]
+            self.assertIsNone(p['scoped_reader'])
+            prev,third=p['earlier_optional'],p['third']
+            for name in ('third','earlier_optional','always_defer'):
+                t=p[name]
+                dec=t['decisions_through_turn']
+                self.assertEqual(len(dec),4)
+                self.assertEqual(dec,sorted(dec,reverse=True))
+                self.assertTrue(0<=min(dec)<=max(dec)<=60)
+                if name=='always_defer':
+                    self.assertNotIn('strict_through_turn',t)
+                    continue
+                strict=t['strict_through_turn']
+                self.assertEqual(strict,sorted(strict,reverse=True))
+                self.assertTrue(all(0<=x<=y for x,y in zip(strict,dec,strict=True)))
+                self.assertEqual(dec[-1],sum(f[name] for f in p['complete_by_family']))
+            delta=third['decisions_through_turn'][-1]-prev['decisions_through_turn'][-1]
+            self.assertEqual(delta,p['complete_gained']-p['complete_lost'])
+            left=[delta-r['third']+r['earlier_optional'] for r in p['complete_by_family']]
+            self.assertEqual(len(left),6)
+            self.assertEqual([min(left),max(left)],p['omit_one_net_range'])
+            self.assertEqual(p['repair_changed_decisions'],0)
+
+    def test_reader13_source_coverage(self):
+        for path in ('research','research/reader-13'):
+            self.assertTrue(sync['selected']('i',path,'tree'))
+            self.assertFalse(sync['selected']('i',path,'blob'))
+            key='i/tree/'+path
+            self.assertIn(key,self.i['index'])
+            edited=advance(self.i,dict(self.i['index'],**{key:'f'*40}),self.pins,self.i['revision'],self.now)
+            self.assertEqual(edited['recent'][0]['action'],'modified')
+            self.assertEqual(edited['revision'],self.f['revision'])
+        self.assertFalse(sync['selected']('i','research/reader-13/unreviewed','blob'))
+
     def test_route_normalization(self):
         fn=sync['normalize']
         self.assertEqual(fn(b'<a id="x" href="seri.html#guide">x</a>'),

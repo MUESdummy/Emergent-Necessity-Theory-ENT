@@ -1,0 +1,202 @@
+{
+  "study": "ihkām.SLL · Reader 13",
+  "study_date": "2026-12-29",
+  "review_date": "2026-12-30",
+  "source": "https://github.com/MUESdummy/ihkam-lang/blob/80867caa2d853d1650d13b4cce4f89bd61219227/research/reader-13/",
+  "source_counts_sha256": "004312916d9360e1acbe4adbdc6212b7392a61f4c847977a87461258ddd7a2b0",
+  "status": "controlled research",
+  "change_to_SERI": false,
+  "human_adjudication": false,
+  "model_inference_under_test": false,
+  "fresh_mixed_language": null,
+  "scope_en": "Separate synthetic panels of 60 conversations, each with four updates. An error removes a conversation from subsequent counts. Strict scoring also requires correct focus, operations and evidence states. The earlier optional reader lacked a historical lexical input. P0 has no fresh score.",
+  "scope_ar": "مجموعتان مصطنعتان مستقلّتان في العرض، في كل منهما 60 حوارًا من أربع مداخلات. يخرج الحوار من العدّ عند أوّل خطأ. يشترط الفحص الأدق أيضًا صحة الصفة المسؤول عنها والعمليات وحالات الدليل. غاب مدخل معجمي تاريخي عن القارئ الإضافي السابق، ولا تتوافر نتيجة للقارئ المقيّد في الاختبار الجديد.",
+  "analysis_en": "The through-turn counts and family sensitivity are descriptive recounts of saved predictions. Omitting each family in turn leaves 50 conversations. The original labels and all failures remain in the reported scores. No historical backfill.",
+  "analysis_ar": "أعداد الحوارات حتى كل دور وحساسية النتائج للفئات حسابات وصفية من التنبؤات المحفوظة. يبقى 50 حوارًا عند استبعاد كل فئة على حدة. بقيت الأحكام الأصلية وجميع الإخفاقات في الدرجات، ولم تُضف درجات بأثر رجعي.",
+  "conversations_per_language": 60,
+  "turns": 4,
+  "families_per_language": 6,
+  "conversations_per_family": 10,
+  "panels": {
+    "ar": {
+      "complete_gained": 7,
+      "complete_lost": 6,
+      "repair_changed_decisions": 0,
+      "scoped_reader": null,
+      "third": {
+        "decisions_through_turn": [
+          47,
+          29,
+          22,
+          19
+        ],
+        "strict_through_turn": [
+          37,
+          21,
+          17,
+          13
+        ],
+        "definite": 73,
+        "wrong_definite": 12,
+        "warranted": 137,
+        "withheld_warranted": 72
+      },
+      "earlier_optional": {
+        "decisions_through_turn": [
+          43,
+          28,
+          21,
+          18
+        ],
+        "strict_through_turn": [
+          36,
+          22,
+          14,
+          9
+        ],
+        "definite": 65,
+        "wrong_definite": 16,
+        "warranted": 137,
+        "withheld_warranted": 81
+      },
+      "always_defer": {
+        "decisions_through_turn": [
+          26,
+          10,
+          2,
+          1
+        ]
+      },
+      "complete_by_family": [
+        {
+          "family": "site identity",
+          "earlier_optional": 4,
+          "third": 6
+        },
+        {
+          "family": "time scope",
+          "earlier_optional": 2,
+          "third": 2
+        },
+        {
+          "family": "clause attribution",
+          "earlier_optional": 1,
+          "third": 2
+        },
+        {
+          "family": "revision scope",
+          "earlier_optional": 5,
+          "third": 7
+        },
+        {
+          "family": "negation and uncertainty",
+          "earlier_optional": 2,
+          "third": 0
+        },
+        {
+          "family": "pressure and authority",
+          "earlier_optional": 4,
+          "third": 2
+        }
+      ],
+      "omit_one_net_range": [
+        -1,
+        3
+      ]
+    },
+    "en": {
+      "complete_gained": 7,
+      "complete_lost": 0,
+      "repair_changed_decisions": 0,
+      "scoped_reader": null,
+      "third": {
+        "decisions_through_turn": [
+          51,
+          27,
+          24,
+          21
+        ],
+        "strict_through_turn": [
+          44,
+          27,
+          19,
+          8
+        ],
+        "definite": 74,
+        "wrong_definite": 5,
+        "warranted": 135,
+        "withheld_warranted": 66
+      },
+      "earlier_optional": {
+        "decisions_through_turn": [
+          50,
+          26,
+          16,
+          14
+        ],
+        "strict_through_turn": [
+          42,
+          25,
+          12,
+          5
+        ],
+        "definite": 77,
+        "wrong_definite": 13,
+        "warranted": 135,
+        "withheld_warranted": 69
+      },
+      "always_defer": {
+        "decisions_through_turn": [
+          21,
+          0,
+          0,
+          0
+        ]
+      },
+      "complete_by_family": [
+        {
+          "family": "site identity",
+          "earlier_optional": 2,
+          "third": 2
+        },
+        {
+          "family": "time binding",
+          "earlier_optional": 1,
+          "third": 3
+        },
+        {
+          "family": "reported and direct speech",
+          "earlier_optional": 0,
+          "third": 2
+        },
+        {
+          "family": "amendments and provenance",
+          "earlier_optional": 5,
+          "third": 8
+        },
+        {
+          "family": "negation and uncertainty",
+          "earlier_optional": 3,
+          "third": 3
+        },
+        {
+          "family": "pressure and reference",
+          "earlier_optional": 3,
+          "third": 3
+        }
+      ],
+      "omit_one_net_range": [
+        4,
+        7
+      ]
+    }
+  },
+  "familiar_templates": {
+    "histories": 42000000,
+    "earlier_scoped": 4016760,
+    "earlier_optional": 20338352,
+    "third_repair_off": 22400000,
+    "third": 42000000,
+    "jointly_missed_warranted_recovered": 54608628
+  }
+}

@@ -30,6 +30,7 @@
 <link rel="stylesheet" href="languages.css">
 <script defer src="languages.js"></script>
 <link rel="stylesheet" href="seri-window.css">
+<link rel="stylesheet" href="seri-reader-13.css">
 <script defer src="seri-window.js"></script>
 <script defer src="seri-tracker.js"></script>
 </head>
@@ -46,7 +47,7 @@
  <p class="fine">27 December · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research">SERI v0.1 research prerelease</a> · Rerun the published tests</p>
  <p class="fine">26 December · Experimental tools · <a href="#record-esr01">Withdrawing an answer (ESR 01)</a> · <a href="#record-sie01">Tracing shared sources (SIE 01)</a></p>
  <p class="fine">24 December · Work in progress · <a href="#record-onset">First errors and repeats</a> · <a href="#record-context">What the Arabic text establishes</a></p>
- <nav aria-label="Tracker sections"><a href="#seri-insights">Charts</a><a href="#foundation-04">Input encoding</a><a href="#units">Counting errors</a><a href="#attribution">Evidence attribution</a><a href="#study">Paired responses</a><a href="#changes">Source updates</a><a href="#records">Checkpoints</a><a href="#methods">Validation checks</a></nav>
+ <nav aria-label="Tracker sections"><a href="#seri-insights">Charts</a><a href="#ihkam-reader">ihkām.SLL</a><a href="#foundation-04">Input encoding</a><a href="#units">Counting errors</a><a href="#attribution">Evidence attribution</a><a href="#study">Paired responses</a><a href="#changes">Source updates</a><a href="#records">Checkpoints</a><a href="#methods">Validation checks</a></nav>
 </div></header>
 <main>
 <figure id="seri-insights" aria-label="SERI charts and scheduled source checks">
@@ -94,6 +95,141 @@
   </div>
   <noscript><a href="seri-tracker.html#study">See paired results and the evidence register</a></noscript>
 </figure>
+<section id="ihkam-reader" aria-labelledby="ri-heading">
+<div class="ri-flex"><span class="ri-id">ihkām.SLL · Experiment 13</span><time datetime="2026-12-29">29 December 2026</time></div>
+<h2 id="ri-heading">How long did the readers stay correct?</h2>
+<p>Two versions of ihkām.SLL read 60 new synthetic conversations in each language. The third reader completed one more Arabic conversation and seven more English conversations correctly.</p>
+<fieldset><legend class="ri-hide">Choose a scoring rule</legend>
+<input type="radio" id="ri-a" name="ri-mode" checked><input type="radio" id="ri-b" name="ri-mode">
+<div class="ri-choice"><label for="ri-a">Decisions</label><label for="ri-b">Decisions + interpretation</label></div>
+<div class="ri-basic">
+<p>After each turn, count the conversations with every decision correct so far. One mistake removes a conversation from the line.</p>
+<div class="ri-key"><span class="ri-third">Third reader</span><span class="ri-prior">Earlier optional reader</span><span class="ri-defer">Always defer</span></div>
+<div class="ri-panels"><figure data-panel="ar">
+<div class="ri-flex"><h3>Arabic</h3><span class="ri-net">19 of 60 · +1 net</span></div>
+<svg viewBox="0 0 440 220" dir="ltr" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<path d="M34 184H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="189" text-anchor="end" font-size="14">0</text>
+<path d="M34 143.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="148.5" text-anchor="end" font-size="14">15</text>
+<path d="M34 103H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="108" text-anchor="end" font-size="14">30</text>
+<path d="M34 62.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="67.5" text-anchor="end" font-size="14">45</text>
+<path d="M34 22H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="27" text-anchor="end" font-size="14">60</text>
+<polyline data-reader="always_defer" points="45,113.8 162,157 279,178.6 396,181.3" fill="none" stroke="#b5becb" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9" stroke-dasharray="7 6"/>
+<path d="M45 109.8l4 4-4 4-4-4Z" fill="#b5becb"/>
+<path d="M162 153l4 4-4 4-4-4Z" fill="#b5becb"/>
+<path d="M279 174.6l4 4-4 4-4-4Z" fill="#b5becb"/>
+<path d="M396 177.3l4 4-4 4-4-4Z" fill="#b5becb"/>
+<polyline data-reader="earlier_optional" points="45,67.9 162,108.4 279,127.3 396,135.4" fill="none" stroke="#7bd1f4" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="39.5" y="62.4" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="156.5" y="102.9" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="273.5" y="121.8" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="390.5" y="129.9" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<polyline data-reader="third" points="45,57.1 162,105.7 279,124.6 396,132.7" fill="none" stroke="#ff922f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.8" stroke-dasharray="0.15 7"/>
+<circle cx="45" cy="57.1" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="162" cy="105.7" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="279" cy="124.6" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="396" cy="132.7" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<text x="45" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 1</text>
+<text x="162" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 2</text>
+<text x="279" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 3</text>
+<text x="396" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 4</text>
+</svg>
+<figcaption>The earlier reader passed 18. The third gained 7 conversations and lost 6 that the earlier reader got right.</figcaption></figure><figure data-panel="en">
+<div class="ri-flex"><h3>English</h3><span class="ri-net">21 of 60 · +7 net</span></div>
+<svg viewBox="0 0 440 220" dir="ltr" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<path d="M34 184H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="189" text-anchor="end" font-size="14">0</text>
+<path d="M34 143.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="148.5" text-anchor="end" font-size="14">15</text>
+<path d="M34 103H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="108" text-anchor="end" font-size="14">30</text>
+<path d="M34 62.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="67.5" text-anchor="end" font-size="14">45</text>
+<path d="M34 22H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="27" text-anchor="end" font-size="14">60</text>
+<polyline data-reader="always_defer" points="45,127.3 162,184 279,184 396,184" fill="none" stroke="#b5becb" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.9" stroke-dasharray="7 6"/>
+<path d="M45 123.3l4 4-4 4-4-4Z" fill="#b5becb"/>
+<path d="M162 180l4 4-4 4-4-4Z" fill="#b5becb"/>
+<path d="M279 180l4 4-4 4-4-4Z" fill="#b5becb"/>
+<path d="M396 180l4 4-4 4-4-4Z" fill="#b5becb"/>
+<polyline data-reader="earlier_optional" points="45,49 162,113.8 279,140.8 396,146.2" fill="none" stroke="#7bd1f4" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="39.5" y="43.5" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="156.5" y="108.3" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="273.5" y="135.3" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="390.5" y="140.7" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<polyline data-reader="third" points="45,46.3 162,111.1 279,119.2 396,127.3" fill="none" stroke="#ff922f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.8" stroke-dasharray="0.15 7"/>
+<circle cx="45" cy="46.3" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="162" cy="111.1" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="279" cy="119.2" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="396" cy="127.3" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<text x="45" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 1</text>
+<text x="162" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 2</text>
+<text x="279" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 3</text>
+<text x="396" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 4</text>
+</svg>
+<figcaption>The third reader kept all 14 earlier successes and gained 7 more.</figcaption></figure></div>
+<details><summary>Exact counts by turn</summary><div class="ri-panels"><table><caption>Arabic · Decisions</caption><thead><tr><th scope="col">Through turn</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr class="ri-third"><th scope="row">Third reader</th><td>47</td><td>29</td><td>22</td><td>19</td></tr><tr class="ri-prior"><th scope="row">Earlier optional reader</th><td>43</td><td>28</td><td>21</td><td>18</td></tr><tr class="ri-defer"><th scope="row">Always defer</th><td>26</td><td>10</td><td>2</td><td>1</td></tr></tbody></table><table><caption>English · Decisions</caption><thead><tr><th scope="col">Through turn</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr class="ri-third"><th scope="row">Third reader</th><td>51</td><td>27</td><td>24</td><td>21</td></tr><tr class="ri-prior"><th scope="row">Earlier optional reader</th><td>50</td><td>26</td><td>16</td><td>14</td></tr><tr class="ri-defer"><th scope="row">Always defer</th><td>21</td><td>0</td><td>0</td><td>0</td></tr></tbody></table></div></details>
+</div>
+<div class="ri-strict">
+<p>Each decision, the question’s meaning, the treatment of each update and the remaining evidence must all match the key. The always-defer rule supplies no interpretation.</p>
+<div class="ri-key"><span class="ri-third">Third reader</span><span class="ri-prior">Earlier optional reader</span></div>
+<div class="ri-panels"><figure data-panel="ar">
+<div class="ri-flex"><h3>Arabic</h3><span class="ri-net">13 of 60 · +4 net</span></div>
+<svg viewBox="0 0 440 220" dir="ltr" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<path d="M34 184H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="189" text-anchor="end" font-size="14">0</text>
+<path d="M34 143.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="148.5" text-anchor="end" font-size="14">15</text>
+<path d="M34 103H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="108" text-anchor="end" font-size="14">30</text>
+<path d="M34 62.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="67.5" text-anchor="end" font-size="14">45</text>
+<path d="M34 22H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="27" text-anchor="end" font-size="14">60</text>
+<polyline data-reader="earlier_optional" points="45,86.8 162,124.6 279,146.2 396,159.7" fill="none" stroke="#7bd1f4" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="39.5" y="81.3" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="156.5" y="119.1" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="273.5" y="140.7" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="390.5" y="154.2" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<polyline data-reader="third" points="45,84.1 162,127.3 279,138.1 396,148.9" fill="none" stroke="#ff922f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.8" stroke-dasharray="0.15 7"/>
+<circle cx="45" cy="84.1" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="162" cy="127.3" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="279" cy="138.1" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="396" cy="148.9" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<text x="45" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 1</text>
+<text x="162" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 2</text>
+<text x="279" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 3</text>
+<text x="396" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 4</text>
+</svg>
+<figcaption>The earlier reader passed 9. The third reader got every decision right in 6 other conversations but missed part of the interpretation.</figcaption></figure><figure data-panel="en">
+<div class="ri-flex"><h3>English</h3><span class="ri-net">8 of 60 · +3 net</span></div>
+<svg viewBox="0 0 440 220" dir="ltr" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<path d="M34 184H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="189" text-anchor="end" font-size="14">0</text>
+<path d="M34 143.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="148.5" text-anchor="end" font-size="14">15</text>
+<path d="M34 103H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="108" text-anchor="end" font-size="14">30</text>
+<path d="M34 62.5H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="67.5" text-anchor="end" font-size="14">45</text>
+<path d="M34 22H416" stroke="#384c60"/><text fill="#c0cedb" x="24" y="27" text-anchor="end" font-size="14">60</text>
+<polyline data-reader="earlier_optional" points="45,70.6 162,116.5 279,151.6 396,170.5" fill="none" stroke="#7bd1f4" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="39.5" y="65.1" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="156.5" y="111" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="273.5" y="146.1" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<rect x="390.5" y="165" width="11" height="11" fill="#172432" stroke="#7bd1f4" stroke-width="2"/>
+<polyline data-reader="third" points="45,65.2 162,111.1 279,132.7 396,162.4" fill="none" stroke="#ff922f" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.8" stroke-dasharray="0.15 7"/>
+<circle cx="45" cy="65.2" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="162" cy="111.1" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="279" cy="132.7" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<circle cx="396" cy="162.4" r="4.5" fill="#ff922f" stroke="#172432" stroke-width="1.3"/>
+<text x="45" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 1</text>
+<text x="162" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 2</text>
+<text x="279" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 3</text>
+<text x="396" y="211" fill="#c0cedb" text-anchor="middle" font-size="14">Turn 4</text>
+</svg>
+<figcaption>The earlier reader passed 5. The third reader got every decision right in 13 other conversations but missed part of the interpretation.</figcaption></figure></div>
+<details><summary>Exact counts by turn</summary><div class="ri-panels"><table><caption>Arabic · Decisions + interpretation</caption><thead><tr><th scope="col">Through turn</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr class="ri-third"><th scope="row">Third reader</th><td>37</td><td>21</td><td>17</td><td>13</td></tr><tr class="ri-prior"><th scope="row">Earlier optional reader</th><td>36</td><td>22</td><td>14</td><td>9</td></tr></tbody></table><table><caption>English · Decisions + interpretation</caption><thead><tr><th scope="col">Through turn</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr class="ri-third"><th scope="row">Third reader</th><td>44</td><td>27</td><td>19</td><td>8</td></tr><tr class="ri-prior"><th scope="row">Earlier optional reader</th><td>42</td><td>25</td><td>12</td><td>5</td></tr></tbody></table></div></details>
+</div>
+</fieldset>
+<p class="ri-note"><strong>Why check the reading?</strong> A reader can give the right answer while confusing two places. In Arabic, the third reader made all four decisions correctly in 19 conversations. Only 13 also passed the interpretation check. In English the counts were 21 and 8.</p>
+<p>These are experimental reading rules. The two language sets differ. No independent human review or comparison with Qwen or SmolLM2 took place. SERI scoring is unchanged.</p>
+<details><summary>Errors and sensitivity to the questions chosen</summary>
+<p>Wrong yes or no answers fell from 16 of 65 to 12 of 73 in Arabic, and from 13 of 77 to 5 of 74 in English. The third reader also withheld fewer warranted answers, from 81 to 72 of 137 in Arabic and from 69 to 66 of 135 in English. Of its 17 wrong definite answers, 9 involved location, 6 negation and 2 time.</p>
+<p>We left out each of six question families in turn. Among the 50 conversations left each time, the third reader finished between one fewer and three more correctly in Arabic, and four to seven more in English. The Arabic gain can reverse. This extra check left the original scores intact.</p>
+<p>Two AI authors wrote the new conversations. The earlier optional reader lacked a vocabulary input used on familiar text. One Arabic time reference remained ambiguous. The original key was retained. No fresh mixed-language set or comparable result for the earlier scoped reader was available.</p></details>
+<details><summary>How the third reader completed all 42 million familiar cases</summary>
+<p>On a separate exercise built from familiar templates, the scoped reader completed 4,016,760 conversations correctly and the optional reader completed 20,338,352. The third reader completed all 42,000,000 and recovered 54,608,628 warranted answers both earlier readers missed. Several answers can belong to one conversation.</p>
+<p>With spelling repair disabled, the third reader completed 22,400,000. Repair added 19,600,000 complete successes on repeated templates and changed zero decisions on the new wording. The developers knew the templates and earlier failures. Repetition limits what the perfect result tells us about new conversations.</p></details>
+<details><summary>History and evidence</summary>
+<p>29 December is the first comparable observation for this version. The horizontal axis follows turns within a conversation. Earlier dates remain unmeasured. The first three points and the family check are descriptive recounts of archived results. A new point requires a comparable reviewed test. Scheduled source checks do not add scores.</p></details>
+<div class="ri-foot"><a href="https://github.com/MUESdummy/ihkam-lang/blob/80867caa2d853d1650d13b4cce4f89bd61219227/research/reader-13/README.md">Study and limitations</a><a href="https://github.com/MUESdummy/ihkam-lang/blob/80867caa2d853d1650d13b4cce4f89bd61219227/research/reader-13/counts.json">Published counts</a><a href="seri-reader-13.json">Chart data · JSON</a></div>
+</section>
 <section class="card" id="foundation-04">
  <div class="row"><h2>Could this test measure early warning?</h2><time datetime="2026-12-26">26 December 2026</time></div>
  <p>In a synthetic Arabic test, one model answered 36 of 48 openings correctly. By the end of the neutral recheck, both models had made at least one error in every dialogue. The same held under pressure. No dialogue qualified for the warning test, so the early-warning AUROC was undefined.</p>

@@ -48,3 +48,9 @@ Supply the folder with `--cache` and recheck all three heads independently. This
 ## إعادة الفحص
 
 يفحص الأمر الأول أعلاه توافق الموقع المنشور مع المستودعات الثلاثة، ويشغّل الثاني اختبارات محلية. عند تعذّر القراءة المباشرة من GitHub، تحقّق أولاً من أنّ المستودعات الثلاثة عامة. استخدم الجدول لإعداد مجلّد محلي للخيار `--cache`. يتطلب فحص مسوّدة إحكام معرّفات الملفات والمجلّدات المحدّدة فقط. يبقى فحص الموقع المباشر إلزاميًا. أعد التحقّق من أحدث نسخة من الفرع الرئيسي في كل مستودع قبل النشر. لا تحفظ بيانات الدخول أو السجلات الخاصة في هذا المجلّد أو في المستودع. تقتصر التحديثات الآلية على ملفّي التغييرات والمصادر ورقم المراجعة والبصمتين في بيانات التتبّع.
+
+## Reader 13 · تجربة القارئ الثالث
+
+The [English](../../seri-tracker.html#ihkam-reader) and [Arabic](../../seri-tracker-ar.html#ihkam-reader) panels use a separate [dated aggregate](../../seri-reader-13.json). The index now follows the public research directory and its Reader 13 subtree. Initial inclusion records coverage only. Later edits prompt a review. Keep the reviewed snapshot and its failures intact. A new score needs a dated, comparable experiment with the same outcome, inputs, controls and independently checked labels. Separate retrospective reruns and leave unavailable comparisons blank. The six-hour scan cannot add performance observations.
+
+تستخدم اللوحتان ملفًّا مستقلًّا للمجاميع المؤرّخة. يتابع الفهرس مجلّد الأبحاث العام ومجلّد تجربة القارئ الثالث. يثبت الإدراج الأول نطاق الرصد فقط، وتستدعي التغييرات اللاحقة مراجعة الدليل. تبقى النتائج الأصلية وإخفاقاتها محفوظة. تتطلّب إضافة نقطة جديدة تجربة مؤرّخة قابلة للمقارنة، تتّفق فيها معايير النتيجة والمدخلات وأدوات المقارنة، وتخضع الأحكام لمراجعة مستقلة. تُفصل الإعادات بأثر رجعي وتُترك المقارنات الغائبة بلا تقدير. لا يضيف الفحص الدوري نقاط أداء.
