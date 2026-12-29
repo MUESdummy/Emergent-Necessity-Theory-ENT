@@ -2,9 +2,9 @@
   "schema": 1,
   "revision": 25,
   "pins": {
-    "s": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
-    "e": "09b01bbd4853929781ef5f96631d62425664fd90",
-    "i": "266006258a7c2f43986250f6b63d63173cb3f5ec"
+    "s": "956e49dd816ea1d7d502bf461c8a75a98d285b9a",
+    "e": "8b52064cf7ce3f2cbcd14a50f88b7b87be5dc8e2",
+    "i": "80867caa2d853d1650d13b4cce4f89bd61219227"
   },
   "index": {
     "e/blob/docs/wiki/SERI-Arabic-Representation.md": "9995572f62263957075573d10baeaede63aed89a",
@@ -25,13 +25,13 @@
     "e/blob/seri-tracker.html": "fa50be2b462b72960ef72030d7f974fd258f65bb",
     "e/blob/seri.html": "7803dc57907b7d19acaaf137d874353b10bcad2f",
     "i/blob/.github/workflows/publication.yml": "f1a4c65049a684332f7456517e1e8532e1cc988c",
-    "i/blob/CITATION.cff": "58d46d711f7e2a82f24f4d02d8c2aa0010ad3a0a",
-    "i/blob/CONTRIBUTING.md": "56a250382a8c705c77d444846dd55f419d0f1fa7",
-    "i/blob/README.ar.md": "bd31955bc8091789a480c63df753f6ef4d327a3a",
-    "i/blob/README.md": "421005940216dd28d97f5956e411488bcfa181d1",
-    "i/blob/SHA256SUMS": "50e0850a8695352c4f5bbf0a358d13d96eddb418",
-    "i/blob/llms.txt": "62c9e910e06ec6e9b5c213428c3f112e6960d0fb",
-    "i/blob/metadata.jsonld": "9eb245749123b45fd8d69d8ae94ec188847339e8",
+    "i/blob/CITATION.cff": "50168aa54bb3253eee0c9f590601370f0a0a62ec",
+    "i/blob/CONTRIBUTING.md": "a3b0cc873e7bab2c92651b651cfeb101c8b48585",
+    "i/blob/README.ar.md": "15d304b608cba41f46d872d243c110f763b86f51",
+    "i/blob/README.md": "229cc8ca37826ba05c99e937d834ac34216c1d9b",
+    "i/blob/SHA256SUMS": "ee2ae594f3263e83329cb7c9fef7974c424f8345",
+    "i/blob/llms.txt": "41bd1fcccbf7d4cb0e58320ab79c20f1a8a20a91",
+    "i/blob/metadata.jsonld": "a37b9188ddc94239e2161989ec783631b0dbf229",
     "i/blob/reference/SHA256SUMS": "b6fff66a84f38b1168f4256215c01431e3608547",
     "i/blob/reference/integrity.json": "6e83f284110cd947bb76057fe883ec8cb7857bc8",
     "i/blob/reference/metadata.jsonld": "b1db3051f6eba7b715a73a889c02d4d0869760e7",
@@ -69,7 +69,7 @@
     "s/tree/archives/2026-12-27-pv05": "4d8e3841f0355bc25f442e953b394bc40715801b",
     "s/tree/archives/2026-12-28-arabic-representation": "dc5a32d38597271e64038cf408a71c9cb733d2c4",
     "s/tree/examples": "87307a7e18c2b731bf8d035d9e86e8157e4a2fad",
-    "s/tree/extensions": "cda34c367f7b472b75b220e52effd107bd84e247",
+    "s/tree/extensions": "ad34c98695ed872930928072b0d972f1295aea31",
     "s/tree/papers": "0f29a6407fcc950342f8d7a3d32b8fa6636051c0",
     "s/tree/release": "9b4af3c45a96c180d6d6144025abbda03faee31c",
     "s/tree/schema": "63b9bebfde7e8a33db31897873de638588de04f1",
@@ -77,6 +77,54 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "i/blob/CITATION.cff",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "i/blob/CONTRIBUTING.md",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "i/blob/README.ar.md",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "i/blob/README.md",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "i/blob/SHA256SUMS",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "i/blob/llms.txt",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "i/blob/metadata.jsonld",
+      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
+    {
+      "key": "s/tree/extensions",
+      "ref": "956e49dd816ea1d7d502bf461c8a75a98d285b9a",
+      "action": "modified",
+      "at": "2026-12-29T21:37:07.012Z"
+    },
     {
       "key": "e/blob/llms.txt",
       "ref": "09b01bbd4853929781ef5f96631d62425664fd90",
