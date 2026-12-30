@@ -2,8 +2,8 @@
   "schema": 1,
   "revision": 27,
   "pins": {
-    "s": "c5f6385d5146671a26c8ea3e69d1b9e0eb44920d",
-    "e": "277b419a3cd3778f145a5585b9a5e69c53c5e41f",
+    "s": "eb42625af2916ef3db35b314bab0e06683bfeb8b",
+    "e": "18d5548d6ae0c0409fd8ef3256feb1f42e6fca8c",
     "i": "fc872dc2be2403244270280e7ad966e392e2d19a"
   },
   "index": {
@@ -79,7 +79,7 @@
     "s/tree/archives/2026-12-27-pv04": "42ff6656b25931219f3e85f00813a00f6a697fc3",
     "s/tree/archives/2026-12-27-pv05": "4d8e3841f0355bc25f442e953b394bc40715801b",
     "s/tree/archives/2026-12-28-arabic-representation": "dc5a32d38597271e64038cf408a71c9cb733d2c4",
-    "s/tree/archives/2026-12-30-observer": "f907df5596df9acb2bde30cfb09dc5915825ff76",
+    "s/tree/archives/2026-12-30-observer": "bfbf53918c5b6217dcd8de1fff32d58897ba8d95",
     "s/tree/examples": "87307a7e18c2b731bf8d035d9e86e8157e4a2fad",
     "s/tree/extensions": "8d650b427d1465ec18835f36e683805879e901bf",
     "s/tree/papers": "0f29a6407fcc950342f8d7a3d32b8fa6636051c0",
@@ -89,6 +89,12 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "s/tree/archives/2026-12-30-observer",
+      "ref": "eb42625af2916ef3db35b314bab0e06683bfeb8b",
+      "action": "modified",
+      "at": "2026-12-30T05:54:39.859Z"
+    },
     {
       "key": "e/blob/ar.html",
       "ref": "277b419a3cd3778f145a5585b9a5e69c53c5e41f",
@@ -439,12 +445,6 @@
     },
     {
       "key": "s/blob/README.md",
-      "ref": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
-      "action": "modified",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "s/blob/codemeta.json",
       "ref": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
       "action": "modified",
       "at": "2026-12-30T02:21:08.510Z"
