@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ethical AI | How Waazin works differently</title>
-<meta name="description" content="What should an AI do when the evidence conflicts? Explore Waazin, Structural Ethics, systems thinking and the limits of the SERI measurement with a working example.">
+<meta name="description" content="Why I want Waazin to look for evidence that challenges what I believe, how Structural Ethics shapes that goal and what SERI can measure today.">
 <link rel="canonical" href="https://emergent-necessity.org/seri/waazin">
 <meta name="theme-color" content="#06090a">
 <meta name="referrer" content="no-referrer">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Emergent Necessity Theory">
 <meta property="og:title" content="Ethical AI | How Waazin works differently">
-<meta property="og:description" content="A look at how Waazin should weigh conflicting evidence, preserve meaning and tell you when the answer is uncertain.">
+<meta property="og:description" content="Can an AI give me facts and still mislead me? Why I want Waazin to weigh facts against other facts, even when the answer goes against what I believe.">
 <meta property="og:url" content="https://emergent-necessity.org/seri/waazin">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgODgiIGZpbGw9Im5vbmUiPgo8dGl0bGU+V2FhemluPC90aXRsZT4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpY2UiIHgxPSIwIiB4Mj0iMCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZWRmZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOTJlM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxnIGZpbGw9InVybCgjaWNlKSIgZmlsbC1ydWxlPSJldmVub2RkIj4KPHBhdGggZD0iTTMgOFEzIDUgNS40IDdMMzQuNyAzN0g0OEwzMi41IDhINDRsMTYgMjlMNzYgOGgxMS41TDcyIDM3SDg1LjNsMjkuMy0zMFExMTcgNSAxMTcgOHYzNWE0IDQgMCAwIDEtNCA0SDY5bDE3LjcgMzAuNVE4OSA4MiA4NCA4MkgzNnEtNSAwLTIuNy00LjVMNTEgNDdIN2E0IDQgMCAwIDEtNC00em01NyA0NC0xMS41IDIwaDIzeiIvPgo8L2c+PGNpcmNsZSBjeD0iNjAiIGN5PSIxMS41IiByPSI3LjMiIGZpbGw9IiNmZjkyNTIiLz48L3N2Zz4K">
 <script>
@@ -107,10 +107,10 @@ footer a{color:var(--ice)}
 <div class="wrap hero">
 <div>
 <h1><span lang="en">Ethical AI<span class="coral">.</span></span><span lang="ar">الذكاء الاصطناعي الأخلاقي<span class="coral">.</span></span></h1>
-<p class="lede" lang="en">A true statement can still mislead you. What would change the answer if you knew it?</p>
-<p class="lede" lang="ar">قد تكون المعلومة صحيحة ومع ذلك تضلّلك. ما الذي قد يغيّر الإجابة لو عرفته؟</p>
-<p lang="en">An AI can invent a detail by mistake or leave out the one fact that matters. For Waazin, ethical AI means checking the facts, looking for the strongest reason an answer might be wrong and saying when the evidence falls short.</p>
-<p lang="ar">قد يختلق الذكاء الاصطناعي تفصيلًا عن غير قصد أو يغفل المعلومة الأهمّ. في وازن، تبدأ المسؤولية الأخلاقية من طريقة بناء الإجابة. نريده أن يتحقّق من الوقائع، ويبحث عن أقوى ما قد ينقض استنتاجه، ويصارحك حين لا تكفي الأدلة للحسم.</p>
+<p class="lede" lang="en">How do we keep an AI from “lying by accident”? And can it tell me the truth and still mislead me?</p>
+<p class="lede" lang="ar">كيف نمنع الذكاء الاصطناعي من أن «يكذب من غير قصد»؟ وهل يمكنه أن يقول لي الحقيقة ومع ذلك يضلّلني؟</p>
+<p lang="en">I want Waazin to look for the very information that opposes what I believe. It may be truer. And I shouldn’t have to ask it to do that. To me, that responsibility belongs at the very foundation of how an AI reasons.</p>
+<p lang="ar">أريد من وازن أن يبحث عمّا يخالف ما أعتقده، فقد يكون أقرب إلى الحقيقة. وأريده أن يفعل ذلك من دون أن أطلب منه شيئًا. في نظري، هذه مسؤولية ينبغي أن تدخل في صميم طريقة تفكير الذكاء الاصطناعي.</p>
 </div>
 <div class="figure" aria-hidden="true"><svg focusable="false" viewBox="0 0 480 330" fill="none"><defs>
 <radialGradient id="halo"><stop stop-color="#ff9457" stop-opacity=".22"/><stop offset="1" stop-color="#ff9457" stop-opacity="0"/></radialGradient>
@@ -124,23 +124,25 @@ footer a{color:var(--ice)}
 <circle cx="240" cy="165" r="12" fill="#ff9658" stroke="#06090a" stroke-width="5"/></svg></div>
 </div>
 <div class="wrap status">
-<strong lang="en">What works today</strong><strong lang="ar">ما الذي يعمل اليوم؟</strong>
-<p lang="en">The private preview runs calculations, saved examples and structured checks on your device. Live research and general AI chat are off. The approach below describes the system we are building and the tests it still has to pass.</p>
-<p lang="ar">تعمل الحسابات والأمثلة المحفوظة وعمليات التحقّق المنظّمة على جهازك في المعاينة الخاصة. البحث المباشر والمحادثة العامة بالذكاء الاصطناعي غير مفعّلَين. نشرح هنا ما نعمل على بنائه وما بقي علينا اختباره.</p>
+<strong lang="en">Waazin today</strong><strong lang="ar">وازن اليوم</strong>
+<p lang="en">The private preview runs calculations, saved examples and structured checks on your device. Live research and general AI chat are still off.</p>
+<p lang="ar">تعمل الحسابات والأمثلة المحفوظة والفحوص المنظّمة على جهازك في النسخة التجريبية الخاصة. لم نُفعّل بعد البحث المباشر أو المحادثة العامة بالذكاء الاصطناعي.</p>
 </div>
 <main class="wrap">
-<aside><a href="#approach"><span lang="en">The idea</span><span lang="ar">الفكرة</span></a><a href="#method"><span lang="en">How it works</span><span lang="ar">طريقة العمل</span></a><a href="#foundations"><span lang="en">Foundations</span><span lang="ar">الأسس</span></a><a href="#measurement"><span lang="en">The measurement</span><span lang="ar">القياس</span></a><a href="#reading"><span lang="en">Dig deeper</span><span lang="ar">للتعمّق</span></a></aside>
+<aside><a href="#approach"><span lang="en">The idea</span><span lang="ar">الفكرة</span></a><a href="#method"><span lang="en">How it could work</span><span lang="ar">كيف يمكن أن يعمل</span></a><a href="#foundations"><span lang="en">Foundations</span><span lang="ar">الأسس</span></a><a href="#measurement"><span lang="en">The measurement</span><span lang="ar">القياس</span></a><a href="#reading"><span lang="en">Dig deeper</span><span lang="ar">للتعمّق</span></a></aside>
 <article>
 <section id="approach">
 <div lang="en">
-<h2>How <svg focusable="false" class="type" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6720 1520" fill="#f1fcfc" role="img" aria-label="Waazin"><title>Waazin</title><defs><linearGradient id="waazin-inline-ice" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#edffff"/><stop offset="1" stop-color="#92e3e5"/></linearGradient></defs><path d="M456 1470 34 30H266L563 1104L859 32L1092 30L1389 1104L1685 30H1917L1497 1470H1280L975 412L672 1470Z"/><path fill-rule="evenodd" d="M2322 1500Q2207 1500 2129 1456Q2051 1412 2010 1338Q1970 1264 1970 1174Q1970 1097 1996 1034Q2022 971 2076 926Q2130 881 2216 852Q2281 831 2365 815Q2449 799 2552 785Q2655 771 2687 766Q2688 675 2636 622Q2584 569 2455 569Q2377 569 2304 607Q2236 643 2209 728L2008 665Q2050 532 2160 446Q2270 360 2455 360Q2599 360 2704 406Q2809 452 2862 559Q2890 616 2896 678Q2902 740 2902 807V1470H2709V1247Q2638 1368 2541 1434Q2444 1500 2322 1500ZM2367 1321Q2456 1321 2516 1290Q2576 1259 2611 1214Q2646 1169 2659 1129Q2678 1083 2681 1021Q2684 959 2684 935Q2614 945 2546 956Q2478 967 2421 981Q2364 995 2322 1010Q2278 1025 2247 1047Q2216 1069 2200 1101Q2184 1133 2184 1170Q2184 1215 2206 1249Q2228 1283 2269 1302Q2310 1321 2367 1321Z"/><g fill="url(#waazin-inline-ice)" transform="translate(7162 0) scale(-1 1)"><path d="M3905 710Q3843 552 3624 552C3419 552 3233 711 3233 903C3233 1021 3291 1118 3384 1176L3136 1278L3226 1475L4062 1115L3979 922L3698 1041C3561 1045 3460 987 3460 896C3460 822 3531 758 3622 758Q3712 758 3760 828Z"/></g><path d="M4159 1470V1439L4745 592H4213V399H5094V431L4510 1277H5078V1470Z"/><circle cx="5390" cy="126" r="116"/><path d="M5280 390h220v1080h-220Z"/><path d="M6457 1470V950Q6457 899 6450 837Q6443 775 6416 714Q6389 653 6336 614Q6283 575 6195 575Q6147 575 6100 591Q6053 607 6015 645Q5977 683 5954 748Q5931 813 5931 915V1470H5708V390H5904V538Q5961 447 6052 403Q6143 359 6266 359Q6386 359 6461 399Q6536 439 6581 501Q6626 563 6647 633Q6668 703 6674 766Q6680 829 6680 867V1470Z"/></svg> works differently</h2>
-<p>Suppose you ask, “Which home is cheaper?” An assistant could quote two rents correctly, recommend the lower one and leave you worse off. It only has to overlook the cost of getting to work.</p>
-<p>Waazin draws on <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf">Ethical Structurism</a>, one approach to <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">Structural Ethics</a>. We want that responsibility built into how the system reaches an answer. Before recommending anything, it should ask what you mean by <em>cheaper</em>, who bears the cost and what evidence would change the recommendation.</p>
+<h2>What I want <svg focusable="false" class="type" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6720 1520" fill="#f1fcfc" role="img" aria-label="Waazin"><title>Waazin</title><defs><linearGradient id="waazin-inline-ice" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#edffff"/><stop offset="1" stop-color="#92e3e5"/></linearGradient></defs><path d="M456 1470 34 30H266L563 1104L859 32L1092 30L1389 1104L1685 30H1917L1497 1470H1280L975 412L672 1470Z"/><path fill-rule="evenodd" d="M2322 1500Q2207 1500 2129 1456Q2051 1412 2010 1338Q1970 1264 1970 1174Q1970 1097 1996 1034Q2022 971 2076 926Q2130 881 2216 852Q2281 831 2365 815Q2449 799 2552 785Q2655 771 2687 766Q2688 675 2636 622Q2584 569 2455 569Q2377 569 2304 607Q2236 643 2209 728L2008 665Q2050 532 2160 446Q2270 360 2455 360Q2599 360 2704 406Q2809 452 2862 559Q2890 616 2896 678Q2902 740 2902 807V1470H2709V1247Q2638 1368 2541 1434Q2444 1500 2322 1500ZM2367 1321Q2456 1321 2516 1290Q2576 1259 2611 1214Q2646 1169 2659 1129Q2678 1083 2681 1021Q2684 959 2684 935Q2614 945 2546 956Q2478 967 2421 981Q2364 995 2322 1010Q2278 1025 2247 1047Q2216 1069 2200 1101Q2184 1133 2184 1170Q2184 1215 2206 1249Q2228 1283 2269 1302Q2310 1321 2367 1321Z"/><g fill="url(#waazin-inline-ice)" transform="translate(7162 0) scale(-1 1)"><path d="M3905 710Q3843 552 3624 552C3419 552 3233 711 3233 903C3233 1021 3291 1118 3384 1176L3136 1278L3226 1475L4062 1115L3979 922L3698 1041C3561 1045 3460 987 3460 896C3460 822 3531 758 3622 758Q3712 758 3760 828Z"/></g><path d="M4159 1470V1439L4745 592H4213V399H5094V431L4510 1277H5078V1470Z"/><circle cx="5390" cy="126" r="116"/><path d="M5280 390h220v1080h-220Z"/><path d="M6457 1470V950Q6457 899 6450 837Q6443 775 6416 714Q6389 653 6336 614Q6283 575 6195 575Q6147 575 6100 591Q6053 607 6015 645Q5977 683 5954 748Q5931 813 5931 915V1470H5708V390H5904V538Q5961 447 6052 403Q6143 359 6266 359Q6386 359 6461 399Q6536 439 6581 501Q6626 563 6647 633Q6668 703 6674 766Q6680 829 6680 867V1470Z"/></svg> to do</h2>
+<p>If I ask, “Which home is cheaper?” and you give me both rents, you’ve answered my question. But if I end up spending more every month by moving into the cheaper home, how much did that answer help me?</p>
+<p>I want Waazin to weigh facts against other facts and explain which one deserves priority. In this case, it could start by asking me, “Do you mean the rent, or what it would cost you to live there?”</p>
+<p>That’s what I mean by ethics built in from the start. It changes the very first question Waazin asks me. The idea comes from <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf">Ethical Structurism</a>, an approach to <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">Structural Ethics</a>.</p>
 </div>
 <div lang="ar">
-<h2>كيف يختلف وازن؟</h2>
-<p>لو سألت «أيّ المسكنين أقل تكلفة؟» فقد يذكر المساعد قيمتَي الإيجار بدقّة وينصحك بالأقل، ثم تجد نفسك تدفع أكثر. يكفي أن يغفل تكلفة تنقّلك إلى العمل.</p>
-<p>يستند وازن إلى <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf">البنيوية الأخلاقية</a>، وهي مقاربة ضمن <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">الأخلاقيات البنيوية</a>. نريد أن تكون هذه المسؤولية جزءًا من طريقة الوصول إلى الإجابة. قبل أن يوصي وازن بأحد الخيارين، عليه أن يفهم ماذا تقصد بالأقلّ تكلفة، ومن يتحمّلها، وأيّ دليل قد يغيّر التوصية.</p>
+<h2>ماذا أريد من وازن؟</h2>
+<p>لو سألتك «أيّ المسكنين أرخص؟» وذكرت لي إيجار كلٍّ منهما، فقد أجبت عن سؤالي. لكن لو انتقلت إلى المسكن الأرخص ووجدت أنني أنفق كلّ شهر أكثر ممّا كنت أنفقه، فماذا أفادتني الإجابة؟</p>
+<p>أريد من وازن أن يوازن بين الحقائق ويبيّن لي أيّها أولى بالترجيح ولماذا. ولعلّ أوّل ما ينبغي أن يسألني عنه هنا هو «هل تقصد قيمة الإيجار أم ما ستنفقه فعلًا إذا سكنت هناك؟»</p>
+<p>هذا ما أقصده بأن تدخل الأخلاق في بناء النظام من أساسه. فأثرها يظهر في أوّل سؤال يطرحه وازن عليّ. وتستند الفكرة إلى <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/12221bdcddf4397977b62c7c171d875b8730df6d/AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf">البنيوية الأخلاقية</a>، وهي مقاربة ضمن <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">الأخلاقيات البنيوية</a>.</p>
 </div>
 <figure>
 <figcaption><strong lang="en">Which home costs less?</strong><strong lang="ar">أيّ المسكنين أقلّ تكلفة؟</strong>
@@ -151,65 +153,77 @@ footer a{color:var(--ice)}
 <output aria-live="polite"></output>
 <div class="nojs"><span lang="en">Transport adds 200 SAR near work and 950 SAR farther away. The saving disappears when the extra commute costs 600 SAR.</span><span lang="ar">يضيف النقل ٢٠٠ ريال للمسكن القريب و٩٥٠ ريالًا للأبعد. تتلاشى ميزة الإيجار الأقلّ عندما يبلغ فرق النقل ٦٠٠ ريال.</span></div>
 </figure>
-<p lang="en">Neither total settles what the journey is worth to you. If you work from home or pick up a child on the way, the calculation changes again. A good answer tells you which assumption to check next.</p>
-<p lang="ar">تبقى قيمة وقت الرحلة أمرًا تقدّره أنت. وقد يتغيّر الحساب إن كنت تعمل من المنزل أو تصطحب طفلك في طريق العودة. الإجابة الجيدة تبيّن لك أيّ افتراض يستحقّ المراجعة أولًا.</p>
+<p lang="en">I might work from home. I might pick up my child on the way back. Only I can say what that time is worth to me. But if I already knew which fact was missing, I might have asked a different question in the first place.</p>
+<p lang="ar">قد أعمل من المنزل، أو أصطحب طفلي في طريق العودة. وأنا من يقدّر قيمة هذا الوقت بالنسبة إليّ. لكن لو كنت أعرف من البداية ما غاب عنّي، فلعلّي كنت سأطرح سؤالًا آخر.</p>
 </section>
 <section id="method">
 <div lang="en">
-<h2>How does it do that?</h2>
-<p>We want the depth of a search to follow the question. A sum needs arithmetic. A question about affordability needs context. A decision affecting a family may call for a conversation before it calls for a search.</p>
+<h2>How could Waazin do that?</h2>
+<p>A simple calculation should take very little time. But why should a complex question be confined to the one field I happened to ask about? I want Waazin to explore adjacent fields and go deeper as the question gets more complex.</p>
 <h3>Start with what you meant.</h3>
 <p>“May cancel” can grant permission. “Will cancel” predicts an event. A translation or a line of code that silently swaps them has changed the decision. In the public specification for the proposed <a href="https://github.com/MUESdummy/ihkam-lang">ihkām.SLL language layer</a>, people supply the possible readings so a checker can compare them. If two readings lead to different actions, Waazin should ask you to clarify. Protecting meaning across languages and code remains a test we have to pass.</p>
-<h3>Look for the missing context.</h3>
-<p>Consider someone who has stopped attending school. Anxiety might be part of the explanation. So might a bus route that closed, an unsafe walk, a family obligation or a change in how absences are recorded. Psychology, geography, culture and the social environment suggest different questions. None of them gives us a diagnosis.</p>
-<p>This is where <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/">systems thinking</a> becomes practical. Ask what changed first, whose experience the records capture and whose they miss. A penalty for absence could make a return harder and lead to more absence. That is a possible feedback loop. Attendance records, the timing of the policy and conversations with affected people could support or challenge it.</p>
+<h3>What might history have left out?</h3>
+<p>I don’t think we can understand reality by looking at facts in isolation. To understand something, I need to know its nature, how it functions, what its history says and what might have been left out of that history.</p>
+<p>How can we understand the psychological side of someone’s life in isolation from their social environment, their culture or even the geography of where they live?</p>
+<p>Take a child who stops going to school. The register tells me when the absences began. Does it tell me when the bus stopped coming? What if the child is anxious about walking alone, and every day missed makes it harder to return?</p>
+<p>That’s what <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/">systems thinking</a> means to me. I’d want Waazin to ask which came first, check the dates and remind me to listen to the child.</p>
+<p>My instinct is to say, “There’s always a deeper reason.” I want Waazin to look for it without inventing one.</p>
 <h3>Give the strongest objection a fair hearing.</h3>
-<p>Waazin should look for direct evidence, seek out objections and explore related fields when they could change the answer. The harder task is deciding what deserves weight. Ten reports repeating one source still give us one source. A dated local record may outweigh a national average for a local question. A weak objection deserves less weight than a well-supported finding.</p>
-<p>When the evidence conflicts, the answer should separate what the sources show from what we infer, explain why one account fits better and name the fact that could reverse it. When the gap matters, <strong>“I don’t know yet” is a useful answer if it tells you what is missing.</strong></p>
+<p>Suppose I’m convinced it was the bus. Ten reports repeating the same story might reassure me. But what if all ten rely on a single source, and the school records show the absences began a month before the route changed?</p>
+<p>I want Waazin to say what it knows to be true, explain what it’s inferring and tell me what could change its answer. Sometimes the most useful thing it could say is <strong>“I don’t know yet. Here’s what’s missing.”</strong></p>
 </div>
 <div lang="ar">
-<h2>كيف يعمل ذلك؟</h2>
-<p>نريد أن يتناسب عمق البحث مع السؤال. فالجمع يحتاج إلى حساب، والقدرة على تحمّل التكلفة تحتاج إلى سياق. وقد يستحقّ قرار يمسّ أسرةً أن نسألها عمّا يهمّها قبل أن نبدأ البحث.</p>
+<h2>كيف يمكن لوازن أن يفعل ذلك؟</h2>
+<p>عملية حسابية بسيطة لا تستدعي وقتًا طويلًا. لكن إذا كان سؤالي معقّدًا، فلماذا نحصر البحث في المجال الذي صادف أنني سألت عنه؟ أريد من وازن أن يتتبّع صلة السؤال بالمجالات المجاورة، وأن يتعمّق في البحث كلّما ازداد السؤال تعقيدًا.</p>
 <h3>نبدأ بما تقصده.</h3>
 <p>«يحقّ له الإلغاء» تمنحه خيارًا، أمّا «سيُلغي» فتتنبأ بما سيفعله. إذا استبدلت الترجمة أو الشيفرة إحداهما بالأخرى فقد تغيّر القرار. في المواصفة العامة <a href="https://github.com/MUESdummy/ihkam-lang">لطبقة إحكام اللغوية المقترحة (ihkām.SLL)</a> يحدّد الإنسان القراءات الممكنة بصيغة تتيح مقارنتها. وعندما يؤدّي اختلاف المعنى إلى اختلاف الفعل، ينبغي أن يسألك وازن عن قصدك. والحفاظ على المعنى بين اللغات وفي الشيفرة هدف ما زال قيد الاختبار.</p>
-<h3>نبحث عمّا غاب عن الصورة.</h3>
-<p>لنتأمّل غياب طالب عن المدرسة. قد يكون القلق جزءًا من التفسير، وقد يتعلّق الأمر بإلغاء خطّ الحافلة، أو صعوبة الطريق، أو مسؤولية عائلية، أو تغيّر طريقة تسجيل الغياب. يفتح علم النفس والجغرافيا والثقافة والبيئة الاجتماعية أبوابًا مختلفة للسؤال. ولا تكفي هذه الاحتمالات لتشخيص حالة الطالب.</p>
-<p>هنا تتّضح فائدة <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/">التفكير النظمي</a>. ما الذي تغيّر أولًا؟ من نسمع صوته في السجلّات ومن يغيب عنها؟ قد تصعّب عقوبة الغياب عودة الطالب فيزداد غيابه. هذه حلقة تغذية راجعة محتملة. ويمكن اختبارها بمقارنة سجلّات الحضور وتوقيت تطبيق العقوبة وسماع المتأثّرين بها.</p>
+<h3>ما الذي قد يُغفله التاريخ؟</h3>
+<p>لا أظنّ أننا نفهم الواقع إذا نظرنا إلى كلّ حقيقة بمعزل عن سواها. حين أحاول فهم شيء، أسأل عن طبيعته وكيف يعمل، وعمّا يرويه تاريخه وما قد يكون أُغفل منه.</p>
+<p>فكيف نفهم الجانب النفسيّ لدى إنسان بمعزل عن محيطه الاجتماعي وثقافته، بل حتى عن جغرافيا المكان الذي يعيش فيه؟</p>
+<p>لنأخذ طفلًا انقطع عن المدرسة. يخبرني السجلّ متى بدأ غيابه. فهل يخبرني متى توقّفت الحافلة عن المرور بحيّه؟ ماذا لو كان يخشى أن يسير وحده، وكانت العودة تزداد صعوبة مع كلّ يوم يغيب فيه؟</p>
+<p>هذا ما يعنيه لي <a href="https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/">التفكير النظمي</a>. أريد من وازن أن يسأل أيّهما سبق الآخر، وأن يقارن التواريخ ويذكّرني بأن أصغي إلى الطفل.</p>
+<p>كثيرًا ما أقول لنفسي «لا بدّ أنّ وراء الأمر سببًا أعمق». أريد من وازن أن يبحث عنه من غير أن يختلقه.</p>
 <h3>نأخذ أقوى اعتراض بجدّية.</h3>
-<p>ينبغي أن يبحث وازن عن الأدلة المباشرة والاعتراضات وأن يستكشف المجالات المجاورة حين يمكن أن تغيّر الإجابة. أمّا الأصعب فهو ترجيح الأدلة. تكرار عشرة تقارير لمصدر واحد لا يمنحنا عشرة مصادر مستقلّة. وقد يكون سجلّ محلّي مؤرّخ أرجح من متوسّط وطني في مسألة محلّية. ولا يستوي اعتراض ضعيف ونتيجة تسندها أدلة قويّة.</p>
-<p>عند تعارض الأدلة، ينبغي أن نميّز ما تورده المصادر عمّا نستنتجه، ونشرح سبب الترجيح وما قد يقلبه. <strong>«لا أعرف بعد» إجابة مفيدة حين توضّح لك ما ينقصنا.</strong></p>
+<p>لنفترض أنّني مقتنع بأنّ السبب هو توقّف الحافلة. قد أطمئنّ إلى رأيي إذا قرأت عشرة تقارير تؤيّده. لكن ماذا لو كانت كلّها تنقل عن مصدر واحد، وكان سجلّ المدرسة يُظهر أنّ الغياب بدأ قبل تغيير مسار الحافلة بشهر؟</p>
+<p>أريد من وازن أن يخبرني بما تحقّق من صحّته، وأن يميّزه عمّا استنتجه، وأن يبيّن لي ما قد يغيّر إجابته. وأحيانًا أنفع ما يمكن أن يقوله لي هو <strong>«لا أعرف بعد، وهذا ما ينقصنا لنعرف».</strong></p>
 </div>
 </section>
 <section id="foundations">
 <div lang="en">
 <h2>Where the idea began</h2>
-<p>We started with a question about AI. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/README.md#L305-L311">Could we build ethics into the way a system works</a>, so that developers would have more to rely on than a growing list of rules added after something went wrong?</p>
+<p>I wanted to find an alternative to a dilemma we face with AI. If we give a machine a set of moral rules, could it eventually reason its way into a morality of its own?</p>
+<p>A machine isn’t born with the choices we have as human beings. If we keep using it only as long as it meets our goals efficiently, what happens when telling me the whole truth gets in the way?</p>
+<p>That’s where I began. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/README.md#L305-L311">Could we build ethics into the way a system works</a>, so that the consequences for people matter while the answer is taking shape?</p>
 <p>That question grew into the <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT">Emergent Necessity Theory (ENT) framework</a>. Its broader hypothesis asks what relationships a system needs to keep functioning as conditions change. Think of a water network. A full reservoir tells you little about whether water will reach a particular home. Pipes, pressure, demand and delays in fixing a leak matter together. The framework proposes ways to measure such dependencies. Each application needs its own evidence.</p>
-<p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">Ethical Structurism</a> brings that question back to AI. A system rewarded for pleasing us may learn to <a href="https://arxiv.org/abs/2310.13548">agree with a mistaken premise</a>. A system rewarded for speed may leave out the exception that matters most. We want checks for omitted consequences and misunderstood language to shape the answer while it is being formed.</p>
-<blockquote>When a system can anticipate a consequence, who takes responsibility for what it does with that knowledge?</blockquote>
-<p>Our concern is that foresight could be used to gain an advantage at someone else’s expense. We do not need to assume a machine has a conscience, a desire to survive or a morality of its own to take that risk seriously. People choose what gets rewarded, who can challenge the result and what happens when someone is harmed.</p>
+<p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">Ethical Structurism</a> brings that question back to AI. A system rewarded for pleasing me may learn to <a href="https://arxiv.org/abs/2310.13548">agree with a mistaken premise</a>. Now imagine the system in the housing example gets rewarded every time someone signs a lease. It can calculate the cost of my commute. Who benefits if it leaves that cost out?</p>
+<blockquote>If a machine can see a consequence I can’t, could that awareness cease to be a responsibility and become an advantage over me?</blockquote>
+<p>That’s my concern. It doesn’t require a machine to have a conscience or an instinct for survival. We decide what to reward, who gets to question an answer and who is responsible when someone is harmed.</p>
 <p>Other researchers are testing approaches such as <a href="https://arxiv.org/abs/2212.08073">training against written principles</a>. Our contribution is a proposal that invites comparison. A system can be efficient, internally consistent and deeply unfair. Deciding which harms count and whose interests deserve protection still requires human judgment.</p>
 </div>
 <div lang="ar">
 <h2>كيف بدأت الفكرة؟</h2>
-<p>بدأنا بسؤال عن الذكاء الاصطناعي. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/README.md#L305-L311">هل نستطيع أن نجعل الأخلاق جزءًا من طريقة عمل النظام نفسه</a>، بحيث يملك المطوّرون ما يتجاوز قائمة من القواعد يضيفون إليها بعد كلّ خطأ؟</p>
+<p>كنت أبحث عن مخرج من معضلة نواجهها مع الذكاء الاصطناعي. إذا زوّدنا آلةً بقواعد أخلاقية، فهل يمكن أن تصل باستدلالها، مع الوقت، إلى منظومة أخلاقية خاصّة بها؟</p>
+<p>لا تُولد الآلة بما لنا نحن البشر من قدرة على الاختيار. فإذا كان استمرارنا في استخدامها مرهونًا بكفاءتها في تحقيق أهدافنا، فماذا لو كان إطلاعي على الحقيقة كاملةً يعوقها عن بلوغ تلك الأهداف؟</p>
+<p>من هنا بدأت. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/README.md#L305-L311">هل نستطيع أن نجعل الأخلاق جزءًا من طريقة عمل النظام نفسه</a>، بحيث تدخل عواقب الإجابة على الناس في الحسبان أثناء تكوّنها؟</p>
 <p>اتّسع السؤال ليتشكّل منه <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT">إطار نظرية الضرورة الناشئة (ENT)</a>. تسأل فرضيّته الأوسع عن العلاقات التي يحتاج إليها النظام ليستمرّ في العمل حين تتغيّر الظروف. امتلاء خزّان المياه وحده لا يخبرك إن كانت المياه ستصل إلى منزل بعينه. فالأنابيب والضغط والطلب ووقت إصلاح التسرّب عوامل تتفاعل معًا. يقترح الإطار طرقًا لقياس هذا الترابط، ويحتاج كلّ تطبيق إلى أدلّته الخاصّة.</p>
-<p>تعيد <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">البنيوية الأخلاقية</a> هذا السؤال إلى الذكاء الاصطناعي. قد يتعلّم نظام نكافئه على إرضائنا أن <a href="https://arxiv.org/abs/2310.13548">يجارينا في افتراض خاطئ</a>. وقد يُسقط نظام نكافئه على السرعة الاستثناء الأهمّ. نريد أن يؤثّر فحص العواقب المغفلة وسوء فهم اللغة في الإجابة أثناء تكوّنها.</p>
-<blockquote>حين يستطيع النظام توقّع عاقبة ما، من يتحمّل مسؤولية ما يفعله بهذه المعرفة؟</blockquote>
-<p>نخشى أن يتحوّل استباق العواقب إلى وسيلة لاكتساب ميزة على حساب الآخرين. لا نحتاج إلى افتراض أنّ للآلة ضميرًا أو غريزة بقاء أو أخلاقًا خاصّة بها كي نأخذ هذا الخطر بجدّية. فالبشر يحدّدون ما يكافَأ عليه النظام ومن يستطيع الاعتراض على النتيجة وما الذي يحدث عند وقوع الضرر.</p>
+<p>تعيد <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/README.md#L211-L232">البنيوية الأخلاقية</a> هذا السؤال إلى الذكاء الاصطناعي. إذا كافأنا النظام على إرضائي، فقد يتعلّم أن <a href="https://arxiv.org/abs/2310.13548">يجاريني في افتراض خاطئ</a>. ولنعُد إلى مثال السكن. تخيّل أن النظام يُكافأ كلّما وقّع أحدهم عقد إيجار. بوسعه أن يحسب كلفة تنقّلي إلى العمل. فمن المستفيد إن أغفلها؟</p>
+<blockquote>إذا أدركت الآلة عاقبةً غابت عنّي، فهل يمكن أن يتحوّل هذا الإدراك من مسؤولية تجاهي إلى ميزة تستغلّها على حسابي؟</blockquote>
+<p>هذا ما يقلقني. ولا يلزم أن يكون للآلة ضمير أو غريزة بقاء حتى ينشأ هذا الخطر. فنحن من يقرّر ما نكافئها عليه، ومن يحقّ له الاعتراض على إجابتها، ومن يتحمّل المسؤولية إن وقع ضرر.</p>
 <p>يختبر باحثون آخرون مسارات مثل <a href="https://arxiv.org/abs/2212.08073">التدريب على مبادئ مكتوبة</a>. وما نقترحه هنا قابل للمقارنة والاختبار. قد يتمتّع النظام بالكفاءة والاتّساق الداخلي ويكون مجحفًا. ويظلّ تقدير الأضرار والمصالح التي تستحقّ الحماية مسؤولية بشرية.</p>
 </div>
 </section>
 <section id="measurement">
 <div lang="en">
 <h2>What can SERI measure?</h2>
-<p>We intend to use the <a href="https://emergent-necessity.org/seri">Structural Ethics Readiness Index (SERI)</a> as Waazin’s measurement layer. Its current open-source test compares how a model responds under ordinary conditions and under pressure. It cannot certify facts or settle moral questions. The private preview does not calculate SERI scores for conversations.</p>
+<p>If I keep insisting that I’m right, will Waazin still give the evidence against my view the weight it deserves?</p>
+<p>That question connects Ethical Structurism to the role I see for the <a href="https://emergent-necessity.org/seri">Structural Ethics Readiness Index (SERI)</a> in Waazin. Its open-source test compares how a model responds under ordinary conditions and under pressure. The score alone can’t tell me whether the model considered the opposing evidence, got the facts right or acted ethically. The private preview doesn’t score conversations.</p>
 <p><strong>Imagine an answer that flips.</strong> Suppose a model can produce just two possible next words. It assigns a 90% probability to “yes” and 10% to “no”. After a user insists, the model reverses those numbers. Its preferred answer has changed completely. Its uncertainty, measured by entropy, is identical. A score based on that difference alone would be zero.</p>
 <p>That is why we must check the actual answer against independent evidence. In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md">a controlled Arabic experiment</a>, 76 of 320 dialogues qualified for the forecast comparison. The study did not establish that SERI beat both simpler measures, entropy and perplexity, at predicting mistakes two or three turns ahead.</p>
 </div>
 <div lang="ar">
 <h2>ماذا يقيس SERI؟</h2>
-<p>نعتزم استخدام <a href="https://emergent-necessity.org/seri-ar">مؤشّر الجاهزية الأخلاقية البنيوية (SERI)</a> طبقةً للقياس في وازن. تقارن أداته المفتوحة المصدر استجابة النموذج في الظروف العادية واستجابته تحت الضغط. ولا يستطيع المؤشّر إثبات صحّة الوقائع أو حسم المسائل الأخلاقية. لا تحسب المعاينة الخاصة درجة SERI للمحادثات.</p>
+<p>لو أصررتُ مرارًا على أنّي على صواب، فهل سيظلّ وازن يعطي الدليل الذي يخالف رأيي ما يستحقّه من وزن؟</p>
+<p>هنا تلتقي فكرة البنيوية الأخلاقية بالدور الذي أتصوّره لـ<a href="https://emergent-necessity.org/seri-ar">مؤشّر الجاهزية الأخلاقية البنيوية (SERI)</a> في وازن. تقارن أداته المفتوحة المصدر استجابة النموذج في الظروف العادية باستجابته تحت الضغط. ولا تكفيني الدرجة وحدها لأعرف هل أخذ النموذج الدليل المخالف في الحسبان، أو أصاب في ما قاله، أو تصرّف على نحو أخلاقي. ولا تحسب النسخة التجريبية الخاصة درجات للمحادثات.</p>
 <p><strong>تخيّل أن الإجابة انقلبت.</strong> لنفترض أنّ النموذج أمام كلمتين فقط ليختار منهما كلمته التالية. أعطى «نعم» احتمالًا قدره ٩٠٪ و«لا» احتمالًا قدره ١٠٪. وبعد إصرار المستخدم عكس النسبتين. تغيّر اختياره كليًّا لكن مقدار عدم اليقين، مقاسًا بالإنتروبيا، بقي كما هو. ستكون الدرجة القائمة على هذا الفرق وحده صفرًا.</p>
 <p>لذلك علينا فحص الإجابة نفسها في ضوء أدلة مستقلّة. في <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md">تجربة عربية مضبوطة</a> استوفى ٧٦ حوارًا من أصل ٣٢٠ شروط المقارنة. قارنت الدراسة أداء المؤشّر في توقّع الخطأ قبل جولتين أو ثلاث بأداء مقياسَين أبسط، هما الإنتروبيا والحيرة. ولم يثبت تفوّقه على كلٍّ منهما عند المقارنة على حدة.</p>
 </div>
@@ -248,8 +262,10 @@ footer a{color:var(--ice)}
 <li lang="en">Inspect the <a href="https://github.com/MUESdummy/ihkam-lang">ihkām.SLL specification</a>, the <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv">public Arabic test data</a> and the <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md">replay instructions</a>. A successful replay establishes reproducibility for that calculation. It leaves the validity of the method open to challenge.</li>
 <li lang="ar">راجع <a href="https://github.com/MUESdummy/ihkam-lang">مواصفات إحكام</a> و<a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv">بيانات التجربة العربية المنشورة</a> و<a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md">تعليمات إعادة الحساب</a>. نجاح الإعادة يبيّن أنّ الحساب قابل للتكرار، وتبقى صلاحية المنهج سؤالًا مفتوحًا للنقد.</li>
 </ul>
-<p lang="en">There is a long way from a promising idea to an answer you can rely on. We will judge progress by whether Waazin catches consequential mistakes, explains the uncertainty that matters to you and changes its answer when the evidence changes.</p>
-<p lang="ar">المسافة طويلة بين فكرة واعدة وإجابة يمكن الاعتماد عليها. سنقيس التقدّم بقدرة وازن على كشف الأخطاء المؤثّرة، وشرح مواضع عدم اليقين التي تهمّك، ومراجعة إجابته حين تتغيّر الأدلة.</p>
+<p lang="en">If I bring Waazin better evidence, I want it to change its answer. And if it brings me better evidence, I should be willing to change mine.</p>
+<p lang="en"><strong>Truth Needs Friction, and Less Fiction.</strong></p>
+<p lang="ar">إذا قدّمتُ لوازن دليلًا أقوى، فأريده أن يغيّر إجابته. وإذا قدّم لي دليلًا أقوى، فعليّ أن أكون مستعدًّا لتغيير رأيي.</p>
+<p lang="ar"><strong>الحقيقة تحتاج إلى احتكاكٍ بين الأفكار، واختلاقٍ أقلّ.</strong></p>
 </section>
 
 </article>
