@@ -1,0 +1,76 @@
+name: Publish the bilingual ihkām.SLL comparison to the ENT wiki
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seri-ihkam-wiki-20261230.yml']
+permissions:
+  contents: write
+jobs:
+  wiki:
+    if: github.repository == 'MUESdummy/Emergent-Necessity-Theory-ENT'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout: docs/wiki
+      - name: Verify the wiki snapshot, page digest and exact five-file change
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          parent=2088bcd6e94f122432bba17cc642fedea78012ba
+          tree=b6ea912dcdfbcb03beec17d97a6592d14ca0835e
+          page=SERI-ihkam.md
+          echo 'ba47a419764af6455cb68d5fc1bb5c38a48cb7dabb45e6347acb06a1cdaa8faa  docs/wiki/SERI-ihkam.md' | sha256sum -c -
+          git clone --branch master --single-branch https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT.wiki.git "$wiki"
+          current=$(git -C "$wiki" rev-parse HEAD)
+          if [[ "$current" != "$parent" ]]; then
+            test "$(git -C "$wiki" rev-parse HEAD^)" = "$parent"
+            git -C "$wiki" switch --detach "$parent"
+          fi
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$tree"
+          python3 - "$wiki" <<'PY'
+          import sys
+          from pathlib import Path
+          root = Path(sys.argv[1])
+          url = 'https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ihkam'
+          new = f'**30 December 2026** · [SERI and ihkām.SLL · Four decisions in a dialogue]({url}) · [إحكام وأربعة قرارات في حوار واحد]({url}#العربية)\n\n'.encode()
+          page = root / 'SERI-ihkam.md'
+          with page.open('xb') as out:
+              out.write(Path('docs/wiki/SERI-ihkam.md').read_bytes())
+          for name in ('Home.md', '_Sidebar.md', 'ENT‐Data‐Index.md', 'Simulation-&-Testing-Protocols.md'):
+              p = root / name
+              if p.is_symlink() or not p.is_file():
+                  raise RuntimeError(name)
+              previous = p.read_bytes()
+              if not previous.startswith(b'**28 December 2026**') or url.encode() in previous:
+                  raise RuntimeError(name)
+              p.write_bytes(new + previous)
+          PY
+          git -C "$wiki" add -- "$page" Home.md _Sidebar.md ENT‐Data‐Index.md 'Simulation-&-Testing-Protocols.md'
+          git -C "$wiki" diff --cached --check
+          test "$(git -C "$wiki" diff --cached --name-only | wc -l)" = 5
+          reviewed=$(git -C "$wiki" write-tree)
+          if [[ "$current" != "$parent" ]]; then
+            test "$(git -C "$wiki" rev-parse "$current^{tree}")" = "$reviewed"
+            echo "Already published and byte-checked at $current"
+            exit 0
+          fi
+          git -C "$wiki" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Explain the ihkām.SLL four-decision measure and limits ($GITHUB_SHA)"
+          test "$(git -C "$wiki" rev-parse HEAD^)" = "$parent"
+          test "$(git -C "$wiki" rev-parse HEAD^{tree})" = "$reviewed"
+          echo "WIKI_REVISION=$(git -C "$wiki" rev-parse HEAD)" >> "$GITHUB_ENV"
+      - name: Publish the reviewed successor and confirm the remote wiki revision
+        if: env.WIKI_REVISION != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          wiki="$RUNNER_TEMP/ent-wiki"
+          test "$(git -C "$wiki" rev-parse HEAD)" = "$WIKI_REVISION"
+          git -C "$wiki" -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          test "$(git -C "$wiki" ls-remote origin refs/heads/master | cut -f1)" = "$WIKI_REVISION"
+          echo "Verified wiki revision $WIKI_REVISION"
