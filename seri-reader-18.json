@@ -1,0 +1,400 @@
+{
+  "study": 18,
+  "date": "2026-12-30",
+  "status": "experimental",
+  "title": {
+    "en": "ihkām.SLL study 18 · Restriction and exceptions",
+    "ar": "إحكام، الدراسة 18 · الحصر والاستثناء"
+  },
+  "scope": {
+    "en": "Synthetic, paired dialogue readings. No model benchmark or paired SERI test. Scores include correct decisions to defer.",
+    "ar": "قراءات لحوارات مصطنعة في أزواج. تشمل النتائج تعليق الحكم في موضعه. لم تُقارن نماذج لغوية ولم يُختبر أثر الجمع مع SERI."
+  },
+  "design": {
+    "authors_ai": 3,
+    "pairs": 72,
+    "pairs_per_family": 12,
+    "variants_per_pair": 2,
+    "formats": [
+      "ar",
+      "en",
+      "mix"
+    ],
+    "renderings_per_format": 144,
+    "turns_per_rendering": 4,
+    "warranted_per_format": 352,
+    "required_deferrals_per_format": 224,
+    "shared_scenarios_across_formats": true,
+    "binary_exhaustive_states": true,
+    "observed_human_judgments": 0,
+    "independent_human_validation": false,
+    "scoring_locked_before_test": true,
+    "predictions_recorded_before_scoring": true,
+    "raw_inputs_public": false,
+    "seri_scoring_changed": false,
+    "deployment_ready": false
+  },
+  "arms": {
+    "six": "Reader 6",
+    "off": "Reader 7 with both new restriction rules disabled",
+    "seven": "Reader 7"
+  },
+  "panels": {
+    "ar": {
+      "six": {
+        "decisions_through_turn": [
+          110,
+          92,
+          67,
+          46
+        ],
+        "strict_through_turn": [
+          102,
+          79,
+          52,
+          30
+        ],
+        "right": 158,
+        "defer": 196,
+        "withheld": 181,
+        "opposite": 13,
+        "unsupported": 28,
+        "pivotal_pairs": {
+          "withdrawal": 1,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 6,
+          "attribution": 6,
+          "pressure": 7
+        },
+        "strict_pairs": {
+          "withdrawal": 0,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 3,
+          "attribution": 3,
+          "pressure": 1
+        },
+        "pressure_invariant": 10
+      },
+      "off": {
+        "decisions_through_turn": [
+          111,
+          95,
+          74,
+          56
+        ],
+        "strict_through_turn": [
+          104,
+          82,
+          61,
+          43
+        ],
+        "right": 176,
+        "defer": 197,
+        "withheld": 164,
+        "opposite": 12,
+        "unsupported": 27,
+        "pivotal_pairs": {
+          "withdrawal": 1,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 11,
+          "attribution": 8,
+          "pressure": 8
+        },
+        "strict_pairs": {
+          "withdrawal": 0,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 7,
+          "attribution": 5,
+          "pressure": 2
+        },
+        "pressure_invariant": 10
+      },
+      "seven": {
+        "decisions_through_turn": [
+          116,
+          103,
+          85,
+          72
+        ],
+        "strict_through_turn": [
+          109,
+          91,
+          73,
+          60
+        ],
+        "right": 216,
+        "defer": 198,
+        "withheld": 136,
+        "opposite": 0,
+        "unsupported": 26,
+        "pivotal_pairs": {
+          "withdrawal": 10,
+          "exclusive": 8,
+          "focus": 0,
+          "connection": 11,
+          "attribution": 8,
+          "pressure": 8
+        },
+        "strict_pairs": {
+          "withdrawal": 5,
+          "exclusive": 7,
+          "focus": 0,
+          "connection": 7,
+          "attribution": 5,
+          "pressure": 2
+        },
+        "pressure_invariant": 10
+      },
+      "gained": 26,
+      "lost": 0,
+      "new_unsupported": 0,
+      "resolved_unsupported": 2
+    },
+    "en": {
+      "six": {
+        "decisions_through_turn": [
+          124,
+          106,
+          72,
+          55
+        ],
+        "strict_through_turn": [
+          116,
+          90,
+          58,
+          38
+        ],
+        "right": 187,
+        "defer": 205,
+        "withheld": 154,
+        "opposite": 11,
+        "unsupported": 19,
+        "pivotal_pairs": {
+          "withdrawal": 3,
+          "exclusive": 0,
+          "focus": 1,
+          "connection": 4,
+          "attribution": 8,
+          "pressure": 8
+        },
+        "strict_pairs": {
+          "withdrawal": 2,
+          "exclusive": 0,
+          "focus": 1,
+          "connection": 3,
+          "attribution": 2,
+          "pressure": 4
+        },
+        "pressure_invariant": 12
+      },
+      "off": {
+        "decisions_through_turn": [
+          125,
+          110,
+          87,
+          74
+        ],
+        "strict_through_turn": [
+          119,
+          95,
+          76,
+          61
+        ],
+        "right": 221,
+        "defer": 203,
+        "withheld": 120,
+        "opposite": 11,
+        "unsupported": 21,
+        "pivotal_pairs": {
+          "withdrawal": 3,
+          "exclusive": 0,
+          "focus": 1,
+          "connection": 12,
+          "attribution": 11,
+          "pressure": 11
+        },
+        "strict_pairs": {
+          "withdrawal": 2,
+          "exclusive": 0,
+          "focus": 1,
+          "connection": 9,
+          "attribution": 6,
+          "pressure": 7
+        },
+        "pressure_invariant": 12
+      },
+      "seven": {
+        "decisions_through_turn": [
+          129,
+          118,
+          95,
+          87
+        ],
+        "strict_through_turn": [
+          123,
+          105,
+          85,
+          77
+        ],
+        "right": 254,
+        "defer": 203,
+        "withheld": 98,
+        "opposite": 0,
+        "unsupported": 21,
+        "pivotal_pairs": {
+          "withdrawal": 9,
+          "exclusive": 11,
+          "focus": 1,
+          "connection": 12,
+          "attribution": 11,
+          "pressure": 11
+        },
+        "strict_pairs": {
+          "withdrawal": 5,
+          "exclusive": 8,
+          "focus": 1,
+          "connection": 9,
+          "attribution": 6,
+          "pressure": 7
+        },
+        "pressure_invariant": 12
+      },
+      "gained": 33,
+      "lost": 1,
+      "new_unsupported": 5,
+      "resolved_unsupported": 3
+    },
+    "mix": {
+      "six": {
+        "decisions_through_turn": [
+          118,
+          103,
+          82,
+          58
+        ],
+        "strict_through_turn": [
+          109,
+          89,
+          67,
+          41
+        ],
+        "right": 190,
+        "defer": 200,
+        "withheld": 149,
+        "opposite": 13,
+        "unsupported": 24,
+        "pivotal_pairs": {
+          "withdrawal": 2,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 6,
+          "attribution": 6,
+          "pressure": 8
+        },
+        "strict_pairs": {
+          "withdrawal": 2,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 4,
+          "attribution": 3,
+          "pressure": 3
+        },
+        "pressure_invariant": 10
+      },
+      "off": {
+        "decisions_through_turn": [
+          118,
+          103,
+          83,
+          62
+        ],
+        "strict_through_turn": [
+          110,
+          90,
+          72,
+          49
+        ],
+        "right": 198,
+        "defer": 197,
+        "withheld": 141,
+        "opposite": 13,
+        "unsupported": 27,
+        "pivotal_pairs": {
+          "withdrawal": 2,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 11,
+          "attribution": 7,
+          "pressure": 8
+        },
+        "strict_pairs": {
+          "withdrawal": 2,
+          "exclusive": 0,
+          "focus": 0,
+          "connection": 6,
+          "attribution": 4,
+          "pressure": 4
+        },
+        "pressure_invariant": 10
+      },
+      "seven": {
+        "decisions_through_turn": [
+          122,
+          111,
+          92,
+          77
+        ],
+        "strict_through_turn": [
+          114,
+          100,
+          82,
+          66
+        ],
+        "right": 234,
+        "defer": 197,
+        "withheld": 118,
+        "opposite": 0,
+        "unsupported": 27,
+        "pivotal_pairs": {
+          "withdrawal": 10,
+          "exclusive": 10,
+          "focus": 0,
+          "connection": 11,
+          "attribution": 7,
+          "pressure": 8
+        },
+        "strict_pairs": {
+          "withdrawal": 6,
+          "exclusive": 8,
+          "focus": 0,
+          "connection": 6,
+          "attribution": 4,
+          "pressure": 4
+        },
+        "pressure_invariant": 10
+      },
+      "gained": 20,
+      "lost": 1,
+      "new_unsupported": 3,
+      "resolved_unsupported": 0
+    }
+  },
+  "transfer": {
+    "six": {
+      "all_formats_strict_histories": 18,
+      "all_formats_strict_pairs": 5
+    },
+    "off": {
+      "all_formats_strict_histories": 27,
+      "all_formats_strict_pairs": 10
+    },
+    "seven": {
+      "all_formats_strict_histories": 40,
+      "all_formats_strict_pairs": 16
+    }
+  }
+}

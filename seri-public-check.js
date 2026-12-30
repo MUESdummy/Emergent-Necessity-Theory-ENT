@@ -40,7 +40,8 @@
       const entries = Object.entries(index.index);
       const required = ['e/blob/seri.html','e/blob/seri-ar.html','e/blob/seri-reader-13.json',
         'e/blob/seri-tracker.html','e/blob/seri-tracker-ar.html','e/blob/seri-tracker-records.json',
-        'e/blob/seri-tracker-pairs.json','s/tree/extensions','i/tree/reference','i/tree/research/reader-13'];
+        'e/blob/seri-tracker-pairs.json','s/tree/extensions','i/tree/reference','i/tree/research/reader-13',
+        'i/tree/research/reader-18','e/blob/seri-reader-18.json','e/blob/seri-reader-18.css','e/blob/index.html','e/blob/ar.html'];
       if (entries.length < 71 || !required.every(k => Object.hasOwn(index.index,k))) throw Error('coverage');
       if (!entries.every(([key,id]) => /^[sie]\/(blob|tree)\/.+/.test(key) && hex.test(id))) throw Error('invalid');
       const checks = await Promise.all(Object.entries(repositories).map(async ([k,repo]) => {
@@ -65,6 +66,7 @@
       }
       const copies = ['results.json','metadata.jsonld'].map(name => paired([
         'e/blob/ihkam-'+name,'s/blob/extensions/ihkam/review/'+name,'i/blob/reference/review/'+name]));
+      copies.push(paired(['i/blob/research/reader-18/counts.json','s/blob/extensions/ihkam/research/reader-18/counts.json','e/blob/seri-reader-18.json']));
       copies.push(paired(['s/tree/extensions/ihkam/assurance','i/tree/assurance']));
       const revisions = checks.map(c => c.revision).join('.');
       const changed = last && revisions !== last;

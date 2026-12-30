@@ -209,7 +209,7 @@ class Publication(unittest.TestCase):
                 spec['plot']({'third':[5]*count},False)
 
     def test_reader13_source_coverage(self):
-        for path in ('research','research/reader-13'):
+        for path in ('research','research/reader-13','research/reader-18'):
             self.assertTrue(sync['selected']('i',path,'tree'))
             self.assertFalse(sync['selected']('i',path,'blob'))
             key='i/tree/'+path
@@ -218,6 +218,14 @@ class Publication(unittest.TestCase):
             self.assertEqual(edited['recent'][0]['action'],'modified')
             self.assertEqual(edited['revision'],self.f['revision'])
         self.assertFalse(sync['selected']('i','research/reader-13/unreviewed','blob'))
+
+    def test_study18(self):
+        s=runpy.run_path(str(Path(__file__).with_name('reader18.py')),run_name='__main__')
+        self.assertFalse(sync['selected']('i','research/reader-18/unreviewed','blob'))
+        self.assertEqual(sync['digest']((root/'seri-reader-18.json').read_bytes()),'74e30b280b45bcdc0aeb3220c6d6f96b9880cc1ccc80dd3aa8e0be24ae6ea8b4')
+        for name in ('index.html','ar.html','seri-reader-18.json','seri-reader-18.css','seri-window.js','seri-public-check.js'):
+            self.assertEqual(self.i['index']['e/blob/'+name],sync['git_id']((root/name).read_bytes()))
+        self.assertEqual(s['DATA']['transfer']['seven']['all_formats_strict_pairs'],16)
 
     def test_route_normalization(self):
         fn=sync['normalize']

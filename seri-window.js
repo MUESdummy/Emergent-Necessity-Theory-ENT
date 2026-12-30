@@ -27,7 +27,8 @@ document.addEventListener('seri:revision',e=>revision(e.detail));
 let displayed;
 function watchSnapshot(info){
  if(info.schema!==1||!info.index)throw Error('snapshot');
- const names=['seri-reader-13.json','seri-tracker-records.json','seri-tracker-pairs.json',
+ const names=['seri-reader-13.json','seri-reader-18.json','seri-reader-18.css','seri-public-check.js','seri-window.js',
+  ...(document.body.classList.contains('home')?[ar?'ar.html':'index.html']:[]),'seri-tracker-records.json','seri-tracker-pairs.json',
   'seri'+(ar?'-ar':'')+'.html','seri-tracker'+(ar?'-ar':'')+'.html'];
  const ids=names.map(x=>info.index['e/blob/'+x]);
  if(!ids.every(x=>/^[a-f0-9]{40}$/.test(x)))throw Error('incomplete');

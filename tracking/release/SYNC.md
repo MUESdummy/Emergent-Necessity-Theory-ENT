@@ -60,3 +60,9 @@ The [English](../../seri-tracker.html#ihkam-reader) and [Arabic](../../seri-trac
 With the optional GitHub check selected, a visible tab reads the public main tree listings of SERI, ENT and ihkām.SLL at most once per five minutes under normal use. It compares the objects in the current website index and reports incomplete reads and differing IDs. A changed revision can include unrelated material. A match concerns the listed objects only. No test runs or automatic score changes follow. Three GitHub requests per interval use the browser’s unauthenticated quota, which may be shared across tabs and networks. The standard six-hour collector is unchanged.
 
 عند اختيار الفحص يظهر تطابق المعرّفات المتابَعة أو اختلافها أو تعذّر القراءة. يقرأ المتصفّح قوائم ملفات الفروع الرئيسية العامة الثلاثة كل خمس دقائق تقريبًا ما دامت الصفحة ظاهرة. قد يخصّ تغيّر الإصدار ملفات خارج نطاق الفهرس. تستهلك الطلبات الثلاثة جزءًا من الحصّة المشتركة للاتصال بلا تسجيل دخول. لا تتغيّر الدرجات ولا مواعيد الجمع كل ست ساعات.
+
+## Study 18 · الدراسة 18
+
+The public index also watches both homepages, the Study 18 public directory and local counts, the chart stylesheet, the automatic refresh script and the opt-in verifier. That verifier checks the Study 18 count file across all three public repositories. Only a reviewed publication changes the chart. A browser refresh cannot collect new trials. Study 13 and Study 18 use different panels.
+
+يتابع الفهرس صفحتَي البداية ومجلّد الدراسة 18 العام وملفّ الأعداد وتنسيق الرسم وبرنامجَي التحديث والتحقّق. يقارن الفحص الاختياري ملفّ الأعداد في المستودعات العامة الثلاثة. يتغيّر الرسم عند نشر مراجعة جديدة، ولا ينشئ تحديث الصفحة تجارب جديدة. تختلف عيّنتا الدراستين 13 و18.

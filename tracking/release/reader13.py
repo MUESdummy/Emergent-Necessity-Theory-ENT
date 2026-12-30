@@ -69,7 +69,7 @@ def render(data, lang):
             if strict:
                 count=p['third']['decisions_through_turn'][-1]-after
                 caption=t(f'The earlier reader passed {before}. The third reader got every decision right in {count} other conversations but missed part of the interpretation.',
-                   f'نجح القارئ السابق في {before} حوارات. وفي {count} حوارات أخرى صحّت قرارات القارئ الثالث كلّها وأخطأ في جانب من التفسير.')
+                   f'بلغ عدد الحوارات التي نجح فيها القارئ السابق {before}. وبلغ عدد الحوارات التي أصاب الثالث في قراراتها وأخطأ في جانب من تفسيرها {count}.')
             else:
                 win=p['complete_gained']
                 loss=p['complete_lost']
@@ -95,8 +95,8 @@ def render(data, lang):
     report=data['source']+t('README.md','README.ar.md')
     return f'''{START}
 <div class="ri-flex"><span class="ri-id">{t('ihkām.SLL · Experiment 13','إحكام · التجربة 13')}</span><time datetime="2026-12-29">{t('29 December 2026','29 ديسمبر 2026')}</time></div>
-<h2 id="ri-heading">{t('How long did the readers stay correct?','إلى أيّ دور حافظ كل قارئ على صحة قراراته؟')}</h2>
-<p>{t('Two versions of ihkām.SLL read 60 new synthetic conversations in each language. The third reader completed one more Arabic conversation and seven more English conversations correctly.','قرأ إصداران من إحكام 60 حوارًا مصطنعًا بصياغات جديدة في كل لغة. أتمّ القارئ الثالث حوارًا إضافيًّا بالعربية وسبعة حوارات إضافية بالإنجليزية دون خطأ في القرار.')}</p>
+<h2 id="ri-heading">{t('Earlier test · Which decisions held through four turns?','اختبار سابق · إلى أيّ دور صحّت القرارات؟')}</h2>
+<p>{t('Study 13 used a different set of 60 synthetic conversations per language. Its scores cannot be compared directly with Study 18. The third reader completed one more Arabic conversation and seven more English conversations correctly.','استخدمت الدراسة 13 مجموعة أخرى من 60 حوارًا مصطنعًا لكل لغة. لا تصحّ مقارنة أعدادها مباشرة بالدراسة 18. أتمّ القارئ الثالث حوارًا إضافيًّا بالعربية وسبعة حوارات إضافية بالإنجليزية دون خطأ في القرار.')}</p>
 <fieldset><legend class="ri-hide">{t('Choose a scoring rule','اختر معيار التقييم')}</legend>
 <input type="radio" id="ri-a" name="ri-mode" checked><input type="radio" id="ri-b" name="ri-mode">
 <div class="ri-choice"><label for="ri-a">{t('Decisions','القرارات')}</label><label for="ri-b">{t('Decisions + interpretation','القرارات والتفسير')}</label></div>

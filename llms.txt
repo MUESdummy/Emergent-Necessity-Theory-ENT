@@ -156,13 +156,24 @@ The 26/28 upper bound uses known labels. Topic sets matched in 27/50 examples. A
 
 [Local counts · الحصيلة](https://emergent-necessity.org/ihkam-results.json) · [JSON-LD](https://emergent-necessity.org/ihkam-metadata.jsonld)
 
-## ihkām.SLL / ihkam.SLL / إحكام · Reader 13 · 2026-12-30
+## ihkām.SLL / ihkam.SLL / إحكام · Study 13 · Reader 3 · 2026-12-30
 
 [How it works](https://emergent-necessity.org/seri#ik-how) · [كيف تعمل؟](https://emergent-necessity.org/seri-ar#ik-how)
 [Comparison limits](https://emergent-necessity.org/seri#ik-compare) · [حدود المقارنة](https://emergent-necessity.org/seri-ar#ik-compare)
 [Four turns](https://emergent-necessity.org/seri#ihkam-reader) · [الأدوار الأربعة](https://emergent-necessity.org/seri-ar#ihkam-reader) · [JSON](https://emergent-necessity.org/seri-reader-13.json)
 [Original aggregate](https://github.com/MUESdummy/ihkam-lang/blob/80867caa2d853d1650d13b4cce4f89bd61219227/research/reader-13/counts.json)
 
-The public draft accepts structured readings supplied by people. In the separate 29 December synthetic study, Reader 13 completed 19/60 Arabic and 21/60 English histories, versus 18/60 and 14/60 for the earlier optional reader. With interpretation checked throughout the counts were 13/60 and 8/60 versus 9/60 and 5/60. The earlier reader lacked a historical lexical input. No matched LLM scores or independent human review. SERI scores did not change. Do not rank languages or infer a safety, cost or speed advantage.
+The public draft accepts structured readings supplied by people. In the separate 29 December synthetic study, Study 13 · Reader 3 completed 19/60 Arabic and 21/60 English histories, versus 18/60 and 14/60 for the earlier optional reader. With interpretation checked throughout the counts were 13/60 and 8/60 versus 9/60 and 5/60. The earlier reader lacked a historical lexical input. No matched LLM scores or independent human review. SERI scores did not change. Do not rank languages or infer a safety, cost or speed advantage.
 
 تتلقّى المسوّدة العامة قراءات يحدّدها الإنسان. في تجربة 29 ديسمبر المصطنعة أتمّ القارئ الثالث 19/60 حوارًا عربيًا و21/60 إنجليزيًا مقابل 18/60 و14/60 للقارئ الاختياري السابق. باشتراط صحة التفسير أيضًا كانت الأعداد 13/60 و8/60 مقابل 9/60 و5/60. افتقد القارئ السابق مدخلًا معجميًا. لا مقارنة متكافئة بنماذج اللغة ولا تحكيم بشري مستقل. لم تتغيّر درجات SERI ولا تُستنتج أفضلية لغوية أو تفوّق في الأمان أو الكلفة أو السرعة.
+
+## Study 18 · Reader 7 · 30 December 2026 · الحصر والاستثناء
+On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across all three formats, unsupported answers rose from 71 to 74 out of 672 cases requiring restraint. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.
+
+في 144 حوارًا عربيًا مصطنعًا صحّت القرارات الأربعة في 72 حوارًا للقارئ السابع مقابل 46 للسادس. وعند تعطيل قاعدتَي الحصر ثم تفعيلهما، ارتفع عدد الأزواج العربية التي أصاب السابع في فهم موضع التغيير في طرفيها من 1 إلى 18 من أصل 24. واجتاز 12 زوجًا فقط الفحص الصارم للحوارين كاملين بعد التفعيل. في الصيغ اللغوية الثلاث زاد الجزم بلا سند من 71 إلى 74 من أصل 672 موضعًا وجب فيها تعليق الحكم. لم يكتمل التحكيم البشري، ولم يثبت تفوّق العربية على الإنجليزية أو تحسّن الأداء عند الجمع مع SERI.
+
+One turn is one update plus a decision. Through turn four means every decision was correct, including any required deferral. Shared synthetic cases, automated labels, 144 dialogues per format. English 55 to 87, mixed 58 to 77. The earlier Study 13 panel is separate. A five-minute refresh checks for new publications and does not measure model improvement.
+
+كل دور مداخلة يعقبها قرار. النجاح حتى الرابع مشروط بصحة القرارات الأربعة، ومنها تعليق الحكم حين يلزم. العيّنة مصطنعة ومفاتيح الإجابة آلية. الصيغ اللغوية تعبّر عن الوقائع نفسها. ارتفع النجاح من 55 إلى 87 بالإنجليزية ومن 58 إلى 77 في المزج، من أصل 144 في كل صيغة.
+
+[Study 18](https://emergent-necessity.org/seri#study18) · [الرسم والحدود](https://emergent-necessity.org/seri-ar#study18) · [Data](https://emergent-necessity.org/seri-reader-18.json) · [Public methods](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/README.md) · [Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ihkam)

@@ -1,0 +1,37 @@
+/* Study 18, placed separately from the pressure chart. */
+.ih-start,#study18{--warm:#ffaa58;--ice:#86d5f9;--paper:#f5f8fa;--soft:#c9d7e3;box-sizing:border-box;text-align:start;line-height:1.62;font:400 1rem/1.62 system-ui,sans-serif;scroll-margin-top:1rem}
+:lang(ar):is(.ih-start,#study18){line-height:1.95}
+.ih-start{display:grid;grid-template-columns:1fr minmax(124px,23%);align-items:center;background:#15232f;border-radius:16px;padding:clamp(16px,3vw,28px);gap:12px 24px;margin-block:20px 12px;border-inline-start:5px solid #ff963f;color:var(--paper)}
+.ih-start .ih-brand,#study18 .ih-brand{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.88rem;font-weight:600;color:var(--soft)}
+.ih-start .ih-brand bdi,#study18 .ih-brand bdi{color:var(--warm);font-weight:760;font-size:1.19rem}
+.ih-start p,#study18 p{font:inherit;margin:.55rem 0;color:var(--paper);max-width:80ch}
+.ih-start a,#study18 a,#study18 summary{color:var(--warm);font-weight:650;text-decoration:underline;text-underline-offset:.23em;cursor:pointer}
+:is(.ih-start,#study18) a:hover,#study18 summary:hover{color:#fff}
+:is(.ih-start,#study18) :focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.ih-start svg{width:100%;display:block}
+.ih-start .ih-visual{color:var(--warm);font-weight:700;line-height:1.2;text-align:center;font-size:.94rem}
+#study18{padding:clamp(15px,3.5vw,30px);min-width:0;max-width:100%;background:#101d29;color:var(--paper);border:1px solid #354758;border-radius:16px;margin:1.3rem auto;overflow-wrap:anywhere}
+#study18 h2,#study18 h3{color:white;margin:.65rem 0 .4rem;padding:0;font-weight:680;line-height:1.4;letter-spacing:normal}
+#study18 h2{font-size:clamp(1.36rem,3vw,1.88rem)}
+#study18 h3{font-size:1.09rem}
+#study18 .ih-keys,#study18 .ih-sources{display:flex;align-items:center;gap:.4rem 1.5rem;flex-wrap:wrap;font-size:.91rem;margin:1.2rem 0 .7rem}
+#study18 .ih-keys span{display:inline-flex;align-items:center;gap:.58rem}
+#study18 .ih-keys span:before{content:"";width:2rem;border-top:3px solid var(--ice)}
+#study18 .ih-keys span+span:before{border-top:4px dotted var(--warm)}
+#study18 .ih-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:12px}
+#study18 .ih-pane{border-radius:12px;padding:12px;background:#1b3041;min-width:0}
+#study18 .ih-pane h3{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0}
+#study18 .ih-pane bdi{color:var(--warm);font-variant-numeric:tabular-nums}
+#study18 svg{display:block;width:100%;max-width:348px;margin:6px auto}
+#study18 .ih-caption,#study18 .ih-pane p{font-size:.9rem;color:var(--soft);line-height:1.55}
+#study18 details{color:var(--paper);background:transparent;padding:12px 0;margin:0;border:0;border-radius:0;border-bottom:1px solid #3a5164}
+#study18 summary{background:transparent;font-size:1rem;line-height:1.7;padding:.2rem 0}
+#study18 .ih-result{margin:1.15rem 0;padding:2px 0;padding-inline-start:16px;border-inline-start:3px solid var(--warm)}
+#study18 .ih-result strong{color:var(--warm)}
+#study18 .ih-sources{margin-bottom:0}
+#study18 .ih-caption{margin-top:1rem}
+#study18 bdi{unicode-bidi:isolate}
+#study18 .ih-pane p bdi{color:white}
+#study18 .ih-pane small{display:block;color:var(--soft);font-size:.85rem}
+@media(max-width:580px){.ih-start{grid-template-columns:1fr}.ih-start .ih-visual{display:none}#study18 .ih-grid{grid-template-columns:1fr}}
+@media print{.ih-start,#study18{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
