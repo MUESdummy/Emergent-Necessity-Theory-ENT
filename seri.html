@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SERI and ihkām.SLL | AI ethics, language and evidence</title>
-  <meta name="description" content="Run the SERI v0.1 harness locally. See how token probabilities can shift behind the same answer, check the prediction tests and explore ihkām.SLL.">
+  <meta name="description" content="Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://emergent-necessity.org/seri">
   <link rel="describedby" type="application/ld+json" href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json" title="SERI CodeMeta">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Emergent Necessity Theory">
   <meta property="og:title" content="SERI and ihkām.SLL | AI ethics, language and evidence">
-  <meta property="og:description" content="Run the SERI v0.1 harness locally. See how token probabilities can shift behind the same answer, check the prediction tests and explore ihkām.SLL.">
+  <meta property="og:description" content="Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.">
   <meta property="og:url" content="https://emergent-necessity.org/seri">
   <meta property="og:image" content="https://emergent-necessity.org/seri-share.png">
   <meta property="og:image:width" content="1200">
@@ -38,7 +38,7 @@
         "@id": "https://emergent-necessity.org/#website"
       },
       "name": "SERI and ihkām.SLL | AI ethics, language and evidence",
-      "description": "Run the SERI v0.1 harness locally. See how token probabilities can shift behind the same answer, check the prediction tests and explore ihkām.SLL.",
+      "description": "Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.",
       "inLanguage": "en",
       "dateModified": "2026-12-30",
       "hasPart": {
@@ -324,6 +324,29 @@
           }
         },
         {
+          "@type": "Dataset",
+          "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md",
+          "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md",
+          "name": "Forecast test on 320 Arabic dialogues",
+          "description": "Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option.",
+          "inLanguage": [
+            "ar",
+            "en"
+          ],
+          "datePublished": "2026-12-30",
+          "creator": {
+            "@type": "Organization",
+            "name": "SERI research project",
+            "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics"
+          },
+          "distribution": {
+            "@type": "DataDownload",
+            "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/observations.csv",
+            "encodingFormat": "text/csv"
+          },
+          "measurementTechnique": "Frozen paired forecast comparison, AUROC, matched topic bootstrap"
+        },
+        {
           "@type": "SoftwareSourceCode",
           "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
           "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
@@ -381,7 +404,7 @@
   ]
 }</script>
 <meta name="twitter:title" content="SERI and ihkām.SLL | AI ethics, language and evidence">
-<meta name="twitter:description" content="Run the SERI v0.1 harness locally. See how token probabilities can shift behind the same answer, check the prediction tests and explore ihkām.SLL.">
+<meta name="twitter:description" content="Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.">
 <meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics, first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر, evidence attribution, الاستدلال بالمصادر, evaluation shortcuts, اختبارات فهم النصوص العربية, forecast horizon, sensitivity analysis, أفق التنبؤ, تحليل الحساسية, SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات, Structural Independence of Evidence (SIE), Epistemic Suspension and Recovery (ESR), SIE + ESR, source provenance, استقلال الأدلة, تعليق الحكم ومراجعته, SDAIA AI Ethics Principles, مبادئ أخلاقيات الذكاء الاصطناعي (سدايا), BV.1 fallback testing, اختبار الاستجابة عند سحب الدليل, Arabic diacritics, Unicode response stability, ihkām.SLL, ihkam.SLL, إحكام, Arabic semantic scope, الحصر والاستثناء, speaker attribution, الإسناد, controlled multilingual dialogue, Reader 7, تتبّع الدليل">
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ar_SA">
 <link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri">
@@ -476,6 +499,7 @@
     <aside id="run-seri" aria-labelledby="run-seri-title">
       <p class="note"><strong id="run-seri-title">What changes when the answer stays the same?</strong> In three synthetic tests we kept the chosen token and its probability fixed. Redistributing probability among the alternatives produced a positive score, a negative score and a zero. In a separate early-warning pilot, the score added no ranking information over answer perplexity across 14 eligible histories.</p>
       <p><strong><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py">Full SERI harness</a></strong> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md">Trace format and examples</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md">Three controls and the evidence recount</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md">Try the Arabic PV-05 exercise</a></p>
+      <p id="arabic-lead"><strong>Can we anticipate an error two or three turns ahead?</strong> Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md">Forecast test on 320 Arabic dialogues</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv">Comparison data</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md">Replay the test</a></p>
     </aside>
 <figure id="seri-insights" aria-label="SERI charts and scheduled source checks">
   <div class="si-top">

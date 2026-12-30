@@ -8,6 +8,8 @@
 
 **شغّل أداة SERI محليًا.** [شيفرة القياس الكاملة](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [تغيّر الدرجة مع ثبات الجواب وحدود التنبؤ](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية) · [اختبار التصحيح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
 
+[Arabic error forecast test · 320 dialogues](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md) · [اختبار التنبؤ بالخطأ في 320 حوارًا عربيًا](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md#العربية)
+
 ## What happens at each step?
 
 1. Fix one question, object, place and time. Define which answers are possible.

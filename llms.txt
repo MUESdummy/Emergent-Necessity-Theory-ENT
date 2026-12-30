@@ -1,5 +1,11 @@
 # Emergent Necessity Theory (ENT)
 
+## Arabic error forecasts · التنبؤ بالخطأ · 30 December 2026
+
+- [Frozen methods and findings](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md) · [العربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md#العربية) · [Replay](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md) · [All rows](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv) · [Intervals and decision](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/results.json)
+- Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option. AUROC in the order SERI risk, raw answer perplexity and entropy was 0.309, 0.546, 0.298 at +2 and 0.565, 0.515, 0.620 at +3. One Qwen2.5-0.5B-Instruct checkpoint, constrained digits, two AI-derived answer keys. Competence and event requirements failed.
+- أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين. اختار النموذج دائمًا الخيار الأول في مستهلّ الحوار. استُخدم نموذج واحد ومفتاحان آليان للإجابة. لم تتحقّق شروط الكفاية وعدد الأخطاء.
+
 ## SERI v0.1 · Run the paired measurement · 30 December 2026
 
 - [Full offline harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [Trace format](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md) · [Three controls and evidence recount](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-30-observer) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية)
