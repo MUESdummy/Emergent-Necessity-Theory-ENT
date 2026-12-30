@@ -8,7 +8,8 @@
   const t = (en, arabic) => ar ? arabic : en;
   const repositories = {s:'SERI-ENT-Structural-Ethics', e:'Emergent-Necessity-Theory-ENT', i:'ihkam-lang'};
   const hex = /^[a-f0-9]{40}$/;
-  let last, active, timer, due = 0;
+  let last, active, timer, due = 0, optedIn = false;
+  control.checked = false;
   const period = 300000;
   function stop() {
     clearTimeout(timer);
@@ -16,7 +17,7 @@
     active = null;
   }
   async function check() {
-    if (!control.checked || document.hidden || active) return;
+    if (!optedIn || !control.checked || document.hidden || active) return;
     clearTimeout(timer);
     if (Date.now() < due) {
       timer = setTimeout(check, due - Date.now());
@@ -87,10 +88,11 @@
     }
   }
   control.addEventListener('change', () => {
-    if (!control.checked) { stop(); output.textContent=''; last=undefined; }
+    optedIn = control.checked;
+    if (!optedIn) { stop(); output.textContent=''; last=undefined; }
     else { output.textContent=t('Waiting for the next available check.','بانتظار موعد الفحص المتاح.'); check(); }
   });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) check(); });
   window.addEventListener('pagehide',stop);
-  window.addEventListener('pageshow',check);
+  window.addEventListener('pageshow', () => { control.checked = optedIn; check(); });
 })();
