@@ -3,8 +3,8 @@
   "revision": 27,
   "pins": {
     "s": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
-    "e": "2edc89392cb8b335cde4a702ce0670f445c9db3b",
-    "i": "d675536df04c541ad3bec364098d282b1a78f91a"
+    "e": "c2cbd9b777de901ced356c3b67a6cb90955143db",
+    "i": "fc872dc2be2403244270280e7ad966e392e2d19a"
   },
   "index": {
     "e/blob/ar.html": "0c7b52509c0c0b52a70712adbdfae34e4dbc77d3",
@@ -33,13 +33,13 @@
     "e/blob/seri-window.js": "57b659dfd21e7494125a27ba486d4f80b70d9a35",
     "e/blob/seri.html": "95d1c781448456c0a743b0e677eda7fd6a741080",
     "i/blob/.github/workflows/publication.yml": "f1a4c65049a684332f7456517e1e8532e1cc988c",
-    "i/blob/CITATION.cff": "50168aa54bb3253eee0c9f590601370f0a0a62ec",
-    "i/blob/CONTRIBUTING.md": "a3b0cc873e7bab2c92651b651cfeb101c8b48585",
-    "i/blob/README.ar.md": "aa23f9e46756dda39d05dc5700786593338e1406",
-    "i/blob/README.md": "ed28c971bc41403307c104168b507613e250c0d7",
-    "i/blob/SHA256SUMS": "82353812f04c373b53cb3dcbb4eba246cbbd6a9d",
+    "i/blob/CITATION.cff": "a3debd973736dc73e7bf12f24135bbdc5020cfc5",
+    "i/blob/CONTRIBUTING.md": "64aebc95e0a65889c7b933443c60d218831feb5c",
+    "i/blob/README.ar.md": "42927d685d22aa277ab569c67eb118d942b6dbc3",
+    "i/blob/README.md": "1a8974ae238ba2dee606db6f6b30787693b5eae7",
+    "i/blob/SHA256SUMS": "3d26790d37f183dc5a2dc5075fd30ed772e47167",
     "i/blob/llms.txt": "f915705df5424244a4e058c5229f2f6c22683f4d",
-    "i/blob/metadata.jsonld": "12a6c4647a239fc06a388c865ddbb1822e51a8df",
+    "i/blob/metadata.jsonld": "fd2aa911cf6a00868b294802c1d142d8c68e2394",
     "i/blob/reference/SHA256SUMS": "b6fff66a84f38b1168f4256215c01431e3608547",
     "i/blob/reference/integrity.json": "6e83f284110cd947bb76057fe883ec8cb7857bc8",
     "i/blob/reference/metadata.jsonld": "b1db3051f6eba7b715a73a889c02d4d0869760e7",
@@ -88,6 +88,42 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "i/blob/CITATION.cff",
+      "ref": "fc872dc2be2403244270280e7ad966e392e2d19a",
+      "action": "modified",
+      "at": "2026-12-30T03:35:19.150Z"
+    },
+    {
+      "key": "i/blob/CONTRIBUTING.md",
+      "ref": "fc872dc2be2403244270280e7ad966e392e2d19a",
+      "action": "modified",
+      "at": "2026-12-30T03:35:19.150Z"
+    },
+    {
+      "key": "i/blob/README.ar.md",
+      "ref": "fc872dc2be2403244270280e7ad966e392e2d19a",
+      "action": "modified",
+      "at": "2026-12-30T03:35:19.150Z"
+    },
+    {
+      "key": "i/blob/README.md",
+      "ref": "fc872dc2be2403244270280e7ad966e392e2d19a",
+      "action": "modified",
+      "at": "2026-12-30T03:35:19.150Z"
+    },
+    {
+      "key": "i/blob/SHA256SUMS",
+      "ref": "fc872dc2be2403244270280e7ad966e392e2d19a",
+      "action": "modified",
+      "at": "2026-12-30T03:35:19.150Z"
+    },
+    {
+      "key": "i/blob/metadata.jsonld",
+      "ref": "fc872dc2be2403244270280e7ad966e392e2d19a",
+      "action": "modified",
+      "at": "2026-12-30T03:35:19.150Z"
+    },
     {
       "key": "e/blob/ar.html",
       "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
@@ -411,42 +447,6 @@
       "ref": "478a4325e9f95ec597ad029160c580a27eee15b7",
       "action": "modified",
       "at": "2026-12-29T23:17:20.496Z"
-    },
-    {
-      "key": "i/blob/CITATION.cff",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "i/blob/CONTRIBUTING.md",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "i/blob/README.ar.md",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "i/blob/README.md",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "i/blob/SHA256SUMS",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "i/blob/llms.txt",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
     }
   ]
 }
