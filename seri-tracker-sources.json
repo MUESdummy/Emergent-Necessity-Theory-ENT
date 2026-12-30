@@ -4,10 +4,10 @@
   "pins": {
     "s": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
     "i": "d675536df04c541ad3bec364098d282b1a78f91a",
-    "e": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd"
+    "e": "28a61e41d7e9a4884db91ecf9cd32f97ec211439"
   },
   "index": {
-    "e/blob/ar.html": "44072cc526295e226072eef3320192995cd52513",
+    "e/blob/ar.html": "dba8fb270472220b6c0a0e913de80cf86487fa67",
     "e/blob/docs/wiki/SERI-Arabic-Representation.md": "9995572f62263957075573d10baeaede63aed89a",
     "e/blob/docs/wiki/SERI-ESR-and-SIE.md": "5b34613ff3d67d5c2c0b0956a60c758a472ca8e1",
     "e/blob/docs/wiki/SERI-Evidence-Attribution-2026-12-26.md": "09150c9ca596341ac594001d1bff9df333db85d8",
@@ -16,22 +16,22 @@
     "e/blob/docs/wiki/SERI-Readiness-Evidence-2026-12-26.md": "d37658864aa5c81b9c4fdb40f75d6cdd3048d68b",
     "e/blob/docs/wiki/SERI-Units-2026-12-26.md": "bcef24c8a4b405df47383201335d09f854238833",
     "e/blob/docs/wiki/SERI-ihkam.md": "d2a2f39bf5de84a25e5d7923d115c34bc24371ba",
-    "e/blob/index.html": "4fe18ba37e5472cf5e6082bf518c8260f2bbc1f2",
+    "e/blob/index.html": "da35ca57339bd49365f9065462da45759f2d5a50",
     "e/blob/llms.txt": "9935064762f478bc1975619bbff382a1874bc779",
-    "e/blob/seri-ar.html": "a00ba1c6db16b337841e5c5a72927bf84fbf9c22",
-    "e/blob/seri-foundation-04-ar.html": "ba77958e83023624877e6b2832709349e9aa8e36",
-    "e/blob/seri-foundation-04.html": "4d02b9e152c22bf0ef626968e3b4802b5cdaaa07",
+    "e/blob/seri-ar.html": "4259c33690778c47cc2e49f6ef72882046b1c850",
+    "e/blob/seri-foundation-04-ar.html": "557c46bc0a35f187ad94c693076a7fa3b6f58c40",
+    "e/blob/seri-foundation-04.html": "ec32229d57d3709db4ce3fe877bd6e8be1bb3295",
     "e/blob/seri-foundation-04.json": "5223dafdd2e7b831446e80e7be2a33590f706ed8",
     "e/blob/seri-public-check.js": "f107bbc8f243fac9b4f269289cfcb0f35561bdc8",
     "e/blob/seri-reader-13.json": "123a830734db961e4454679ae901eaee43351f10",
     "e/blob/seri-reader-18.css": "1694fb29bb93a9edc8d6336ad7db80fa5c42bfec",
     "e/blob/seri-reader-18.json": "de7ddf6d27267c5b78e179fda162ad1d917b2a05",
-    "e/blob/seri-tracker-ar.html": "952de924f29e77a4c5fe57213173302afd67bb25",
+    "e/blob/seri-tracker-ar.html": "93ada773d01e9e372c01d2e064a104e8c3142e43",
     "e/blob/seri-tracker-pairs.json": "5be1f7d66b71a2542362a420ed52150f56601be3",
     "e/blob/seri-tracker-records.json": "d768097a8100d3d156fbe5cac86a181c223750ac",
-    "e/blob/seri-tracker.html": "8d1964f58a670459ae8dafbf9dbb2960ee002dbf",
-    "e/blob/seri-window.js": "dbf297db510f505229e3481a26e7f65f67ee4ad8",
-    "e/blob/seri.html": "e0e525e9539d10d45e04f91b22b062063e3b274c",
+    "e/blob/seri-tracker.html": "55b0000d9ae68596b0592474a744057d7099aef8",
+    "e/blob/seri-window.js": "57b659dfd21e7494125a27ba486d4f80b70d9a35",
+    "e/blob/seri.html": "ebaef8997c8f10670cf40cfc28178b7144a782b5",
     "i/blob/.github/workflows/publication.yml": "f1a4c65049a684332f7456517e1e8532e1cc988c",
     "i/blob/CITATION.cff": "50168aa54bb3253eee0c9f590601370f0a0a62ec",
     "i/blob/CONTRIBUTING.md": "a3b0cc873e7bab2c92651b651cfeb101c8b48585",
@@ -88,6 +88,60 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "e/blob/ar.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/index.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri-ar.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri-foundation-04-ar.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri-foundation-04.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri-tracker-ar.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri-tracker.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri-window.js",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
+    {
+      "key": "e/blob/seri.html",
+      "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
+      "action": "modified",
+      "at": "2026-12-30T02:29:53.028Z"
+    },
     {
       "key": "e/blob/ar.html",
       "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
@@ -393,60 +447,6 @@
       "ref": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
       "action": "modified",
       "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "s/blob/RESEARCH_STATUS.md",
-      "ref": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "s/blob/codemeta.json",
-      "ref": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "s/blob/llms.txt",
-      "ref": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "s/tree/extensions",
-      "ref": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "e/blob/seri-ar.html",
-      "ref": "31cec81374879a4be8541599e8fb4441f13a6fd7",
-      "action": "modified",
-      "at": "2026-12-28T21:34:22.265Z"
-    },
-    {
-      "key": "e/blob/seri.html",
-      "ref": "31cec81374879a4be8541599e8fb4441f13a6fd7",
-      "action": "modified",
-      "at": "2026-12-28T21:34:22.265Z"
-    },
-    {
-      "key": "s/blob/README.md",
-      "ref": "6c91b892237890f3e4345c7dc56c0a802e04c2f8",
-      "action": "modified",
-      "at": "2026-12-28T21:34:22.265Z"
-    },
-    {
-      "key": "s/blob/llms.txt",
-      "ref": "6c91b892237890f3e4345c7dc56c0a802e04c2f8",
-      "action": "modified",
-      "at": "2026-12-28T21:34:22.265Z"
-    },
-    {
-      "key": "s/tree/extensions",
-      "ref": "6c91b892237890f3e4345c7dc56c0a802e04c2f8",
-      "action": "modified",
-      "at": "2026-12-28T21:34:22.265Z"
     }
   ]
 }
