@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "revision": 25,
-  "observed": "2026-12-29T00:58:56.636Z",
+  "revision": 26,
+  "observed": "2026-12-30T02:13:17.594Z",
   "fingerprints": {
     "en": "d4c7ceaec8ec3215b2eb3b01475ac8db1df4a36c41d5df675446c404f62d8f89",
     "en.overview": "11f6f57ab5e8546266a25539ff9b6184983ac9347983c1b98d031c18afba4f8f",
@@ -23,7 +23,7 @@
     "ar.sources": "15f2b728aa24f12b593be415996faccc84aadbec9e4d6b15195c78ac511be398",
     "arGuide": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "tests": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
-    "research": "e8feecaa3895bb4cea6eb73373ceaf31c97914e8c6d6bd7a24fbc235855a47ec",
+    "research": "f9181656fd1a05e45cb980d4579dfe6f8b3380a709a726df5a45eff3b7121e3a",
     "paired": "db8fac50846e5c33163b439fdc1e3229028660b79f747d5deec4703311f5c4e9",
     "joint": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "forecast": "259734daa3e8e5d2310e1a67285667ebfeca3070692119ba044094acf2d1e323",
@@ -36,6 +36,13 @@
     "code": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60"
   },
   "changes": [
+    {
+      "revision": 26,
+      "observed": "2026-12-30T02:13:17.594Z",
+      "keys": [
+        "research"
+      ]
+    },
     {
       "revision": 25,
       "observed": "2026-12-29T00:58:56.636Z",
