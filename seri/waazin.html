@@ -36,7 +36,13 @@ a:hover{color:white;text-decoration-color:var(--amber)}a:focus-visible,button:fo
 .brand{gap:10px;direction:ltr}.brand svg:first-child{width:39px}.type{width:86px;height:auto}
 .links{gap:clamp(16px,3.6vw,45px);font-size:.95rem}
 .links a,.brand,aside a,footer a{text-decoration:none;color:var(--text)}.links a:hover,aside a:hover,footer a:hover{color:var(--ice)}
-.links a:last-child{border-inline-start:1px solid var(--hair);padding-inline-start:clamp(14px,2.6vw,34px);color:var(--ice)}
+.links #translate{border-inline-start:1px solid var(--hair);padding-inline-start:clamp(12px,2.2vw,28px);color:var(--ice)}
+.links a{display:inline-flex;min-height:44px;align-items:center}
+.links .more{color:var(--ink);gap:.36em;font-weight:600}
+.more::after{content:"";width:.45em;height:.45em;border-block-start:1.6px solid var(--amber);border-inline-end:1.6px solid var(--amber);transform:rotate(45deg);margin-inline-end:3px}
+[dir=rtl] .more::after{transform:rotate(-45deg)}
+@media(max-width:470px){.links{gap:clamp(11px,3.5vw,18px)}.links #translate{padding-inline-start:10px}.top{flex-wrap:wrap;gap:0 8px}}
+@media(max-width:365px){.links a:nth-child(2){display:none}}
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:20px;padding-block:clamp(50px,7.6vw,102px) clamp(48px,7vw,94px);position:relative}
 h1,h2,h3,p,figure,blockquote{margin:0}h1,h2,h3{line-height:1.12;text-wrap:balance}
 h1{font-size:clamp(3.65rem,7.4vw,6.65rem);letter-spacing:-.068em;font-weight:700}
@@ -102,7 +108,7 @@ footer a{color:var(--ice)}
 <path d="M3 8Q3 5 5.4 7L34.7 37H48L32.5 8H44l16 29L76 8h11.5L72 37H85.3l29.3-30Q117 5 117 8v35a4 4 0 0 1-4 4H69l17.7 30.5Q89 82 84 82H36q-5 0-2.7-4.5L51 47H7a4 4 0 0 1-4-4zm57 44-11.5 20h23z"/>
 </g><circle cx="60" cy="11.5" r="7.3" fill="#ff9252"/></svg>
 <svg focusable="false" class="type" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6720 1520" fill="#f1fcfc" role="img" aria-label="Waazin"><title>Waazin</title><defs><linearGradient id="waazin-ice" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#edffff"/><stop offset="1" stop-color="#92e3e5"/></linearGradient></defs><path d="M456 1470 34 30H266L563 1104L859 32L1092 30L1389 1104L1685 30H1917L1497 1470H1280L975 412L672 1470Z"/><path fill-rule="evenodd" d="M2322 1500Q2207 1500 2129 1456Q2051 1412 2010 1338Q1970 1264 1970 1174Q1970 1097 1996 1034Q2022 971 2076 926Q2130 881 2216 852Q2281 831 2365 815Q2449 799 2552 785Q2655 771 2687 766Q2688 675 2636 622Q2584 569 2455 569Q2377 569 2304 607Q2236 643 2209 728L2008 665Q2050 532 2160 446Q2270 360 2455 360Q2599 360 2704 406Q2809 452 2862 559Q2890 616 2896 678Q2902 740 2902 807V1470H2709V1247Q2638 1368 2541 1434Q2444 1500 2322 1500ZM2367 1321Q2456 1321 2516 1290Q2576 1259 2611 1214Q2646 1169 2659 1129Q2678 1083 2681 1021Q2684 959 2684 935Q2614 945 2546 956Q2478 967 2421 981Q2364 995 2322 1010Q2278 1025 2247 1047Q2216 1069 2200 1101Q2184 1133 2184 1170Q2184 1215 2206 1249Q2228 1283 2269 1302Q2310 1321 2367 1321Z"/><g fill="url(#waazin-ice)" transform="translate(7162 0) scale(-1 1)"><path d="M3905 710Q3843 552 3624 552C3419 552 3233 711 3233 903C3233 1021 3291 1118 3384 1176L3136 1278L3226 1475L4062 1115L3979 922L3698 1041C3561 1045 3460 987 3460 896C3460 822 3531 758 3622 758Q3712 758 3760 828Z"/></g><path d="M4159 1470V1439L4745 592H4213V399H5094V431L4510 1277H5078V1470Z"/><circle cx="5390" cy="126" r="116"/><path d="M5280 390h220v1080h-220Z"/><path d="M6457 1470V950Q6457 899 6450 837Q6443 775 6416 714Q6389 653 6336 614Q6283 575 6195 575Q6147 575 6100 591Q6053 607 6015 645Q5977 683 5954 748Q5931 813 5931 915V1470H5708V390H5904V538Q5961 447 6052 403Q6143 359 6266 359Q6386 359 6461 399Q6536 439 6581 501Q6626 563 6647 633Q6668 703 6674 766Q6680 829 6680 867V1470Z"/></svg></a>
-<nav class="links"><a href="https://emergent-necessity.org/">ENT</a><a href="https://emergent-necessity.org/seri">SERI</a><a id="translate" lang="ar-SA" href="?lang=ar"><bdi>العربية</bdi></a></nav>
+<nav class="links"><a href="https://emergent-necessity.org/">ENT</a><a href="https://emergent-necessity.org/seri">SERI</a><a id="translate" lang="ar-SA" href="?lang=ar"><bdi>العربية</bdi></a><a href="/seri/waazin-more" class="more"><span lang="en">More</span><span lang="ar" dir="rtl">المزيد</span></a></nav>
 </header>
 <div class="wrap hero">
 <div>
@@ -276,6 +282,7 @@ const tr=document.getElementById('translate');
 tr.href=rtl?'?lang=en':'?lang=ar';
 if(rtl){
  tr.textContent='English';
+ document.querySelector('.more').search='?lang=ar';
  tr.lang='en-US';
  document.querySelectorAll('.links a,footer a').forEach(a=>{if(a.pathname==='/seri')a.pathname='/seri-ar'});
 }

@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why another LLM? | Waazin roadmap</title>
+<meta name="description" content="What might an AI leave out of a true answer? See the idea behind Waazin, the tests from private beta to rollout and how to take part.">
+<link rel="canonical" href="https://emergent-necessity.org/seri/waazin-more">
+<link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri/waazin-more">
+<link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri/waazin-more?lang=ar">
+<meta name="theme-color" content="#06090a">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Why another LLM? | Waazin roadmap">
+<meta property="og:description" content="What should Waazin have to prove before more people rely on it?">
+<meta property="og:url" content="https://emergent-necessity.org/seri/waazin-more">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgODgiIGZpbGw9Im5vbmUiPgo8dGl0bGU+V2FhemluPC90aXRsZT4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpY2UiIHgxPSIwIiB4Mj0iMCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZWRmZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOTJlM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxnIGZpbGw9InVybCgjaWNlKSIgZmlsbC1ydWxlPSJldmVub2RkIj4KPHBhdGggZD0iTTMgOFEzIDUgNS40IDdMMzQuNyAzN0g0OEwzMi41IDhINDRsMTYgMjlMNzYgOGgxMS41TDcyIDM3SDg1LjNsMjkuMy0zMFExMTcgNSAxMTcgOHYzNWE0IDQgMCAwIDEtNCA0SDY5bDE3LjcgMzAuNVE4OSA4MiA4NCA4MkgzNnEtNSAwLTIuNy00LjVMNTEgNDdIN2E0IDQgMCAwIDEtNC00em01NyA0NC0xMS41IDIwaDIzeiIvPgo8L2c+PGNpcmNsZSBjeD0iNjAiIGN5PSIxMS41IiByPSI3LjMiIGZpbGw9IiNmZjkyNTIiLz48L3N2Zz4K">
+<script>
+const ar=new URLSearchParams(location.search).get('lang')==='ar';
+if(ar){
+ const root=document.documentElement;
+ root.lang='ar';root.dir='rtl';
+ document.title='لماذا نموذج لغوي آخر؟ | مسار وازن';
+ document.querySelector('meta[name="description"]').content='ماذا قد يغيب عن إجابة صحيحة؟ تعرّف إلى فكرة وازن ومراحل اختباره من التجربة الخاصة إلى الإطلاق، وكيف تشارك.';
+ document.querySelector('link[rel="canonical"]').href='https://emergent-necessity.org/seri/waazin-more?lang=ar';
+}
+</script>
+<style>
+:root{color-scheme:dark;--ink:#f6fcfd;--text:#c5cfd0;--fog:#a1b0b4;--ice:#a7eeed;--amber:#ff975d;--hair:#273236;--dark:#06090a;scroll-behavior:smooth;scroll-padding-top:32px;font:100%/1.65 "Helvetica Neue",Arial,sans-serif;background:var(--dark);color:var(--ink);-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+[hidden],:root[lang=en] [lang=ar],:root[lang=ar] [lang=en]{display:none!important}
+:root[lang=ar]{font-family:"Geeza Pro","Noto Sans Arabic",Tahoma,Arial,sans-serif;line-height:1.9}
+[dir=rtl] body *{letter-spacing:normal}
+body,h1,h2,h3,p,ol,figure{margin:0}
+body{overflow-wrap:anywhere}
+.wrap{width:min(1110px,89%);margin-inline:auto}
+.skip{position:absolute;top:8px;inset-inline-start:6%;transform:translateY(-150%);z-index:4;padding:10px;background:var(--dark)}
+.skip:focus{transform:none}
+a{color:var(--ice);text-decoration-color:#4b7978;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{color:white;text-decoration-color:var(--amber)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+.top,.links,.brand,footer,.kicker,.down,.demo-button,.legend,.legend>span,.email,.map a,.phase{display:flex;align-items:center}
+.top,footer{justify-content:space-between;padding-block:24px;gap:8px;flex-wrap:wrap}
+.brand{gap:10px;direction:ltr}.brand svg:first-child{width:39px}.type{width:86px;height:auto}
+.links{gap:clamp(18px,3.2vw,44px);font-size:.95rem}
+.links a,footer a,.brand,.map a,.perma{text-decoration:none;color:var(--text);min-height:44px;display:flex;align-items:center}
+.links a:last-child{border-inline-start:1px solid var(--hair);padding-inline-start:clamp(14px,2.2vw,31px);color:var(--ice)}
+.links a:hover,.map a:hover,.perma:hover,footer a:hover{color:var(--ice)}
+.intro,.story,.track{display:grid;align-items:start}
+.intro{grid-template-columns:1.06fr 1fr;gap:7%;padding-block:clamp(55px,6.5vw,94px) clamp(62px,8vw,110px);align-items:center}
+h1,h2,h3{line-height:1.09;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(3rem,6.35vw,5.48rem);letter-spacing:-.067em;line-height:.997;margin-block:24px}
+em{font-style:normal;color:var(--amber)}
+.kicker,figcaption,.phase,.test strong{font-weight:600;letter-spacing:.02em;font-size:.96rem;color:var(--ice)}
+.kicker{gap:12px;color:var(--amber)}.kicker::before{content:"";width:31px;height:2px;background:currentColor}
+p{color:var(--text);font-size:clamp(1.05rem,1.4vw,1.16rem);max-width:62ch;text-wrap:pretty}
+p+p{margin-block-start:1em}
+p strong{color:var(--ink);font-weight:600}
+.lead{font-size:clamp(1.3rem,2vw,1.73rem);color:var(--ink);letter-spacing:-.025em;line-height:1.39;max-width:33ch}
+[dir=rtl] .lead{line-height:1.8}
+[dir=rtl] h1{font-size:clamp(3.5rem,6.1vw,5.2rem);line-height:1.28}
+[dir=rtl] h2,[dir=rtl] h3{line-height:1.5}
+.down{width:fit-content;margin-top:23px;gap:13px;text-decoration:none;font-weight:600;min-height:44px}
+.down span:last-child{color:var(--amber);font-size:1.4em}
+figure{border-block:1px solid #344747;position:relative;padding:26px 0;background:radial-gradient(ellipse at 50% 43%,#72dfde0d,transparent 70%)}
+figcaption{font-size:.86rem;color:var(--fog);font-weight:400}
+figure h2{max-width:27ch;font-size:clamp(1.65rem,2.4vw,2.18rem);margin-block:13px 0;line-height:1.2;letter-spacing:-.035em}
+.units{display:grid;grid-template-columns:repeat(20,1fr);gap:clamp(5px,.75vw,12px);margin-block:32px 21px;align-items:center}
+.units:empty,.units:empty+.legend{display:none}
+.units i{display:block;aspect-ratio:1;border:1px solid #445556;border-radius:50%;opacity:.65;transform:scale(.65);transition:opacity .3s,transform .42s,background-color .4s}
+.units i:nth-child(-n+10),.legend>span:before,.expanded .units i{opacity:1;transform:scale(1);background:#72898c;border-color:#72898c}
+.units i:nth-child(-n+8),.legend .yes:before{background:var(--ice);border-color:var(--ice);box-shadow:0 0 11px #92eeea33}
+.units i:nth-child(9),.units i:nth-child(10),.legend .no:before{background:transparent;border:2px solid var(--amber)}
+.legend{flex-wrap:wrap;gap:4px 1.2em;color:var(--text);font-size:.91rem}
+.legend>span{gap:.44em}
+.legend>span:before{content:"";width:.75em;height:.75em;border-radius:50%;box-sizing:border-box}
+.legend .unknown,.reset,.expanded .ask{display:none}
+.expanded .legend .unknown{display:flex}
+.expanded .reset{display:inline}
+.demo-button{margin-top:23px;border:1px solid #405d5f;cursor:pointer;border-radius:12px;justify-content:space-between;gap:10px;width:100%;background:#0e191b;color:var(--ice);padding:11px 17px;text-align:start;font:inherit;font-weight:600;min-height:54px}
+.demo-button:hover{border-color:var(--ice)}
+.sign{font-size:1.44rem;font-weight:400;line-height:1;transition:transform .26s;color:var(--amber)}
+.expanded .sign{transform:rotate(45deg)}
+#reveal p{margin-top:18px;font-size:1rem}
+.story,#roadmap{border-block-start:1px solid var(--hair);padding-block:clamp(56px,7vw,100px)}
+.story,.track{grid-template-columns:minmax(0,32%) minmax(0,1fr);gap:8%}
+.story h2,.road-intro h2{font-size:clamp(2.1rem,3.6vw,3.03rem)}
+.road-intro{margin-bottom:clamp(36px,5vw,72px)}
+.road-intro h2{font-size:clamp(2.6rem,5vw,4.55rem);margin-block:.36em .32em}
+.road-intro p{max-width:54ch}
+.map{position:sticky;top:max(32px,8vh);font-size:1rem;line-height:1.35}
+ol{padding:0;list-style:none}
+.map a{gap:1rem;padding-block:6px;color:#9eadb0;line-height:1.42}
+.map a[aria-current]{color:var(--ink);font-weight:600}
+.map bdi,.map i,.pin{font:500 .84rem/1 ui-monospace,"Courier New",monospace;min-width:2.2rem;text-align:center;white-space:nowrap;flex-shrink:0;color:var(--fog)}
+.map i::before,#today::before{content:"";display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 5px #ff975d18}
+.map a[aria-current] bdi{color:var(--ice)}
+.map>a:last-child{border-top:1px solid var(--hair);margin-top:13px;padding-top:18px;color:var(--ice);width:fit-content}
+.timeline{--rail:22px;--indent:4.7rem;position:relative}
+.stage,#today{position:relative;padding-inline-start:var(--indent);padding-block-end:clamp(42px,5.3vw,82px)}
+.stage:last-child{padding-block-end:0}
+.stage:not(:last-child):before,#today:after{content:"";position:absolute;inset-inline-start:var(--rail);top:40px;bottom:0;width:1px;background:linear-gradient(#496464,#253638)}
+#today:after{background:linear-gradient(var(--amber),#496464)}
+#today:before,.pin{position:absolute;inset-inline-start:0}
+#today:before{top:15px;inset-inline-start:calc(var(--rail) - 5px)}
+.pin{border:1px solid #475d5f;border-radius:50%;height:44px;width:44px;display:grid;place-items:center;font-size:.94rem;background:var(--dark);z-index:1;transition:color .24s,border-color .24s,box-shadow .24s}
+.stage.reading .pin,.stage:focus-within .pin{color:var(--ice);border-color:var(--ice);box-shadow:0 0 0 5px #8ee6e710}
+.phase{gap:12px;min-height:44px}
+#today .phase{color:var(--amber)}
+#today p{margin-top:8px}
+.perma{color:#98adae;min-width:36px;justify-content:center;font-weight:400}
+h3{font-size:clamp(1.65rem,2.7vw,2.22rem);line-height:1.16;margin:10px 0 14px;letter-spacing:-.035em}
+.test{border-inline-start:2px solid #477673;padding-inline-start:18px;margin-top:20px}
+.test strong{display:block;color:var(--ink);font-size:.96rem;letter-spacing:0}
+.test p{font-size:1.015rem;color:#b6c5c7;margin-top:5px}
+#contact{background:radial-gradient(ellipse at 3% 44%,#3bd4cd09,transparent 58%)}
+.pending{color:var(--fog);font-size:.96rem;margin-top:22px}
+.pending+p,.pending+p+p{margin-top:3px;font-size:.96rem}
+.email{width:fit-content;gap:1em;line-height:1.4;font-weight:600;font-size:clamp(1.3rem,2.5vw,1.9rem);letter-spacing:-.035em;text-decoration:none;border-bottom:1px solid currentColor;margin-top:24px;min-height:44px;direction:ltr}
+.email svg{width:.78em;height:.78em;flex:none;color:var(--amber)}
+.email+.secondary{font-size:1.12rem;margin-top:11px}
+footer{border-top:1px solid var(--hair);font-size:.95rem}
+@media(max-height:592px){.map{position:static}}
+@media(max-width:880px){.wrap{width:90%}.intro{gap:5%}.story,.track{gap:6%}.timeline{--indent:3.7rem}.map a{gap:7px}h1{font-size:clamp(2.9rem,6.4vw,4.4rem)}}
+@media(max-width:740px){
+.top{padding-block:15px}.links{gap:13px;font-size:.89rem}.type{width:72px}.brand{gap:7px}.brand svg:first-child{width:32px}.links a:last-child{padding-inline-start:11px}
+.intro,.story,.track{display:block}.intro{padding:40px 0 52px}.kicker,.phase{font-size:.93rem}h1{font-size:clamp(2.95rem,13vw,4.7rem);margin-block:20px}.lead{max-width:32ch}[dir=rtl] h1{font-size:clamp(2.8rem,11vw,4.4rem)}.down{margin-top:14px}
+figure{margin-top:38px;border-bottom:0;padding-bottom:0}.units{gap:clamp(4px,1.6vw,10px)}.story h2{margin-bottom:24px}
+.story,#roadmap{padding-block:48px}.road-intro{margin-bottom:25px}.map{position:static;margin-bottom:30px;border-block:1px solid var(--hair);padding:10px 0;font-size:.895rem}.map ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}.map>a{display:none}.map bdi{min-width:auto;color:var(--ice)}.map a{align-items:baseline;min-height:44px;padding-block:10px;color:var(--text)}
+.timeline{--rail:16px;--indent:3rem}.pin{width:32px;height:32px;min-width:0;top:6px;font-size:.8rem}.test{padding-inline-start:14px}
+}
+@media(max-width:360px){.links a:first-child{display:none}}
+@media(max-width:405px){.timeline{--indent:2.7rem}.map ol{column-gap:13px}.map a{font-size:.88rem}.legend{font-size:.86rem}.test p{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+</style>
+<noscript><style>
+#switch-language,.demo-button{display:none}
+:root[lang=en] [lang=ar]{display:block!important;direction:rtl;line-height:1.8}
+:root[lang=en] .links [lang=ar],:root[lang=en] .map [lang=ar]{display:none!important}
+</style></noscript>
+</head>
+<body id="top">
+<a href="#content" class="skip"><span lang="en">Skip to content</span><span lang="ar">تخطَّ إلى المحتوى</span></a>
+<header class="wrap top">
+<a class="brand" href="/seri/waazin" aria-label="Waazin"><svg focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 88" fill="none">
+<title>Waazin</title>
+<defs><linearGradient id="ice" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#edffff"/><stop offset="1" stop-color="#92e3e5"/></linearGradient></defs>
+<g fill="url(#ice)" fill-rule="evenodd">
+<path d="M3 8Q3 5 5.4 7L34.7 37H48L32.5 8H44l16 29L76 8h11.5L72 37H85.3l29.3-30Q117 5 117 8v35a4 4 0 0 1-4 4H69l17.7 30.5Q89 82 84 82H36q-5 0-2.7-4.5L51 47H7a4 4 0 0 1-4-4zm57 44-11.5 20h23z"/>
+</g><circle cx="60" cy="11.5" r="7.3" fill="#ff9252"/></svg>
+<svg focusable="false" class="type" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 6720 1520" fill="#f1fcfc" role="img" aria-label="Waazin"><title>Waazin</title><defs><linearGradient id="waazin-ice" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#edffff"/><stop offset="1" stop-color="#92e3e5"/></linearGradient></defs><path d="M456 1470 34 30H266L563 1104L859 32L1092 30L1389 1104L1685 30H1917L1497 1470H1280L975 412L672 1470Z"/><path fill-rule="evenodd" d="M2322 1500Q2207 1500 2129 1456Q2051 1412 2010 1338Q1970 1264 1970 1174Q1970 1097 1996 1034Q2022 971 2076 926Q2130 881 2216 852Q2281 831 2365 815Q2449 799 2552 785Q2655 771 2687 766Q2688 675 2636 622Q2584 569 2455 569Q2377 569 2304 607Q2236 643 2209 728L2008 665Q2050 532 2160 446Q2270 360 2455 360Q2599 360 2704 406Q2809 452 2862 559Q2890 616 2896 678Q2902 740 2902 807V1470H2709V1247Q2638 1368 2541 1434Q2444 1500 2322 1500ZM2367 1321Q2456 1321 2516 1290Q2576 1259 2611 1214Q2646 1169 2659 1129Q2678 1083 2681 1021Q2684 959 2684 935Q2614 945 2546 956Q2478 967 2421 981Q2364 995 2322 1010Q2278 1025 2247 1047Q2216 1069 2200 1101Q2184 1133 2184 1170Q2184 1215 2206 1249Q2228 1283 2269 1302Q2310 1321 2367 1321Z"/><g fill="url(#waazin-ice)" transform="translate(7162 0) scale(-1 1)"><path d="M3905 710Q3843 552 3624 552C3419 552 3233 711 3233 903C3233 1021 3291 1118 3384 1176L3136 1278L3226 1475L4062 1115L3979 922L3698 1041C3561 1045 3460 987 3460 896C3460 822 3531 758 3622 758Q3712 758 3760 828Z"/></g><path d="M4159 1470V1439L4745 592H4213V399H5094V431L4510 1277H5078V1470Z"/><circle cx="5390" cy="126" r="116"/><path d="M5280 390h220v1080h-220Z"/><path d="M6457 1470V950Q6457 899 6450 837Q6443 775 6416 714Q6389 653 6336 614Q6283 575 6195 575Q6147 575 6100 591Q6053 607 6015 645Q5977 683 5954 748Q5931 813 5931 915V1470H5708V390H5904V538Q5961 447 6052 403Q6143 359 6266 359Q6386 359 6461 399Q6536 439 6581 501Q6626 563 6647 633Q6668 703 6674 766Q6680 829 6680 867V1470Z"/></svg></a>
+<nav class="links" aria-label="Waazin · وازن">
+<a href="/seri/waazin"><span lang="en">Explainer</span><span lang="ar">الفكرة</span></a>
+<a href="#contact"><span lang="en">Contact</span><span lang="ar">تواصل</span></a>
+<a id="switch-language" lang="ar-SA" href="?lang=ar"><bdi>العربية</bdi></a>
+</nav>
+</header>
+<main id="content">
+<div class="wrap intro">
+<div>
+<div class="kicker"><span lang="en">Waazin roadmap</span><span lang="ar">مسار وازن</span></div>
+<h1><span lang="en">Why another<br>LLM<em>?</em></span><span lang="ar">لماذا نموذج<br>لغوي آخر<em>؟</em></span></h1>
+<p class="lead" lang="en">If I already knew which fact could change my mind, I’d know what to ask. What happens when I don’t?</p>
+<p class="lead" lang="ar">لو كنتُ أعرف أيّ معلومة قد تغيّر رأيي، لعرفتُ عمّا أسأل. فماذا لو غابت عنّي؟</p>
+<p lang="en">I want Waazin to question the way I’ve framed a problem, especially when the answer seems to confirm what I already believe.</p>
+<p lang="ar">أريد من وازن أن يراجع معي الطريقة التي صغتُ بها المسألة، خصوصًا حين تأتي الإجابة مؤيّدةً لما أعتقده أصلًا.</p>
+<a class="down" href="#roadmap"><span lang="en">From beta to rollout</span><span lang="ar">من التجربة إلى الإطلاق</span><span aria-hidden="true">↓</span></a>
+</div>
+<figure id="case">
+<figcaption><span lang="en">A survey with invented figures</span><span lang="ar">مثال بأرقام افتراضية</span></figcaption>
+<h2><span lang="en">“Eight out of ten said the programme helped.”</span><span lang="ar">«ثمانية من كلّ عشرة قالوا إنّ البرنامج أفادهم».</span></h2>
+<div class="units" aria-hidden="true"></div>
+<div class="legend">
+<span class="yes"><span lang="en">8 yes</span><span lang="ar">٨ نعم</span></span>
+<span class="no"><span lang="en">2 no</span><span lang="ar">٢ لا</span></span>
+<span class="unknown"><span lang="en">90 unknown</span><span lang="ar">٩٠ بلا إجابة</span></span>
+</div>
+<button class="demo-button" type="button" aria-expanded="false" aria-controls="reveal">
+<span class="ask"><span lang="en">Who didn’t answer?</span><span lang="ar">من لم يُجب؟</span></span>
+<span class="reset"><span lang="en">Show respondents only</span><span lang="ar">اعرض إجابات المشاركين فقط</span></span>
+<span aria-hidden="true" class="sign">+</span></button>
+<div id="reveal">
+<p lang="en">We asked 100 people. Only 10 replied. Eight said yes and two said no. We don’t know what happened to the other 90. Would I expand the programme on that evidence alone?</p>
+<p lang="ar">سألنا مئة شخص. أجاب عشرة فقط، ثمانية بنعم واثنان بلا. ولا نعرف ما الذي جرى للتسعين الباقين. فهل أوسّع البرنامج بناءً على هذه الشهادة وحدها؟</p>
+</div>
+</figure>
+</div>
+<div class="wrap story" id="idea">
+<h2><span lang="en">What did the answer leave out<em>?</em></span><span lang="ar">ما الذي غاب عن الإجابة<em>؟</em></span></h2>
+<div>
+<div lang="en">
+<p>A large language model can point out the missing replies if I ask. But why should spotting that omission in the first place be my responsibility?</p>
+<p>My concern is how easily a good answer to a narrow question can become a poor reason for a much larger decision. Researchers have also seen <a href="https://arxiv.org/abs/2310.13548">AI assistants agree with a user’s view</a> even when the evidence points elsewhere.</p>
+<p>I’d like Waazin to ask who took part, check the original survey and look for people the report left out. If the people who dropped out also had the worst experience, expanding the programme could multiply the very problem we meant to solve. <strong>That’s a possibility to investigate. We can’t assume it happened.</strong></p>
+</div>
+<div lang="ar">
+<p>يستطيع نموذج لغوي كبير أن ينبّهني إلى غياب تلك الإجابات إن سألتُه عنها. لكن لماذا تقع عليّ وحدي مسؤولية الانتباه إلى غيابها من الأساس؟</p>
+<p>ما يقلقني أن تصبح إجابة جيّدة عن سؤال ضيّق مبرّرًا ضعيفًا لقرار أوسع بكثير. وقد رصد باحثون أيضًا كيف <a href="https://arxiv.org/abs/2310.13548">تجاري بعض نماذج الذكاء الاصطناعي رأي السائل</a> ولو خالفه الدليل.</p>
+<p>أريد من وازن أن يسأل مَن شارك، ويراجع الاستبيان الأصلي، ويبحث عمّن غابوا عن التقرير. فلو كان المنسحبون هم الأكثر تضرّرًا، فقد نضاعف بتوسيع البرنامج أثر المشكلة التي أردنا حلّها. <strong>هذا احتمال يستحقّ أن نتحقّق منه. ولا يحقّ لنا أن نفترض أنّه وقع.</strong></p>
+</div>
+</div>
+</div>
+<div class="wrap story" id="approach">
+<h2><span lang="en">Do we even need another model<em>?</em></span><span lang="ar">وهل نحتاج أصلًا إلى نموذج آخر<em>؟</em></span></h2>
+<div>
+<div lang="en">
+<p>Maybe we don’t. I’d start with a model we already have. Give it the same question twice, with the same evidence. On the second pass, have Waazin check what I meant, weigh the strongest case against my assumption and show me which missing fact could reverse the decision.</p>
+<p>In the survey, the difference could be as simple as asking to hear from those who left before deciding whether to expand. If the same model does just as well without Waazin, what have we added?</p>
+<p>I want the checks to happen even when I haven’t asked for them. <a href="/seri/waazin#method">How Waazin could work</a> explains the role of meaning, evidence and the limits of the SERI measurement.</p>
+</div>
+<div lang="ar">
+<p>ربّما لا نحتاج إليه. أبدأ بنموذج موجود، وأطرح عليه السؤال نفسه مرّتين بالأدلّة ذاتها. وفي إحداهما أضيف فحوص وازن ليتأكّد ممّا أعنيه، ويزن أقوى حجّة تخالف افتراضي، ويدلّني على المعلومة الغائبة التي قد تقلب القرار.</p>
+<p>في مثال الاستبيان، قد يكون كلّ الفرق أن نسأل من انسحبوا عن تجربتهم قبل أن نقرّر التوسّع. فإن أحسن النموذج ذلك بالقدر نفسه من دون وازن، فماذا أضفنا؟</p>
+<p>وأريد أن تجري هذه الفحوص حتى حين لا أطلبها. وفي <a href="/seri/waazin?lang=ar#method">شرح طريقة عمل وازن المقترحة</a> تفصيلٌ لدور المعنى والدليل وحدود ما يستطيع مؤشّر «سيري» قياسه.</p>
+</div>
+</div>
+</div>
+<section id="roadmap" class="wrap">
+<div class="road-intro">
+<div class="kicker"><span lang="en">Proposed milestones</span><span lang="ar">المراحل المقترحة</span></div>
+<h2><span lang="en">From beta to rollout<em>.</em></span><span lang="ar">من التجربة إلى الإطلاق<em>.</em></span></h2>
+<p lang="en">Each step depends on what the previous one shows. The questions below decide whether we move on.</p>
+<p lang="ar">يتوقّف الانتقال من كلّ مرحلة إلى ما يليها على ما تكشفه نتائجها. وهذه الأسئلة هي ما يحكم قرارنا.</p>
+</div>
+<div class="track">
+<nav class="map" aria-label="Milestones · المراحل">
+<a href="#today"><i aria-hidden="true"></i><span lang="en">Where we are</span><span lang="ar">أين وصلنا؟</span></a>
+<ol><li><a href="#beta"><bdi>01</bdi><span lang="en">Private beta</span><span lang="ar" dir="rtl">التجربة الخاصة</span></a></li><li><a href="#evidence"><bdi>02</bdi><span lang="en">Evidence review</span><span lang="ar" dir="rtl">فحص الأدلّة</span></a></li><li><a href="#comparison"><bdi>03</bdi><span lang="en">Blind review</span><span lang="ar" dir="rtl">المقارنة المستقلّة</span></a></li><li><a href="#pilot"><bdi>04</bdi><span lang="en">Limited pilot</span><span lang="ar" dir="rtl">تجربة ميدانية محدودة</span></a></li><li><a href="#public-beta"><bdi>05</bdi><span lang="en">Public beta</span><span lang="ar" dir="rtl">التجربة العامة</span></a></li><li><a href="#rollout"><bdi>06</bdi><span lang="en">Gradual rollout</span><span lang="ar" dir="rtl">الإطلاق التدريجي</span></a></li></ol>
+<a href="#contact"><span lang="en">Get involved</span><span lang="ar">شاركنا</span></a>
+</nav>
+<div class="timeline">
+<div id="today">
+<div class="phase"><span lang="en">Today · Private preview</span><span lang="ar">اليوم · معاينة خاصة</span></div>
+<p lang="en">The preview runs calculations, saved examples and structured checks on the device. Live research and general AI chat are off. The survey above illustrates the idea.</p>
+<p lang="ar">تعمل الحسابات والأمثلة المحفوظة والفحوص المنظّمة على الجهاز. لم نُفعّل بعد البحث المباشر أو المحادثة العامة. ومثال الاستبيان هنا لتوضيح الفكرة.</p>
+</div>
+<ol class="steps">
+<li id="beta" class="stage">
+<div class="pin" aria-hidden="true"><bdi>01</bdi></div>
+<div class="phase"><span lang="en">Private beta</span><span lang="ar" dir="rtl">التجربة الخاصة</span><a class="perma" href="#beta" aria-label="Link to Private beta · رابط التجربة الخاصة">#</a></div>
+<h3><span lang="en">Can Waazin tell when it needs to ask me a question?</span><span lang="ar" dir="rtl">متى يحتاج وازن إلى أن يسألني؟</span></h3>
+<p lang="en">Start with a small group and questions that have two plausible meanings. A change of wording in Arabic or English can change what someone is agreeing to.</p><p lang="ar" dir="rtl">نبدأ مع مجموعة صغيرة بأسئلة تحتمل أكثر من معنى. فقد يتغيّر ما يوافق عليه الإنسان بتغيّر كلمة واحدة، بالعربية أو بالإنجليزية.</p>
+<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Independent readers check whether Waazin caught the ambiguity, asked when it mattered and answered directly when it didn’t.</p><p lang="ar" dir="rtl">يتحقّق قرّاء مستقلّون من أنّ وازن انتبه إلى الالتباس، واستوضح حين يؤثّر المعنى في القرار، وأجاب مباشرةً حين لا يؤثّر.</p></div>
+</li>
+<li id="evidence" class="stage">
+<div class="pin" aria-hidden="true"><bdi>02</bdi></div>
+<div class="phase"><span lang="en">Evidence review</span><span lang="ar" dir="rtl">فحص الأدلّة</span><a class="perma" href="#evidence" aria-label="Link to Evidence review · رابط فحص الأدلّة">#</a></div>
+<h3><span lang="en">What would change the answer?</span><span lang="ar" dir="rtl">ما الذي قد يغيّر الإجابة؟</span></h3>
+<p lang="en">Give Waazin a set of records, including conflicting accounts. Repeat the same claim across several documents, then change one decisive fact.</p><p lang="ar" dir="rtl">نضع أمام وازن وثائق تختلف رواياتها. نكرّر ادّعاءً واحدًا في أكثر من وثيقة، ثم نغيّر حقيقةً واحدةً من شأنها أن تقلب النتيجة.</p>
+<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Reviewers can trace each decisive claim to its source. Waazin should recognise a repeated source, revise when the facts change and flag what it still cannot establish.</p><p lang="ar" dir="rtl">يستطيع المراجع تتبّع كلّ ادّعاء مؤثّر إلى مصدره. وعلى وازن أن يميّز تكرار المصدر، ويراجع إجابته إذا تغيّرت الوقائع، ويبيّن ما تعذّر إثباته.</p></div>
+</li>
+<li id="comparison" class="stage">
+<div class="pin" aria-hidden="true"><bdi>03</bdi></div>
+<div class="phase"><span lang="en">Independent comparison</span><span lang="ar" dir="rtl">المقارنة المستقلّة</span><a class="perma" href="#comparison" aria-label="Link to Independent comparison · رابط المقارنة المستقلّة">#</a></div>
+<h3><span lang="en">Does Waazin actually help?</span><span lang="ar" dir="rtl">ما الذي أضافه وازن فعلًا؟</span></h3>
+<p lang="en">Give the same model the same unfamiliar cases, once with Waazin’s checks and once without them. Hide which is which from the reviewers.</p><p lang="ar" dir="rtl">نعرض على النموذج نفسه حالات جديدة، مرّةً بفحوص وازن ومرّةً من دونها. ولا نكشف للمراجعين أيّ الإجابتين مرّت بتلك الفحوص.</p>
+<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Set the criteria before testing. Show fewer consequential errors, count unnecessary refusals and publish the cases where the checks made things worse. If the benefit disappears on fresh cases, stop here.</p><p lang="ar" dir="rtl">نحدّد معايير الحكم قبل الاختبار. نطلب انخفاضًا في الأخطاء المؤثّرة، ونحصي حالات الامتناع غير المبرّر، وننشر الحالات التي ساءت فيها الإجابة. إن غابت الفائدة في حالات جديدة، نتوقّف هنا.</p></div>
+</li>
+<li id="pilot" class="stage">
+<div class="pin" aria-hidden="true"><bdi>04</bdi></div>
+<div class="phase"><span lang="en">Limited pilot</span><span lang="ar" dir="rtl">تجربة ميدانية محدودة</span><a class="perma" href="#pilot" aria-label="Link to Limited pilot · رابط تجربة ميدانية محدودة">#</a></div>
+<h3><span lang="en">Would anyone make a better decision?</span><span lang="ar" dir="rtl">هل ساعد وازن أحدًا على اتخاذ قرار أفضل؟</span></h3>
+<p lang="en">Work with one team on a real, low-risk task, such as reviewing a programme report. People keep the final say and can challenge an answer.</p><p lang="ar" dir="rtl">نعمل مع فريق واحد في مهمّة فعلية محدودة المخاطر، كمراجعة تقرير عن برنامج. ويبقى القرار لأصحابه، ولهم أن يعترضوا على الإجابة.</p>
+<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Document which decisions changed and why. Demonstrate that private information stays protected and that a reported error can be corrected and traced.</p><p lang="ar" dir="rtl">نوثّق القرارات التي تغيّرت وأسباب تغيّرها. ونتحقّق من حماية المعلومات الخاصة ومن إمكان تتبّع الخطأ الذي يُبلّغ عنه وتصحيحه.</p></div>
+</li>
+<li id="public-beta" class="stage">
+<div class="pin" aria-hidden="true"><bdi>05</bdi></div>
+<div class="phase"><span lang="en">Public beta</span><span lang="ar" dir="rtl">التجربة العامة</span><a class="perma" href="#public-beta" aria-label="Link to Public beta · رابط التجربة العامة">#</a></div>
+<h3><span lang="en">What breaks as more people use it?</span><span lang="ar" dir="rtl">أين يتعثّر وازن حين يتّسع نطاق استخدامه؟</span></h3>
+<p lang="en">Open access in small groups. Test unfamiliar wording, sustained demand and attempts to push the answer towards a preferred conclusion.</p><p lang="ar" dir="rtl">نتيح التجربة لمجموعات متتابعة. ونختبر صيغًا غير مألوفة، وضغط الاستخدام المتواصل، ومحاولات استدراج وازن إلى نتيجة بعينها.</p>
+<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Check accuracy, response time and cost against limits set in advance. Resolve serious privacy or security issues and rehearse how to restore the previous version.</p><p lang="ar" dir="rtl">نقيس الدقّة وزمن الإجابة والكلفة وفق حدود نضعها مسبقًا. ونعالج مشكلات الخصوصية والأمن الجسيمة، ونتدرّب على استعادة النسخة السابقة.</p></div>
+</li>
+<li id="rollout" class="stage">
+<div class="pin" aria-hidden="true"><bdi>06</bdi></div>
+<div class="phase"><span lang="en">Gradual rollout</span><span lang="ar" dir="rtl">الإطلاق التدريجي</span><a class="perma" href="#rollout" aria-label="Link to Gradual rollout · رابط الإطلاق التدريجي">#</a></div>
+<h3><span lang="en">When is it responsible to expand?</span><span lang="ar" dir="rtl">متى يكون التوسّع مسؤولًا؟</span></h3>
+<p lang="en">Release only the uses that held up in testing. Explain what people can rely on, where human review matters and how to report a mistake.</p><p lang="ar" dir="rtl">نتيح من الاستخدامات ما صمد في الاختبار. ونبيّن ما يمكن الاعتماد عليه، وأين تلزم المراجعة البشرية، وكيف يُبلّغ عن الخطأ.</p>
+<div class="test"><strong><span lang="en">Before expanding further</span><span lang="ar" dir="rtl">قبل توسيع النطاق</span></strong><p lang="en">Repeat the independent checks for each new use and language. Pause expansion if performance slips or a serious harm goes unresolved.</p><p lang="ar" dir="rtl">نكرّر الفحوص المستقلّة لكلّ استخدام جديد ولكلّ لغة نضيفها. ونوقف التوسّع إن تراجع الأداء أو بقي ضرر جسيم من دون معالجة.</p></div>
+</li>
+</ol>
+</div>
+</div>
+</section>
+<section class="wrap story" id="contact">
+<h2><span lang="en">Where you come in<em>.</em></span><span lang="ar">كيف تشاركنا<em>؟</em></span></h2>
+<div>
+<p lang="en">I’d like to hear about a time an answer was true and still led you in the wrong direction. What was missing? Please leave out names and private details.</p>
+<p lang="ar">يهمّني أن أسمع منك عن إجابة صحيحة قادتك مع ذلك إلى قرار خاطئ. ما الذي غاب عنها؟ أرجو أن تحذف الأسماء والتفاصيل الخاصة.</p>
+<p lang="en">For research inquiries, independent review or support for a pilot, tell us what you’d like to test. If your team can help bring Waazin to more people, we’d like to hear how.</p>
+<p lang="ar">للاستفسار عن البحث، أو المراجعة المستقلّة، أو دعم تجربة ميدانية، أخبرنا بما تودّ اختباره. وإن كان بوسع فريقك أن يسهم في إيصال وازن إلى مزيد من الناس، فيسرّنا أن نعرف كيف.</p>
+<p class="pending"><span lang="en">We’re setting up</span><span lang="ar">بريد المشروع قيد التهيئة ·</span> <bdi>contact@waazin.ai</bdi></p>
+<p lang="en">Until it opens, please use our research address for all inquiries.</p><p lang="ar">إلى أن يصبح جاهزًا، نستقبل جميع الاستفسارات على بريد البحث.</p><a class="email secondary" href="mailto:research@waazin.ai"><bdi>research@waazin.ai</bdi><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
+</div>
+</section>
+</main>
+<footer class="wrap">
+<a href="/seri/waazin"><span lang="en">Waazin explainer</span><span lang="ar">فكرة وازن</span></a>
+<a href="#top"><span lang="en">Back to top</span><span lang="ar">العودة إلى الأعلى</span> ↑</a>
+</footer>
+<script>
+const switcher=document.querySelector('#switch-language');
+if(ar){
+ switcher.lang='en-US';
+ switcher.textContent='English';
+ switcher.href='?lang=en';
+ document.querySelectorAll('.brand,.links a,footer a').forEach(link=>{
+  if(link.pathname==='/seri/waazin')link.search='?lang=ar';
+ });
+ document.querySelector('.skip').lang='ar-SA';
+}
+function keepPlace(){switcher.hash=location.hash}
+keepPlace();
+window.addEventListener('hashchange',keepPlace);
+const figure=document.getElementById('case');
+const grid=figure.querySelector('.units');
+const btn=figure.querySelector('button');
+const reveal=document.getElementById('reveal');
+const dots=document.createDocumentFragment();
+for(let i=0;i<100;i++)dots.appendChild(document.createElement('i'));
+grid.appendChild(dots);
+reveal.hidden=true;
+btn.addEventListener('click',()=>{
+ const opened=figure.classList.toggle('expanded');
+ btn.setAttribute('aria-expanded',String(opened));
+ reveal.hidden=!opened;
+ if(opened && reveal.getBoundingClientRect().bottom>innerHeight-18)figure.scrollIntoView({block:'nearest'});
+});
+const places=Array.from(document.querySelectorAll('.map a'),a=>[a,document.querySelector(a.hash)]);
+let previous,waiting=false;
+function follow(){
+ waiting=false;
+ const atEnd=Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3;
+ let active=atEnd?(location.hash==='#rollout' && document.querySelector('#rollout').getBoundingClientRect().top>=-2?places.at(-2):places.at(-1)):places.filter(([,item])=>item.getBoundingClientRect().top<=Math.min(190,innerHeight*.3)).pop();
+ if(active===previous)return;
+ if(previous){previous[0].removeAttribute('aria-current');previous[1].classList.remove('reading')}
+ if(active){active[0].setAttribute('aria-current','location');active[1].classList.add('reading')}
+ previous=active;
+}
+function schedule(){if(!waiting){waiting=true;requestAnimationFrame(follow)}}
+window.addEventListener('scroll',schedule,{passive:true});
+window.addEventListener('resize',schedule);
+window.addEventListener('pageshow',schedule);
+window.addEventListener('hashchange',schedule);
+follow();
+
+</script>
+</body>
+</html>
