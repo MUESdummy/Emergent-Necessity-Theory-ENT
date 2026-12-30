@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "revision": 26,
-  "observed": "2026-12-30T02:13:17.594Z",
+  "revision": 27,
+  "observed": "2026-12-30T02:39:41.201Z",
   "fingerprints": {
-    "en": "d4c7ceaec8ec3215b2eb3b01475ac8db1df4a36c41d5df675446c404f62d8f89",
+    "en": "d07270beb2ae7b25d0e1c66e7c82bd9919c2d80278648e7f4ba839967c9fad63",
     "en.overview": "11f6f57ab5e8546266a25539ff9b6184983ac9347983c1b98d031c18afba4f8f",
     "en.evidence": "1177773efa9fd31aa63a086bb67d1b3847bebcde4924326573d219581ba7d99c",
     "en.arabic": "bf981594fb558df5ecaaf39f6f08606fd557e69b619d944c427b4637d2eac131",
@@ -11,8 +11,8 @@
     "en.measures": "30847c6105a42e61d3a97723716d829cdaf9511992cf06962b080f95c0dd4b95",
     "en.method": "643e23595f51b18e42e4087c9b7130af9584d3dbda5def1797a20716bbd99942",
     "en.validation": "18ad20738385cceccb04072f6a5c182b2a8283abee5c60d7ecb58de54c206b31",
-    "en.sources": "bc33d47dad2176ba4e80ce988e9a3a3c2bbfc4e9f50290b8de864ebb93c64bed",
-    "ar": "0468918689ca41ad1bb1789f442d95cee5f811cb9bfa977889d627a843720770",
+    "en.sources": "0207be6e272a4bd7b60e4f4930ec48bc97db54d72b726c942878cc1712b3ddb1",
+    "ar": "ba725d877311b439aca6e739f63cd4b8eb7c95be6861a52e1593875b7790700b",
     "ar.overview": "e91c70a1cf6433994e4ca9cc4e6d1e7b509b23d9b5d2167b3a7f80fa939a8acb",
     "ar.evidence": "59275713f985f92be12fef3fe254c4099345b684b076ba09354774ede0cbcb5d",
     "ar.arabic": "db31bf72d19b43c0a12895e4378ff621fab2940cea173492790d18f1bb3c49c4",
@@ -20,7 +20,7 @@
     "ar.measures": "24d4cfc869e3deb9fae42d0781a8a74c9c246665ab8de9ff60532a242e6c26a8",
     "ar.method": "626d86c595cee4080fa5fca916c223371f5987f742a5b258ab172e46c35760b5",
     "ar.validation": "4920dd38c07172aeb3bca941e410401c48b11260deb77e9067e0644e2e03dbe4",
-    "ar.sources": "15f2b728aa24f12b593be415996faccc84aadbec9e4d6b15195c78ac511be398",
+    "ar.sources": "e8bf540338964b203e0e2f7c3cc74ff05a8d20bdd105db9159f5d8d171e6ec6d",
     "arGuide": "e6a2c1abf38848cbbe01b5e22919aa33db0f56c88d7286360c14ef1c3574379d",
     "tests": "86ea4d05d02c46711891edb23c91fa13555e86eb3a8d3ec351b318c038ac080c",
     "research": "f9181656fd1a05e45cb980d4579dfe6f8b3380a709a726df5a45eff3b7121e3a",
@@ -36,6 +36,16 @@
     "code": "5d3aa3c42b3af603151579c6e780ee00f2cb820537e078066cbc22780fee1c60"
   },
   "changes": [
+    {
+      "revision": 27,
+      "observed": "2026-12-30T02:39:41.201Z",
+      "keys": [
+        "en",
+        "en.sources",
+        "ar",
+        "ar.sources"
+      ]
+    },
     {
       "revision": 26,
       "observed": "2026-12-30T02:13:17.594Z",

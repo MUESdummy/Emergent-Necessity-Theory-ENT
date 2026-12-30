@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "revision": 26,
+  "revision": 27,
   "pins": {
     "s": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
-    "e": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+    "e": "2edc89392cb8b335cde4a702ce0670f445c9db3b",
     "i": "d675536df04c541ad3bec364098d282b1a78f91a"
   },
   "index": {
