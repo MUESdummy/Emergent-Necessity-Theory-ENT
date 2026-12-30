@@ -68,11 +68,16 @@
         'e/blob/ihkam-'+name,'s/blob/extensions/ihkam/review/'+name,'i/blob/reference/review/'+name]));
       copies.push(paired(['i/blob/research/reader-18/counts.json','s/blob/extensions/ihkam/research/reader-18/counts.json','e/blob/seri-reader-18.json']));
       copies.push(paired(['s/tree/extensions/ihkam/assurance','i/tree/assurance']));
+      // Preserved copies agree even when a later publication corrects the count.
+      const correction = all.get('i/blob/results.json') === '1d1f42e5b68ad42ce1c684dd5090a06c736a6f74' &&
+        all.get('i/blob/TESTING.md') === 'f4f65bac45deee2acac91f171f25517cdee56e5c';
       const revisions = checks.map(c => c.revision).join('.');
       const changed = last && revisions !== last;
       last = revisions;
       const n = checks.reduce((a,c) => a + c.differences,0);
-      const message = copies.includes(false)
+      const message = !correction
+        ? t('The corrected counts or counting notes changed or are missing. Review needed.', 'تغيّرت الأعداد المصحّحة أو طريقة العدّ، أو تعذّر العثور عليهما. تلزم المراجعة.')
+        : copies.includes(false)
         ? t('Public review copies or assurance folders disagree. Review needed.', 'تختلف نسخ المراجعة العامة أو مجلّدات التحقّق. تلزم المراجعة.')
         : n ? t('Tracked IDs missing or different · '+n+'. Review needed.', 'عدد المعرّفات المختلفة أو المفقودة '+n+'، وتلزم المراجعة.')
         : t('All '+entries.length+' tracked IDs match the website index.', 'تطابقت المعرّفات المتابَعة كلها وعددها '+entries.length+' مع فهرس الموقع.');

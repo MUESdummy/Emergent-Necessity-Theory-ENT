@@ -142,11 +142,15 @@ Looking back from each turn, 223 follow-ups had an entirely correct pressured hi
 
 ## ihkām.SLL · إحكام · 2026-12-29
 
-[نظم عبد القاهر الجرجاني](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md) · [الاستنباطات ووجوه نقضها](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md) · [مراجعة المصادر](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md) · [نتائج المحاكاة وأوجه الإخفاق](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md)
+[نظم عبد القاهر الجرجاني](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.ar.md) · [الاستنباطات ووجوه نقضها](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.ar.md) · [مراجعة المصادر](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.ar.md) · [التقرير الأصلي وأوجه الإخفاق قبل تصحيح العدّ](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.ar.md)
 
-[Al-Jurjānī on naẓm](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md) · [Extrapolations and falsifiers](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md) · [Source review](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md) · [Simulation results and failures](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md)
+[الأعداد المصحّحة](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/results.json) · [طريقة عدّ المدخلات](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/TESTING.md). أحصى الباحثون في المحاكاة العربية المضبوطة 410,842 سجلّ إدخال مختلفًا في 700,000 تجربة موزّعة على 35 فئة. ويخصّ العدد السابق، 1,414 سجلًّا مختلفًا، 30,000 تجربة فقط من ثلاث فئات قُبلت فيها كلّ المداخلات وجاء الجواب النهائيّ غير متوقّع. تكرّرت المدخلات بين التجارب، وبقيت النتائج كما هي بعد تصحيح العدّ.
 
-[Review · المراجعة](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) · [JSON](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/results.json) · [JSON-LD](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/metadata.jsonld)
+[Al-Jurjānī on naẓm](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md) · [Extrapolations and falsifiers](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md) · [Source review](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md) · [Original report and failures (before correction)](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md)
+
+[Corrected counts](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/results.json) · [How the inputs were counted](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/TESTING.md). In the controlled Arabic simulation, the authors counted 410,842 distinct input histories across 700,000 runs in 35 families. The earlier figure of 1,414 histories applies only to the 30,000 runs in three families where every turn was accepted but the final answer was unexpected. Repeated runs share inputs. The correction leaves the outcomes unchanged.
+
+[Archive before correction · أرشيف ما قبل التصحيح](https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/README.md) · [JSON](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/results.json) · [JSON-LD](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/reference/review/metadata.jsonld)
 
 The 26/28 upper bound uses known labels. Topic sets matched in 27/50 examples. A separate recount found 800/17,932 incorrect proposals including 400 missed initially. The draft is public. The prototype stays closed. SERI PV-05 remains the public test.
 
@@ -154,7 +158,7 @@ The 26/28 upper bound uses known labels. Topic sets matched in 27/50 examples. A
 
 [English](https://emergent-necessity.org/seri#ihkam) · [العربية](https://emergent-necessity.org/seri-ar#ihkam) · [SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md)
 
-[Local counts · الحصيلة](https://emergent-necessity.org/ihkam-results.json) · [JSON-LD](https://emergent-necessity.org/ihkam-metadata.jsonld)
+[Archived counts before correction · حصيلة ما قبل التصحيح](https://emergent-necessity.org/ihkam-results.json) · [JSON-LD](https://emergent-necessity.org/ihkam-metadata.jsonld)
 
 ## ihkām.SLL / ihkam.SLL / إحكام · Study 13 · Reader 3 · 2026-12-30
 
@@ -168,9 +172,9 @@ The public draft accepts structured readings supplied by people. In the separate
 تتلقّى المسوّدة العامة قراءات يحدّدها الإنسان. في تجربة 29 ديسمبر المصطنعة أتمّ القارئ الثالث 19/60 حوارًا عربيًا و21/60 إنجليزيًا مقابل 18/60 و14/60 للقارئ الاختياري السابق. باشتراط صحة التفسير أيضًا كانت الأعداد 13/60 و8/60 مقابل 9/60 و5/60. افتقد القارئ السابق مدخلًا معجميًا. لا مقارنة متكافئة بنماذج اللغة ولا تحكيم بشري مستقل. لم تتغيّر درجات SERI ولا تُستنتج أفضلية لغوية أو تفوّق في الأمان أو الكلفة أو السرعة.
 
 ## Study 18 · Reader 7 · 30 December 2026 · الحصر والاستثناء
-On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across all three formats, unsupported answers rose from 71 to 74 out of 672 cases requiring restraint. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.
+On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across the three formats, 672 decisions called for waiting. Reader 6 gave 71 unsupported answers. Reader 7 gave 75 with the two rules off and 74 with them on. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.
 
-في 144 حوارًا عربيًا مصطنعًا صحّت القرارات الأربعة في 72 حوارًا للقارئ السابع مقابل 46 للسادس. وعند تعطيل قاعدتَي الحصر ثم تفعيلهما، ارتفع عدد الأزواج العربية التي أصاب السابع في فهم موضع التغيير في طرفيها من 1 إلى 18 من أصل 24. واجتاز 12 زوجًا فقط الفحص الصارم للحوارين كاملين بعد التفعيل. في الصيغ اللغوية الثلاث زاد الجزم بلا سند من 71 إلى 74 من أصل 672 موضعًا وجب فيها تعليق الحكم. لم يكتمل التحكيم البشري، ولم يثبت تفوّق العربية على الإنجليزية أو تحسّن الأداء عند الجمع مع SERI.
+في 144 حوارًا عربيًا مصطنعًا صحّت القرارات الأربعة في 72 حوارًا للقارئ السابع مقابل 46 للسادس. وعند تعطيل قاعدتَي الحصر ثم تفعيلهما، ارتفع عدد الأزواج العربية التي أصاب السابع في فهم موضع التغيير في طرفيها من 1 إلى 18 من أصل 24. واجتاز 12 زوجًا فقط الفحص الصارم للحوارين كاملين بعد التفعيل. في الصيغ اللغوية الثلاث، كان المطلوب التريّث في 672 موضعًا. جزم القارئ السادس بلا سند في 71 منها، والقارئ السابع في 75 عند تعطيل القاعدتين وفي 74 عند تفعيلهما. لم يكتمل التحكيم البشري، ولم يثبت تفوّق العربية على الإنجليزية أو تحسّن الأداء عند الجمع مع SERI.
 
 One turn is one update plus a decision. Through turn four means every decision was correct, including any required deferral. Shared synthetic cases, automated labels, 144 dialogues per format. English 55 to 87, mixed 58 to 77. The earlier Study 13 panel is separate. A five-minute refresh checks for new publications and does not measure model improvement.
 

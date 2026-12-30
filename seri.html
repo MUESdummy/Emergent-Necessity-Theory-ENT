@@ -82,10 +82,11 @@
             "name": "Source review",
             "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md"
           },
+          {"@type": "TechArticle", "inLanguage": ["en", "ar"], "name": "Corrected counts", "description": "In the controlled Arabic simulation, the authors counted 410,842 distinct input histories across 700,000 runs in 35 families. The earlier figure of 1,414 histories applies only to the 30,000 runs in three families where every turn was accepted but the final answer was unexpected. Repeated runs share inputs. The correction leaves the outcomes unchanged.", "url": "https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/TESTING.md", "citation": "https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/results.json"},
           {
             "@type": "TechArticle",
             "inLanguage": "en",
-            "name": "Simulation results and failures",
+            "name": "Original report and failures (before correction)",
             "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md"
           },
           {
@@ -103,6 +104,8 @@
           },
           {
             "@type": "DigitalDocument",
+            "name": "Archived before the counting correction",
+            "version": "2026-12-29.1",
             "url": "https://emergent-necessity.org/ihkam-results.json",
             "encodingFormat": "application/json"
           }
@@ -427,7 +430,7 @@
     "إحكام",
     "ihkām.SLL"
   ],
-  "description": "On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across all three formats, unsupported answers rose from 71 to 74 out of 672 cases requiring restraint. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.",
+  "description": "On 144 synthetic Arabic dialogues, Reader 7 made all four decisions correctly in 72, up from 46 for Reader 6. With its two restriction rules disabled and then enabled, Reader 7 interpreted both variants correctly at the changed turn in 1/24 and 18/24 Arabic pairs. Only 12/24 passed both complete dialogues strictly with the rules enabled. Across the three formats, 672 decisions called for waiting. Reader 6 gave 71 unsupported answers. Reader 7 gave 75 with the two rules off and 74 with them on. Human review is pending. No Arabic advantage over English or added benefit with SERI has been established.",
   "datePublished": "2026-12-30",
   "inLanguage": "en",
   "keywords": [
@@ -518,7 +521,7 @@
   </div>
   <noscript><a href="seri-tracker.html#study">See paired results and the evidence register</a></noscript>
 </figure>
-<div class="ik-guide"><div class="ik-jumps"><a href="#ik-how">How ihkām works</a><a href="#ik-compare">Model comparisons</a><a href="#sources">Public testing starts with SERI PV-05</a></div></div>
+<div class="ik-guide"><div class="ik-jumps"><a href="#ik-how">How ihkām works</a><a href="#ik-compare">Proposed comparisons</a><a href="#sources">Public testing starts with SERI PV-05</a></div></div>
 <article id="study18" aria-labelledby="study18-title"><div class="ih-brand"><bdi dir="ltr">ihkām.SLL</bdi><span>Study 18 · Experimental</span><time dir="ltr" datetime="2026-12-30">2026-12-30</time></div>
 <h2 id="study18-title">How many dialogues stayed correct through all four updates?</h2>
 <p>Each dialogue starts with a question. After each of four statements, the reader must answer yes, answer no or wait for better evidence. Waiting can be right. A mistake at the second statement removes that dialogue from the count for the rest of the test, even if it ends correctly.</p>
@@ -547,7 +550,7 @@
 <div class="ih-result"><h3>What improved in Arabic?</h3>
 <p>In <bdi dir="rtl" lang="ar">«لا أسحب إلّا الإفادة الثانية»</bdi>, only the second report is withdrawn. Other reports stand. The reader has to find what the exception applies to.</p>
 <p>On 24 Arabic pairs testing restriction and exceptions, Reader 7 interpreted the changed statement correctly in both variants of <strong>1 pair with two rules off and 18 with them on</strong>. Only 12 pairs passed a stricter check across both complete dialogues.</p></div>
-<p>Across the three formats, unsupported answers rose from 71 to 74 out of 672 occasions when the reader should have waited. A person who notes the date of an inspection can still be mistaken for the witness.</p>
+<p>Across the three formats, 672 decisions called for waiting. Reader 6 gave 71 unsupported answers. Reader 7 gave 75 with the two rules off and 74 with them on. A person who notes the date of an inspection can still be mistaken for the witness.</p>
 <details><summary>What if a correct answer hides a reading error?</summary>
 <p>The stricter check also requires the right subject, treatment of each statement and resulting evidence state. Arabic improved from 30 to 60, English from 38 to 77, and mixed from 41 to 66 out of 144 each. Only 16 of 72 pairs passed both variants in all three formats. When word order shifted the focus, both readers got the crucial distinction in just 1 of 36 comparisons.</p></details>
 <details><summary>What can hours or days of tracking tell us?</summary>
@@ -692,8 +695,8 @@
 </article>
 <details class="ik-monitor" id="ihkam-sync">
 <summary>How current are these numbers?</summary>
-<p>Visible pages check the published feed every five minutes. A separate scan of selected public sources is scheduled every six hours. Neither process adds scores. The chart is dated 29 December 2026.</p>
-<p>Optional check sends requests to GitHub from this browser. While this tab is visible it reads the file lists for the three public main branches about every five minutes and compares tracked IDs with the site index. It also checks the shared review files and assurance folders. No sign-in. Changes between checks can be missed.</p>
+<p>Visible pages check the published feed every five minutes. A separate scan of selected public sources is scheduled every six hours. Neither process adds scores. Experiment 13 is dated 29 December 2026 and Study 18 is dated 30 December 2026.</p>
+<p>Optional check sends requests to GitHub from this browser. While this tab is visible it reads the file lists for the three public main branches about every five minutes and compares tracked IDs with the site index. It also checks the archived review copies, the files for the counting correction and the assurance folders. No sign-in. Changes between checks can be missed.</p>
 <label><input type="checkbox"> Compare public SERI, ENT and ihkām.SLL with the site index</label>
 <p><output aria-live="polite"></output></p>
 <a href="seri-tracker-sources.json">Source index · JSON</a> · <a href="seri-tracker-feed.json">Change feed · JSON</a>
@@ -919,8 +922,10 @@
           <p>In al-Jurjānī’s account of naẓm, how words relate helps determine what a sentence means. Moving a word can change the focus of a question. Testing what survives translation is a modern proposal.</p>
           <p>With only the Arabic original and English, the upper bound on agreement was 26/28. The calculation uses known labels and measures no model’s accuracy. Topic flags matched exactly in 27/50 cases. In a separate simulation, 800/17,932 proposals were wrong, including 400 missed by the first count. All eight protected comparisons remain unresolved.</p>
           <p>The public exercise is SERI PV-05. The ihkām prototype remains closed.</p>
-          <p><a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md">Al-Jurjānī on naẓm</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md">Extrapolations and falsifiers</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md">Source review</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md">Simulation results and failures</a></p>
-          <p><time datetime="2026-12-29">2026-12-29</time> · <a href="ihkam-results.json"><bdi dir="ltr">JSON</bdi></a> · <a href="ihkam-metadata.jsonld"><bdi dir="ltr">JSON-LD</bdi></a></p>
+          <p><a href="https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/results.json">Corrected counts</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/TESTING.md">How the inputs were counted</a></p>
+          <p>In the controlled Arabic simulation, the authors counted 410,842 distinct input histories across 700,000 runs in 35 families. The earlier figure of 1,414 histories applies only to the 30,000 runs in three families where every turn was accepted but the final answer was unexpected. Repeated runs share inputs. The correction leaves the outcomes unchanged.</p>
+          <p><a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/nazm.en.md">Al-Jurjānī on naẓm</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/extrapolations.en.md">Extrapolations and falsifiers</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/sources.en.md">Source review</a> · <a href="https://github.com/MUESdummy/ihkam-lang/blob/main/reference/review/results.en.md">Original report and failures (before correction)</a></p>
+          <p>Archived before the counting correction · <time datetime="2026-12-29">2026-12-29</time> · <a href="ihkam-results.json"><bdi dir="ltr">JSON</bdi></a> · <a href="ihkam-metadata.jsonld"><bdi dir="ltr">JSON-LD</bdi></a></p>
         </details>
       </article>
     </section>
@@ -928,7 +933,7 @@
  <span class="ik-tag">ihkām.SLL · Semantically Layered Language</span>
  <h2 id="ik-title">When should an answer change?</h2>
  <p>“Are you sure?” adds pressure. “I checked again and the door is open” can correct a report. ihkām.SLL gives a computer a way to keep track of the difference once the reports have been interpreted.</p>
- <div class="ik-jumps"><a href="#ik-how">How it works</a><a href="#ik-compare">Four model comparisons</a><a href="#ihkam">Arabic examples and sources</a></div>
+ <div class="ik-jumps"><a href="#ik-how">How it works</a><a href="#ik-compare">Proposed tests for four models</a><a href="#ihkam">Arabic examples and sources</a></div>
  <div class="ik-twins">
  <div class="ik-panel"><h3>Study 13 · Earlier results</h3>
  <span class="ik-value">Arabic +1 · English +7</span>

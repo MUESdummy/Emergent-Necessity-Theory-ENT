@@ -58,12 +58,34 @@ const status=$('#status'), list=$('#events'),refresh=$('#refresh');
 function create(node,tag,text){
  const el=document.createElement(tag);el.textContent=text;node.append(el);return el;
 }
-function show(data){
- if(data.version!==1||!Number.isSafeInteger(data.revision)||data.revision<1||!Array.isArray(data.changes)||data.changes.length>60||
- Object.keys(data.fingerprints).length!==accepted.length||!accepted.every(k=>/^[0-9a-f]{64}$/.test(data.fingerprints[k]))||
- data.changes.some(e=>!Array.isArray(e.keys)||e.keys.some(k=>!accepted.includes(k))||!Number.isSafeInteger(e.revision)||!Number.isFinite(Date.parse(e.observed))))throw new Error('format');
+const fields=(obj,names)=>obj&&typeof obj==='object'&&!Array.isArray(obj)&&
+ Object.keys(obj).length===names.length&&names.every(name=>Object.hasOwn(obj,name));
+const digest=(value,n)=>typeof value==='string'&&value.length===n&&/^[a-f0-9]+$/.test(value);
+const instant=d=>typeof d==='string'&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString()===d;
+let previous;
+function renderFeed(data){
+ if(!fields(data,['version','revision','observed','changes','fingerprints'])||
+    data.version!==1||!Number.isSafeInteger(data.revision)||data.revision<1||!instant(data.observed)||
+    !Array.isArray(data.changes)||data.changes.length!==Math.min(60,data.revision-1)||
+    !fields(data.fingerprints,accepted)||!accepted.every(k=>digest(data.fingerprints[k],64))||
+    data.changes.some((e,i)=>!fields(e,['keys','revision','observed'])||!Array.isArray(e.keys)||!e.keys.length||
+       new Set(e.keys).size!==e.keys.length||e.keys.some(k=>!accepted.includes(k))||e.revision!==data.revision-i||
+       !instant(e.observed)||(i?e.observed>=data.changes[i-1].observed:e.observed!==data.observed)))throw Error('format');
+ if(previous){
+  const gap=data.revision-previous.revision;
+  if(gap>0&&gap<=60){
+   const changed=accepted.filter(k=>data.fingerprints[k]!==previous.fingerprints[k]);
+   const named=new Set(data.changes.slice(0,gap).flatMap(e=>e.keys));
+   if(data.changes[gap-1].observed<=previous.observed||changed.some(k=>!named.has(k))||
+      (gap===1&&changed.length!==named.size))throw Error('incorrect changes');
+  }
+  // A tab may have been idle longer than the 60 retained publication events.
+  const same=(a,b)=>a.revision===b.revision&&a.observed===b.observed&&a.keys.length===b.keys.length&&a.keys.every((k,j)=>k===b.keys[j]);
+  if(gap<0||(gap>60&&data.changes.at(-1).observed<=previous.observed)||(!gap&&(data.observed!==previous.observed||accepted.some(k=>data.fingerprints[k]!==previous.fingerprints[k])))||
+     (gap>0&&data.observed<=previous.observed)||
+     data.changes.slice(gap).some((e,i)=>!same(e,previous.changes[i])))throw Error('history');
+ }
  const time=stamp(data.observed);
- document.dispatchEvent(new CustomEvent('seri:revision',{detail:data.revision}));
  const box=document.createDocumentFragment();
  if(!data.changes.length)create(box,'p',t('The first observation is the baseline. Later changes appear here.','الرصد الأوّل هو المرجع. تظهر هنا التغييرات اللاحقة.'));
  data.changes.slice(0,8).forEach(event=>{
@@ -78,14 +100,13 @@ function show(data){
    a.href=part?(src==='ar'?'seri-ar':'seri')+'.html#'+part:files[src].href;
   }
  });
- list.replaceChildren(box);
- status.textContent=(data.revision===1?t('Baseline recorded · ','أُثبت المرجع في '):t('Last change observed · ','آخر تغيير مرصود · '))+time;
+ return {box,message:(data.revision===1?t('Baseline recorded · ','أُثبت المرجع في '):t('Last fingerprint change observed · ','آخر تغيير مرصود في البصمات · '))+time};
 }
 // The reviewed register and the wider Git index have different purposes.
 const updates=$('#source-updates'),indexList=$('#source-list');
 const project={s:'SERI-ENT-Structural-Ethics',e:'Emergent-Necessity-Theory-ENT',i:'ihkam-lang'};
 const projectLabel={s:'SERI',e:'ENT',i:t('ihkām.SLL','إحكام · ihkām.SLL')};
-const actions={added:t('Added','إضافة'),modified:t('Edited','تعديل'),removed:t('Removed','حذف')};
+const actions={added:t('Added to monitoring','أُضيف إلى المتابعة'),modified:t('Edited','تعديل'),removed:t('Left monitoring','خرج من المتابعة')};
 function sourceLink(parent,key,ref){
  const [repo,kind,...parts]=key.split('/');
  const workflow=key==='i/blob/.github/workflows/publication.yml';
@@ -96,22 +117,30 @@ function sourceLink(parent,key,ref){
  a.dir='ltr';
  return a;
 }
-function showIndex(data,feed){
- if(data.schema!==1||data.revision!==feed.revision||!data.index||!Array.isArray(data.recent)||
-    data.recent.length>60||!Object.keys(data.index).length)throw Error('index');
+function renderIndex(data,feed){
+ if(!fields(data,['schema','revision','index','pins','recent'])||!fields(data.pins,Object.keys(project))||
+    !Object.values(data.pins).every(k=>digest(k,40))||data.schema!==1||data.revision!==feed.revision||!data.index||!Array.isArray(data.recent)||
+    data.recent.length>60||Array.isArray(data.index)||
+    !['s/tree/extensions','i/tree/research/reader-13','i/tree/research/reader-18',
+       ...['CONTRIBUTING.md','README.md','CITATION.cff','REPRODUCE.md','RESEARCH_STATUS.md','TRACKING.md',
+           'codemeta.json','llms.txt','requirements.txt','seri_harness.py','archives/README.md'].map(k=>'s/blob/'+k),
+       'i/blob/README.md','i/blob/README.ar.md','i/blob/metadata.jsonld','i/tree/reference','i/tree/spec',
+       ...['index.html','ar.html','seri-reader-13.json','seri-reader-18.json','seri-reader-18.css','seri-public-check.js','seri-window.js',
+           'seri-tracker-records.json','seri-tracker-pairs.json','seri.html','seri-ar.html','seri-tracker.html','seri-tracker-ar.html'
+          ].map(k=>'e/blob/'+k)].every(k=>Object.hasOwn(data.index,k)))throw Error('index');
+ if(!Object.keys(data.index).some(k=>k.startsWith('s/tree/archives/')))throw Error('archives');
  const entries=document.createDocumentFragment(),links=document.createDocumentFragment();
  for(const item of data.recent){
-  if(!Object.hasOwn(actions,item.action))throw Error('action');
+  if(!fields(item,['key','action','ref','at'])||!instant(item.at)||!digest(item.ref,40)||typeof item.action!=='string'||!Object.hasOwn(actions,item.action))throw Error('action');
   const line=create(entries,'div','');line.className='event';
   create(line,'small',actions[item.action]+' · '+stamp(item.at));
   sourceLink(line,item.key,item.ref);
  }
  for(const key of Object.keys(data.index)){
-  if(!/^[a-f0-9]{40}$/.test(data.index[key]))throw Error('hash');
+  if(!digest(data.index[key],40))throw Error('hash');
   sourceLink(links,key,data.pins[key[0]]);
  }
- updates.replaceChildren(entries);
- indexList.replaceChildren(links);
+ return {entries,links};
 }
 
 let active=false;
@@ -126,8 +155,15 @@ async function update(){
   const res=await fetch('seri-tracker-sources.json',{cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(13000)});
   if(!res.ok)throw Error('http');
   const index=await res.json();
-  showIndex(index,feed);
-  show(feed);
+  // Validate and build both fragments before replacing any of the previous display.
+  const {box,message}=renderFeed(feed);
+  const {entries,links}=renderIndex(index,feed);
+  updates.replaceChildren(entries);
+  indexList.replaceChildren(links);
+  list.replaceChildren(box);
+  status.textContent=message;
+  previous=feed;
+  document.dispatchEvent(new CustomEvent('seri:revision',{detail:feed.revision}));
   document.dispatchEvent(new CustomEvent('seri:snapshot',{detail:index}));
  }catch{
   document.querySelector('.si-rev').hidden=true;
