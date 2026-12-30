@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-30-bilingual-counts-and-refresh",
+  "edition": "2026-12-30-seri-public-guide",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -18,7 +18,7 @@
     ".github/workflows/seri-readiness-wiki-20261226.yml": "3aa181ffc93d8c9d6ee20bffdc3c8f8bb44b5e86e6941376653cce549c0191bd",
     ".github/workflows/seri-research-edition-20261227.yml": "814c38b7978faec42bc6377d61d43db762639c917c7ce1056dd5adfe035804ed",
     ".github/workflows/seri-units-wiki-20261226.yml": "f841f15d55e3a67d35522f196b16d3dc89af44773d5c54cbb16b64f2584d1405",
-    "README.md": "ec54f7cd8854fa9c5c55780f28b40eda112dab1737096d48da8e0ca1200a773d",
+    "README.md": "b5f5db6f0e116a9a484622f27564f25d68539a3bc61429259e7aa275b4ab6deb",
     "Simulationa/README.md": "67cbd5cc74b931f00130bb2e4da7642a5d849dd5b453aaa1912cac185f0c44ad",
     "Simulationa/evidence-2026-12-19/README.md": "c6598e289b46b342f47fb81599d9ac30502f66d74165e8456604fe4ad64437ad",
     "Simulationa/k84-ai/README.md": "428a59e499604c9710b1738167b68dabc6a462bb005d8dfc52ef9265aa212965",
@@ -31,7 +31,7 @@
     "Simulationa/k84-ai/verify_history.py": "0b8b9bba311f4572626e727abe00ff8bb7096f036a7993dafa5aec564789a93d",
     "ai-threshold-ar.html": "a4c13b3c6d2e5e9e9a67e992ec15422cbb7831608f90b2f0188a846f35d7acb3",
     "ai-threshold.html": "ed75dcb66dec571aa5f7e2a6c6e819efa40db2552fe173086df662b3786d997b",
-    "ar.html": "759d885acacd6328efef9aff45f65cc605db48e27e2d531d00bf688f51f3b71c",
+    "ar.html": "1f81a5d2a7c5472587f4d41c3069de863b00fd74d7674daefe59958bb850b3d4",
     "archive-guide-ar.html": "414702dba3b6a99d264dfc81c79eaac370a42763bed1bdbe8764a4d0b2c16308",
     "archive-guide.html": "932d8bbb2744711591c3814946176aadd04094d705d792b095ffbeeaf2a88c39",
     "corrections-ar.html": "44a4d7eaa8841803c97f2659533f6fc901e7b4f77c3efdd6f33aed644bf1c54e",
@@ -54,7 +54,7 @@
     "docs/wiki/SERI-Foundation-04.md": "ba393963163a0135d53a6cbdf244ba34e117e9e878b83a311a5dbd2ff41b020f",
     "docs/wiki/SERI-Readiness-Evidence-2026-12-26.md": "3bf75180ee663ddba471faefde3f591c62485d6cb6ced7a7b96e92487dac4f33",
     "docs/wiki/SERI-Units-2026-12-26.md": "f8771e57e9b1f7577ba433f8ef16181e0facc0e37df312971a978e8c6d0bfd82",
-    "docs/wiki/SERI-ihkam.md": "ba47a419764af6455cb68d5fc1bb5c38a48cb7dabb45e6347acb06a1cdaa8faa",
+    "docs/wiki/SERI-ihkam.md": "97a8b1fc78b5efdc63019bf93e522923b3a42e14a1528927613d25178df61716",
     "docs/wiki/first-errors-nav.patch": "36d49909cd6e5ae08f6cc5ed6798a8283f7b572739ddb8880c276b8dfc66d388",
     "docs/wiki/foundation-04-nav.patch": "965a3fb798d066fd5dd459299dce69f177b05e092f78e91b8ba80bd12c95a2b6",
     "docs/wiki/readiness-nav.patch": "fa293031e4a672c8b5768fd1a87ba425ecfeead1d179839f5ca760fcbe8a6f03",
@@ -71,9 +71,9 @@
     "ihkam-metadata.jsonld": "6055dd3712cc388959ba7d1c4cb4b3fe5ce7e87bc82b900f1a9d2fbefbbdf7ff",
     "ihkam-results.json": "294cf207e07e78367e8925c0cc1c3cf72e1d287b5435f139450472082e3bf2d8",
     "ihkam-sll.png": "4320b4b23bc0be163b67a3f5ce6630efd021f6d83fcf73c454774bda2b3ddc80",
-    "index.html": "176a989daae5330afe84af35659522025131bf8e3fab3f8a1a70863bd0ba174d",
+    "index.html": "c2159d75838b1bdef44d3652a619b3f3bc21860e010d144368230c3ffa6e074b",
     "languages.js": "e5b8646c5fcaddd3f9d41ae91c3710f1bfacba0cf20c552b7c09931af1f61ea4",
-    "llms.txt": "fbaa630cc0dea8f41abf8c12e8c9f326d69f9bd7e9e10842d21bb48c8cbc7951",
+    "llms.txt": "497e09153c1e72e19f9d6fcad48458e7fa0dac2d798eb368a71594e292bd970f",
     "paper-status-ar.html": "31a988e1b6fa831b4aa6c7f0c90ba0c9b3ba5d8408d46f131b8104b5023e249f",
     "paper-status.html": "4879c76a5a7bc022d65a9c446ecbdbdf3159598c21e7ba9cdaa9baa043f65cc6",
     "scripts/build_ent_corrections.py": "1eb1e3d9bab8a87ccca0478af9228e6945506b862cfbc7f18a7cb8c084d2ea6f",
@@ -81,7 +81,7 @@
     "scripts/check_public_views.py": "1eb2b5343bdd45158bb96ced0baaff93c1949f529d79de226bf2945c1722ef2e",
     "scripts/site_languages.py": "e990594b80be813949e9b92e624886d29c4c11efed39df6e58f7f04b4a761fd7",
     "scripts/verify_ent_corrections.py": "ecf4ad1f3b9c2e835e4ace4e92b09e51a020e0881dda38369fccf5d8b29f646f",
-    "seri-ar.html": "b477ebdef2773256b5069eca1298332e3158951b70f4f59cd806708d26d43654",
+    "seri-ar.html": "381e4ffb4ac4045e56067f34c1986ba52becfe54852b4b679c3c40225048e5fc",
     "seri-foundation-04-ar.html": "b2603f1bc9ffb3e6b437ce2e93af0404ef8475d37ff8bcb365734651559c6dee",
     "seri-foundation-04.css": "2e9e9bf101421c57f9c28fb6680650b3bdd74fef2e6c8e54ba9303b62438d65f",
     "seri-foundation-04.html": "b6705286a70639ae564cee8b2e550fb27681aba5a2eaf3cf00983e5dbb64289d",
@@ -91,15 +91,15 @@
     "seri-reader-13.json": "758a1d492568e12f4340a17cd914dea70f9a63c9e3190524d0e61dac48608ce9",
     "seri-reader-18.css": "537f12d92cc750da52e6781eaca6f47947a5f3e01c7cfd966f079c05f4fe44ba",
     "seri-reader-18.json": "74e30b280b45bcdc0aeb3220c6d6f96b9880cc1ccc80dd3aa8e0be24ae6ea8b4",
-    "seri-tracker-ar.html": "44792dcd2a3db4fcf794158d4ec6ab0733d385ad60692190a6c5e8808855f3e4",
+    "seri-tracker-ar.html": "61e7bfa8105ea03225b6afc62f094ce9d00d936feaf46eeb87347773d1dacfa3",
     "seri-tracker-pairs.json": "422090fe683c30ef2311b08a4b1190544ec7d4f9d3340f83ce21256a649e287b",
     "seri-tracker-records.json": "0a8a195947e695e3e32a9b2d375dd7c5f53a2c9f1b2bb39415383a178a6ce086",
     "seri-tracker.css": "5963339b657a75c9a0c0bf1bbd0c7cf7e3ad9c49eeb1b333b82f42df258df59b",
-    "seri-tracker.html": "0b9449ca74a54f72778b7fc3d4919f9b059d6f0902d686d02e8f10e0e922ad42",
+    "seri-tracker.html": "b4640068e01e91fecb76b102f0281afadea366b379a0944e82d24fbd36bba826",
     "seri-tracker.js": "e5c35ecdd8f2e9f945032a9bfa55348a840e996cf46175ca4a1904883cac5639",
     "seri-window.css": "2d686bda338656a89a036f5eb1eefa2895c6d5ae92693b8333638099aa71fa9e",
     "seri-window.js": "55dfc61bb7864f36d2901f9b5a86b0af918f59d7925261d7e407add400541332",
-    "seri.html": "e9bd0f21562c552fa380bafdda6e8da7d0af59a1a237ebb60803b59f361704a6",
+    "seri.html": "13b107c00e0f7166e9b72c1d703b3d101dab1e119615a942190a9785d796d17c",
     "simulations-ar.html": "808d1377f1e8488009a59c6d1a643c16b8d0c4244d194248c7626edb06d51a54",
     "simulations.html": "00bf997a613c2587fa915bacb5d6f01c2085b1a4ae8102ffb327bcd64f8e905d",
     "sitemap.xml": "6da2ea27a577b961477ba87ca8ac443adcd0c2ab92a18a31cc66b575b0923eae",
@@ -149,16 +149,17 @@
     "tracking/release/sync_tracker.py": "8a88f821cc50f02cb938df69fe5452586794196546d63a6f671988e79f62a30d",
     "tracking/release/test_sync_tracker.py": "8f95142b829b3bf760eac60e00cf4bd6ee0f6fb32c122d3f74fecb8ab9ecc71d",
     "tracking/release/test_refresh.cjs": "5a27562f8c71c094c927957a973f0dbac9b0c8e078d3ac1c23b07dd5b05c43b9",
-    "tracking/release/edition-2026-12-30-before-bilingual-counts.json": "99abed7355cccbfa1491a61ea097e9f62cbd4522a8c2d1658cc7bff07fb853c2"
+    "tracking/release/edition-2026-12-30-before-bilingual-counts.json": "99abed7355cccbfa1491a61ea097e9f62cbd4522a8c2d1658cc7bff07fb853c2",
+    "tracking/release/edition-2026-12-30-before-seri-public-guide.json": "66cccee19fd8822a7a12fcaf4a05d7ed231b5bf64933395fd833c9b1c832692e"
   },
   "wiki_commit": "9506080fc91f4c9f3a1f32e1387d30929574e313",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-30-before-bilingual-counts.json",
-    "sha256": "99abed7355cccbfa1491a61ea097e9f62cbd4522a8c2d1658cc7bff07fb853c2",
-    "source_revision": "54f8416c6137c8c7d5b88f2652df1a738eaadb2a"
+    "path": "tracking/release/edition-2026-12-30-before-seri-public-guide.json",
+    "sha256": "66cccee19fd8822a7a12fcaf4a05d7ed231b5bf64933395fd833c9b1c832692e",
+    "source_revision": "20f2eba0e5f5d74bf0264ba9bfb7847d91a854b5"
   },
   "wiki_parent": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "wiki_tree": "3ccba19775eaecea5b9d8ef6460abb54f05019a9",
@@ -189,7 +190,7 @@
     "separate_scripts_per_extension": 50000,
     "feed_revision": 27,
     "feed_sha256": "0f7007c8af7541517310b54a05db12f92322c319bf14ed58e8eb32a162cb3d40",
-    "sources_sha256": "01e497eecb71ac197e49b7c7366ce3fb78e398a978e86b76c065aab7712a3a59"
+    "sources_sha256": "0089cdef890f8a9ff0fe437c8adf2becfc72adba281b37a6875d51f92360dbff"
   },
   "historical_wiki_note": "Older wiki and study commits identify their original releases. See wiki_publication for the current edition.",
   "wiki_publication": {
@@ -346,5 +347,25 @@
       "Test rejected refreshes and recovery in both languages with node tracking/release/test_refresh.cjs."
     ],
     "failure": "A malformed feed could replace links while retaining prior results. Validate the feed and index and build both displays before replacing either. Retain opt-in checks for preserved copies and separately compare corrected source IDs."
+  },
+  "seri_public_guide": {
+    "date": "2026-12-30",
+    "source_revision": "277b419a3cd3778f145a5585b9a5e69c53c5e41f",
+    "pages": [
+      "README.md",
+      "ar.html",
+      "docs/wiki/SERI-ihkam.md",
+      "index.html",
+      "llms.txt",
+      "seri-ar.html",
+      "seri-tracker-ar.html",
+      "seri-tracker.html",
+      "seri.html"
+    ],
+    "scope": "Bilingual SERI presentation and links to public evidence. The reviewed register, study inputs, scores and thresholds are unchanged.",
+    "checks": [
+      "Compared the eight guide sections and combined fingerprint in each language.",
+      "Replayed the public ihkām checks and tracker tests on the updated files."
+    ]
   }
 }
