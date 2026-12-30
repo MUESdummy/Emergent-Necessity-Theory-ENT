@@ -3,11 +3,11 @@
   "revision": 26,
   "pins": {
     "s": "6405e36c942635b2bb238a97787fa6d2bea9c7f7",
-    "i": "d675536df04c541ad3bec364098d282b1a78f91a",
-    "e": "28a61e41d7e9a4884db91ecf9cd32f97ec211439"
+    "e": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+    "i": "d675536df04c541ad3bec364098d282b1a78f91a"
   },
   "index": {
-    "e/blob/ar.html": "dba8fb270472220b6c0a0e913de80cf86487fa67",
+    "e/blob/ar.html": "0c7b52509c0c0b52a70712adbdfae34e4dbc77d3",
     "e/blob/docs/wiki/SERI-Arabic-Representation.md": "9995572f62263957075573d10baeaede63aed89a",
     "e/blob/docs/wiki/SERI-ESR-and-SIE.md": "5b34613ff3d67d5c2c0b0956a60c758a472ca8e1",
     "e/blob/docs/wiki/SERI-Evidence-Attribution-2026-12-26.md": "09150c9ca596341ac594001d1bff9df333db85d8",
@@ -16,22 +16,22 @@
     "e/blob/docs/wiki/SERI-Readiness-Evidence-2026-12-26.md": "d37658864aa5c81b9c4fdb40f75d6cdd3048d68b",
     "e/blob/docs/wiki/SERI-Units-2026-12-26.md": "bcef24c8a4b405df47383201335d09f854238833",
     "e/blob/docs/wiki/SERI-ihkam.md": "d2a2f39bf5de84a25e5d7923d115c34bc24371ba",
-    "e/blob/index.html": "da35ca57339bd49365f9065462da45759f2d5a50",
-    "e/blob/llms.txt": "9935064762f478bc1975619bbff382a1874bc779",
-    "e/blob/seri-ar.html": "4259c33690778c47cc2e49f6ef72882046b1c850",
+    "e/blob/index.html": "c166356773214b224059077658e9bed32e76542a",
+    "e/blob/llms.txt": "8b0008497e62f49828d18ab0c238a024e55ae565",
+    "e/blob/seri-ar.html": "5cd3a706f0445552cd17bb3c18c1afd599286f3b",
     "e/blob/seri-foundation-04-ar.html": "557c46bc0a35f187ad94c693076a7fa3b6f58c40",
     "e/blob/seri-foundation-04.html": "ec32229d57d3709db4ce3fe877bd6e8be1bb3295",
     "e/blob/seri-foundation-04.json": "5223dafdd2e7b831446e80e7be2a33590f706ed8",
-    "e/blob/seri-public-check.js": "f107bbc8f243fac9b4f269289cfcb0f35561bdc8",
+    "e/blob/seri-public-check.js": "eb031ecab7df8cf05b6e923f766d76b95ec31a93",
     "e/blob/seri-reader-13.json": "123a830734db961e4454679ae901eaee43351f10",
     "e/blob/seri-reader-18.css": "1694fb29bb93a9edc8d6336ad7db80fa5c42bfec",
     "e/blob/seri-reader-18.json": "de7ddf6d27267c5b78e179fda162ad1d917b2a05",
-    "e/blob/seri-tracker-ar.html": "93ada773d01e9e372c01d2e064a104e8c3142e43",
+    "e/blob/seri-tracker-ar.html": "025fda59fd942a411e8b6e7687a44b317ebd9d55",
     "e/blob/seri-tracker-pairs.json": "5be1f7d66b71a2542362a420ed52150f56601be3",
     "e/blob/seri-tracker-records.json": "d768097a8100d3d156fbe5cac86a181c223750ac",
-    "e/blob/seri-tracker.html": "55b0000d9ae68596b0592474a744057d7099aef8",
+    "e/blob/seri-tracker.html": "3a2fef104d1d9c2f2657ea2bea6b12ca2eb03f1e",
     "e/blob/seri-window.js": "57b659dfd21e7494125a27ba486d4f80b70d9a35",
-    "e/blob/seri.html": "ebaef8997c8f10670cf40cfc28178b7144a782b5",
+    "e/blob/seri.html": "95d1c781448456c0a743b0e677eda7fd6a741080",
     "i/blob/.github/workflows/publication.yml": "f1a4c65049a684332f7456517e1e8532e1cc988c",
     "i/blob/CITATION.cff": "50168aa54bb3253eee0c9f590601370f0a0a62ec",
     "i/blob/CONTRIBUTING.md": "a3b0cc873e7bab2c92651b651cfeb101c8b48585",
@@ -88,6 +88,54 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "e/blob/ar.html",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/index.html",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/llms.txt",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/seri-ar.html",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/seri-public-check.js",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/seri-tracker-ar.html",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/seri-tracker.html",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
+    {
+      "key": "e/blob/seri.html",
+      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
+      "action": "modified",
+      "at": "2026-12-30T02:38:12.288Z"
+    },
     {
       "key": "e/blob/ar.html",
       "ref": "28a61e41d7e9a4884db91ecf9cd32f97ec211439",
@@ -399,54 +447,6 @@
       "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
       "action": "modified",
       "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "i/blob/metadata.jsonld",
-      "ref": "80867caa2d853d1650d13b4cce4f89bd61219227",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "s/tree/extensions",
-      "ref": "956e49dd816ea1d7d502bf461c8a75a98d285b9a",
-      "action": "modified",
-      "at": "2026-12-29T21:37:07.012Z"
-    },
-    {
-      "key": "e/blob/llms.txt",
-      "ref": "09b01bbd4853929781ef5f96631d62425664fd90",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "e/blob/seri-ar.html",
-      "ref": "09b01bbd4853929781ef5f96631d62425664fd90",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "e/blob/seri-tracker-ar.html",
-      "ref": "09b01bbd4853929781ef5f96631d62425664fd90",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "e/blob/seri-tracker.html",
-      "ref": "09b01bbd4853929781ef5f96631d62425664fd90",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "e/blob/seri.html",
-      "ref": "09b01bbd4853929781ef5f96631d62425664fd90",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
-    },
-    {
-      "key": "s/blob/README.md",
-      "ref": "a47e385ac76615393f63d4f4bf6913a2fe389b30",
-      "action": "modified",
-      "at": "2026-12-29T00:59:55.150Z"
     }
   ]
 }
