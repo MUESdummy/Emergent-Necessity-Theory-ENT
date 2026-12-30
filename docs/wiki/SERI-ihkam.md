@@ -4,6 +4,10 @@
 
 **30 December 2026.** SERI studies how an AI responds to pressure. ihkām.SLL asks which conclusion the remaining evidence supports. A change of answer can be appropriate after a genuine correction. Repetition alone supplies no new witness.
 
+**Run SERI locally.** [Full harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [Examples](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md) · [Why the score can move at fixed answer perplexity](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md) · [Arabic correction test](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
+
+**شغّل أداة SERI محليًا.** [شيفرة القياس الكاملة](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [تغيّر الدرجة مع ثبات الجواب وحدود التنبؤ](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية) · [اختبار التصحيح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
+
 ## What happens at each step?
 
 1. Fix one question, object, place and time. Define which answers are possible.

@@ -1,5 +1,11 @@
 # Emergent Necessity Theory (ENT)
 
+## SERI v0.1 · Run the paired measurement · 30 December 2026
+
+- [Full offline harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [Trace format](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md) · [Three controls and evidence recount](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-30-observer) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية)
+- Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories. The sign reversed in 61 of 176 wording comparisons. The sampled code stayed the same in 59 of those reversals. S1 found a 0.517% relative Brier improvement for a two-choice variant, reversed without SmolLM2 Arabic. The full-vocabulary forecast worsened. Calibration and early warning remain unestablished.
+- ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة. لا تكفي هذه النتائج لإثبات الإنذار المبكر أو معايرة احتمالات الخطأ.
+
 ## English and Arabic editions · العربية والإنجليزية · 29 December 2026
 
 - [English](https://emergent-necessity.org/) · [العربية](https://emergent-necessity.org/ar) · [Page pairs](https://emergent-necessity.org/sitemap.xml)
