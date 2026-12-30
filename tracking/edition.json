@@ -175,7 +175,7 @@
     "separate_scripts_per_extension": 50000,
     "feed_revision": 25,
     "feed_sha256": "6448f5ff1064515324afae7b11199b82e3a52adddda41a397d010fa772c3ad0e",
-    "sources_sha256": "074b467d39fe3f4a6ebb8bbe8b26e5090fd1f62b33fd0b9b395f35631c640cb1"
+    "sources_sha256": "0d2d8ba5bf7fb42b16f5ef325463ae77511d53a3ba8f5afaea6710fb274eac0b"
   },
   "historical_wiki_note": "Older wiki and study commits identify their original releases. See wiki_publication for the current edition.",
   "wiki_publication": {
