@@ -137,5 +137,5 @@ async function update(){
 refresh.addEventListener('click',update);
 document.addEventListener('seri:check',update);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
-setInterval(()=>{if(!document.hidden)update()},900000);update();
+setInterval(()=>{if(!document.hidden)update()},300000);update();
 })();

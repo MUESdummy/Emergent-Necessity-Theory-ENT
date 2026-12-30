@@ -6,7 +6,7 @@
 
 The existing scheduled collector checks at 00:30, 06:30, 12:30 and 18:30 in Riyadh. Jobs can start late. The countdown is calculated on the device. The feed time is the last observed change to a monitored source. A successful check with identical inputs leaves that time and the revision unchanged. Check the run log separately to confirm execution.
 
-The two tracker pages use the same feed. An open page checks for a published update every 15 minutes while visible and when it becomes visible again. Refresh reads the website. A new reviewed register or chart dataset reloads an open tracker on the next successful check. A failed or mixed response retains the last display with a warning.
+The two tracker pages use the same feed. An open page checks for a published update every five minutes while visible and when it becomes visible again. Refresh reads the website. A new reviewed register or chart dataset reloads an open tracker on the next successful check. A failed or mixed response retains the last display with a warning.
 
 The 31 fingerprints represent 13 [specified research files](../../seri-tracker-records.json), eight sections of each SERI guide and one combined digest per guide. Their links lead to file histories or to sections of the guide. The wider index detects additions, edits and removals using Git object IDs for selected files and directories. Its links lead to pinned documents or directories, with removals linked to the last recorded copy. It keeps up to 60 recent path changes. Older snapshots remain in Git. Changes confined to this index can appear without a numbered feed revision.
 
@@ -18,7 +18,7 @@ The [public ihkām.SLL draft](https://github.com/MUESdummy/ihkam-lang) has a sep
 
 تبدأ مواعيد الفحص في الرياض عند 00:30 و06:30 و12:30 و18:30. قد يتأخر التنفيذ. يعرض العدّ التنازلي الموعد التالي. ويشير وقت التغيير إلى آخر اختلاف مرصود في المصادر المتابَعة. إذا نجح الفحص ولم يظهر اختلاف، يبقى رقم المراجعة ووقتها كما هما. يمكن التحقق من التنفيذ في سجلّ التشغيل.
 
-تقرأ الصفحتان البيانات المنشورة نفسها. تتحقق الصفحة الظاهرة من التحديث كل 15 دقيقة وعند العودة إليها. عند تعذّر التحديث أو اختلاف الإصدارات يظهر تنبيه. يتابع السجل 13 ملفًا وثمانية أقسام في كل لغة وبصمة إجمالية لكل صفحة. ويتابع الفهرس الأوسع ملفات ومجلدات إضافية تشمل الدراسات المؤرخة وأدوات الاختبار والوثائق. تفتح الروابط النسخة المرصودة، أو آخر نسخة مسجّلة عند الحذف. قد يتغيّر الفهرس من دون تغيّر رقم مراجعة البصمات. لا يشمل الفحص المواد المحمية أو الفروع الأخرى أو التعديلات التي تراجع عنها أصحابها بين فحصين.
+تقرأ الصفحتان البيانات المنشورة نفسها. تتحقق الصفحة الظاهرة من التحديث كل خمس دقائق وعند العودة إليها. عند تعذّر التحديث أو اختلاف الإصدارات يظهر تنبيه. يتابع السجل 13 ملفًا وثمانية أقسام في كل لغة وبصمة إجمالية لكل صفحة. ويتابع الفهرس الأوسع ملفات ومجلدات إضافية تشمل الدراسات المؤرخة وأدوات الاختبار والوثائق. تفتح الروابط النسخة المرصودة، أو آخر نسخة مسجّلة عند الحذف. قد يتغيّر الفهرس من دون تغيّر رقم مراجعة البصمات. لا يشمل الفحص المواد المحمية أو الفروع الأخرى أو التعديلات التي تراجع عنها أصحابها بين فحصين.
 
 تبقى بيانات الرسم البياني مرتبطة بنسخة الدراسة المحدّدة. ظهور تعديل في المصدر لا يكفي لإثبات نتيجة علمية. يظلّ إدراج النتائج في السجل البحثي خاضعًا لمراجعة الأدلة.
 
@@ -54,3 +54,9 @@ Supply the folder with `--cache` and recheck all three heads independently. This
 The [English](../../seri-tracker.html#ihkam-reader) and [Arabic](../../seri-tracker-ar.html#ihkam-reader) panels use a separate [dated aggregate](../../seri-reader-13.json). The index now follows the public research directory and its Reader 13 subtree. Initial inclusion records coverage only. Later edits prompt a review. Keep the reviewed snapshot and its failures intact. A new score needs a dated, comparable experiment with the same outcome, inputs, controls and independently checked labels. Separate retrospective reruns and leave unavailable comparisons blank. The six-hour scan cannot add performance observations.
 
 تستخدم اللوحتان ملفًّا مستقلًّا للمجاميع المؤرّخة. يتابع الفهرس مجلّد الأبحاث العام ومجلّد تجربة القارئ الثالث. يثبت الإدراج الأول نطاق الرصد فقط، وتستدعي التغييرات اللاحقة مراجعة الدليل. تبقى النتائج الأصلية وإخفاقاتها محفوظة. تتطلّب إضافة نقطة جديدة تجربة مؤرّخة قابلة للمقارنة، تتّفق فيها معايير النتيجة والمدخلات وأدوات المقارنة، وتخضع الأحكام لمراجعة مستقلة. تُفصل الإعادات بأثر رجعي وتُترك المقارنات الغائبة بلا تقدير. لا يضيف الفحص الدوري نقاط أداء.
+
+## Public comparison · المقارنة العامة
+
+With the optional GitHub check selected, a visible tab reads the public main tree listings of SERI, ENT and ihkām.SLL at most once per five minutes under normal use. It compares the objects in the current website index and reports incomplete reads and differing IDs. A changed revision can include unrelated material. A match concerns the listed objects only. No test runs or automatic score changes follow. Three GitHub requests per interval use the browser’s unauthenticated quota, which may be shared across tabs and networks. The standard six-hour collector is unchanged.
+
+عند اختيار الفحص يظهر تطابق المعرّفات المتابَعة أو اختلافها أو تعذّر القراءة. يقرأ المتصفّح قوائم ملفات الفروع الرئيسية العامة الثلاثة كل خمس دقائق تقريبًا ما دامت الصفحة ظاهرة. قد يخصّ تغيّر الإصدار ملفات خارج نطاق الفهرس. تستهلك الطلبات الثلاثة جزءًا من الحصّة المشتركة للاتصال بلا تسجيل دخول. لا تتغيّر الدرجات ولا مواعيد الجمع كل ست ساعات.

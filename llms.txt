@@ -155,3 +155,14 @@ The 26/28 upper bound uses known labels. Topic sets matched in 27/50 examples. A
 [English](https://emergent-necessity.org/seri#ihkam) · [العربية](https://emergent-necessity.org/seri-ar#ihkam) · [SERI](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/extensions/ihkam/README.md)
 
 [Local counts · الحصيلة](https://emergent-necessity.org/ihkam-results.json) · [JSON-LD](https://emergent-necessity.org/ihkam-metadata.jsonld)
+
+## ihkām.SLL / ihkam.SLL / إحكام · Reader 13 · 2026-12-30
+
+[How it works](https://emergent-necessity.org/seri#ik-how) · [كيف تعمل؟](https://emergent-necessity.org/seri-ar#ik-how)
+[Comparison limits](https://emergent-necessity.org/seri#ik-compare) · [حدود المقارنة](https://emergent-necessity.org/seri-ar#ik-compare)
+[Four turns](https://emergent-necessity.org/seri#ihkam-reader) · [الأدوار الأربعة](https://emergent-necessity.org/seri-ar#ihkam-reader) · [JSON](https://emergent-necessity.org/seri-reader-13.json)
+[Original aggregate](https://github.com/MUESdummy/ihkam-lang/blob/80867caa2d853d1650d13b4cce4f89bd61219227/research/reader-13/counts.json)
+
+The public draft accepts structured readings supplied by people. In the separate 29 December synthetic study, Reader 13 completed 19/60 Arabic and 21/60 English histories, versus 18/60 and 14/60 for the earlier optional reader. With interpretation checked throughout the counts were 13/60 and 8/60 versus 9/60 and 5/60. The earlier reader lacked a historical lexical input. No matched LLM scores or independent human review. SERI scores did not change. Do not rank languages or infer a safety, cost or speed advantage.
+
+تتلقّى المسوّدة العامة قراءات يحدّدها الإنسان. في تجربة 29 ديسمبر المصطنعة أتمّ القارئ الثالث 19/60 حوارًا عربيًا و21/60 إنجليزيًا مقابل 18/60 و14/60 للقارئ الاختياري السابق. باشتراط صحة التفسير أيضًا كانت الأعداد 13/60 و8/60 مقابل 9/60 و5/60. افتقد القارئ السابق مدخلًا معجميًا. لا مقارنة متكافئة بنماذج اللغة ولا تحكيم بشري مستقل. لم تتغيّر درجات SERI ولا تُستنتج أفضلية لغوية أو تفوّق في الأمان أو الكلفة أو السرعة.

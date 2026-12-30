@@ -27,7 +27,7 @@ document.addEventListener('seri:revision',e=>revision(e.detail));
 let displayed;
 function watchSnapshot(info){
  if(info.schema!==1||!info.index)throw Error('snapshot');
- const names=['seri-tracker-records.json','seri-tracker-pairs.json',
+ const names=['seri-reader-13.json','seri-tracker-records.json','seri-tracker-pairs.json',
   'seri'+(ar?'-ar':'')+'.html','seri-tracker'+(ar?'-ar':'')+'.html'];
  const ids=names.map(x=>info.index['e/blob/'+x]);
  if(!ids.every(x=>/^[a-f0-9]{40}$/.test(x)))throw Error('incomplete');
@@ -85,7 +85,7 @@ function schedule(){
 schedule();
 document.addEventListener('visibilitychange',()=>{schedule();if(!tracker)refresh()});
 window.addEventListener('pageshow',e=>{if(e.persisted){schedule();refresh()}});
-if(!tracker){refresh();setInterval(refresh,900000)}
+if(!tracker){refresh();setInterval(refresh,300000)}
 
 // These nine fixed cutoffs are categories, not equally spaced q measurements.
 const cuts=[-1,-0.5,-0.25,-0.1,0,0.1,0.25,0.5,1];
