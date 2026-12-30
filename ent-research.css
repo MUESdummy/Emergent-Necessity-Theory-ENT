@@ -143,3 +143,8 @@ html[lang="ar"] main { font-size: 1.15rem; }
 #ihkam dd { flex: 1 1 17rem; }
 @media (min-width: 40rem) { #ihkam dt { margin-inline-end: 1.5rem; } }
 #ihkam mark { color: var(--navy); background: #afe7db; border-radius: .18em; }
+
+@media(max-width:620px),(pointer:coarse){
+ .mast nav a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:48px}
+ .mast nav{row-gap:0}
+}

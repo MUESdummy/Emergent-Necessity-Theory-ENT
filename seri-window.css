@@ -52,14 +52,14 @@
 #seri-insights .si-axes span{position:absolute;width:100%;left:0;border-top:1px dashed var(--sw-edge)}
 #seri-insights .si-axes span:first-child{border-top-style:solid}
 #seri-insights .si-axes b{position:absolute;right:calc(100% + .7rem);top:-1px;transform:translateY(-50%);color:var(--sw-axis);font-weight:480}
-#seri-insights .si-chart button{position:absolute;top:-5%;bottom:-15%;width:12.5%;padding:0;margin:0;border:none;border-radius:3px;transform:translateX(-50%);background:transparent;cursor:crosshair;color:var(--sw-axis);font:inherit;appearance:none}
-#seri-insights .si-chart button:before{content:"";position:absolute;inset:4.166666% 0 12.5%;background:transparent}
-#seri-insights .si-chart button[aria-pressed=true]:before{background:linear-gradient(90deg,transparent,#a6c6e50c 49%,#72879a99 50%,#a6c6e50c 51%,transparent)}
-#seri-insights .si-chart button span{position:absolute;top:calc(87.5% + .68rem);left:50%;transform:translateX(-50%);white-space:nowrap}
-#seri-insights .si-chart button[aria-pressed=true] span{color:var(--sw-text);font-weight:670}
-#seri-insights .si-chart button i{position:absolute;left:50%;width:8px;height:8px;transform:translate(-50%,-50%);background:var(--sw-bg);border:2px solid var(--sw-c);border-radius:50%;transition:box-shadow .15s}
-#seri-insights .si-chart button i.si-1{border-radius:2px}
-#seri-insights .si-chart button[aria-pressed=true] i{width:10px;height:10px;background:var(--sw-c);box-shadow:0 0 0 4px color-mix(in srgb,var(--sw-c) 16%,transparent)}
+#seri-insights .si-chart :is(button,.si-marker){position:absolute;top:-5%;bottom:-15%;width:12.5%;padding:0;margin:0;border:none;border-radius:3px;transform:translateX(-50%);background:transparent;cursor:crosshair;color:var(--sw-axis);font:inherit;appearance:none}
+#seri-insights .si-chart :is(button,.si-marker):before{content:"";position:absolute;inset:4.166666% 0 12.5%;background:transparent}
+#seri-insights .si-chart :is(button[aria-pressed=true],.si-marker[data-active=true]):before{background:linear-gradient(90deg,transparent,#a6c6e50c 49%,#72879a99 50%,#a6c6e50c 51%,transparent)}
+#seri-insights .si-chart :is(button,.si-marker) span{position:absolute;top:calc(87.5% + .68rem);left:50%;transform:translateX(-50%);white-space:nowrap}
+#seri-insights .si-chart :is(button[aria-pressed=true],.si-marker[data-active=true]) span{color:var(--sw-text);font-weight:670}
+#seri-insights .si-chart :is(button,.si-marker) i{position:absolute;left:50%;width:8px;height:8px;transform:translate(-50%,-50%);background:var(--sw-bg);border:2px solid var(--sw-c);border-radius:50%;transition:box-shadow .15s}
+#seri-insights .si-chart :is(button,.si-marker) i.si-1{border-radius:2px}
+#seri-insights .si-chart :is(button[aria-pressed=true],.si-marker[data-active=true]) i{width:10px;height:10px;background:var(--sw-c);box-shadow:0 0 0 4px color-mix(in srgb,var(--sw-c) 16%,transparent)}
 #seri-insights table{width:100%;border-collapse:collapse;font-size:.81rem;text-align:start;line-height:1.4}
 #seri-insights :is(td,th){padding:.23rem .4rem;text-align:start;line-height:1.38;border-bottom:1px solid var(--sw-edge);font-weight:520}
 #seri-insights table :nth-child(2):is(th,td){color:var(--sw-mint)}
@@ -110,7 +110,7 @@ html[dir=rtl] #seri-insights .si-legend a{font-size:.89rem}
  #seri-insights .si-count{font-size:1.3rem}
  #seri-insights .si-key{gap:.3rem .65rem;font-size:.78rem}
  #seri-insights .si-chart{font-size:.65rem}
- #seri-insights .si-chart button span{letter-spacing:-.03em}
+ #seri-insights .si-chart :is(button,.si-marker) span{letter-spacing:-.03em}
  #seri-insights .si-key>span{gap:.31rem}
  #seri-insights .si-header{gap:.55rem}
  #seri-insights .si-cut{font-size:.73rem}
@@ -136,7 +136,7 @@ html[dir=rtl] #seri-insights .si-legend a{font-size:.89rem}
  #seri-insights .si-count{font-size:1.47rem}
  #seri-insights .si-rev{font-size:.72rem}
 
- #seri-insights .si-chart button:nth-of-type(even) span{top:calc(87.5% + 1.56rem)}
+ #seri-insights .si-chart :is(button,.si-marker):nth-of-type(even) span{top:calc(87.5% + 1.56rem)}
  #seri-insights .si-chart{margin-bottom:2.6rem}
  #seri-insights .si-parts{flex-direction:column}
  #seri-insights .si-ring{width:122px}
@@ -182,4 +182,13 @@ html[dir=rtl] #seri-insights .si-axis-title{font-size:.88rem}
 }
 @media print,(forced-colors:active){
  #seri-insights .si-guide{--guide-bg:transparent;--guide-accent:#853400;--guide-ink:var(--sw-text);border-color:currentColor}
+}
+
+/* Keep markers and the table legible while providing a single large control on touch displays. */
+#seri-insights .si-chart .si-marker{cursor:default;pointer-events:none}
+#seri-insights .si-slider{width:calc(100% - 2.8rem);align-self:center;min-height:48px;margin:0;accent-color:var(--sw-mint);cursor:pointer}
+@media(max-width:600px),(pointer:coarse){
+ #seri-insights .si-heading a{min-height:48px}
+ #seri-insights .si-heading{column-gap:1rem;row-gap:0}
+ #seri-insights .si-controls :is(button,select){min-height:48px;min-width:48px}
 }

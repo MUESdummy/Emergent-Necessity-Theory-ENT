@@ -93,6 +93,8 @@ const cuts=[-1,-0.5,-0.25,-0.1,0,0.1,0.25,0.5,1];
 const language=[t('English','الإنجليزية'),t('Arabic','العربية')];
 const series={},model=inside('select'),toggle=inside('.si-switch'),data=inside('.si-data');
 let table=false,point=4;
+const touch=window.matchMedia('(max-width: 600px), (pointer: coarse)');
+touch.addEventListener('change',()=>{if(series.Qwen_EN && series.Smol_AR)render()});
 const qLabel=c=>String(c).replace('-','−');
 const cutoffLabel=t('Score cutoff','الحدّ الفاصل للدرجة');
 function aggregate(joint){
@@ -138,21 +140,31 @@ function render(){
   const grid=document.createElement('span');
   grid.style.top=y(v)/1.8+'%';grid.innerHTML='<b>'+v+'</b>';inside('.si-axes').append(grid);
  }
+ const compact=touch.matches;
+ const slider=compact?document.createElement('input'):null;
+ const markers=[];
+ function reading(i){
+  return qLabel(cuts[i])+' · '+language[0]+' '+lines[0][i]+'/96 · '+language[1]+' '+lines[1][i]+'/96';
+ }
  function select(i){
   point=i;
-  chart.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-pressed',String(k===i)));
+  markers.forEach((b,k)=>b.setAttribute(compact?'data-active':'aria-pressed',String(k===i)));
+  if(slider){slider.value=String(i);slider.setAttribute('aria-valuetext',reading(i))}
   keys.forEach((key,j)=>key.textContent=lines[j][i]);
   inside('.si-cut').textContent='q < '+qLabel(cuts[i]);
  }
  cuts.forEach((c,i)=>{
-  const b=document.createElement('button');b.type='button';b.style.left=i*12.5+'%';
-  b.setAttribute('aria-label',cutoffLabel+' '+qLabel(c)+' · '+language[0]+' '+lines[0][i]+'/96 · '+language[1]+' '+lines[1][i]+'/96');
+  const b=document.createElement(compact?'span':'button');
+  markers.push(b);b.style.left=i*12.5+'%';
+  if(compact){b.className='si-marker';b.setAttribute('aria-hidden','true')}
+  else{b.type='button';b.setAttribute('aria-label',cutoffLabel+' '+reading(i))}
   b.innerHTML='<span>'+qLabel(c)+'</span>';
   lines.forEach((values,j)=>{
    // The hit area extends 5% above and 15% below the plot.
    const dot=document.createElement('i');
    dot.className='si-'+j;dot.style.top=(5+y(values[i])/1.8)/1.2+'%';b.append(dot);
   });
+  if(compact){chart.append(b);return}
   b.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')select(i)});
   b.addEventListener('focus',()=>select(i));b.addEventListener('click',()=>select(i));
   b.addEventListener('keydown',e=>{
@@ -161,6 +173,13 @@ function render(){
   });
   chart.append(b);
  });
+ if(slider){
+  slider.type='range';slider.className='si-slider';slider.dir='ltr';
+  slider.min='0';slider.max=String(cuts.length-1);slider.step='1';
+  slider.setAttribute('aria-label',cutoffLabel);
+  slider.addEventListener('input',()=>select(Number(slider.value)));
+  chart.after(slider);
+ }
  select(point);
 }
 toggle.addEventListener('click',()=>{table=!table;render()});

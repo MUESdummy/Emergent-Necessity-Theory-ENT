@@ -40,6 +40,35 @@ def canonical(path):
         return SITE + path[:-5]
     return SITE + path
 
+
+def social_cards(page, name):
+    """Fill missing sharing fields from the localized document, preserving curated text."""
+    def existing(key, fallback):
+        tag = re.search(r'<meta\s+(?:name|property)="' + re.escape(key) + r'"\s+content="([^"]*)"', page)
+        return html.unescape(tag[1]) if tag else fallback
+
+    title = html.unescape(re.search(r'<title>(.*?)</title>', page, re.S)[1])
+    image = existing('og:image', SITE + ('seri-share.png' if name.startswith('seri') else 'ent-share.png'))
+    fields = {
+        'og:type': 'website',
+        'og:site_name': 'Emergent Necessity Theory',
+        'og:title': existing('og:title', title),
+        'og:description': existing('og:description', existing('description', '')),
+        'og:image': image,
+        'twitter:card': 'summary_large_image',
+        'twitter:image': image,
+        'robots': 'index,follow,max-image-preview:large',
+    }
+    fields['twitter:title'] = fields['og:title']
+    fields['twitter:description'] = fields['og:description']
+    tags = []
+    for key, value in fields.items():
+        if not existing(key, '') and value:
+            attr = 'property' if key.startswith('og:') else 'name'
+            tags.append(f'<meta {attr}="{key}" content="{html.escape(value)}">')
+    return page.replace('</head>', ''.join(tag + '\n' for tag in tags) + '</head>', 1)
+
+
 def bilingual(page, name, arabic=False):
     """Add to a single rendered page before saving. Keep document links static."""
     if name not in PAGES:
@@ -67,6 +96,8 @@ def bilingual(page, name, arabic=False):
     if name == 'seri.html':
         topics += ', Structural Independence of Evidence (SIE), Epistemic Suspension and Recovery (ESR), SIE + ESR, source provenance, استقلال الأدلة, تعليق الحكم ومراجعته'
         topics += ', SDAIA AI Ethics Principles, مبادئ أخلاقيات الذكاء الاصطناعي (سدايا), BV.1 fallback testing, اختبار الاستجابة عند سحب الدليل'
+    if name in ('index.html', 'seri.html', 'seri-tracker.html'):
+        topics += ', ihkām.SLL, ihkam.SLL, إحكام, Arabic semantic scope, الحصر والاستثناء, speaker attribution, الإسناد, controlled multilingual dialogue, Reader 7, تتبّع الدليل'
     alternate = ''.join(f'<link rel="alternate" hreflang="{lang}" href="{canonical(p)}">\n'
                         for lang, p in [('en', en), ('ar', ar), ('x-default', en)])
     locale, other = ('ar_SA', 'en_US') if arabic else ('en_US', 'ar_SA')
@@ -77,6 +108,8 @@ def bilingual(page, name, arabic=False):
     page = re.sub(r'<link\b[^>]*\bhreflang="[^"]+"[^>]*>\s*', '', page)
     page = re.sub(r'<meta\b(?: name="keywords"| property="og:locale[^"]*")[^>]*>\s*', '', page)
     page = page.replace('</head>', tags + '</head>', 1)
+    if name != PAPER:
+        page = social_cards(page, name)
     site_label = 'التنقّل في الموقع' if arabic else 'Site navigation'
     page = page.replace('<nav>', f'<nav aria-label="{site_label}">')
     label = 'لغة الصفحة' if arabic else 'Page language'
