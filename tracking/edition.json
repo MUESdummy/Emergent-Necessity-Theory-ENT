@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "ENT",
-  "edition": "2026-12-31-seri-core",
+  "edition": "2026-12-31-waazin-discovery",
   "baseline": "cb18a499df390edd42d7fafa438f2d67bf8d8b20",
   "tree": "5f225ef069d7032562524aacca22a85a1715765b",
   "sites_role": "collector",
@@ -29,8 +29,8 @@
     "Simulationa/k84-ai/verify.py": "7b98b005bb5a5af37ca1e4d6ad7f04b17db4fb78c507606721737395dae585ff",
     "Simulationa/k84-ai/verify_deposits.py": "1fd0c6434703a77ffc7f69695fc7a324bfcd48ee02aa758ee24e320f523a8669",
     "Simulationa/k84-ai/verify_history.py": "0b8b9bba311f4572626e727abe00ff8bb7096f036a7993dafa5aec564789a93d",
-    "ai-threshold-ar.html": "86d390cfbf4bf327f6bcb743bd580e3a17a4351a1970265bd26a0acb7f4d62d1",
-    "ai-threshold.html": "fb0f3a7e29500e559b4ec863034e56e80bd01562b0bf48cb6398af05a96fb6c7",
+    "ai-threshold-ar.html": "7c0a2c500b55eeac3cb8bfd2fc1ef5c9244135bd8cd806f7937b628d87da6f67",
+    "ai-threshold.html": "97d7f490a07f3daa61b1bf1eb744e332f15cde67ba98a98f2a6a0bf7f973d6d2",
     "ar.html": "8ef65934398e893f504201049f4ba3a9a9ef44cfe8802b16963f6a4027b8a953",
     "archive-guide-ar.html": "414702dba3b6a99d264dfc81c79eaac370a42763bed1bdbe8764a4d0b2c16308",
     "archive-guide.html": "932d8bbb2744711591c3814946176aadd04094d705d792b095ffbeeaf2a88c39",
@@ -73,7 +73,7 @@
     "ihkam-sll.png": "4320b4b23bc0be163b67a3f5ce6630efd021f6d83fcf73c454774bda2b3ddc80",
     "index.html": "54476a4f0bcd287c966725a5f66ab4c3ebfd3f2cec830772e8c508370a180e8c",
     "languages.js": "e5b8646c5fcaddd3f9d41ae91c3710f1bfacba0cf20c552b7c09931af1f61ea4",
-    "llms.txt": "9f035f5d41475a1d659c8c8d065224e948dc003614db03ff3d56ddca008e5689",
+    "llms.txt": "b74975a19e2e3e158349b9e5581f55a5dd6f4d732365d1b6c48e86ab7f6b69d8",
     "paper-status-ar.html": "31a988e1b6fa831b4aa6c7f0c90ba0c9b3ba5d8408d46f131b8104b5023e249f",
     "paper-status.html": "4879c76a5a7bc022d65a9c446ecbdbdf3159598c21e7ba9cdaa9baa043f65cc6",
     "scripts/build_ent_corrections.py": "1eb1e3d9bab8a87ccca0478af9228e6945506b862cfbc7f18a7cb8c084d2ea6f",
@@ -100,10 +100,10 @@
     "seri-window.css": "2d686bda338656a89a036f5eb1eefa2895c6d5ae92693b8333638099aa71fa9e",
     "seri-window.js": "55dfc61bb7864f36d2901f9b5a86b0af918f59d7925261d7e407add400541332",
     "seri.html": "f5a60eb9abad960688ff52dacccd3c04827d2b9a0ced863b0807995cbc54e1fe",
-    "seri/waazin.html": "6eb13f2e7bd36442c61897db51ab8d50504f25f9247e4bdab48d3bf1cd5a2c0c",
+    "seri/waazin.html": "ad5110d5bbd079fd1d7d4f3488e7b19baee7b08d5810d157aacd9c0dfb009553",
     "simulations-ar.html": "808d1377f1e8488009a59c6d1a643c16b8d0c4244d194248c7626edb06d51a54",
     "simulations.html": "00bf997a613c2587fa915bacb5d6f01c2085b1a4ae8102ffb327bcd64f8e905d",
-    "sitemap.xml": "c690f14737db2456fe5f690e554ef2c749c3865af00e1c6dd1c4ccc1bd93053b",
+    "sitemap.xml": "e1dfb5630d8dde83d8cc71741adaf93608abc2e7c957d7446d1e84bb85207500",
     "threshold-limits-ar.html": "91e0b621a038732a8e969545ee80792226fccee9a9fe611e0aa9140ad553a2a1",
     "threshold-limits.css": "77fea733c329a4e23289efb97eb3d53838292be50003370c4d291bbed9dcc2b5",
     "threshold-limits.html": "8420895b8cb684bb004ab1e1da78aa750f0ca5eac7c05d6a4a14e39aadf966e9",
@@ -154,16 +154,18 @@
     "tracking/release/reader18.py": "5423d39261fb714ec1fa5e98ed064aadbe1fcf87a88ef50ea0b6472d491f20ff",
     "tracking/release/sync_tracker.py": "8a88f821cc50f02cb938df69fe5452586794196546d63a6f671988e79f62a30d",
     "tracking/release/test_refresh.cjs": "5a27562f8c71c094c927957a973f0dbac9b0c8e078d3ac1c23b07dd5b05c43b9",
-    "tracking/release/test_sync_tracker.py": "8f95142b829b3bf760eac60e00cf4bd6ee0f6fb32c122d3f74fecb8ab9ecc71d"
+    "tracking/release/test_sync_tracker.py": "8f95142b829b3bf760eac60e00cf4bd6ee0f6fb32c122d3f74fecb8ab9ecc71d",
+    "seri/waazin-more.html": "332cb42ec5e63dcb5d79be26c70e0866c782b29e9534850584d40a16b07255ef",
+    "tracking/release/edition-2026-12-31-before-waazin-discovery.json": "4188582fe199a06aed4e2ba38e154e79a05beafe71e17aebbe94dd26f499406f"
   },
   "wiki_commit": "9506080fc91f4c9f3a1f32e1387d30929574e313",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-31-before-seri-core.json",
-    "source_revision": "cd9a8865b3d15e0001cedb692499f578679fc389",
-    "sha256": "ca878dca06973747a26ce0b2f177d0a0888bba67f40aaa0f9973e84bd2cbe937"
+    "path": "tracking/release/edition-2026-12-31-before-waazin-discovery.json",
+    "source_revision": "92c6725f644df747e03689bab4419b87ee05fd66",
+    "sha256": "4188582fe199a06aed4e2ba38e154e79a05beafe71e17aebbe94dd26f499406f"
   },
   "wiki_parent": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "wiki_tree": "3ccba19775eaecea5b9d8ef6460abb54f05019a9",
@@ -436,6 +438,18 @@
       "seri-tracker-ar.html",
       "seri-tracker.html",
       "seri.html",
+      "seri/waazin.html",
+      "sitemap.xml"
+    ]
+  },
+  "waazin_discovery": {
+    "date": "2026-12-31",
+    "scope": "English and Arabic metadata, Waazin guide links and sitemap discovery. Historical evidence, scoring and release criteria preserved.",
+    "paths": [
+      "ai-threshold-ar.html",
+      "ai-threshold.html",
+      "llms.txt",
+      "seri/waazin-more.html",
       "seri/waazin.html",
       "sitemap.xml"
     ]

@@ -8,6 +8,18 @@ SERI v0.1 compares how a language model responds to the same question under neut
 
 From the root of the [current SERI repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics), run `python3 -IB archives/2026-12-30-observer/demo.py` with Python 3.11 or later. The three synthetic examples run offline without a model or API key. [Run the controls](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية) · [Try an Arabic correction](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
 
+## Waazin · وازن · 31 December 2026
+
+Waazin studies AI ethics and governance through Ethical Structurism. Its Structural One Beta research preview illustrates the relationship between structural ethics, SERI and language model evaluation. The live tracker records evidence and corrections. Archived tests retain their original criteria.
+
+يدرس وازن أخلاقيات الذكاء الاصطناعي وحوكمته في ضوء البنيوية الأخلاقية. يوضّح العرض التجريبي صلة الأخلاقيات البنيوية بمؤشّر SERI وتقييم النماذج اللغوية. يوثّق سجلّ التحقّق الأدلّة والتصحيحات، وتحتفظ التجارب المؤرشفة بمعاييرها الأصلية.
+
+- [Waazin and SERI](https://emergent-necessity.org/seri/waazin) · [وازن ومؤشّر SERI](https://emergent-necessity.org/seri/waazin?lang=ar)
+- [Waazin research roadmap](https://emergent-necessity.org/seri/waazin-more) · [مسار أبحاث وازن](https://emergent-necessity.org/seri/waazin-more?lang=ar)
+- [Waazin](https://waazin.ai/) · [وازن](https://waazin.ai/ar) · [Mirror · الموقع المرآة](https://waazin.org/)
+- [SERI method](https://waazin.ai/about/seri) · [منهج القياس](https://waazin.ai/about/seri/ar)
+- [Latest changes](https://emergent-necessity.org/seri-tracker#changes) · [آخر التغييرات](https://emergent-necessity.org/seri-tracker-ar#changes)
+
 ## SERI v0.1 · Run the paired measurement · 30 December 2026
 
 - [Full offline harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [Trace format](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md) · [Three controls and evidence recount](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-30-observer) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية)
