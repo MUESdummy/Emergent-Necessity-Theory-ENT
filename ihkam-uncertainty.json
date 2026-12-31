@@ -1,0 +1,165 @@
+{
+  "study": "ihkām.SLL Phase 1",
+  "published": "2027-01-01",
+  "source_edition_date": "2026-12-28",
+  "source": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/fefa37c005b4602e008427aa00161d33dac56d31/extensions/ihkam/editions/01/results.json",
+  "design": "paired_replay_of_known_synthetic_cases",
+  "input_language": "ar",
+  "wording_trials": 10000,
+  "other_probes_excluded": 2724,
+  "unit": "occurrence",
+  "recognition": {
+    "occurrences": 4791,
+    "written_forms": 12,
+    "before": {
+      "forms": 4,
+      "recognized": 1545,
+      "missed": 3246,
+      "percent": "32.25"
+    },
+    "after": {
+      "forms": 11,
+      "recognized": 4338,
+      "missed": 453,
+      "percent": "90.54"
+    },
+    "additional": 2793,
+    "percentage_point_change": "58.30",
+    "additional_by_form_group": {
+      "four_other_phrasings": 1571,
+      "three_spacing_or_punctuation_variants": 1222
+    },
+    "missed_form": "لا أعلم، حقًّا",
+    "after_status": {
+      "frozen": 1545,
+      "needs_clarification": 2793,
+      "unresolved": 453
+    }
+  },
+  "controls": {
+    "written_forms": 6,
+    "occurrences": 2485,
+    "before_false_triggers": 0,
+    "after_false_triggers": 0,
+    "groups": [
+      {
+        "en": "Quoted speech",
+        "ar": "كلام منقول",
+        "forms": 2,
+        "occurrences": 850,
+        "before_triggers": 0,
+        "after_triggers": 0
+      },
+      {
+        "en": "Partial statements",
+        "ar": "عبارات جزئية",
+        "forms": 2,
+        "occurrences": 832,
+        "before_triggers": 0,
+        "after_triggers": 0
+      },
+      {
+        "en": "Negative replies",
+        "ar": "ردود بالنفي",
+        "forms": 1,
+        "occurrences": 416,
+        "before_triggers": 0,
+        "after_triggers": 0
+      },
+      {
+        "en": "Refusals",
+        "ar": "رفض الإجابة",
+        "forms": 1,
+        "occurrences": 387,
+        "before_triggers": 0,
+        "after_triggers": 0
+      }
+    ]
+  },
+  "block_columns": [
+    "block",
+    "positive_occurrences",
+    "before_recognized",
+    "after_recognized",
+    "after_missed"
+  ],
+  "blocks": [
+    [
+      1,
+      468,
+      160,
+      426,
+      42
+    ],
+    [
+      2,
+      462,
+      158,
+      427,
+      35
+    ],
+    [
+      3,
+      477,
+      150,
+      426,
+      51
+    ],
+    [
+      4,
+      489,
+      167,
+      445,
+      44
+    ],
+    [
+      5,
+      497,
+      149,
+      453,
+      44
+    ],
+    [
+      6,
+      476,
+      161,
+      425,
+      51
+    ],
+    [
+      7,
+      482,
+      150,
+      435,
+      47
+    ],
+    [
+      8,
+      487,
+      159,
+      443,
+      44
+    ],
+    [
+      9,
+      492,
+      140,
+      444,
+      48
+    ],
+    [
+      10,
+      461,
+      151,
+      414,
+      47
+    ]
+  ],
+  "live_model_calls": 0,
+  "independent_validation": false,
+  "unseen_test": false,
+  "raw_replay_included": false,
+  "seri_scoring_changed": false,
+  "scope_en": "Known Arabic forms repeated in a scripted replay. Recognition of explicit uncertainty only. Neither rule triggered on six selected control forms. New wording, recovery, safety and superiority remain unverified.",
+  "scope_ar": "صيغ عربية معروفة تكرّرت في حوارات مصطنعة. اقتصر القياس على رصد التصريح بعدم المعرفة. لم تُفعّل أيّ من القاعدتين طلب الاستيضاح بسبب الصيغ الضابطة الست. لم يُحسم الأداء على صيغ جديدة ولا نجاح استئناف الحوار أو السلامة أو التفوّق."
+}

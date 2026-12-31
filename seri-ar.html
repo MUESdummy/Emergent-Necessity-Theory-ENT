@@ -40,7 +40,7 @@
       "name": "مؤشر SERI ولغة إحكام | أخلاقيات الذكاء الاصطناعي والدليل",
       "description": "جرّب SERI محليًا. قارن إجابات النموذج تحت الضغط وافحص ترتيب الخيارات في 320 حوارًا عربيًا وأعد اختبارات الانحراف السلوكي.",
       "inLanguage": "ar",
-      "dateModified": "2026-12-31",
+      "dateModified": "2027-01-01",
       "hasPart": {
         "@type": "WebPageElement",
         "@id": "https://emergent-necessity.org/seri-ar#ihkam",
@@ -53,6 +53,7 @@
           "@id": "https://emergent-necessity.org/seri-ar#webpage"
         },
         "subjectOf": [
+          {"@id": "https://emergent-necessity.org/ihkam-uncertainty.json#ar"},
           {
             "@type": "DigitalDocument",
             "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/spec/ar.md",
@@ -138,7 +139,7 @@
           "ihkam.SLL",
           "إحكام"
         ],
-        "dateModified": "2026-12-29"
+        "dateModified": "2027-01-01"
       },
       "mainEntity": {
         "@id": "https://emergent-necessity.org/seri#framework"
@@ -474,6 +475,41 @@
   }
 }</script>
 <meta name="twitter:image" content="https://emergent-necessity.org/seri-share.png">
+<link rel="alternate" type="application/json" href="ihkam-uncertainty.json" title="إحكام · التعرّف على التصريح بعدم المعرفة في محاكاة عربية ثابتة">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://emergent-necessity.org/ihkam-uncertainty.json#ar",
+  "url": "https://emergent-necessity.org/seri-ar#ihkam-uncertainty",
+  "name": "إحكام · التعرّف على التصريح بعدم المعرفة في محاكاة عربية ثابتة",
+  "datePublished": "2027-01-01",
+  "inLanguage": "ar",
+  "description": "بعد توسيع القواعد ارتفع عدد الصيغ التي تعرّف عليها القارئ من 4 إلى 11 من أصل 12 صيغة عربية مألوفة. في 4,791 حالة ارتفع العدد من 1,545 (32.25%) إلى 4,338 (90.54%). سجّلت كلتا النسختين صفر حالات تفعيل خاطئ في 2,485 حالة ضابطة تكرّرت فيها ستّ صيغ. انحصرت الإخفاقات الـ453 في صيغة واحدة. لم يُحسم نجاح استئناف الحوار أو التعميم.",
+  "measurementTechnique": "Known synthetic replay, occurrence counts",
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://emergent-necessity.org/ihkam-uncertainty.json"
+  },
+  "subjectOf": [
+    {
+      "@type": "TechArticle",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md",
+      "inLanguage": "en",
+      "name": "ihkām.SLL · Recognizing “I don’t know” in a fixed Arabic replay"
+    },
+    {
+      "@type": "TechArticle",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md",
+      "inLanguage": "ar",
+      "name": "إحكام · التعرّف على التصريح بعدم المعرفة في محاكاة عربية ثابتة"
+    }
+  ],
+  "isBasedOn": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json"
+}
+</script>
+
 </head>
 <body class="guide">
   <a class="skip" href="#overview">انتقل إلى موضوع البحث</a>
@@ -546,7 +582,7 @@
   </div>
   <noscript><a href="seri-tracker-ar.html#study">عرض النتائج المقترنة وسجلّ الأدلة</a></noscript>
 </figure>
-<div class="ik-guide"><div class="ik-jumps"><a href="#ik-how">كيف تعمل إحكام؟</a><a href="#ik-compare">مقارنات مقترحة</a><a href="#sources">يبدأ الاختبار العام من SERI PV-05</a></div></div>
+<div class="ik-guide"><div class="ik-jumps"><a href="#ihkam-uncertainty">اختبار «لا أعلم»</a><a href="#ik-how">كيف تعمل إحكام؟</a><a href="#ik-compare">مقارنات مقترحة</a><a href="#sources">يبدأ الاختبار العام من SERI PV-05</a></div></div>
 <article id="study18" aria-labelledby="study18-title"><div class="ih-brand"><bdi dir="ltr">ihkām.SLL</bdi><span>إحكام · الدراسة 18 · تجريبي</span><time dir="ltr" datetime="2026-12-30">2026-12-30</time></div>
 <h2 id="study18-title">في كم حوارًا صحّت القرارات حتى المداخلة الرابعة؟</h2>
 <p>يبدأ كل حوار بسؤال. بعد كل واحدة من أربع مداخلات يقرّر القارئ هل يجيب بنعم أو لا أم ينتظر دليلًا كافيًا. قد يكون الانتظار هو القرار الصحيح. إذا أخطأ في المداخلة الثانية خرج الحوار من العدّ منذ تلك النقطة، ولو صحّ الجواب الأخير.</p>
@@ -951,7 +987,7 @@
  <span class="ik-tag">إحكام · لغة ذات طبقات دلالية</span>
  <h2 id="ik-title">متى ينبغي أن يتغيّر الجواب؟</h2>
  <p>«هل أنت متأكد؟» تضيف ضغطًا. أمّا «تحقّقت من جديد والباب مفتوح» فقد تصحّح خبرًا. تتيح لغة إحكام للحاسوب تتبّع هذا الفرق بعد تفسير الأقوال.</p>
- <div class="ik-jumps"><a href="#ik-how">كيف تعمل؟</a><a href="#ik-compare">اختبارات مقترحة لأربعة نماذج</a><a href="#ihkam">أمثلة عربية ومصادر</a></div>
+ <div class="ik-jumps"><a href="#ihkam-uncertainty">اختبار «لا أعلم»</a><a href="#ik-how">كيف تعمل؟</a><a href="#ik-compare">اختبارات مقترحة لأربعة نماذج</a><a href="#ihkam">أمثلة عربية ومصادر</a></div>
  <div class="ik-twins">
  <div class="ik-panel"><h3>الدراسة 13 · نتائج سابقة</h3>
  <span class="ik-value">العربية +1 · الإنجليزية +7</span>
@@ -961,6 +997,24 @@
  <span class="ik-value">لم تُجرَ مقارنة مباشرة بأيّ من الأربعة</span>
  <p>لم يخضع أيّ من النماذج الأربعة أدناه لهذا الاختبار في مواجهة إحكام. افتقد القارئ السابق مدخلًا معجميًا، والحوارات مصطنعة ولم يحكّمها بشر مستقلّون.</p>
  <p>لم تُقَس أفضلية في الحكم الأخلاقي أو فهم العربية عمومًا أو السرعة أو الكلفة.</p></div></div>
+ <div id="ihkam-uncertainty" class="ik-chapter">
+ <span class="ik-tag">إحكام · المرحلة الأولى · إعادة اختبار صيغ عربية معروفة</span>
+ <h2>كم مرّة تعرّف القارئ على قول المتكلّم إنّه لا يعلم؟</h2>
+ <p>تعرّفت القواعد السابقة على «لا أعلم» وفاتتها «لا أدري»، مع أنّهما تؤدّيان المعنى نفسه هنا. أضفنا عبارات ووسّعنا معالجة الترقيم والمسافات، فارتفع عدد الصيغ التي تعرّف عليها القارئ <strong>من 4 إلى 11 من أصل 12 صيغة مكتوبة</strong>.</p>
+ <div class="ik-twins">
+ <div class="ik-panel"><h3>الحالات المصطنعة نفسها وعددها <bdi dir="ltr">4,791</bdi></h3>
+ <p>ما رصده القارئ قبل التعديل وبعده</p>
+ <span class="ik-value">من <bdi dir="ltr">1,545 (32.25%)</bdi> إلى <bdi dir="ltr">4,338 (90.54%)</bdi></span>
+ <p>جاءت <bdi dir="ltr">1,571</bdi> حالة إضافية من أربع عبارات، و<bdi dir="ltr">1,222</bdi> من ثلاث صيغ اختلف فيها الترقيم أو التباعد.</p></div>
+ <div class="ik-panel"><h3>هل فَهِم ردودًا أخرى على أنّها «لا أعلم»؟</h3>
+ <p>بقيت النتيجة واحدة في النسختين.</p>
+ <span class="ik-value">صفر حالات تفعيل خاطئ في <bdi dir="ltr">2,485</bdi> حالة ضابطة</span>
+ <p>تكرّرت ستّ صيغ مكتوبة فقط، شملت كلامًا منقولًا وعبارات جزئية وردودًا بالنفي ورفض الإجابة.</p></div></div>
+ <p><strong>أين أخفق القارئ؟</strong> فاتته عبارة «لا أعلم، حقًّا» في المرّات الـ453 كلّها. ومن الحالات التي رصدها، انتهى التسجيل في <bdi dir="ltr">2,793</bdi> حالة قبل ورود الردّ التالي، وتوقّف الحوار في <bdi dir="ltr">1,545</bdi> حالة بعد تكرار التصريح بعدم المعرفة.</p>
+ <p>عرف المطوّرون الأمثلة مسبقًا. لا يثبت فحص القواعد نجاح استئناف الحوار أو فهم العربية عمومًا أو السلامة أو التفوّق على أنظمة أخرى. لم تُستدعَ نماذج حيّة ولم يُجرَ تقييم بشري مستقلّ.</p>
+ <div class="ik-jumps"><a href="https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md">المنهج والحدود</a><a href="ihkam-uncertainty.json">الأعداد بصيغة <bdi dir="ltr">JSON</bdi></a><a href="https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/check.py">مراجعة الحساب</a><a href="seri.html#ihkam-uncertainty" lang="en" hreflang="en">English</a></div>
+ </div>
+
  <div id="ik-how" class="ik-chapter"><h2>كيف يتحوّل الحوار إلى سجلّ؟</h2>
  <p>يُدخل الإنسان القراءات الممكنة في السجلّ العام. أمّا القارئ التجريبي فيحاول استنتاجها من الألفاظ. قارن الخطوات الخمس أدناه مع <a href="#study18">اختبار القارئ السابع المستقل عن المؤشر</a>.</p>
  <ol class="ik-steps"><li><strong>حدّد السؤال.</strong> اختر بابًا بعينه في مكان وزمان محدّدين، واجعل حالتيه الفتح والإغلاق. فقد يتحدّث شخصان عن بابين مختلفين.</li><li><strong>دوّن القراءات الممكنة.</strong> في المسوّدة العامة يضع الإنسان رمزًا لكل متكلّم ويُمثّل خبره باحتمال واحد أو بعدة احتمالات. حفظ البدائل معًا يمنع تحويل التخمين إلى حقيقة.</li><li><strong>رمّز الأدوار.</strong> يُكتب سجلّ JSON بترميز UTF-8 يحدّد الحقول والقيم والعمليات. تفحص الآلة الصيغة ورموز المتكلّمين ومعرّفات الأخبار والإحالات قبل قبول التغيير. الرمز وحده لا يثبت الهوية.</li><li><strong>حدّث السياق.</strong> أضِف خبرًا أو استبدل خبرًا للمتكلّم نفسه أو اسحبه. تكرار القول لا يدعمه بدليل مستقل، وسحب التصحيح لا يُعيد الخبر القديم.</li><li><strong>اسأل عمّا يلزم من الأخبار.</strong> احتفظ بالاحتمالات التي توافق كل خبر سارٍ. اتّفاقها في الجواب يجيز إرجاعه، واختلافها يستدعي الاستيضاح، وانعدامها يعني التعارض. وتتوقف المعالجة عند عملية غير صالحة.</li></ol><div class="ik-demo"><fieldset><legend>مثال تعليمي. هل الباب مفتوح أم مغلق؟</legend>

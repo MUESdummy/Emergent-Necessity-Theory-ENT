@@ -213,3 +213,13 @@ One turn is one update plus a decision. Through turn four means every decision w
 كل دور مداخلة يعقبها قرار. النجاح حتى الرابع مشروط بصحة القرارات الأربعة، ومنها تعليق الحكم حين يلزم. العيّنة مصطنعة ومفاتيح الإجابة آلية. الصيغ اللغوية تعبّر عن الوقائع نفسها. ارتفع النجاح من 55 إلى 87 بالإنجليزية ومن 58 إلى 77 في المزج، من أصل 144 في كل صيغة.
 
 [Study 18](https://emergent-necessity.org/seri#study18) · [الرسم والحدود](https://emergent-necessity.org/seri-ar#study18) · [Data](https://emergent-necessity.org/seri-reader-18.json) · [Public methods](https://github.com/MUESdummy/ihkam-lang/blob/d675536df04c541ad3bec364098d282b1a78f91a/research/reader-18/README.md) · [Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-ihkam)
+
+## ihkām.SLL · Phase 1 · التعرّف على التصريح بعدم المعرفة · 2027-01-01
+
+The original rules recognized 4 of 12 familiar Arabic forms. The expanded rules recognized 11. Across 4,791 occurrences recognition rose from 1,545 (32.25%) to 4,338 (90.54%). Both versions recorded 0 false triggers in 2,485 controls repeating six forms. All 453 misses involved one form. Recovery and generalization remain unverified.
+
+بعد توسيع القواعد ارتفع عدد الصيغ التي تعرّف عليها القارئ من 4 إلى 11 من أصل 12 صيغة عربية مألوفة. في 4,791 حالة ارتفع العدد من 1,545 (32.25%) إلى 4,338 (90.54%). سجّلت كلتا النسختين صفر حالات تفعيل خاطئ في 2,485 حالة ضابطة تكرّرت فيها ستّ صيغ. انحصرت الإخفاقات الـ453 في صيغة واحدة. لم يُحسم نجاح استئناف الحوار أو التعميم.
+
+- [English evidence and limitations](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md) · [الأعداد والحدود](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md)
+- [Counts · الأعداد](https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json) · [Recount · فحص الحساب](https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/check.py)
+- [English guide](https://emergent-necessity.org/seri#ihkam-uncertainty) · [الدليل العربي](https://emergent-necessity.org/seri-ar#ihkam-uncertainty)

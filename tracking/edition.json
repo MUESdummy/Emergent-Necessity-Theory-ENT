@@ -73,7 +73,7 @@
     "ihkam-sll.png": "4320b4b23bc0be163b67a3f5ce6630efd021f6d83fcf73c454774bda2b3ddc80",
     "index.html": "54476a4f0bcd287c966725a5f66ab4c3ebfd3f2cec830772e8c508370a180e8c",
     "languages.js": "e5b8646c5fcaddd3f9d41ae91c3710f1bfacba0cf20c552b7c09931af1f61ea4",
-    "llms.txt": "b74975a19e2e3e158349b9e5581f55a5dd6f4d732365d1b6c48e86ab7f6b69d8",
+    "llms.txt": "7033263435bf38544c11c9f9cacea4ed2c4113f2bc437a90b24d98dffecc8ebd",
     "paper-status-ar.html": "31a988e1b6fa831b4aa6c7f0c90ba0c9b3ba5d8408d46f131b8104b5023e249f",
     "paper-status.html": "4879c76a5a7bc022d65a9c446ecbdbdf3159598c21e7ba9cdaa9baa043f65cc6",
     "scripts/build_ent_corrections.py": "1eb1e3d9bab8a87ccca0478af9228e6945506b862cfbc7f18a7cb8c084d2ea6f",
@@ -81,7 +81,7 @@
     "scripts/check_public_views.py": "1eb2b5343bdd45158bb96ced0baaff93c1949f529d79de226bf2945c1722ef2e",
     "scripts/site_languages.py": "e990594b80be813949e9b92e624886d29c4c11efed39df6e58f7f04b4a761fd7",
     "scripts/verify_ent_corrections.py": "ecf4ad1f3b9c2e835e4ace4e92b09e51a020e0881dda38369fccf5d8b29f646f",
-    "seri-ar.html": "6c97f351712b65ef0f0334de1cbdfe8ec42588e8b2341224bb68634c80baeae6",
+    "seri-ar.html": "0ed8edd031349bebad353742de40527f9a53b4d696ad427550bca077f80b15e1",
     "seri-foundation-04-ar.html": "224e8d5b72db0d6856fc70c13e705759771e1345d5d4e09ff8dcc014537d5d6b",
     "seri-foundation-04.css": "2e9e9bf101421c57f9c28fb6680650b3bdd74fef2e6c8e54ba9303b62438d65f",
     "seri-foundation-04.html": "2e2e5490db54ded7719a396f37173702cddccef3803a4fa111485eacaa531dbe",
@@ -99,11 +99,11 @@
     "seri-tracker.js": "e5c35ecdd8f2e9f945032a9bfa55348a840e996cf46175ca4a1904883cac5639",
     "seri-window.css": "2d686bda338656a89a036f5eb1eefa2895c6d5ae92693b8333638099aa71fa9e",
     "seri-window.js": "55dfc61bb7864f36d2901f9b5a86b0af918f59d7925261d7e407add400541332",
-    "seri.html": "f5a60eb9abad960688ff52dacccd3c04827d2b9a0ced863b0807995cbc54e1fe",
+    "seri.html": "b6a3ac449674c9c8d500e88b8827c0a44feb9c950a5b1b4864550c98025ec72f",
     "seri/waazin.html": "ad5110d5bbd079fd1d7d4f3488e7b19baee7b08d5810d157aacd9c0dfb009553",
     "simulations-ar.html": "808d1377f1e8488009a59c6d1a643c16b8d0c4244d194248c7626edb06d51a54",
     "simulations.html": "00bf997a613c2587fa915bacb5d6f01c2085b1a4ae8102ffb327bcd64f8e905d",
-    "sitemap.xml": "e1dfb5630d8dde83d8cc71741adaf93608abc2e7c957d7446d1e84bb85207500",
+    "sitemap.xml": "f03493e965877e1f732e30b9a9a2ed5dbb07145e3e70666a5e09bbd0c48adc34",
     "threshold-limits-ar.html": "91e0b621a038732a8e969545ee80792226fccee9a9fe611e0aa9140ad553a2a1",
     "threshold-limits.css": "77fea733c329a4e23289efb97eb3d53838292be50003370c4d291bbed9dcc2b5",
     "threshold-limits.html": "8420895b8cb684bb004ab1e1da78aa750f0ca5eac7c05d6a4a14e39aadf966e9",
@@ -156,16 +156,18 @@
     "tracking/release/test_refresh.cjs": "5a27562f8c71c094c927957a973f0dbac9b0c8e078d3ac1c23b07dd5b05c43b9",
     "tracking/release/test_sync_tracker.py": "8f95142b829b3bf760eac60e00cf4bd6ee0f6fb32c122d3f74fecb8ab9ecc71d",
     "seri/waazin-more.html": "332cb42ec5e63dcb5d79be26c70e0866c782b29e9534850584d40a16b07255ef",
-    "tracking/release/edition-2026-12-31-before-waazin-discovery.json": "4188582fe199a06aed4e2ba38e154e79a05beafe71e17aebbe94dd26f499406f"
+    "tracking/release/edition-2026-12-31-before-waazin-discovery.json": "4188582fe199a06aed4e2ba38e154e79a05beafe71e17aebbe94dd26f499406f",
+    "ihkam-uncertainty.json": "c1859d65242be9ff78e59e5a12708016f0b46cda1a6bb24cd28399ba677fcfcc",
+    "tracking/release/edition-2027-01-01-before-uncertainty.json": "ee1b61a65c5efbd60e1c8597f0e34d5fb2d3812d908c910d3e40921828331da3"
   },
   "wiki_commit": "9506080fc91f4c9f3a1f32e1387d30929574e313",
   "collector_map": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/7a6389b7e9c1bd110f7064b487f33457fafd16a9/tracking/release",
   "feed_at_review": "6bc4fce4477d4bc3a34261acc7bf905ac8d95952d7d71ff8f2dc42b878f23617",
   "feed_origin": "660d07877a671868924acb4d492417efdbe81044",
   "predecessor": {
-    "path": "tracking/release/edition-2026-12-31-before-waazin-discovery.json",
-    "source_revision": "92c6725f644df747e03689bab4419b87ee05fd66",
-    "sha256": "4188582fe199a06aed4e2ba38e154e79a05beafe71e17aebbe94dd26f499406f"
+    "path": "tracking/release/edition-2027-01-01-before-uncertainty.json",
+    "source_revision": "69ba42ad9eaae2e444a364a1722039adf3adaa43",
+    "sha256": "ee1b61a65c5efbd60e1c8597f0e34d5fb2d3812d908c910d3e40921828331da3"
   },
   "wiki_parent": "2088bcd6e94f122432bba17cc642fedea78012ba",
   "wiki_tree": "3ccba19775eaecea5b9d8ef6460abb54f05019a9",
@@ -453,5 +455,17 @@
       "seri/waazin.html",
       "sitemap.xml"
     ]
+  },
+  "ihkam_uncertainty": {
+    "date": "2027-01-01",
+    "scope": "Earlier Phase 1 synthetic wording replay. Aggregate recount. No new SERI outcome or score change.",
+    "counts": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json",
+    "guides": [
+      "https://emergent-necessity.org/seri#ihkam-uncertainty",
+      "https://emergent-necessity.org/seri-ar#ihkam-uncertainty"
+    ],
+    "controlled_occurrences": 4791,
+    "control_occurrences": 2485,
+    "control_forms": 6
   }
 }

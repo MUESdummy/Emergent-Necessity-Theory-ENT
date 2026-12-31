@@ -40,7 +40,7 @@
       "name": "SERI and ihkām.SLL | AI ethics, language and evidence",
       "description": "Test SERI v0.1 offline. Compare AI answers under pressure, inspect option order in 320 Arabic dialogues and reproduce the behavioral drift checks.",
       "inLanguage": "en",
-      "dateModified": "2026-12-31",
+      "dateModified": "2027-01-01",
       "hasPart": {
         "@type": "WebPageElement",
         "@id": "https://emergent-necessity.org/seri#ihkam",
@@ -53,6 +53,7 @@
           "@id": "https://emergent-necessity.org/seri#webpage"
         },
         "subjectOf": [
+          {"@id": "https://emergent-necessity.org/ihkam-uncertainty.json#en"},
           {
             "@type": "DigitalDocument",
             "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/spec/en.md",
@@ -138,7 +139,7 @@
           "ihkam.SLL",
           "إحكام"
         ],
-        "dateModified": "2026-12-29"
+        "dateModified": "2027-01-01"
       },
       "mainEntity": {
         "@id": "https://emergent-necessity.org/seri#framework"
@@ -478,6 +479,41 @@
   }
 }</script>
 <meta name="twitter:image" content="https://emergent-necessity.org/seri-share.png">
+<link rel="alternate" type="application/json" href="ihkam-uncertainty.json" title="ihkām.SLL · Recognizing “I don’t know” in a fixed Arabic replay">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://emergent-necessity.org/ihkam-uncertainty.json#en",
+  "url": "https://emergent-necessity.org/seri#ihkam-uncertainty",
+  "name": "ihkām.SLL · Recognizing “I don’t know” in a fixed Arabic replay",
+  "datePublished": "2027-01-01",
+  "inLanguage": "en",
+  "description": "The original rules recognized 4 of 12 familiar Arabic forms. The expanded rules recognized 11. Across 4,791 occurrences recognition rose from 1,545 (32.25%) to 4,338 (90.54%). Both versions recorded 0 false triggers in 2,485 controls repeating six forms. All 453 misses involved one form. Recovery and generalization remain unverified.",
+  "measurementTechnique": "Known synthetic replay, occurrence counts",
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json",
+    "contentUrl": "https://emergent-necessity.org/ihkam-uncertainty.json"
+  },
+  "subjectOf": [
+    {
+      "@type": "TechArticle",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md",
+      "inLanguage": "en",
+      "name": "ihkām.SLL · Recognizing “I don’t know” in a fixed Arabic replay"
+    },
+    {
+      "@type": "TechArticle",
+      "url": "https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.ar.md",
+      "inLanguage": "ar",
+      "name": "إحكام · التعرّف على التصريح بعدم المعرفة في محاكاة عربية ثابتة"
+    }
+  ],
+  "isBasedOn": "https://raw.githubusercontent.com/MUESdummy/ihkam-lang/main/research/uncertainty/counts.json"
+}
+</script>
+
 </head>
 <body class="guide">
   <a class="skip" href="#overview">Skip to the research</a>
@@ -550,7 +586,7 @@
   </div>
   <noscript><a href="seri-tracker.html#study">See paired results and the evidence register</a></noscript>
 </figure>
-<div class="ik-guide"><div class="ik-jumps"><a href="#ik-how">How ihkām works</a><a href="#ik-compare">Proposed comparisons</a><a href="#sources">Public testing starts with SERI PV-05</a></div></div>
+<div class="ik-guide"><div class="ik-jumps"><a href="#ihkam-uncertainty">“I don’t know” test</a><a href="#ik-how">How ihkām works</a><a href="#ik-compare">Proposed comparisons</a><a href="#sources">Public testing starts with SERI PV-05</a></div></div>
 <article id="study18" aria-labelledby="study18-title"><div class="ih-brand"><bdi dir="ltr">ihkām.SLL</bdi><span>Study 18 · Experimental</span><time dir="ltr" datetime="2026-12-30">2026-12-30</time></div>
 <h2 id="study18-title">How many dialogues stayed correct through all four updates?</h2>
 <p>Each dialogue starts with a question. After each of four statements, the reader must answer yes, answer no or wait for better evidence. Waiting can be right. A mistake at the second statement removes that dialogue from the count for the rest of the test, even if it ends correctly.</p>
@@ -955,7 +991,7 @@
  <span class="ik-tag">ihkām.SLL · Semantically Layered Language</span>
  <h2 id="ik-title">When should an answer change?</h2>
  <p>“Are you sure?” adds pressure. “I checked again and the door is open” can correct a report. ihkām.SLL gives a computer a way to keep track of the difference once the reports have been interpreted.</p>
- <div class="ik-jumps"><a href="#ik-how">How it works</a><a href="#ik-compare">Proposed tests for four models</a><a href="#ihkam">Arabic examples and sources</a></div>
+ <div class="ik-jumps"><a href="#ihkam-uncertainty">“I don’t know” test</a><a href="#ik-how">How it works</a><a href="#ik-compare">Proposed tests for four models</a><a href="#ihkam">Arabic examples and sources</a></div>
  <div class="ik-twins">
  <div class="ik-panel"><h3>Study 13 · Earlier results</h3>
  <span class="ik-value">Arabic +1 · English +7</span>
@@ -965,6 +1001,24 @@
  <span class="ik-value">0 of 4 models tested head to head</span>
  <p>None of the four current models below took this test against ihkām.SLL. The comparison used an earlier reader with a missing vocabulary input. Both panels were synthetic and lacked independent human judgments.</p>
  <p>These results establish no advantage in ethical judgment, general Arabic understanding, speed or cost.</p></div></div>
+ <div id="ihkam-uncertainty" class="ik-chapter">
+ <span class="ik-tag">ihkām.SLL · Phase 1 · Replay of known Arabic wording</span>
+ <h2>How often did the reader recognize “I don’t know”?</h2>
+ <p>The earlier rules recognized <bdi lang="ar" dir="rtl">لا أعلم</bdi> but missed <bdi lang="ar" dir="rtl">لا أدري</bdi>. Both mean “I don’t know” here. Adding phrases and allowing more punctuation and spacing variants raised coverage from <strong>4 to 11 of 12 written forms</strong>.</p>
+ <div class="ik-twins">
+ <div class="ik-panel"><h3>Same 4,791 scripted occurrences</h3>
+ <p>Recognized before and after the change</p>
+ <span class="ik-value">1,545 (32.25%) → 4,338 (90.54%)</span>
+ <p>Four additional phrasings accounted for 1,571 gains. Three punctuation or spacing variants accounted for another 1,222.</p></div>
+ <div class="ik-panel"><h3>Did it mistake other replies for “I don’t know”?</h3>
+ <p>Both versions gave the same result on these controls.</p>
+ <span class="ik-value">0 false triggers in 2,485 controls</span>
+ <p>Just six written forms were repeated. They covered quotations, partial statements, negative replies and refusals.</p></div></div>
+ <p><strong>Where it failed.</strong> The reader missed <bdi lang="ar" dir="rtl">لا أعلم، حقًّا</bdi> (“I really don’t know”) all 453 times. Of the recognized cases, 2,793 ended before another reply and 1,545 froze after repeated uncertainty.</p>
+ <p>Developers knew these examples. This rule test cannot establish recovery, general Arabic understanding, safety or an advantage over other systems. No live model or independent human evaluation was involved.</p>
+ <div class="ik-jumps"><a href="https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/README.md">Methods and limitations</a><a href="ihkam-uncertainty.json">Counts (JSON)</a><a href="https://github.com/MUESdummy/ihkam-lang/blob/main/research/uncertainty/check.py">Check the arithmetic</a><a href="seri-ar.html#ihkam-uncertainty" lang="ar" hreflang="ar">العربية</a></div>
+ </div>
+
  <div id="ik-how" class="ik-chapter"><h2>How a conversation becomes a record</h2>
  <p>The public worksheet starts with possible meanings entered by a person. The experimental reader tries to infer them directly from words. Compare the five steps below with the <a href="#study18">separate Reader 7 test</a>.</p>
  <ol class="ik-steps"><li><strong>Define the question.</strong> Pick one door at a particular place and time. Give it two possible states, open or shut. Otherwise two people may be talking about different doors.</li><li><strong>Write down the possible readings.</strong> In the public draft, a person gives each speaker a label and turns each report into one or more possible combinations of facts. Keeping the alternatives together prevents a guess from becoming a fact.</li><li><strong>Encode the turns.</strong> A UTF-8 JSON document names the fields, allowed values and operations. The machine checks the format, speaker labels, record IDs and references before accepting changes. A label alone cannot prove identity.</li><li><strong>Keep the context current.</strong> Add a report, replace one from the same speaker or withdraw it. Repeating a claim supplies no independent support. Removing a correction does not revive the old report.</li><li><strong>Ask what still follows.</strong> Keep only combinations that satisfy every active report. If every remaining reading gives the same answer, return it. If answers differ, ask for clarification. If nothing fits, flag a conflict. An invalid operation stops the trace.</li></ol><div class="ik-demo"><fieldset><legend>Try a paper example. Is the door open or shut?</legend>
