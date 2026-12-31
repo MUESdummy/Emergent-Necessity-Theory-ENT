@@ -3,7 +3,7 @@
   "revision": 29,
   "pins": {
     "s": "fefa37c005b4602e008427aa00161d33dac56d31",
-    "e": "772010d3adf23bd6523faac59166a0337e288f85",
+    "e": "712e9ef25233034342b725276516d0653d60083d",
     "i": "9e53b3aad22deb1232a407c350c443b5d58da423"
   },
   "index": {
@@ -17,7 +17,7 @@
     "e/blob/docs/wiki/SERI-Units-2026-12-26.md": "bcef24c8a4b405df47383201335d09f854238833",
     "e/blob/docs/wiki/SERI-ihkam.md": "c7b0fbf91443e0b478d940a78f02a6e0076d2bef",
     "e/blob/index.html": "c2151b0bce91f780514a56e87e85e832a859c82b",
-    "e/blob/llms.txt": "ebca64dbcb42918944d51c436b4e31dfacbb714d",
+    "e/blob/llms.txt": "16a49a05430a3591ad907c4afdbc199e001055e8",
     "e/blob/seri-ar.html": "454a6365d6bfdf79041e51166c759a934f52e3f3",
     "e/blob/seri-foundation-04-ar.html": "7fd09e8c27e6084f44f5523de93a9584800393c9",
     "e/blob/seri-foundation-04.html": "11f71ed8608d47587bb0ec2d8c55bfc5855fa57d",
@@ -90,6 +90,12 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "e/blob/llms.txt",
+      "ref": "712e9ef25233034342b725276516d0653d60083d",
+      "action": "modified",
+      "at": "2026-12-31T19:57:14.563Z"
+    },
     {
       "key": "e/blob/ar.html",
       "ref": "772010d3adf23bd6523faac59166a0337e288f85",
@@ -440,12 +446,6 @@
     },
     {
       "key": "e/blob/ar.html",
-      "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
-      "action": "modified",
-      "at": "2026-12-30T02:38:12.288Z"
-    },
-    {
-      "key": "e/blob/index.html",
       "ref": "f6b16be5398f408313292bee4e0f4c1a34307edc",
       "action": "modified",
       "at": "2026-12-30T02:38:12.288Z"
