@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<!-- When editing inline scripts or styles, update the SHA-256 hashes of their exact UTF-8 contents below. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; script-src 'sha256-fmgJgyEDHT/2iosANaQx0+golXrpBLdIn36uy1CP5jw=' 'sha256-GdbJaBHQWc3jd8PuXKo7m09ZdRhUJpWP1mbwac5iqlk='; style-src 'sha256-HGhWhgImzwSMbL1aNKnfY9qpI4lGacIfPXrEbInVZXg=' 'sha256-u+liwGs1bq8GoB3c2Ys9X9qQflg1vfx8FW+W1+zcb+A='; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Why another LLM? | Waazin roadmap</title>
 <meta name="description" content="Why build Waazin? Explore the survey example, published SERI tools and the seven research stages from AlHamd to Tigris Sun.">
@@ -117,10 +119,13 @@ h3{font-size:clamp(1.65rem,2.7vw,2.22rem);line-height:1.16;margin:10px 0 14px;le
 .test strong{display:block;color:var(--ink);font-size:.96rem;letter-spacing:0}
 .test p{font-size:1.015rem;color:#b6c5c7;margin-top:5px}
 #contact{background:radial-gradient(ellipse at 3% 44%,#3bd4cd09,transparent 58%)}
+.road-intro a[href="#ittikal"]{display:inline-block;white-space:nowrap;color:var(--amber);font-weight:700}
 #today a,.stage#ittikal .phase,.stage#ittikal .pin,.map a[href="#ittikal"] bdi{color:var(--amber)}
 .stage#ittikal .pin{border-color:var(--amber)}
 .stage .record{display:inline-block;margin-top:1em;font-size:1rem}
 @media(prefers-reduced-motion:no-preference){
+ @keyframes word-pulse{0%,100%{color:#ff975d;text-shadow:0 0 0 transparent}50%{color:#ffb079;text-shadow:0 0 .7em #f96b2870}}
+ .road-intro a[href="#ittikal"]{animation:word-pulse 2.6s ease-in-out infinite}
  @keyframes pulse{50%{box-shadow:0 0 0 7px #ff975d26}}
  .stage#ittikal .pin,#today:before{animation:pulse 2.2s ease-in-out infinite}
 }
