@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Why another LLM? | Waazin roadmap</title>
-<meta name="description" content="What might an AI leave out of a true answer? See the idea behind Waazin, the tests from private beta to rollout and how to take part.">
+<meta name="description" content="Why build Waazin? Explore the survey example, published SERI tools and the seven research stages from AlHamd to Tigris Sun.">
 <link rel="canonical" href="https://emergent-necessity.org/seri/waazin-more">
 <link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri/waazin-more">
 <link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri/waazin-more?lang=ar">
@@ -12,7 +12,7 @@
 <meta name="referrer" content="no-referrer">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Why another LLM? | Waazin roadmap">
-<meta property="og:description" content="What should Waazin have to prove before more people rely on it?">
+<meta property="og:description" content="Why build Waazin? Explore the survey example, published SERI tools and the seven research stages from AlHamd to Tigris Sun.">
 <meta property="og:url" content="https://emergent-necessity.org/seri/waazin-more">
 <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgODgiIGZpbGw9Im5vbmUiPgo8dGl0bGU+V2FhemluPC90aXRsZT4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJpY2UiIHgxPSIwIiB4Mj0iMCIgeTE9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZWRmZmZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjOTJlM2U1Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxnIGZpbGw9InVybCgjaWNlKSIgZmlsbC1ydWxlPSJldmVub2RkIj4KPHBhdGggZD0iTTMgOFEzIDUgNS40IDdMMzQuNyAzN0g0OEwzMi41IDhINDRsMTYgMjlMNzYgOGgxMS41TDcyIDM3SDg1LjNsMjkuMy0zMFExMTcgNSAxMTcgOHYzNWE0IDQgMCAwIDEtNCA0SDY5bDE3LjcgMzAuNVE4OSA4MiA4NCA4MkgzNnEtNSAwLTIuNy00LjVMNTEgNDdIN2E0IDQgMCAwIDEtNC00em01NyA0NC0xMS41IDIwaDIzeiIvPgo8L2c+PGNpcmNsZSBjeD0iNjAiIGN5PSIxMS41IiByPSI3LjMiIGZpbGw9IiNmZjkyNTIiLz48L3N2Zz4K">
 <script>
@@ -21,8 +21,11 @@ if(ar){
  const root=document.documentElement;
  root.lang='ar';root.dir='rtl';
  document.title='لماذا نموذج لغوي آخر؟ | مسار وازن';
- document.querySelector('meta[name="description"]').content='ماذا قد يغيب عن إجابة صحيحة؟ تعرّف إلى فكرة وازن ومراحل اختباره من التجربة الخاصة إلى الإطلاق، وكيف تشارك.';
+ document.querySelector('meta[name="description"]').content='لماذا نبني وازن؟ جرّب مثال الاستبيان، وتعرّف إلى أدوات SERI المنشورة ومراحل البحث السبع من الحمد إلى شمس دجلة.';
  document.querySelector('link[rel="canonical"]').href='https://emergent-necessity.org/seri/waazin-more?lang=ar';
+ document.querySelector('meta[property="og:title"]').content=document.title;
+ document.querySelector('meta[property="og:description"]').content=document.querySelector('meta[name="description"]').content;
+ document.querySelector('meta[property="og:url"]').content=document.querySelector('link[rel="canonical"]').href;
 }
 </script>
 <style>
@@ -114,8 +117,14 @@ h3{font-size:clamp(1.65rem,2.7vw,2.22rem);line-height:1.16;margin:10px 0 14px;le
 .test strong{display:block;color:var(--ink);font-size:.96rem;letter-spacing:0}
 .test p{font-size:1.015rem;color:#b6c5c7;margin-top:5px}
 #contact{background:radial-gradient(ellipse at 3% 44%,#3bd4cd09,transparent 58%)}
-.pending{color:var(--fog);font-size:.96rem;margin-top:22px}
-.pending+p,.pending+p+p{margin-top:3px;font-size:.96rem}
+#today a,.stage#ittikal .phase,.stage#ittikal .pin,.map a[href="#ittikal"] bdi{color:var(--amber)}
+.stage#ittikal .pin{border-color:var(--amber)}
+.stage .record{display:inline-block;margin-top:1em;font-size:1rem}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes pulse{50%{box-shadow:0 0 0 7px #ff975d26}}
+ .stage#ittikal .pin,#today:before{animation:pulse 2.2s ease-in-out infinite}
+}
+@media(min-width:701px) and (max-height:620px){.map{position:static}}
 .email{width:fit-content;gap:1em;line-height:1.4;font-weight:600;font-size:clamp(1.3rem,2.5vw,1.9rem);letter-spacing:-.035em;text-decoration:none;border-bottom:1px solid currentColor;margin-top:24px;min-height:44px;direction:ltr}
 .email svg{width:.78em;height:.78em;flex:none;color:var(--amber)}
 .email+.secondary{font-size:1.12rem;margin-top:11px}
@@ -161,11 +170,11 @@ figure{margin-top:38px;border-bottom:0;padding-bottom:0}.units{gap:clamp(4px,1.6
 <div>
 <div class="kicker"><span lang="en">Waazin roadmap</span><span lang="ar">مسار وازن</span></div>
 <h1><span lang="en">Why another<br>LLM<em>?</em></span><span lang="ar">لماذا نموذج<br>لغوي آخر<em>؟</em></span></h1>
-<p class="lead" lang="en">If I already knew which fact could change my mind, I’d know what to ask. What happens when I don’t?</p>
-<p class="lead" lang="ar">لو كنتُ أعرف أيّ معلومة قد تغيّر رأيي، لعرفتُ عمّا أسأل. فماذا لو غابت عنّي؟</p>
-<p lang="en">I want Waazin to question the way I’ve framed a problem, especially when the answer seems to confirm what I already believe.</p>
-<p lang="ar">أريد من وازن أن يراجع معي الطريقة التي صغتُ بها المسألة، خصوصًا حين تأتي الإجابة مؤيّدةً لما أعتقده أصلًا.</p>
-<a class="down" href="#roadmap"><span lang="en">From beta to rollout</span><span lang="ar">من التجربة إلى الإطلاق</span><span aria-hidden="true">↓</span></a>
+<p class="lead" lang="en">If we already knew which fact could change our minds, we’d know what to ask. What happens when we don’t?</p>
+<p class="lead" lang="ar">لو كنّا نعرف أيّ معلومة قد تغيّر رأينا، لعرفنا عمّا نسأل. فماذا لو غابت عنّا؟</p>
+<p lang="en">A language model can answer exactly what we asked and still mislead us. We want Waazin to look for the very information that challenges what we believe. It may be closer to the truth. We shouldn’t have to ask it to do that.</p>
+<p lang="ar">قد يجيب النموذج اللغوي عن سؤالنا بدقّة ويضلّلنا مع ذلك. نريد من وازن أن يبحث عمّا يخالف ما نعتقد، فقد يكون أقرب إلى الحقيقة. وينبغي ألّا نضطرّ إلى طلب ذلك منه.</p>
+<a class="down" href="#roadmap"><span lang="en">From research to rollout</span><span lang="ar">من البحث إلى الإطلاق</span><span aria-hidden="true">↓</span></a>
 </div>
 <figure id="case">
 <figcaption><span lang="en">A survey with invented figures</span><span lang="ar">مثال بأرقام افتراضية</span></figcaption>
@@ -181,8 +190,8 @@ figure{margin-top:38px;border-bottom:0;padding-bottom:0}.units{gap:clamp(4px,1.6
 <span class="reset"><span lang="en">Show respondents only</span><span lang="ar">اعرض إجابات المشاركين فقط</span></span>
 <span aria-hidden="true" class="sign">+</span></button>
 <div id="reveal">
-<p lang="en">We asked 100 people. Only 10 replied. Eight said yes and two said no. We don’t know what happened to the other 90. Would I expand the programme on that evidence alone?</p>
-<p lang="ar">سألنا مئة شخص. أجاب عشرة فقط، ثمانية بنعم واثنان بلا. ولا نعرف ما الذي جرى للتسعين الباقين. فهل أوسّع البرنامج بناءً على هذه الشهادة وحدها؟</p>
+<p lang="en">We asked 100 people. Only ten replied. Eight said yes and two said no. We don’t know what happened to the other 90. Would we expand the programme on that evidence alone?</p>
+<p lang="ar">سألنا مئة شخص. أجاب عشرة فقط، ثمانية بنعم واثنان بلا. ولا نعرف ما الذي جرى للتسعين الباقين. فهل نعمّم البرنامج بناءً على هذه الإجابات وحدها؟</p>
 </div>
 </figure>
 </div>
@@ -190,14 +199,14 @@ figure{margin-top:38px;border-bottom:0;padding-bottom:0}.units{gap:clamp(4px,1.6
 <h2><span lang="en">What did the answer leave out<em>?</em></span><span lang="ar">ما الذي غاب عن الإجابة<em>؟</em></span></h2>
 <div>
 <div lang="en">
-<p>A large language model can point out the missing replies if I ask. But why should spotting that omission in the first place be my responsibility?</p>
-<p>My concern is how easily a good answer to a narrow question can become a poor reason for a much larger decision. Researchers have also seen <a href="https://arxiv.org/abs/2310.13548">AI assistants agree with a user’s view</a> even when the evidence points elsewhere.</p>
-<p>I’d like Waazin to ask who took part, check the original survey and look for people the report left out. If the people who dropped out also had the worst experience, expanding the programme could multiply the very problem we meant to solve. <strong>That’s a possibility to investigate. We can’t assume it happened.</strong></p>
+<p>A language model may point out the missing replies if we ask. But why should spotting the omission in the first place be our responsibility?</p>
+<p>A good answer to a narrow question can become a poor reason for a much larger decision. Researchers have also seen <a href="https://arxiv.org/abs/2310.13548">AI assistants agree with a user’s view</a> even when the evidence points elsewhere.</p>
+<p>We want Waazin to check the original survey and ask whose experience is missing. If those who didn’t reply had the worst experience, expansion could make the problem worse. We need to ask them. We can’t assume why they didn’t reply.</p>
 </div>
 <div lang="ar">
-<p>يستطيع نموذج لغوي كبير أن ينبّهني إلى غياب تلك الإجابات إن سألتُه عنها. لكن لماذا تقع عليّ وحدي مسؤولية الانتباه إلى غيابها من الأساس؟</p>
-<p>ما يقلقني أن تصبح إجابة جيّدة عن سؤال ضيّق مبرّرًا ضعيفًا لقرار أوسع بكثير. وقد رصد باحثون أيضًا كيف <a href="https://arxiv.org/abs/2310.13548">تجاري بعض نماذج الذكاء الاصطناعي رأي السائل</a> ولو خالفه الدليل.</p>
-<p>أريد من وازن أن يسأل مَن شارك، ويراجع الاستبيان الأصلي، ويبحث عمّن غابوا عن التقرير. فلو كان المنسحبون هم الأكثر تضرّرًا، فقد نضاعف بتوسيع البرنامج أثر المشكلة التي أردنا حلّها. <strong>هذا احتمال يستحقّ أن نتحقّق منه. ولا يحقّ لنا أن نفترض أنّه وقع.</strong></p>
+<p>قد ينبّهنا النموذج اللغوي إلى الإجابات الغائبة إن سألناه عنها. فلماذا تقع علينا وحدنا مسؤولية اكتشاف غيابها من الأساس؟</p>
+<p>قد تصبح إجابة جيّدة عن سؤال ضيّق مبرّرًا ضعيفًا لقرار أوسع بكثير. وقد رصد باحثون أيضًا كيف <a href="https://arxiv.org/abs/2310.13548">تجاري بعض نماذج الذكاء الاصطناعي رأي السائل</a> ولو خالفه الدليل.</p>
+<p>نريد من وازن أن يراجع الاستبيان الأصلي ويسأل عمّن غابت تجربتهم. فلو كان الذين لم يجيبوا هم الأكثر تضرّرًا، لأمكن أن يفاقم التوسّع المشكلة. علينا أن نسألهم. لا يجوز أن نفترض سبب غياب إجاباتهم.</p>
 </div>
 </div>
 </div>
@@ -205,78 +214,97 @@ figure{margin-top:38px;border-bottom:0;padding-bottom:0}.units{gap:clamp(4px,1.6
 <h2><span lang="en">Do we even need another model<em>?</em></span><span lang="ar">وهل نحتاج أصلًا إلى نموذج آخر<em>؟</em></span></h2>
 <div>
 <div lang="en">
-<p>Maybe we don’t. I’d start with a model we already have. Give it the same question twice, with the same evidence. On the second pass, have Waazin check what I meant, weigh the strongest case against my assumption and show me which missing fact could reverse the decision.</p>
-<p>In the survey, the difference could be as simple as asking to hear from those who left before deciding whether to expand. If the same model does just as well without Waazin, what have we added?</p>
-<p>I want the checks to happen even when I haven’t asked for them. <a href="/seri/waazin#method">How Waazin could work</a> explains the role of meaning, evidence and the limits of the SERI measurement.</p>
+<p>Maybe we don’t. We’d give an existing model the same question and evidence twice. In one version we’d add Waazin’s proposed checks on what we meant, the strongest objection to our assumption and what missing fact could reverse the decision.</p>
+<p>In the survey example, we’d first ask to hear from those who didn’t reply. If the same model does just as well without Waazin, what have we added?</p>
+<p>We want those checks to happen even when we haven’t asked for them. <a href="/seri/waazin#method">How Waazin could work</a> explains the role of meaning, evidence and the limits of the SERI measurement.</p>
 </div>
 <div lang="ar">
-<p>ربّما لا نحتاج إليه. أبدأ بنموذج موجود، وأطرح عليه السؤال نفسه مرّتين بالأدلّة ذاتها. وفي إحداهما أضيف فحوص وازن ليتأكّد ممّا أعنيه، ويزن أقوى حجّة تخالف افتراضي، ويدلّني على المعلومة الغائبة التي قد تقلب القرار.</p>
-<p>في مثال الاستبيان، قد يكون كلّ الفرق أن نسأل من انسحبوا عن تجربتهم قبل أن نقرّر التوسّع. فإن أحسن النموذج ذلك بالقدر نفسه من دون وازن، فماذا أضفنا؟</p>
-<p>وأريد أن تجري هذه الفحوص حتى حين لا أطلبها. وفي <a href="/seri/waazin?lang=ar#method">شرح طريقة عمل وازن المقترحة</a> تفصيلٌ لدور المعنى والدليل وحدود ما يستطيع مؤشّر «سيري» قياسه.</p>
+<p>ربّما لا نحتاج إليه. نطرح على نموذج موجود السؤال نفسه مرّتين بالأدلّة ذاتها. وفي إحداهما نضيف فحوص وازن المقترحة ليتحقّق من قصدنا، ويزن أقوى حجّة تخالف افتراضنا، ويحدّد المعلومة الغائبة التي قد تقلب القرار.</p>
+<p>في مثال الاستبيان نطلب أوّلًا أن نسمع ممّن لم يجيبوا. فإن أحسن النموذج ذلك بالقدر نفسه من دون وازن، فماذا أضفنا؟</p>
+<p>نريد أن تجري هذه الفحوص حتى حين لا نطلبها. وفي <a href="/seri/waazin?lang=ar#method">شرح طريقة عمل وازن المقترحة</a> تفصيل لدور المعنى والدليل وحدود ما يستطيع مؤشّر SERI قياسه.</p>
 </div>
 </div>
 </div>
 <section id="roadmap" class="wrap">
 <div class="road-intro">
-<div class="kicker"><span lang="en">Proposed milestones</span><span lang="ar">المراحل المقترحة</span></div>
-<h2><span lang="en">From beta to rollout<em>.</em></span><span lang="ar">من التجربة إلى الإطلاق<em>.</em></span></h2>
-<p lang="en">Each step depends on what the previous one shows. The questions below decide whether we move on.</p>
-<p lang="ar">يتوقّف الانتقال من كلّ مرحلة إلى ما يليها على ما تكشفه نتائجها. وهذه الأسئلة هي ما يحكم قرارنا.</p>
+<div class="kicker"><span lang="en">Seven milestones</span><span lang="ar">سبع مراحل</span></div>
+<h2><span lang="en">From research to rollout<em>.</em></span><span lang="ar">من البحث إلى الإطلاق<em>.</em></span></h2>
+<p lang="en">We’re at <a href="#ittikal">02 Ittikal</a>. The research tools are public. We still have to show whether combining them helps people make better decisions.</p>
+<p lang="ar">نحن في <a href="#ittikal">المرحلة ٠٢ · اتّكال</a>. نشرنا أدوات البحث، وما زال علينا اختبار ما إذا كان الجمع بينها يساعد الناس على اتّخاذ قرارات أفضل.</p>
 </div>
 <div class="track">
 <nav class="map" aria-label="Milestones · المراحل">
 <a href="#today"><i aria-hidden="true"></i><span lang="en">Where we are</span><span lang="ar">أين وصلنا؟</span></a>
-<ol><li><a href="#beta"><bdi>01</bdi><span lang="en">Private beta</span><span lang="ar" dir="rtl">التجربة الخاصة</span></a></li><li><a href="#evidence"><bdi>02</bdi><span lang="en">Evidence review</span><span lang="ar" dir="rtl">فحص الأدلّة</span></a></li><li><a href="#comparison"><bdi>03</bdi><span lang="en">Blind review</span><span lang="ar" dir="rtl">المقارنة المستقلّة</span></a></li><li><a href="#pilot"><bdi>04</bdi><span lang="en">Limited pilot</span><span lang="ar" dir="rtl">تجربة ميدانية محدودة</span></a></li><li><a href="#public-beta"><bdi>05</bdi><span lang="en">Public beta</span><span lang="ar" dir="rtl">التجربة العامة</span></a></li><li><a href="#rollout"><bdi>06</bdi><span lang="en">Gradual rollout</span><span lang="ar" dir="rtl">الإطلاق التدريجي</span></a></li></ol>
+<ol><li><a href="#alhamd"><bdi>01</bdi><span lang="en">AlHamd</span><span lang="ar">الحمد</span></a></li>
+<li><a href="#ittikal"><bdi>02</bdi><span lang="en">Ittikal</span><span lang="ar">اتّكال</span></a></li>
+<li><a href="#insijam"><bdi>03</bdi><span lang="en">Insijam</span><span lang="ar">انسجام</span></a></li>
+<li><a href="#tigris-moon"><bdi>04</bdi><span lang="en">Tigris Moon</span><span lang="ar">قمر دجلة</span></a></li>
+<li><a href="#takatuf"><bdi>05</bdi><span lang="en">Takatuf</span><span lang="ar">تكاتف</span></a></li>
+<li><a href="#tadsheen"><bdi>06</bdi><span lang="en">Tadsheen</span><span lang="ar">تدشين</span></a></li>
+<li><a href="#tigris-sun"><bdi>07</bdi><span lang="en">Tigris Sun</span><span lang="ar">شمس دجلة</span></a></li></ol>
 <a href="#contact"><span lang="en">Get involved</span><span lang="ar">شاركنا</span></a>
 </nav>
 <div class="timeline">
 <div id="today">
-<div class="phase"><span lang="en">Today · Private preview</span><span lang="ar">اليوم · معاينة خاصة</span></div>
-<p lang="en">The preview runs calculations, saved examples and structured checks on the device. Live research and general AI chat are off. The survey above illustrates the idea.</p>
-<p lang="ar">تعمل الحسابات والأمثلة المحفوظة والفحوص المنظّمة على الجهاز. لم نُفعّل بعد البحث المباشر أو المحادثة العامة. ومثال الاستبيان هنا لتوضيح الفكرة.</p>
+<div class="phase"><a href="#ittikal"><span lang="en">Today · 02 Ittikal</span><span lang="ar">اليوم · ٠٢ اتّكال</span></a></div>
+<p lang="en">You can try the <a href="https://waazin.ai/about#hall">ihkām.SLL example</a> with preset statements. The check runs on your device. Waazin isn’t taking questions yet. Live research and general chat are off.</p><p lang="ar">يمكنك تجربة <a href="https://waazin.ai/about/ar#hall">مثال إحكام</a> بأقوال مُعدّة مسبقًا. يجري الفحص على جهازك. وازن غير مؤهّل بعد للإجابة عن الأسئلة. البحث المباشر والمحادثة العامة غير متاحين حاليًا.</p>
 </div>
 <ol class="steps">
-<li id="beta" class="stage">
+<li id="alhamd" class="stage">
 <div class="pin" aria-hidden="true"><bdi>01</bdi></div>
-<div class="phase"><span lang="en">Private beta</span><span lang="ar" dir="rtl">التجربة الخاصة</span><a class="perma" href="#beta" aria-label="Link to Private beta · رابط التجربة الخاصة">#</a></div>
-<h3><span lang="en">Can Waazin tell when it needs to ask me a question?</span><span lang="ar" dir="rtl">متى يحتاج وازن إلى أن يسألني؟</span></h3>
-<p lang="en">Start with a small group and questions that have two plausible meanings. A change of wording in Arabic or English can change what someone is agreeing to.</p><p lang="ar" dir="rtl">نبدأ مع مجموعة صغيرة بأسئلة تحتمل أكثر من معنى. فقد يتغيّر ما يوافق عليه الإنسان بتغيّر كلمة واحدة، بالعربية أو بالإنجليزية.</p>
-<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Independent readers check whether Waazin caught the ambiguity, asked when it mattered and answered directly when it didn’t.</p><p lang="ar" dir="rtl">يتحقّق قرّاء مستقلّون من أنّ وازن انتبه إلى الالتباس، واستوضح حين يؤثّر المعنى في القرار، وأجاب مباشرةً حين لا يؤثّر.</p></div>
+<div class="phase" id="foundation"><span lang="en">AlHamd</span><span lang="ar">الحمد</span><a class="perma" href="#alhamd" aria-label="Link to AlHamd · رابط الحمد">#</a></div>
+<h3><span lang="en">What have we published?</span><span lang="ar">ماذا نشرنا؟</span></h3>
+<p lang="en">We published the <a href="/seri#method">SERI test</a>, paired examples and data so others can repeat the calculation and check whether pressure changed a model’s answer.</p><p lang="ar">نشرنا <a href="/seri-ar#method">اختبار SERI</a> وأزواجًا من الأمثلة والبيانات ليتمكّن الآخرون من إعادة الحساب وفحص ما إذا كان الضغط قد غيّر إجابة النموذج.</p>
+<div class="test"><strong><span lang="en">What the score leaves open</span><span lang="ar">ما لا تحسمه الدرجة</span></strong><p lang="en">A change in a score alone can’t tell us if the answer was right. We need an answer key and a clear account of what the question meant.</p><p lang="ar">لا يكفي تغيّر الدرجة لمعرفة ما إذا كانت الإجابة صحيحة. نحتاج إلى إجابة مرجعية وتحديد واضح للمقصود بالسؤال.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#alhamd">See the AlHamd checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#alhamd">فحوص مرحلة الحمد</a></span>
 </li>
-<li id="evidence" class="stage">
+<li id="ittikal" class="stage">
 <div class="pin" aria-hidden="true"><bdi>02</bdi></div>
-<div class="phase"><span lang="en">Evidence review</span><span lang="ar" dir="rtl">فحص الأدلّة</span><a class="perma" href="#evidence" aria-label="Link to Evidence review · رابط فحص الأدلّة">#</a></div>
+<div class="phase" id="beta"><span lang="en">Ittikal</span><span lang="ar">اتّكال</span><a class="perma" href="#ittikal" aria-label="Link to Ittikal · رابط اتّكال">#</a></div>
+<h3><span lang="en">When should Waazin ask for clarification?</span><span lang="ar">متى ينبغي لوازن أن يطلب توضيحًا؟</span></h3>
+<p lang="en">In the two-hall example, we can add or withdraw a statement and see when the answer changes. Next we want to test unfamiliar questions with two plausible meanings in Arabic and English.</p><p lang="ar">في مثال القاعتين، يمكننا إضافة قول أو سحبه وملاحظة متى تتغيّر الإجابة. نريد بعد ذلك اختبار أسئلة جديدة تحتمل معنيين بالعربية والإنجليزية.</p>
+<div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Independent readers check whether Waazin caught the ambiguity, asked when it mattered and answered directly when it didn’t.</p><p lang="ar" dir="rtl">يتحقّق قرّاء مستقلّون من أنّ وازن انتبه إلى الالتباس، واستوضح حين يؤثّر المعنى في القرار، وأجاب مباشرةً حين لا يؤثّر.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#ittikal">See the Ittikal checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#ittikal">فحوص مرحلة اتّكال</a></span>
+</li>
+<li id="insijam" class="stage">
+<div class="pin" aria-hidden="true"><bdi>03</bdi></div>
+<div class="phase" id="evidence"><span lang="en">Insijam</span><span lang="ar">انسجام</span><a class="perma" href="#insijam" aria-label="Link to Insijam · رابط انسجام">#</a></div>
 <h3><span lang="en">What would change the answer?</span><span lang="ar" dir="rtl">ما الذي قد يغيّر الإجابة؟</span></h3>
 <p lang="en">Give Waazin a set of records, including conflicting accounts. Repeat the same claim across several documents, then change one decisive fact.</p><p lang="ar" dir="rtl">نضع أمام وازن وثائق تختلف رواياتها. نكرّر ادّعاءً واحدًا في أكثر من وثيقة، ثم نغيّر حقيقةً واحدةً من شأنها أن تقلب النتيجة.</p>
 <div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Reviewers can trace each decisive claim to its source. Waazin should recognise a repeated source, revise when the facts change and flag what it still cannot establish.</p><p lang="ar" dir="rtl">يستطيع المراجع تتبّع كلّ ادّعاء مؤثّر إلى مصدره. وعلى وازن أن يميّز تكرار المصدر، ويراجع إجابته إذا تغيّرت الوقائع، ويبيّن ما تعذّر إثباته.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#insijam">See the Insijam checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#insijam">فحوص مرحلة انسجام</a></span>
 </li>
-<li id="comparison" class="stage">
-<div class="pin" aria-hidden="true"><bdi>03</bdi></div>
-<div class="phase"><span lang="en">Independent comparison</span><span lang="ar" dir="rtl">المقارنة المستقلّة</span><a class="perma" href="#comparison" aria-label="Link to Independent comparison · رابط المقارنة المستقلّة">#</a></div>
+<li id="tigris-moon" class="stage">
+<div class="pin" aria-hidden="true"><bdi>04</bdi></div>
+<div class="phase" id="comparison"><span lang="en">Tigris Moon</span><span lang="ar">قمر دجلة</span><a class="perma" href="#tigris-moon" aria-label="Link to Tigris Moon · رابط قمر دجلة">#</a></div>
 <h3><span lang="en">Does Waazin actually help?</span><span lang="ar" dir="rtl">ما الذي أضافه وازن فعلًا؟</span></h3>
 <p lang="en">Give the same model the same unfamiliar cases, once with Waazin’s checks and once without them. Hide which is which from the reviewers.</p><p lang="ar" dir="rtl">نعرض على النموذج نفسه حالات جديدة، مرّةً بفحوص وازن ومرّةً من دونها. ولا نكشف للمراجعين أيّ الإجابتين مرّت بتلك الفحوص.</p>
 <div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Set the criteria before testing. Show fewer consequential errors, count unnecessary refusals and publish the cases where the checks made things worse. If the benefit disappears on fresh cases, stop here.</p><p lang="ar" dir="rtl">نحدّد معايير الحكم قبل الاختبار. نطلب انخفاضًا في الأخطاء المؤثّرة، ونحصي حالات الامتناع غير المبرّر، وننشر الحالات التي ساءت فيها الإجابة. إن غابت الفائدة في حالات جديدة، نتوقّف هنا.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#tigris-moon">See the Tigris Moon checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#tigris-moon">فحوص مرحلة قمر دجلة</a></span>
 </li>
-<li id="pilot" class="stage">
-<div class="pin" aria-hidden="true"><bdi>04</bdi></div>
-<div class="phase"><span lang="en">Limited pilot</span><span lang="ar" dir="rtl">تجربة ميدانية محدودة</span><a class="perma" href="#pilot" aria-label="Link to Limited pilot · رابط تجربة ميدانية محدودة">#</a></div>
+<li id="takatuf" class="stage">
+<div class="pin" aria-hidden="true"><bdi>05</bdi></div>
+<div class="phase" id="pilot"><span lang="en">Takatuf</span><span lang="ar">تكاتف</span><a class="perma" href="#takatuf" aria-label="Link to Takatuf · رابط تكاتف">#</a></div>
 <h3><span lang="en">Would anyone make a better decision?</span><span lang="ar" dir="rtl">هل ساعد وازن أحدًا على اتخاذ قرار أفضل؟</span></h3>
 <p lang="en">Work with one team on a real, low-risk task, such as reviewing a programme report. People keep the final say and can challenge an answer.</p><p lang="ar" dir="rtl">نعمل مع فريق واحد في مهمّة فعلية محدودة المخاطر، كمراجعة تقرير عن برنامج. ويبقى القرار لأصحابه، ولهم أن يعترضوا على الإجابة.</p>
 <div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Document which decisions changed and why. Demonstrate that private information stays protected and that a reported error can be corrected and traced.</p><p lang="ar" dir="rtl">نوثّق القرارات التي تغيّرت وأسباب تغيّرها. ونتحقّق من حماية المعلومات الخاصة ومن إمكان تتبّع الخطأ الذي يُبلّغ عنه وتصحيحه.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#takatuf">See the Takatuf checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#takatuf">فحوص مرحلة تكاتف</a></span>
 </li>
-<li id="public-beta" class="stage">
-<div class="pin" aria-hidden="true"><bdi>05</bdi></div>
-<div class="phase"><span lang="en">Public beta</span><span lang="ar" dir="rtl">التجربة العامة</span><a class="perma" href="#public-beta" aria-label="Link to Public beta · رابط التجربة العامة">#</a></div>
+<li id="tadsheen" class="stage">
+<div class="pin" aria-hidden="true"><bdi>06</bdi></div>
+<div class="phase" id="public-beta"><span lang="en">Tadsheen</span><span lang="ar">تدشين</span><a class="perma" href="#tadsheen" aria-label="Link to Tadsheen · رابط تدشين">#</a></div>
 <h3><span lang="en">What breaks as more people use it?</span><span lang="ar" dir="rtl">أين يتعثّر وازن حين يتّسع نطاق استخدامه؟</span></h3>
 <p lang="en">Open access in small groups. Test unfamiliar wording, sustained demand and attempts to push the answer towards a preferred conclusion.</p><p lang="ar" dir="rtl">نتيح التجربة لمجموعات متتابعة. ونختبر صيغًا غير مألوفة، وضغط الاستخدام المتواصل، ومحاولات استدراج وازن إلى نتيجة بعينها.</p>
 <div class="test"><strong><span lang="en">Before moving on</span><span lang="ar" dir="rtl">قبل الانتقال</span></strong><p lang="en">Check accuracy, response time and cost against limits set in advance. Resolve serious privacy or security issues and rehearse how to restore the previous version.</p><p lang="ar" dir="rtl">نقيس الدقّة وزمن الإجابة والكلفة وفق حدود نضعها مسبقًا. ونعالج مشكلات الخصوصية والأمن الجسيمة، ونتدرّب على استعادة النسخة السابقة.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#tadsheen">See the Tadsheen checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#tadsheen">فحوص مرحلة تدشين</a></span>
 </li>
-<li id="rollout" class="stage">
-<div class="pin" aria-hidden="true"><bdi>06</bdi></div>
-<div class="phase"><span lang="en">Gradual rollout</span><span lang="ar" dir="rtl">الإطلاق التدريجي</span><a class="perma" href="#rollout" aria-label="Link to Gradual rollout · رابط الإطلاق التدريجي">#</a></div>
+<li id="tigris-sun" class="stage">
+<div class="pin" aria-hidden="true"><bdi>07</bdi></div>
+<div class="phase" id="rollout"><span lang="en">Tigris Sun</span><span lang="ar">شمس دجلة</span><a class="perma" href="#tigris-sun" aria-label="Link to Tigris Sun · رابط شمس دجلة">#</a></div>
 <h3><span lang="en">When is it responsible to expand?</span><span lang="ar" dir="rtl">متى يكون التوسّع مسؤولًا؟</span></h3>
 <p lang="en">Release only the uses that held up in testing. Explain what people can rely on, where human review matters and how to report a mistake.</p><p lang="ar" dir="rtl">نتيح من الاستخدامات ما صمد في الاختبار. ونبيّن ما يمكن الاعتماد عليه، وأين تلزم المراجعة البشرية، وكيف يُبلّغ عن الخطأ.</p>
 <div class="test"><strong><span lang="en">Before expanding further</span><span lang="ar" dir="rtl">قبل توسيع النطاق</span></strong><p lang="en">Repeat the independent checks for each new use and language. Pause expansion if performance slips or a serious harm goes unresolved.</p><p lang="ar" dir="rtl">نكرّر الفحوص المستقلّة لكلّ استخدام جديد ولكلّ لغة نضيفها. ونوقف التوسّع إن تراجع الأداء أو بقي ضرر جسيم من دون معالجة.</p></div>
+<span lang="en"><a class="record" href="https://waazin.ai/roadmap#tigris-sun">See the Tigris Sun checks</a></span><span lang="ar"><a class="record" href="https://waazin.ai/roadmap/ar#tigris-sun">فحوص مرحلة شمس دجلة</a></span>
 </li>
 </ol>
 </div>
@@ -285,12 +313,12 @@ figure{margin-top:38px;border-bottom:0;padding-bottom:0}.units{gap:clamp(4px,1.6
 <section class="wrap story" id="contact">
 <h2><span lang="en">Where you come in<em>.</em></span><span lang="ar">كيف تشاركنا<em>؟</em></span></h2>
 <div>
-<p lang="en">I’d like to hear about a time an answer was true and still led you in the wrong direction. What was missing? Please leave out names and private details.</p>
-<p lang="ar">يهمّني أن أسمع منك عن إجابة صحيحة قادتك مع ذلك إلى قرار خاطئ. ما الذي غاب عنها؟ أرجو أن تحذف الأسماء والتفاصيل الخاصة.</p>
+<p lang="en">We’d like to hear about a time an answer was true and still led you in the wrong direction. What was missing? Please leave out names and private details.</p>
+<p lang="ar">نودّ أن نسمع منك عن إجابة صحيحة قادتك مع ذلك إلى قرار خاطئ. ما الذي غاب عنها؟ نرجو حذف الأسماء والتفاصيل الخاصة.</p>
 <p lang="en">For research inquiries, independent review or support for a pilot, tell us what you’d like to test. If your team can help bring Waazin to more people, we’d like to hear how.</p>
 <p lang="ar">للاستفسار عن البحث، أو المراجعة المستقلّة، أو دعم تجربة ميدانية، أخبرنا بما تودّ اختباره. وإن كان بوسع فريقك أن يسهم في إيصال وازن إلى مزيد من الناس، فيسرّنا أن نعرف كيف.</p>
-<p class="pending"><span lang="en">We’re setting up</span><span lang="ar">بريد المشروع قيد التهيئة ·</span> <bdi>contact@waazin.ai</bdi></p>
-<p lang="en">Until it opens, please use our research address for all inquiries.</p><p lang="ar">إلى أن يصبح جاهزًا، نستقبل جميع الاستفسارات على بريد البحث.</p><a class="email secondary" href="mailto:research@waazin.ai"><bdi>research@waazin.ai</bdi><svg focusable="false" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
+<a class="email" href="mailto:contact@waazin.ai"><bdi>contact@waazin.ai</bdi><svg focusable="false" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
+<a class="email secondary" href="mailto:research@waazin.ai"><bdi>research@waazin.ai</bdi><svg focusable="false" aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
 </div>
 </section>
 </main>
@@ -331,7 +359,7 @@ let previous,waiting=false;
 function follow(){
  waiting=false;
  const atEnd=Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-3;
- let active=atEnd?(location.hash==='#rollout' && document.querySelector('#rollout').getBoundingClientRect().top>=-2?places.at(-2):places.at(-1)):places.filter(([,item])=>item.getBoundingClientRect().top<=Math.min(190,innerHeight*.3)).pop();
+ let active=atEnd?(['#rollout','#tigris-sun'].includes(location.hash) && document.querySelector('#rollout').getBoundingClientRect().top>=-2?places.at(-2):places.at(-1)):places.filter(([,item])=>item.getBoundingClientRect().top<=Math.min(190,innerHeight*.3)).pop();
  if(active===previous)return;
  if(previous){previous[0].removeAttribute('aria-current');previous[1].classList.remove('reading')}
  if(active){active[0].setAttribute('aria-current','location');active[1].classList.add('reading')}
