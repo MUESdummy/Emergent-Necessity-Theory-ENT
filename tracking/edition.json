@@ -192,9 +192,9 @@
   "current_register": {
     "records": 22,
     "separate_scripts_per_extension": 50000,
-    "feed_revision": 28,
-    "feed_sha256": "103d4c35de929be9d22fe309cf8887f74e465966a726449f3b6d852e57c3bed2",
-    "sources_sha256": "71dd6cd4c8d4caf9f7e5cc3be1fde76dc9e7c7a0bef4be94c6ebd305b52d581d"
+    "feed_revision": 29,
+    "feed_sha256": "28c4fd3f7431394d48b4f4d9edbf51243a7ee38e780d9557f6a5eaf244365743",
+    "sources_sha256": "3eb6d7a1c9a9a767642670236faeaa7591a0cf7e9fd45923a7a642f350c2911c"
   },
   "historical_wiki_note": "The wiki_commit, wiki_tree, wiki_parent and wiki_publication entries record the last full tree snapshot. See wiki_page_update for the later, individually verified SERI page.",
   "wiki_publication": {
