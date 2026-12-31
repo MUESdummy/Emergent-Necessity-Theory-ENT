@@ -2,9 +2,9 @@
   "schema": 1,
   "revision": 28,
   "pins": {
-    "s": "890998a9afc3c437874451a6c831ee17f018c730",
-    "e": "3f135e73225bd86de807e14208872fa77b269f65",
-    "i": "fc872dc2be2403244270280e7ad966e392e2d19a"
+    "s": "25647d004be296330b0576cd370025ef5f7ebb30",
+    "e": "18fdf13fb4af5156542398fe3f4a882f64da30f6",
+    "i": "9e53b3aad22deb1232a407c350c443b5d58da423"
   },
   "index": {
     "e/blob/ar.html": "06e45d77ca740d883d13ce2f6c9315b0c8b28950",
@@ -37,16 +37,16 @@
     "i/blob/CONTRIBUTING.md": "64aebc95e0a65889c7b933443c60d218831feb5c",
     "i/blob/README.ar.md": "42927d685d22aa277ab569c67eb118d942b6dbc3",
     "i/blob/README.md": "1a8974ae238ba2dee606db6f6b30787693b5eae7",
-    "i/blob/SHA256SUMS": "3d26790d37f183dc5a2dc5075fd30ed772e47167",
+    "i/blob/SHA256SUMS": "c642646dd34ed3755ba8a12c0d69e99b3ad64193",
     "i/blob/llms.txt": "f915705df5424244a4e058c5229f2f6c22683f4d",
     "i/blob/metadata.jsonld": "fd2aa911cf6a00868b294802c1d142d8c68e2394",
-    "i/blob/reference/SHA256SUMS": "b6fff66a84f38b1168f4256215c01431e3608547",
+    "i/blob/reference/SHA256SUMS": "b8035d249568a8c6f5bf97cda92a2a639a031e18",
     "i/blob/reference/integrity.json": "6e83f284110cd947bb76057fe883ec8cb7857bc8",
     "i/blob/reference/metadata.jsonld": "b1db3051f6eba7b715a73a889c02d4d0869760e7",
-    "i/blob/tools/verify_publication.py": "7d5eda7c1afb9a65145042c1042d7050f935c949",
+    "i/blob/tools/verify_publication.py": "f95d0a93779804aec90d5299c1544419be2271e7",
     "i/tree/brand": "3bbb3abea42ffe27aff078fb931132b2fad47862",
     "i/tree/examples": "ce41a91f31df037787098f786c35ba65b2c7d8c3",
-    "i/tree/reference": "c5eef132b3a8f36a45aedafd3b6dfce219e6cf12",
+    "i/tree/reference": "a6a1ab33985ee4b4c71d30331a9b0ecf46d31d47",
     "i/tree/reference/review": "5af0ca0be55d1c4aaa2c60f738723d2cdfa2f8e0",
     "i/tree/research": "397b92c084bc5a1ca999131e84cdd3aa184aa68d",
     "i/tree/research/reader-13": "3d3daf7919ac8ee5b276b820c0fa21128472164f",
@@ -56,10 +56,10 @@
     "s/blob/CITATION.cff": "ed0dce2831bae8c9533d89d51e9e0d9435848ad0",
     "s/blob/CONTRIBUTING.md": "df4887c74eeeaf751af476cb8e9dc003a53418a4",
     "s/blob/README.md": "6bff29a6fcd670668c98d05296f627212e16af0d",
-    "s/blob/REPRODUCE.md": "237edbf70aa848b7ae90eb9775bc2f8782a4df12",
+    "s/blob/REPRODUCE.md": "6ce86de23c17a750360fb72a3a38f127895d59c5",
     "s/blob/RESEARCH_STATUS.md": "f6694e4c7151f1a53c331b79f245f2b0f8eba22d",
     "s/blob/TRACKING.md": "f7fde0e66025673a918f235239bf01966c4d079c",
-    "s/blob/archives/README.md": "d6a7b421f6da493e769803a9610bce17a657aacf",
+    "s/blob/archives/README.md": "f63ef9ea044d476e43e01a6b5ee6b3fbc99cc6ea",
     "s/blob/codemeta.json": "b16e4fc9fd58d9a48a7c18bc27ee761b97472672",
     "s/blob/llms.txt": "533ca3d5f35ef9ca463c211cb28a88eed1a436f5",
     "s/blob/requirements.txt": "33dc4f822405be2d91d6713370b8129841b0f4b8",
@@ -90,6 +90,42 @@
     "s/tree/tests": "0a766eaffe9dd01925b64788f23ee69789427c59"
   },
   "recent": [
+    {
+      "key": "i/blob/SHA256SUMS",
+      "ref": "9e53b3aad22deb1232a407c350c443b5d58da423",
+      "action": "modified",
+      "at": "2026-12-31T15:37:18.663Z"
+    },
+    {
+      "key": "i/blob/reference/SHA256SUMS",
+      "ref": "9e53b3aad22deb1232a407c350c443b5d58da423",
+      "action": "modified",
+      "at": "2026-12-31T15:37:18.663Z"
+    },
+    {
+      "key": "i/blob/tools/verify_publication.py",
+      "ref": "9e53b3aad22deb1232a407c350c443b5d58da423",
+      "action": "modified",
+      "at": "2026-12-31T15:37:18.663Z"
+    },
+    {
+      "key": "i/tree/reference",
+      "ref": "9e53b3aad22deb1232a407c350c443b5d58da423",
+      "action": "modified",
+      "at": "2026-12-31T15:37:18.663Z"
+    },
+    {
+      "key": "s/blob/REPRODUCE.md",
+      "ref": "25647d004be296330b0576cd370025ef5f7ebb30",
+      "action": "modified",
+      "at": "2026-12-31T15:37:18.663Z"
+    },
+    {
+      "key": "s/blob/archives/README.md",
+      "ref": "25647d004be296330b0576cd370025ef5f7ebb30",
+      "action": "modified",
+      "at": "2026-12-31T15:37:18.663Z"
+    },
     {
       "key": "e/blob/ar.html",
       "ref": "2c3f6c81c1f3c9259057824465998159ec8ca998",
@@ -410,42 +446,6 @@
     },
     {
       "key": "e/blob/docs/wiki/SERI-ihkam.md",
-      "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
-      "action": "added",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "e/blob/index.html",
-      "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
-      "action": "added",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "e/blob/llms.txt",
-      "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
-      "action": "modified",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "e/blob/seri-ar.html",
-      "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
-      "action": "modified",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "e/blob/seri-public-check.js",
-      "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
-      "action": "added",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "e/blob/seri-reader-13.json",
-      "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
-      "action": "modified",
-      "at": "2026-12-30T02:21:08.510Z"
-    },
-    {
-      "key": "e/blob/seri-reader-18.css",
       "ref": "fa365813741f62fe0e5a3df60be5b3ea69acf5cd",
       "action": "added",
       "at": "2026-12-30T02:21:08.510Z"
