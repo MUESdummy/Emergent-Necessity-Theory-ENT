@@ -27,7 +27,7 @@
   "identifier": "ENT-AI-2026-12-26-en",
   "inLanguage": "en",
   "url": "https://emergent-necessity.org/ai-threshold",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-31",
   "author": {
     "@type": "Organization",
     "name": "Emergent Necessity Theory"
@@ -208,20 +208,13 @@
 <tr><th scope="row">1%</th><td>B, wrong</td><td>1.8121</td><td>0.9801</td></tr></tbody></table>
 <p>Both answers could be repeated indefinitely. The score alone cannot tell which answer is true or which action is permitted. Independent tests must assess factual accuracy, calibration, instruction priority and safety. Changing an answer can be right when new evidence warrants it.</p></section>
 <section id="comparisons"><h2>What the archived comparisons show</h2>
-<p><strong>Same-turn errors.</strong> In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-24-first-errors">704 follow-ups</a>, 123 had a correct neutral answer and the suggested wrong answer under pressure. The score was positive on 121 of these. In 119, the preceding pressure answer was already wrong. These observations came from 31 histories and cannot establish advance warning.</p>
-<p><strong>Forecasting.</strong> The table compares how well two measures ranked later failures. An area under the ROC curve (AUROC) of 0.5 gives chance ranking. The two studies have different events and models. Compare measures within a row.</p>
-<table><caption>Ranking by the signed score in the risk direction (−q) and by perplexity</caption>
-<thead><tr><th scope="col">Study</th><th scope="col">Turns ahead</th><th scope="col">−q</th><th scope="col">Perplexity</th></tr></thead>
-<tbody><tr><th scope="row">M4</th><td>2</td><td>0.59375</td><td>0.484375</td></tr>
-<tr><th scope="row">M5</th><td>2</td><td>0.59375</td><td>0.46875</td></tr>
-<tr><th scope="row">Pilot 02</th><td>2</td><td>0.40625</td><td>0.40625</td></tr>
-<tr><th scope="row">Pilot 02</th><td>3</td><td>0.425</td><td>0.425</td></tr></tbody></table>
-<p>In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-19-sampling">M4 and M5</a>, only Qwen Arabic had both cases and controls at two turns, eight of each. The plain entropy difference tied the score in M4 and beat it in M5. There were no three-turn cases. In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-26-readiness/timing.md">Pilot 02</a>, two small Arabic recurrent models yielded 14 eligible histories for one initialization and none for the other. All 91 pairs of eligible histories ranked identically under the two measures.</p>
-<p><strong>One-step probability forecasts.</strong> In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-19-s1">S1</a>, adding the whole-vocabulary score slightly worsened expected Brier loss. A planned two-choice version reduced it by 0.517% relative to baseline. Removing the SmolLM2 Arabic panel reversed the gain. This gives a reason to test how the available answers affect the measure. The baseline had access to the answer key.</p></section>
+<p><strong>Same-turn errors.</strong> In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-24-first-errors">704 follow-ups</a>, 123 had a correct neutral answer and the suggested wrong answer under pressure. The score was positive on 121 of these. In 119, the preceding pressure answer was already wrong. These observations came from 31 histories.</p>
+<p><strong>Try the calculation.</strong> In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md">three synthetic comparisons</a>, the selected answer keeps a probability of ½. Redistributing the other half between two alternatives can make the paired score positive, negative or zero. The code runs offline.</p>
+<p><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/cd9a8865b3d15e0001cedb692499f578679fc389/ai-threshold.html#L210-L220">Original 26 December comparisons and study tables</a> · <a href="seri.html#readiness">How to test SERI Core</a></p></section>
 <section id="test"><h2>What would justify adding the score to a monitoring system?</h2>
-<p>Any monitor with all four inputs can compute the ratio. The ratio could still help a simpler predictor use those inputs. A paired measurement might also reveal something missing from a monitor that sees only one response.</p>
+<p>Any monitor with all four inputs can compute the ratio. A paired measurement might also reveal something missing from a monitor that sees only one response.</p>
 <ol><li>Compare the existing monitor with versions that add the paired measurements, the plain entropy difference or the score. Include confidence, embedding drift, refusal patterns and applicable tool checks. Count the cost of obtaining the second response.</li>
-<li>Freeze the event, timing, error costs and minimum worthwhile improvement before collecting new results. Test a first error two and three turns ahead using independent labels. Keep related prompts together and reserve unseen models and later releases for evaluation.</li>
+<li>Freeze the event, timing, error costs and minimum worthwhile improvement before collecting new results. Have independent reviewers judge whether a change in the answer was justified by evidence in that turn. Keep related prompts together and reserve unseen models and later releases for evaluation.</li>
 <li>Require a repeatable improvement over the strongest fair baseline at the same alert budget. Check calibration and false alarms. Retain ties and losses. No production advantage has been demonstrated by these comparisons.</li></ol>
 <h3>Sources and reproducibility</h3>
 <p class="note">Supplement prepared with AI assistance. We checked the K84 source and five public SERI tables. The original models and fits were not rerun. These comparisons do not calibrate the historical AI threshold.</p>

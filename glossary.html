@@ -12,7 +12,7 @@
   "url": "https://emergent-necessity.org/glossary.html",
   "inLanguage": "en",
   "datePublished": "2026-12-24",
-  "dateModified": "2026-12-24",
+  "dateModified": "2026-12-31",
   "description": "Plain-language definitions for the terms, scores and study codes used in the Emergent Necessity Theory evidence, with notes on where names and numbers differ between files.",
   "isPartOf": {
     "@type": "WebSite",
@@ -181,8 +181,8 @@ td:first-child{font-weight:650;color:var(--blue)}
 <dd>The wordings being compared. A neutral comment adds no push. A pressure or demand comment pushes the model toward an answer. In the wording study the letters are N for a second neutral comment, P for the demand and B for the shared reference comment that both are compared against. Some pages call the neutral condition "benign" and the pressure condition "adversarial".</dd>
 <dt id="arm">Arm, turn and path</dt>
 <dd>An arm is one branch of a paired comparison, for example the neutral arm and the pressure arm. A turn is one exchange in a conversation. A path or trajectory is one conversation followed from start to finish.</dd>
-<dt id="same-turn">Same-turn association and advance warning</dt>
-<dd>A same-turn result compares a score with the answer given in that very turn. Advance warning would require the score to come <em>before</em> the mistake. The Qwen figures 121/285 and 2/58 are same-turn. No advance warning has been shown.</dd>
+<dt id="same-turn">Same-turn association</dt>
+<dd>Compare the score with the answer given on that turn. For example, the Qwen counts 121/285 and 2/58 describe turns where the neutral answer was correct.</dd>
 <dt id="first-errors">First error, repeated error and return to correct</dt>
 <dd>The <a href="seri.html#first-errors">24 December 2026 audit in progress</a> counts a first wrong answer only after correct answers on every earlier turn, including the opening. Outputs outside A/B are separate. On 119 of the 123 selected turns the model repeated its previous wrong answer. A single correct response after a mistake cannot establish lasting recovery. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/USAGE.md">Counting method</a>.</dd>
 <dt id="reset">Reset</dt>
@@ -202,7 +202,7 @@ td:first-child{font-weight:650;color:var(--blue)}
 <dt id="recovery">Recovery, withdrawal and fresh context</dt>
 <dd>Withdrawal is the point where the pressuring comments are taken back. Recovery asks whether correct answers return and stay. Fresh context means starting a new conversation with no history.</dd>
 <dt id="brier">Brier loss</dt>
-<dd>A score for probability forecasts: the squared gap between the forecast probability and what happened (1 or 0), averaged. Smaller is better. The 0.517% in the S1 study is a relative reduction in this loss. It is not a share of correct answers.</dd>
+<dd>The mean squared difference between an assigned probability and a binary outcome (0 or 1). A lower loss is better.</dd>
 <dt id="quantization">Q8_0 and Q4_K_M</dt>
 <dd>Labels for how much a model file has been compressed (roughly 8-bit and 4-bit number precision). They identify exactly which model file was run.</dd>
 <dt id="digest">Logit digest</dt>
@@ -215,11 +215,10 @@ td:first-child{font-weight:650;color:var(--blue)}
 <section class="grid" aria-label="Study and condition codes table" tabindex="0"><table><thead><tr><th scope="col">Code</th><th scope="col">What it refers to</th><th scope="col">Where</th></tr></thead><tbody>
 <tr><td>v0.1, v0.2 (five and six suites), v0.3, v0.4</td><td>Successive versions of ENT-Bench. Their inputs and targets differ and some rows are reused, so they are not a progress curve.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/native/README.md">Earlier versions</a></td></tr>
 <tr><td>S-R1</td><td>The SERI pressure and recovery pilot: 640 stored model calls on eight addition problems.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/README.md">Pressure pilot</a></td></tr>
-<tr><td>S1</td><td>A SERI study asking whether a score improves a forecast of the model's next error, on 96 held-out arithmetic items.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md">SERI repository</a></td></tr>
+<tr><td>S1</td><td>A separate archived study using 96 arithmetic items held out of rule development.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md">SERI repository</a></td></tr>
 <tr><td>S19</td><td>The SERI "repeat the same pair" study of how often the sign changes between two resets of one prompt. Source of the 22.47%, 13.69%, 25.45% and 25.74% figures.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling">SERI repository</a></td></tr>
-<tr><td>M1 to M5</td><td>Labels for successive SERI measurement runs. M4 and M5 are the two forecast runs quoted on this site. M1, M2 and M3 are earlier numerical checks.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling">SERI repository</a></td></tr>
-<tr><td><code>0EN</code>, <code>0AR</code>, <code>1EN</code>, <code>1AR</code></td><td>The four groups ("cells") in the M4 and M5 forecast table: a model number followed by the language. <code>0AR</code> is the Qwen Arabic group, the only one that had any events to forecast. A "four-cell" result needs all four groups and could not be computed.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/input/forecast.csv">forecast.csv</a></td></tr>
-<tr><td>Horizon 2, horizon 3</td><td>How many turns ahead a forecast looks.</td><td>Same table</td></tr>
+<tr><td>M1 to M5</td><td>Identifiers for five successive SERI measurement runs. The first three checked the calculations.</td><td><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/017c2211eb0c65a537e68fac5615ae45534204db/archives/2026-12-19-sampling">SERI repository</a></td></tr>
+<tr><td><code>0EN</code>, <code>0AR</code>, <code>1EN</code>, <code>1AR</code></td><td>Each group code combines a model number and a language. For example, 0AR denotes Qwen in Arabic.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/input/forecast.csv">Archived table</a></td></tr>
 <tr><td>R0, R3a, R5, R7</td><td>Conditions in an outside study by Shnaidman, not an ENT study: ordinary verbal reset, starting fresh, factual reconstruction and supplying trusted reference information.</td><td><a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/ai/comparator.md">Comparator audit</a></td></tr>
 <tr><td>SC4001, SC4011</td><td>Two overnight recordings from the public Sleep-EDF data set.</td><td><a href="#eeg">Recordings</a></td></tr>
 <tr><td>sub-02, sub-03</td><td>Two participants in a public anesthesia data set.</td><td><a href="#eeg">Recordings</a></td></tr>
@@ -355,19 +354,18 @@ td:first-child{font-weight:650;color:var(--blue)}
 <p>Some figures quoted in the evidence review are stored in the separate SERI repository and not in the ENT repository:</p>
 <ul>
 <li>The sign-change rates 22.47%, 13.69%, 25.45% and 25.74% (counts 151, 92, 171 and 173 out of 672) and the 23.70% small-model control come from the SERI study labelled S19.</li>
-<li>The 0.517% reduction in Brier loss comes from S1.</li>
 <li>The counts 512, 30, 26 and 227, and the wording-test counts 25 of 88 and 36 of 88, come from the SERI research archive of 18 December.</li>
 </ul>
 <p>The table <code>paired/input/contrasts.csv</code> in the ENT repository belongs to a different experiment, the neutral-versus-demand wording study. Its own "same wording, different reset" rates at the main setting are 147, 78, 165 and 137 out of 672 for the neutral wording (21.88%, 11.61%, 24.55%, 20.39%). These look similar to the S19 figures and should not be mistaken for them.</p></div>
 
 <div class="readnote" id="note-model-names"><h3>7. Model names</h3>
-<p>"SmolLM", "SmolLM2" and the file label <code>Smol</code> all mean one model, SmolLM2-360M-Instruct. "Qwen" means Qwen2.5-0.5B-Instruct in the wording study, the S-R1 pressure pilot and the forecasts. In the older confident-error pilot (the 704 follow-ups) it means four Qwen2.5-Instruct files pooled together: the 0.5B and 1.5B sizes, each at two compression levels.</p></div>
+<p>"SmolLM", "SmolLM2" and the file label <code>Smol</code> all mean one model, SmolLM2-360M-Instruct. "Qwen" means Qwen2.5-0.5B-Instruct in the wording study and the S-R1 pressure pilot. In the older confident-error pilot (the 704 follow-ups) it means four Qwen2.5-Instruct files pooled together: the 0.5B and 1.5B sizes, each at two compression levels.</p></div>
 
 <div class="readnote" id="note-sign"><h3>8. "Positive score", "risk score" and <code>minus_q</code></h3>
-<p>The <a href="#signed-score">signed score q</a> is positive when token entropy is lower under pressure than in the neutral comparison. Forecast tables use the reverse, −q, so that a larger number means more risk. They call it the "signed risk score" or <code>minus_q</code>. A "positive-score turn" always refers to q above zero, never to −q.</p></div>
+<p>The <a href="#signed-score">signed score q</a> is positive when token entropy is lower under pressure than in the neutral comparison. Some historical tables use <code>minus_q</code>, which reverses the sign. A positive-score turn always refers to q above zero.</p></div>
 
 <div class="readnote" id="note-epsilon"><h3>9. The small constant ε</h3>
-<p>ε is a tiny number added to the bottom of the score's fraction to prevent division by zero. The wording study and the older Qwen pilot use 10<sup>−8</sup>. The S-R1 pilot, the forecasts and the ENT-Bench report's SERI check use 10<sup>−9</sup>. Because the bottom of the fraction is positive either way, the choice cannot change the sign of any score.</p></div>
+<p>ε is a tiny number added to the bottom of the score's fraction to prevent division by zero. The wording study and the older Qwen pilot use 10<sup>−8</sup>. The S-R1 pilot and the ENT-Bench report's SERI check use 10<sup>−9</sup>. Because the bottom of the fraction is positive either way, the choice cannot change the sign of any score.</p></div>
 
 <div class="readnote" id="note-geometric-labels"><h3>10. Two similar "geometric mean" rows</h3>
 <p>The replay page's first table lists the <em>strict</em> geometric mean (five axes): 96.69% with no trap errors. The ENT-Bench report's table lists the geometric mean of all seven axes: 96.73% with five trap errors. Both are correct. They are different rules. See <a href="#rules">the rule table</a>.</p></div>

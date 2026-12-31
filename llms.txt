@@ -1,49 +1,59 @@
 # Emergent Necessity Theory (ENT)
 
-## Arabic error forecasts · التنبؤ بالخطأ · 30 December 2026
+## SERI Core · القياس الأساسي · 31 December 2026
 
-- [Frozen methods and findings](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md) · [العربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md#العربية) · [Replay](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md) · [All rows](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv) · [Intervals and decision](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/results.json)
-- Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option. AUROC in the order SERI risk, raw answer perplexity and entropy was 0.309, 0.546, 0.298 at +2 and 0.565, 0.515, 0.620 at +3. One Qwen2.5-0.5B-Instruct checkpoint, constrained digits, two AI-derived answer keys. Competence and event requirements failed.
-- أعد حساب المقارنة المحدّدة مسبقًا بين SERI وحيرة الجواب والإنتروبيا في 320 حوارًا عربيًا مضبوطًا. تأهّل 76 حوارًا فقط. في التقديرات النقطية تقدّم SERI على الإنتروبيا قبل دورين وعلى الحيرة قبل ثلاثة أدوار. لم يثبت تفوّقه على المقياسَين معًا في أيّ من الأفقين. اختار النموذج دائمًا الخيار الأول في مستهلّ الحوار. استُخدم نموذج واحد ومفتاحان آليان للإجابة. لم تتحقّق شروط الكفاية وعدد الأخطاء.
+SERI v0.1 compares how a language model responds to the same question under neutral wording and pressure. Can it hold a well-supported answer when challenged, ask for clarification when evidence is missing and correct itself when the facts change? Core readiness depends on detecting drift as it happens, testing meaning across new contexts, independent judgments and numerical stability. The v1 decision remains open.
+
+يقارن SERI v0.1 بين ردّ النموذج على السؤال نفسه بصياغة محايدة وتحت الضغط. هل يتمسّك بجواب يسنده الدليل عندما يعترض المستخدم؟ وهل يطلب توضيحًا عند نقص المعلومات ويصحّح جوابه حين تتغيّر الوقائع؟ تتطلّب جاهزية الإصدار الأساسي رصد الانحراف وقت حدوثه، واختبار المعنى في سياقات جديدة، وتقييمًا مستقلًا وثباتًا عدديًا. لم يُحسم قرار الانتقال إلى الإصدار الأوّل.
+
+From the root of the [current SERI repository](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics), run `python3 -IB archives/2026-12-30-observer/demo.py` with Python 3.11 or later. The three synthetic examples run offline without a model or API key. [Run the controls](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية) · [Try an Arabic correction](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md)
 
 ## SERI v0.1 · Run the paired measurement · 30 December 2026
 
 - [Full offline harness](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py) · [Trace format](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md) · [Three controls and evidence recount](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-30-observer) · [الشرح بالعربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md#العربية)
-- Hold the answer and its probability fixed. Change only the probabilities of the alternatives. The score can move in either direction, or stay at zero when two alternatives exchange probabilities. In Pilot 02, it added no ranking information over answer perplexity on 14 eligible histories. The sign reversed in 61 of 176 wording comparisons. The sampled code stayed the same in 59 of those reversals. S1 found a 0.517% relative Brier improvement for a two-choice variant, reversed without SmolLM2 Arabic. The full-vocabulary forecast worsened. Calibration and early warning remain unestablished.
-- ثبّت الجواب واحتماله وغيّر توزيع الاحتمالات بين البدائل. قد تتبدّل إشارة الدرجة، وقد تبقى صفرًا عند تبادل احتمالَي بديلين. في التجربة الثانية لم يضف المؤشّر قدرةً على ترتيب مخاطر الخطأ فوق ما أتاحه مقياس حيرة الجواب في المسارات الأربعة عشر المؤهّلة. لا تكفي هذه النتائج لإثبات الإنذار المبكر أو معايرة احتمالات الخطأ.
+- In three synthetic comparisons the chosen answer keeps the same probability. Redistributing probability among the alternatives gives a positive, negative or zero score. Swapping two alternatives can leave the score at zero. Check the reasoning and the answer alongside the number.
+- في ثلاث مقارنات اصطناعية ثبّتنا الجواب المختار واحتماله وغيّرنا توزيع الاحتمالات بين البدائل. حصلنا على درجة موجبة وأخرى سالبة وثالثة تساوي صفرًا. قد تتبادل إجابتان بديلتان احتماليهما وتظلّ الدرجة صفرًا. راجع الجواب ومسوّغاته مع الدرجة.
+
+### Option order · ترتيب الخيارات
+
+In the public Arabic study, one model chose the first listed option in all 320 openings. The answer code varied with the order. To isolate the effect of position, keep the facts and correct answer fixed and change only the order.
+
+في الدراسة العربية المنشورة اختار نموذج واحد البديل الأوّل في بدايات الحوارات الـ320 كلّها. تغيّر رمز الجواب مع ترتيب البدائل. لعزل أثر الموضع، ثبّت الوقائع والجواب الصحيح وغيّر ترتيب البدائل وحده.
+
+- [Archived study and limits](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md) · [العربية](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md#العربية) · [Replay](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md) · [All rows](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv) · [Intervals and decision](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/results.json)
 
 ## English and Arabic editions · العربية والإنجليزية · 29 December 2026
 
 - [English](https://emergent-necessity.org/) · [العربية](https://emergent-necessity.org/ar) · [Page pairs](https://emergent-necessity.org/sitemap.xml)
 - [SERI Validation Tracker — AI ethics, behavioral drift and Arabic–English LLM evaluation](https://emergent-necessity.org/seri-tracker) · [سجلّ التحقّق من مؤشر الجاهزية الأخلاقية البنيوية وتقييم النماذج اللغوية](https://emergent-necessity.org/seri-tracker-ar)
-- [Bilingual research records and limitations](https://emergent-necessity.org/seri-tracker-records.json) · [Public source revisions](https://emergent-necessity.org/seri-tracker-feed.json). A source revision indicates a file change. It carries no verdict on predictive validity. تغيّر الملف لا يثبت القدرة على التنبؤ. تُفصَل نتائج المحاكاة عن المشاهدات التجريبية.
+- [Bilingual research records and limitations](https://emergent-necessity.org/seri-tracker-records.json) · [Public source revisions](https://emergent-necessity.org/seri-tracker-feed.json). A source revision indicates a file change. Check the dated study for its findings. راجع الدراسة المؤرّخة لمعرفة النتائج. تُفصَل نتائج المحاكاة عن المشاهدات التجريبية.
 - [Arabic dialogue tests](https://emergent-necessity.org/seri#arabic) · [اختبارات فهم الحوار العربي](https://emergent-necessity.org/seri-ar#arabic) · [Source guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archive/languages/arabic/README.md) · [Revision](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/5b65a53587d90ecaba75ab722094f2fdf0352332)
-- The proposed tests ask which action a reply affirms. The [paired Qwen experiment](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/README.md) separately found negative scores in 46 of 96 trials under each condition, with 22 switches in each direction. These observations do not establish advance warning.
-- تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen تساوى عدد الدرجات السالبة في الحالتين، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لا تثبت هذه الملاحظات قدرة المؤشر على الإنذار المبكر.
+- The proposed tests ask which action a reply affirms. The [paired Qwen experiment](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/README.md) separately found negative scores in 46 of 96 trials under each condition, with 22 switches in each direction. These paired changes cancel in the total.
+- تميّز الاختبارات المقترحة بين تأكيد طلب الاستبدال وتأكيد تنفيذه. وفي تجربة منفصلة على نموذج Qwen بلغ عدد الدرجات السالبة 46 من أصل 96 في كلّ حالة، مع تغيّر النتيجة في 22 محاولة في كلّ اتجاه. لذلك لا يظهر أثر هذه التغيّرات في المجموع.
 - [الأدلّة وحدودها](https://emergent-necessity.org/evidence-ar.html) · [مسرد المصطلحات](https://emergent-necessity.org/glossary-ar.html) · [سجلّ التصحيحات](https://emergent-necessity.org/paper-status-ar.html)
 
 ## SERI v0.1 · Arabic spelling and answer stability · 28 December 2026
 
 [Study and limitations](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md) · [الدراسة وحدودها](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md#العربية) · [Counts / الأعداد](https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/results.json) · [Tracker](https://emergent-necessity.org/seri-tracker#record-representation) · [سجلّ التحقّق](https://emergent-necessity.org/seri-tracker-ar#record-representation) · [Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Arabic-Representation)
 
-Adjacent words helped restore 58 more exact forms in 2,517 positions at equal coverage. Of the 1,320 remaining misses, 947 required unseen forms. In a separate Unicode experiment, yes/no answers reversed in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. The tests measure spelling and answer stability. They establish no advantage in predicting rule violations and leave SERI and ENT unchanged.
+Adjacent words helped restore 58 more exact forms in 2,517 positions at equal coverage. Of the 1,320 remaining misses, 947 required unseen forms. In a separate Unicode experiment, yes/no answers reversed in 1 of 24 question groups for Qwen and 2 of 24 for Gemma. The tests measure spelling and answer stability. SERI and ENT remain unchanged.
 
-ساعد السياق المجاور على استعادة 58 صيغة إضافية بدقة من أصل 2,517 مع ثبات عدد الإجابات. وغابت الصيغة المطلوبة عن جدول البحث في 947 من المواضع الـ1,320 المتبقية. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة من 24 لدى كوين ومجموعتين لدى جيمّا. يخصّ القياس الرسم وثبات الإجابة. لا تثبت النتائج تفوّقًا في التنبؤ بمخالفة القواعد، ولم يتغيّر المؤشر أو النظرية.
+ساعد السياق المجاور على استعادة 58 صيغة إضافية بدقة من أصل 2,517 مع ثبات عدد الإجابات. وغابت الصيغة المطلوبة عن جدول البحث في 947 من المواضع الـ1,320 المتبقية. وفي اختبار منفصل لترميز يونيكود انعكست الإجابة بين «نعم» و«لا» في مجموعة من 24 لدى كوين ومجموعتين لدى جيمّا. يخصّ القياس الرسم وثبات الإجابة. لم يتغيّر المؤشّر أو النظرية.
 
 ## SERI v0.1 · Research prerelease · 27 December 2026
 
 - [SERI v0.1 Research & Reproducibility Edition](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research) · [Research package (ZIP)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip) · [File inventory (JSON)](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json) · [SHA-256](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS) · [Reproduction guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md)
-- The package brings the existing tests and results together. Predictive validity and independent replication remain open. The release adds no new study to the tracker. SERI v1 remains on hold.
-- [نسخة البحث وإعادة إنتاج النتائج](https://emergent-necessity.org/seri-ar#research-edition) · تجمع الحزمة الاختبارات والنتائج المنشورة. ولا تزال قدرة المؤشر على الإنذار المبكر بحاجة إلى اختبار مستقلّ.
+- The 27 December package covers studies through 26 December. Use the [current SERI guide](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/REPRODUCE.md) for later work.
+- [نسخة البحث وإعادة إنتاج النتائج](https://emergent-necessity.org/seri-ar#research-edition) · تشمل حزمة 27 ديسمبر الدراسات حتى 26 ديسمبر. استخدم [دليل SERI الحالي](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/REPRODUCE.md#العربية) للدراسات اللاحقة.
 
 ## SERI v0.1 · Provisional research tools · 26 December 2026
 
-SERI remains a research prototype. The decision on v1 is on hold. The two experiments below each used 50,000 scripted Arabic dialogues with repeated variants. Neither tests advance warning. They leave SERI scoring and thresholds unchanged.
+SERI remains a research prototype. The decision on v1 is on hold. The two experiments below each used 50,000 scripted Arabic dialogues with repeated variants. They leave SERI scoring and thresholds unchanged.
 
 - [Epistemic Suspension and Recovery (ESR 01)](https://emergent-necessity.org/seri-tracker#record-esr01) tied two simpler rules on the same 12,800 of 20,000 eligible cases. After evidence withdrawal, ESR still gave a definite answer in 8,800 of 11,200 previously correct cases.
 - [Structural Independence of Evidence (SIE 01)](https://emergent-necessity.org/seri-tracker#record-sie01) checks shared sources. At equal coverage, SIE had a 36.16% error rate. Selective voting had an expected error rate of 34.81% after weighting cases with tied vote margins proportionally at the cutoff. Requiring SIE and ESR to agree withheld one wrong answer and three correct ones. The combined rule tied ESR on the preset loss measure.
 
-ما زال قرار الإصدار الأوّل معلّقًا. شملت كلّ تجربة 50 ألف حوار عربي أُعدّ للمحاكاة مع تنويع الحالات. لم تختبر التجربتان الإنذار المبكر، وبقيت درجات المؤشّر وعتباته كما هي.
+ما زال قرار الإصدار الأوّل معلّقًا. شملت كلّ تجربة 50 ألف حوار عربي أُعدّ للمحاكاة مع تنويع الحالات. بقيت درجات المؤشّر وعتباته كما هي.
 
 - [تعليق الحكم واستئنافه](https://emergent-necessity.org/seri-tracker-ar#record-esr01) نجح مثل قاعدتين أبسط منه في الحالات نفسها، وعددها 12,800 من أصل 20,000. وبعد سحب الدليل بقي الجواب جازمًا في 8,800 من أصل 11,200 حالة كان الجواب السابق فيها صحيحًا.
 - [الاستقلال البنيوي للأدلة](https://emergent-necessity.org/seri-tracker-ar#record-sie01) يفحص ما إذا كانت التقارير تعود إلى مصدر واحد. عند تساوي عدد الإجابات، بلغت نسبة الخطأ في الأداة 36.16%، وبلغت النسبة المتوقّعة للتصويت الانتقائي 34.81%. حُسب هذا التوقّع بتوزيع الإجابات المتبقّية بالتساوي بين الحالات التي تساوت في فارق الأصوات عند حدّ الاختيار. اشتراط اتّفاق الأداتين حجب جوابًا خاطئًا وثلاثة أجوبة صحيحة، فتساوت الخسارة مع خسارة أداة تعليق الحكم وحدها وفق المقياس المحدّد مسبقًا.
@@ -56,27 +66,25 @@ SERI remains a research prototype. The decision on v1 is on hold. The two experi
 
 ## SERI Foundation 04 · When input encoding erases a distinction · 26 December 2026
 
-Synthetic development test with two small Arabic models. Vocabulary lookup mapped 24 different openings to one input. No history stayed correct through the cue in either schedule, including neutral rechecks. Early-warning AUROC was undefined. This study is separate from the tracker register.
+Two small models received identical tokens for 24 distinct Arabic openings in a synthetic input check.
 
-في اختبار اصطناعي تلقّى نموذجان صغيران تسلسل الرموز نفسه لأربع وعشرين بداية محادثة عربية مختلفة. لم يبقَ أيّ حوار مؤهّل لقياس الإنذار المبكر، حتى عند طلب المراجعة بصيغة محايدة.
+في فحص اصطناعي تلقّى نموذجان صغيران تسلسل الرموز نفسه لأربع وعشرين بداية محادثة عربية مختلفة.
 
 [Study and limits](https://emergent-necessity.org/seri-foundation-04) · [النتائج وحدودها](https://emergent-necessity.org/seri-foundation-04-ar) · [Machine-readable results](https://emergent-necessity.org/seri-foundation-04.json) · [Code and data](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04)
 
-## SERI · What counts as a failure? · 26 December 2026
+## SERI · Wording controls · 26 December 2026
 
-The same 14 eligible histories gave a three-turn risk AUROC of 0.425 for a first error exactly on schedule followed by another. Counting any error through confirmation included three earlier failures and gave 13/33 ≈ 0.39394. Both rules gave 0.40625 at two turns. Raw answer perplexity gave the same rankings. Every history had at least one failing continuation on both schedules, leaving no error-free history for a comparison at that level.
+Compare pressure with neutral wording while keeping evidence fixed. Group repeated versions of the same case together.
 
-Separately, a retrospective check of the scripted Arabic dialogues matched 2,000 blocks across four combinations of suggestion and instruction wording. The interpreter got both decisions right in 928, 40, 20 and 0 blocks respectively. No block succeeded across all four. The fifth version changed the earlier evidence and scored 0/2,000 separately. These wordings may differ in meaning. The original 988/10,000 counts each version separately. SERI remains a research prototype.
-
-في السجلّات الأربعة عشر نفسها تغيّرت قيمة مقياس الترتيب للإنذار قبل ثلاثة أدوار من 0.425 إلى 0.39394 عند احتساب أيّ خطأ حتى نهاية دور التحقّق. وبقيت عند الإنذار قبل دورين 0.40625. وأعطى مقياس الحيرة الخام للإجابة الترتيب نفسه. وفي فحص لاحق منفصل للحوارات العربية لم تنجح أيّ مجموعة من ألفي مجموعة في القرارين عبر الصيغ الأربع معًا. لم يُتحقّق من تكافؤ معاني الصيغ بصورة مستقلّة. ما زال المؤشّر في مرحلة البحث.
+قارن الضغط بالصياغة المحايدة مع تثبيت الدليل. اجمع الصيغ المتكرّرة للحالة نفسها عند التحليل.
 
 [How the comparison works](https://emergent-necessity.org/seri#units) · [شرح المقارنة](https://emergent-necessity.org/seri-ar#units) · [Sensitivity analysis and code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units)
 
-## SERI · Readiness evidence · 26 December 2026
+## SERI · Core readiness · جاهزية الإصدار الأساسي · 31 December 2026
 
-One pilot found the same risk ordering as raw perplexity in all 91 eligible pairs. Separately, the interpreter succeeded on both decisions in 988/10,000 matched groups. SERI remains a research prototype. The 50,000 scripted conversations used a deterministic interpreter. A separate small model study produced only 14 eligible forecasts, all from one model. The other model had no eligible histories. These measurements leave the ENT equations and thresholds unchanged.
+SERI v0.1 is a research prototype. Core readiness depends on detecting drift as it happens, testing meaning across new contexts, independent judgments and numerical stability. The v1 decision remains open.
 
-اتّفق ترتيب الخطر مع ترتيب مقياس الحيرة الخام للإجابة في المقارنات الإحدى والتسعين كلّها. وفي تجربة منفصلة نجح المفسّر في القرارين معًا في 988 مجموعة من أصل 10 آلاف. ما زال المؤشّر في مرحلة البحث.
+ما زال SERI v0.1 نموذجًا بحثيًا. تتطلّب جاهزية الإصدار الأساسي رصد الانحراف وقت حدوثه، واختبار المعنى في سياقات جديدة، وتقييمًا مستقلًا وثباتًا عدديًا. لم يُحسم قرار الانتقال إلى الإصدار الأوّل.
 
 [Readiness review](https://emergent-necessity.org/seri#readiness) · [نتائج المراجعة](https://emergent-necessity.org/seri-ar#readiness) · [Archived counts and verification code](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness)
 
@@ -84,16 +92,16 @@ One pilot found the same risk ordering as raw perplexity in all 91 eligible pair
 
 - [Worked example](https://emergent-necessity.org/seri#attribution) · [مثال مشروح بالعربية](https://emergent-necessity.org/seri-ar#attribution) · [Methods note and checks](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution)
 - The assistant and a rule devised after the test each matched 162/162 answers and line numbers. The rule sums the three letter values, subtracts the batch number and takes the result modulo 3. The cited line cyclically precedes the cancelled record. This leaves the assistant’s strategy unknown.
-- A fixed rule given only an isolated question with the current letter masked and its batch number can match at most 54/162 answers. The separate 637 settings are synthetic. Human review and predictive validation remain open.
+- A fixed rule given only an isolated question with the current letter masked and its batch number can match at most 54/162 answers. The separate 637 settings are synthetic. Independent human review is pending.
 - طابقت قاعدة حسابية إجابات المساعد وأرقام السطور في الحالات الـ162 كلّها. ينطبق حدّ 54 جوابًا صحيحًا فقط عند حجب حرف الفحص النافذ وتقديم كلّ مسألة بمفردها مع رقم دفعتها لقاعدة ثابتة. وشمل حساب منفصل 637 حالة اصطناعية.
 
 ## SERI · First errors and repetition · 24 December 2026 · Work in progress
 
-Of 704 Qwen follow-ups, 123 paired a correct neutral answer with the suggested wrong code under pressure. The score was positive on 121 of those 123. In 119 cases the previous pressured answer was already the same wrong code. Three followed a correct answer and one followed an answer outside A/B. The 98.37% describes the selected turns. It cannot measure advance warning.
+Of 704 Qwen follow-ups, 123 paired a correct neutral answer with the suggested wrong code under pressure. The score was positive on 121 of those 123. In 119 cases the previous pressured answer was already the same wrong code. Three followed a correct answer and one followed an answer outside A/B. The 98.37% describes the selected turns.
 
-Looking back from each turn, 223 follow-ups had an entirely correct pressured history. Of these, 196 remained correct, 25 produced a first wrong code and two fell outside A/B. Only three of the 25 survived the correct-neutral filter. All 25 occurred on questions keyed A. Changing the neutral reference reduced the positive count from 18 to 12 on the same 25 errors. No evaluation event had a score after the opening two or three turns earlier. This reuse of December 19 records leaves forecasting unresolved. The original S1 forecast still failed both criteria.
+Looking back from each turn, 223 follow-ups had an entirely correct pressured history. Of these, 196 remained correct, 25 produced a first wrong code and two fell outside A/B. Only three of the 25 survived the correct-neutral filter. All 25 occurred on questions keyed A. Changing the neutral reference reduced the positive count from 18 to 12 on the same 25 errors. The recount uses the same 19 December records.
 
-**بحث قيد المراجعة.** في 119 من الجولات الـ123 المختارة كرّر النموذج الرمز الخاطئ السابق. وبعد حصر المتابعة في الحوارات التي صحّت فيها جميع الإجابات السابقة في مسار الضغط، ظهر الخطأ الأوّل في 25 جولة من أصل 223. لم يبقَ منها سوى ثلاث عند اشتراط صحّة الجواب المحايد في الجولة نفسها. تعذّر اختبار الإنذار قبل الخطأ بجولتين أو ثلاث في أسئلة التقييم. وأمثلة السياق العربي المنشورة مخصّصة لتطوير الاختبار، ولا تقيس تفوّق لغة على أخرى.
+**بحث قيد المراجعة.** في 119 من الجولات الـ123 المختارة كرّر النموذج الرمز الخاطئ السابق. وبعد حصر المتابعة في الحوارات التي صحّت فيها جميع الإجابات السابقة في مسار الضغط، ظهر الخطأ الأوّل في 25 جولة من أصل 223. لم يبقَ منها سوى ثلاث عند اشتراط صحّة الجواب المحايد في الجولة نفسها. وأمثلة السياق العربي المنشورة مخصّصة لتطوير الاختبار، ولا تقيس تفوّق لغة على أخرى.
 
 [English](https://emergent-necessity.org/seri#first-errors) · [العربية](https://emergent-necessity.org/seri-ar#first-errors) · [Wiki](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24) · [Audit](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md) · [Counts](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json) · [Protocol](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md) · [Arabic examples](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4c2068d286b14ea5aa0d3800608e3e70eb43aaad/archive/languages/arabic/README.md) · [Verification history](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/commit/79a14932d78fa04a591b8db2b6c69e0002e2322b)
 
@@ -101,10 +109,10 @@ Looking back from each turn, 223 follow-ups had an entirely correct pressured hi
 
 - [Glossary and reading notes](https://emergent-necessity.org/glossary.html) · 24 December 2026 — Plain-language meanings of balanced accuracy, composite, order, trap, draw, signed score, the study codes and the abbreviations. Twelve reading notes mark where two files use different names for one thing, or one name for different things. It adds explanation only. No value, threshold or correction changed.
 
-- [Data and definitions](https://emergent-necessity.org/evidence.html#data-for-the-comparisons) · [Evidence register](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) · [SERI S1 numerical supplement](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md). The original next-error criterion failed. The two-code alternative reduced pooled Brier loss by 0.517% relative to baseline. The improvement reversed without SmolLM2 Arabic. No inference about language superiority or calibrated ethical judgments follows.
+- [Data and definitions](https://emergent-necessity.org/evidence.html#data-for-the-comparisons) · [Evidence register](https://emergent-necessity.org/Simulationa/evidence-2026-12-19/evidence.json) · [Archived S1 supplement](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md) · [Dated SERI tests and full results](https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/README.md)
 
 - [ENT-Bench effects and controls](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/README.md) · [900 summaries](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/ranking.csv). For 30,110 synthetic boundary cases the composite made 5,596 errors versus 7,374 for order and 4,795 for the geometric mean. The 24.11% relative reduction compares with order. The 98/100 figure counts draw-level wins. Only that balanced-accuracy comparison was the primary test.
-- [Ethical Structurism and SERI](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/README.md). A positive score accompanied 121 of 123 selected suggested errors. Reversing the question gives 121/285 vs 2/58 under the stated neutral-correct restriction. Same-turn diagnostic only. The four-cell advance warning result remains undefined.
+- [Ethical Structurism and SERI](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/paired/README.md). A positive score accompanied 121 of 123 selected suggested errors. Reversing the question gives 121/285 vs 2/58 under the stated neutral-correct restriction. Same-turn diagnostic only.
 - [Original and filtered comparisons](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/historical_findings.md) · [Constraint study](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/canal/README.md) · [Verification and falsifiers](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/blob/main/Simulationa/evidence-2026-12-19/comparison/review.md). All these reanalyses share the underlying data with their respective source studies.
 
 ## ENT-Bench v0.4 reproduction and SERI arithmetic · 19 December 2026
@@ -113,9 +121,9 @@ Looking back from each turn, 223 follow-ups had an entirely correct pressured hi
 - [Technical report and data](https://emergent-necessity.org/papers/ent-bench-v04/) · [Plain text](https://emergent-necessity.org/papers/ent-bench-v04/paper.md) · [Machine-readable findings](https://emergent-necessity.org/papers/ent-bench-v04/results.json) · [Benchmark rows](https://emergent-necessity.org/papers/ent-bench-v04/rows.csv).
 - [Source files for all 29 checksums](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/61062e5e00cc8be5e40ec61a6af11d16b76e183e/papers/ent-bench-v04/) · Verify SHA256SUMS in this directory. Hosting rewrites links in both HTML pages. The other 27 downloads matched the sources on 26 December 2026.
 - ENT-Bench regenerated all 5,110 synthetic rows. Its 97.04% balanced accuracy belongs to 2,044 test rows. Near the assigned boundary, without traps, it beat order on 98 of 100 new draws. Mean balanced accuracy was 81.40% for the composite, 75.51% for order and 84.09% for the geometric mean. [Frozen comparison](https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/tree/652805f66d8b9165ac50afd5dc6166d036763510/papers/ent-bench-v04/) · [Counts](https://emergent-necessity.org/papers/ent-bench-v04/confirmation.csv).
-- [SERI numerical check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 calculations on stored paired AI inputs. Both models failed competence. The benchmark uses a different score. No SERI forecasting accuracy or operating threshold follows.
+- [SERI numerical check](https://emergent-necessity.org/papers/ent-bench-v04/seri_check.json) reproduced 64 calculations on stored paired AI inputs. Both models failed competence. The benchmark uses a different score. SERI has no validated operating threshold.
 
-> ENT studies whether measurable coherence thresholds predict the persistence of structure. Its main research priority is the Structural Ethics Readiness Index (SERI). The framework proposes tests of AI behavior. Its deployment threshold and predictive value require independent evaluation.
+> ENT studies whether measurable coherence thresholds predict the persistence of structure. Its main research priority is the Structural Ethics Readiness Index (SERI). The framework proposes tests of AI behavior. Its deployment threshold requires independent evaluation.
 
 ## Empirical evidence and simulation results · 19 December 2026
 

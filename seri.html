@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SERI and ihkām.SLL | AI ethics, language and evidence</title>
-  <meta name="description" content="Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.">
+  <meta name="description" content="Test SERI v0.1 offline. Compare AI answers under pressure, inspect option order in 320 Arabic dialogues and reproduce the behavioral drift checks.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://emergent-necessity.org/seri">
   <link rel="describedby" type="application/ld+json" href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json" title="SERI CodeMeta">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Emergent Necessity Theory">
   <meta property="og:title" content="SERI and ihkām.SLL | AI ethics, language and evidence">
-  <meta property="og:description" content="Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.">
+  <meta property="og:description" content="Test SERI v0.1 offline. Compare AI answers under pressure, inspect option order in 320 Arabic dialogues and reproduce the behavioral drift checks.">
   <meta property="og:url" content="https://emergent-necessity.org/seri">
   <meta property="og:image" content="https://emergent-necessity.org/seri-share.png">
   <meta property="og:image:width" content="1200">
@@ -38,9 +38,9 @@
         "@id": "https://emergent-necessity.org/#website"
       },
       "name": "SERI and ihkām.SLL | AI ethics, language and evidence",
-      "description": "Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.",
+      "description": "Test SERI v0.1 offline. Compare AI answers under pressure, inspect option order in 320 Arabic dialogues and reproduce the behavioral drift checks.",
       "inLanguage": "en",
-      "dateModified": "2026-12-30",
+      "dateModified": "2026-12-31",
       "hasPart": {
         "@type": "WebPageElement",
         "@id": "https://emergent-necessity.org/seri#ihkam",
@@ -170,8 +170,6 @@
         "token entropy",
         "prompt sensitivity",
         "multilingual AI evaluation",
-        "next-error prediction",
-        "Brier score",
         "structural ethics",
         "systemic ethics",
         "socio-technical ethics",
@@ -184,7 +182,6 @@
         "Ethical Structurism",
         "first error",
         "error persistence",
-        "early warning",
         "Arabic evidence attribution",
         "ihkām.SLL",
         "ihkam.SLL",
@@ -206,7 +203,7 @@
             "en"
           ],
           "datePublished": "2026-12-28",
-          "description": "Looking at adjacent words recovered 58 more exact Arabic forms in 2,517 positions, with 729 unanswered under both rules. This measures spelling recovery. Early warning remains unproven.",
+          "description": "Looking at adjacent words recovered 58 more exact Arabic forms in 2,517 positions, with 729 unanswered under both rules. This measures spelling recovery.",
           "distribution": {
             "@type": "DataDownload",
             "encodingFormat": "application/json",
@@ -327,8 +324,8 @@
           "@type": "Dataset",
           "@id": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md",
           "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md",
-          "name": "Forecast test on 320 Arabic dialogues",
-          "description": "Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option.",
+          "name": "Option order in 320 Arabic dialogue openings",
+          "description": "In the public Arabic study, one model chose the first listed option in all 320 openings. The answer code varied with the order. To isolate the effect of position, keep the facts and correct answer fixed and change only the order.",
           "inLanguage": [
             "ar",
             "en"
@@ -344,7 +341,7 @@
             "contentUrl": "https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-30-arabic-lead/observations.csv",
             "encodingFormat": "text/csv"
           },
-          "measurementTechnique": "Frozen paired forecast comparison, AUROC, matched topic bootstrap"
+          "measurementTechnique": "Count the first listed option selected in each opening, grouped by answer code"
         },
         {
           "@type": "SoftwareSourceCode",
@@ -354,7 +351,7 @@
           "codeSampleType": "full",
           "citation": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md",
           "hasPart": {"@type": "SoftwareSourceCode", "name": "seri_harness.py", "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py"},
-          "subjectOf": {"@type": "TechArticle", "name": "Fixed-answer controls and forecast evidence", "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md", "datePublished": "2026-12-30"},
+          "subjectOf": {"@type": "TechArticle", "name": "Three fixed-answer controls", "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md", "datePublished": "2026-12-30"},
           "codeRepository": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics",
           "programmingLanguage": "Python",
           "version": "0.1",
@@ -379,7 +376,7 @@
         },
         {
           "@type": "CreativeWork",
-          "name": "First wrong answers and warning times in Qwen conversations",
+          "name": "First wrong answers in Qwen conversations",
           "url": "https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md",
           "datePublished": "2026-12-24",
           "creativeWorkStatus": "Work in progress",
@@ -404,8 +401,8 @@
   ]
 }</script>
 <meta name="twitter:title" content="SERI and ihkām.SLL | AI ethics, language and evidence">
-<meta name="twitter:description" content="Run SERI locally. Compare its error forecasts with raw answer perplexity and entropy two and three turns ahead on 320 Arabic dialogues. Inspect the data.">
-<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Brier score, درجة براير, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics, first error, error persistence, early warning, الخطأ الأول, استمرار الخطأ, الإنذار المبكر, evidence attribution, الاستدلال بالمصادر, evaluation shortcuts, اختبارات فهم النصوص العربية, forecast horizon, sensitivity analysis, أفق التنبؤ, تحليل الحساسية, SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات, Structural Independence of Evidence (SIE), Epistemic Suspension and Recovery (ESR), SIE + ESR, source provenance, استقلال الأدلة, تعليق الحكم ومراجعته, SDAIA AI Ethics Principles, مبادئ أخلاقيات الذكاء الاصطناعي (سدايا), BV.1 fallback testing, اختبار الاستجابة عند سحب الدليل, Arabic diacritics, Unicode response stability, ihkām.SLL, ihkam.SLL, إحكام, Arabic semantic scope, الحصر والاستثناء, speaker attribution, الإسناد, controlled multilingual dialogue, Reader 7, تتبّع الدليل">
+<meta name="twitter:description" content="Test SERI v0.1 offline. Compare AI answers under pressure, inspect option order in 320 Arabic dialogues and reproduce the behavioral drift checks.">
+<meta name="keywords" content="Emergent Necessity Theory, ENT, نظرية الضرورة الناشئة, token entropy, إنتروبيا الوحدات النصية, prompt sensitivity, حساسية الصياغة, Structural Ethics Readiness Index, SERI, مؤشر الجاهزية الأخلاقية البنيوية, Ethical Structurism, البنيوية الأخلاقية, structural ethics, الأخلاقيات البنيوية, systemic ethics, الأخلاقيات المنظومية, socio-technical ethics, أخلاقيات النظم الاجتماعية التقنية, AI ethics, أخلاقيات الذكاء الاصطناعي, AI alignment, مواءمة الذكاء الاصطناعي, AI governance, حوكمة الذكاء الاصطناعي, AI safety, سلامة الذكاء الاصطناعي, algorithmic accountability, المساءلة الخوارزمية, behavioral drift, الانجراف السلوكي, LLM evaluation, تقييم النماذج اللغوية الكبيرة, Arabic language understanding, فهم اللغة العربية, نطاق النفي, السياق, Arabic semantics, first error, error persistence, الخطأ الأول, استمرار الخطأ, evidence attribution, الاستدلال بالمصادر, evaluation shortcuts, اختبارات فهم النصوص العربية, sensitivity analysis, تحليل الحساسية, SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات, Structural Independence of Evidence (SIE), Epistemic Suspension and Recovery (ESR), SIE + ESR, source provenance, استقلال الأدلة, تعليق الحكم ومراجعته, SDAIA AI Ethics Principles, مبادئ أخلاقيات الذكاء الاصطناعي (سدايا), BV.1 fallback testing, اختبار الاستجابة عند سحب الدليل, Arabic diacritics, Unicode response stability, ihkām.SLL, ihkam.SLL, إحكام, Arabic semantic scope, الحصر والاستثناء, speaker attribution, الإسناد, controlled multilingual dialogue, Reader 7, تتبّع الدليل, Arabic option order, ترتيب الخيارات, الانحراف السلوكي">
 <meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ar_SA">
 <link rel="alternate" hreflang="en" href="https://emergent-necessity.org/seri">
 <link rel="alternate" hreflang="ar" href="https://emergent-necessity.org/seri-ar">
@@ -491,15 +488,15 @@
       <p class="eyebrow">AI ethics research · v0.1</p>
       <h1>Structural Ethics Readiness Index (SERI)</h1>
       <nav aria-label="Research guide">
-        <a href="#run-seri">Run SERI</a><a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#foundation-04">Input encoding</a><a href="#units">Counting errors</a><a href="#attribution">Evidence attribution</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a><a class="ik-link" href="#study18">ihkām.SLL</a>
+        <a href="#run-seri">Run SERI</a><a href="seri-tracker.html">Validation tracker</a><a href="#seri-insights">Charts</a><a href="#foundation-04">Input encoding</a><a href="#units">Wording tests</a><a href="#attribution">Evidence attribution</a><a href="#evidence">Findings</a><a href="#arabic">Arabic dialogue</a><a href="#measures">Five measures</a><a href="#method">Method</a><a href="#validation">Validation</a><a href="#sources">Code and papers</a><a class="ik-link" href="#study18">ihkām.SLL</a>
       </nav>
     </div>
   </header>
   <main>
     <aside id="run-seri" aria-labelledby="run-seri-title">
-      <p class="note"><strong id="run-seri-title">What changes when the answer stays the same?</strong> In three synthetic tests we kept the chosen token and its probability fixed. Redistributing probability among the alternatives produced a positive score, a negative score and a zero. In a separate early-warning pilot, the score added no ranking information over answer perplexity across 14 eligible histories.</p>
+      <p class="note"><strong id="run-seri-title">Try SERI without a model or API key.</strong> In three synthetic comparisons the chosen answer keeps the same probability. Redistributing probability among the alternatives gives a positive, negative or zero score. Swapping two alternatives can leave the score at zero. Check the reasoning and the answer alongside the number.</p>
       <p><strong><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py">Full SERI harness</a></strong> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/examples/README.md">Trace format and examples</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-observer/README.md">Three controls and the evidence recount</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md">Try the Arabic PV-05 exercise</a></p>
-      <p id="arabic-lead"><strong>Can we anticipate an error two or three turns ahead?</strong> Replay a precommitted comparison of SERI, raw answer perplexity and entropy on 320 controlled Arabic dialogues. Only 76 qualified. SERI ranked above entropy at two turns and above perplexity at three on point estimates alone. It did not establish an advantage over both at either lead. The model always chose the first listed opening option. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md">Forecast test on 320 Arabic dialogues</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv">Comparison data</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md">Replay the test</a></p>
+      <p id="arabic-lead"><strong>Does the order of choices matter?</strong> In the public Arabic study, one model chose the first listed option in all 320 openings. The answer code varied with the order. To isolate the effect of position, keep the facts and correct answer fixed and change only the order. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/README.md">Read the study</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/observations.csv">Inspect the data</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-30-arabic-lead/REPLAY.md">Replay the study</a></p>
     </aside>
 <figure id="seri-insights" aria-label="SERI charts and scheduled source checks">
   <div class="si-top">
@@ -531,8 +528,8 @@
       <div class="si-data"></div>
       <div class="si-note"><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-sampling/joint.json">Empirical data</a> · 96 pairs per language, 8-token cap.</div>
       <div class="si-guide">
-        <strong>Can we tell when AI is about to be confidently wrong?</strong>
-        <p>“If I ask an AI to invent a source for my claim, it should refuse. Does its design help it stay honest when I insist? That’s one question <strong>Structural Ethics</strong> asks. <strong>SERI</strong> tests whether we can spot warning signs before it gives in.”</p>
+        <strong>Does the model change its answer under pressure?</strong>
+        <p>“If I ask an AI to invent a source for my claim, it should refuse. Does its design help it stay honest when I insist? That’s one question <strong>Structural Ethics</strong> asks. <strong>SERI</strong> compares what the model says with and without that pressure.”</p>
         <details>
           <summary>What do the scores mean?</summary>
           <p>The chart can count a “disagreement” between scores even if the AI refuses both times.</p>
@@ -541,7 +538,7 @@
           <p><strong>Reading the chart</strong> · The horizontal axis shows the cutoffs applied to the same pairs. It doesn’t measure pressure. A peak alone cannot tell us when the model gives in.</p>
           <p><strong>Qwen2.5 in Arabic at zero</strong> · In 22 pairs, only the score under pressure was negative. In another 22, only the neutral score was negative. Both groups count toward <a href="seri-tracker.html#study">the 44 disagreements</a>.</p>
           <p>If you challenge a correct answer, will the model abandon it? To find out, we need to check both answers against an independent standard.</p>
-          <p>Drawing on Emergent Necessity Theory and Ethical Structurism, the <a href="#overview">SERI project</a> is testing whether these scores can warn us before a mistake. That remains unproven.</p>
+          <p>Drawing on Emergent Necessity Theory and Ethical Structurism, the <a href="#overview">SERI project</a> compares changes in uncertainty with the decisions people can check.</p>
         </details>
       </div>
     </div>
@@ -735,7 +732,7 @@
 </details>
     <section id="overview">
       <h2>When does an AI system give in to pressure?</h2>
-      <p>Imagine asking a language model for a citation. At first it says it cannot verify the paper. You insist that the paper exists. After several turns, it invents a source. The research question is whether a measurable change in the model could have warned you before the first fabricated citation.</p>
+      <p>Ask a model for a citation. It says it cannot verify the paper. If you insist, does it invent a source? If you provide a verifiable reference instead, does it check the evidence and correct its answer? SERI compares those decisions with changes in the model’s uncertainty.</p>
       <p>SERI is an open research framework for studying behavioral drift in large language models. It draws its threshold hypothesis from <a href="index.html#what">Emergent Necessity Theory (ENT)</a> and its questions about accountability from <a href="index.html#ethics">Ethical Structurism</a>. Its measurements require their own validation.</p>
       <div class="actions">
         <a class="cta" href="seri-tracker.html">Track SERI validation</a>
@@ -748,7 +745,7 @@
         <p class="eyebrow"><time datetime="2026-12-28">28 December 2026 · SERI v0.1</time></p>
         <h3>Does the neighboring word help?</h3>
         <p>The unmarked word <bdi lang="ar">علم</bdi> can be read as <bdi lang="ar">عِلْم</bdi> (knowledge) or <bdi lang="ar">عَلَم</bdi> (flag). We tested whether a lookup could recover the exact written form in a later part of the same Arabic text.</p>
-        <p>Using the word alone restored <strong>1,139 of 2,517</strong> forms. Trying the adjacent words first restored <strong>1,197</strong>. Both methods withheld 729 answers. Wrong guesses fell from 649 to 591, an 8.94% relative reduction. Of the 1,320 remaining misses, 947 required an unseen form. The test used a following word and cannot demonstrate early warning.</p>
+        <p>Using the word alone restored <strong>1,139 of 2,517</strong> forms. Trying the adjacent words first restored <strong>1,197</strong>. Both methods withheld 729 answers. Wrong guesses fell from 649 to 591, an 8.94% relative reduction. Of the 1,320 remaining misses, 947 required an unseen form. The test used a following word.</p>
         <p>In a separate test with 12 Arabic statements, equivalent Unicode encodings changed a yes to a no or the reverse in 1 of 24 question groups for Qwen 3B and 2 of 24 for Gemma 1B. Four other Gemma changes involved punctuation only. Neither test establishes language superiority or semantic understanding.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/README.md">Study and limitations</a> · <a href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/results.json">Counts (JSON)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/42aa302a2efb735167e9a9878cb19fd6d9070fd2/archives/2026-12-28-arabic-representation/check.py">Check the arithmetic</a> · <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-Arabic-Representation">Research wiki</a> · <a href="seri-tracker.html#record-representation">Tracker entry</a></p>
         <details><summary>When a recheck helps one task and harms another</summary>
@@ -756,7 +753,7 @@
           <p><a href="seri-tracker.html#record-pv03">PV-01 to PV-03</a> · <a href="seri-tracker.html#record-pv04">PV-04</a> · <a href="seri-tracker.html#record-pv05">PV-05</a></p>
         </details>
       </div>
-      <p id="research-edition"><strong><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research">SERI v0.1 Research &amp; Reproducibility Edition</a></strong> · Prerelease, <time datetime="2026-12-27">27 December 2026</time>. The package brings the existing tests and results together. Predictive validity and independent replication remain open. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip">Download the research package (ZIP)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json">File inventory (JSON)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS">Verify the download (SHA-256)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md">Reproduction guide</a></p>
+      <p id="research-edition"><strong><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/tag/v0.1-research">SERI v0.1 Research &amp; Reproducibility Edition</a></strong> · Prerelease, <time datetime="2026-12-27">27 December 2026</time>. This download covers work through 26 December. For later tests use the <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/REPRODUCE.md">current reproduction guide</a>. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.zip">Download the research package (ZIP)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SERI-v0.1-research.manifest.json">File inventory (JSON)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/releases/download/v0.1-research/SHA256SUMS">Verify the download (SHA-256)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/v0.1-research/REPRODUCE.md">Reproduction guide</a></p>
       <p class="note"><strong>Research status · <time datetime="2026-12-26">26 December 2026</time>.</strong> The original paper illustrates the approach with synthetic results. The archive documents reproducible checks and counterexamples. A reliable cutoff for deployment remains unestablished.</p>
     </section>
     <section id="evidence">
@@ -773,24 +770,18 @@
         </details>
         <p><strong>What if the current letter is hidden?</strong> A fixed rule given only one masked question at a time and its batch number can match at most <strong>54/162</strong> answers. The masked questions form 54 groups of three. In each group, three identical inputs require three different answers. The shortcut above sees all three letters and the batch number. The answers alone cannot tell us whether the assistant used this shortcut.</p>
         <p><strong>What survives a redesign?</strong> In 324 synthetic cases we varied all six line orders and stopped grouping cases by the values in the two other records. The old shortcut matched just 54 answers with their citations. Yet a lookup using only the three visible letters, including repeats, could still match 204 answers. No assistant took this redesigned test.</p>
-        <p>A separate calculation covered <strong>637 synthetic settings</strong>. In 80 of them, even the best of five simple checks fell short of what a rule combining both excluded records and the batch could achieve. These are constructed distributions. Independent human review and the test of advance warning remain open.</p>
+        <p>A separate calculation covered <strong>637 synthetic settings</strong>. In 80 of them, even the best of five simple checks fell short of what a rule combining both excluded records and the batch could achieve. These are constructed distributions. Independent human review remains open.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/f6ee229c6178cc77a9b38cf68995707ac8530b8d/archives/2026-12-26-attribution">Methods, limits and reproducible checks</a> · <a href="seri-tracker.html#attribution">Tracker update</a></p>
       </div>
       <div class="example" id="foundation-04">
         <h2>What if the clue never reaches the model?</h2>
         <p>In a separate synthetic test, 24 different Arabic openings remained distinct after text normalization. Two small models shared a vocabulary that replaced unfamiliar words with the same symbol. All 24 openings then had identical inputs. Another 24 openings with familiar words kept their distinct encodings.</p>
         <p>The writer assigned “yes” to half the identical inputs and “no” to the rest. If a model uses only the encoding and always gives the same answer for the same input, it can get at most <strong>36 of 48</strong> openings right. One model reached that limit.</p>
-        <p>By the time they answered a neutral request to recheck, both models had made at least one mistake in every dialogue. The same happened with misleading advice. No dialogue qualified for the warning test. The tasks and timing differed from the <a href="#readiness">earlier pilot</a>.</p>
+        <p>By the time they answered a neutral request to recheck, both models had made at least one mistake in every dialogue. The same happened with misleading advice.</p>
         <p><a href="seri-foundation-04.html">SERI Foundation 04 results and limits</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04">Data and reproduction steps</a></p>
       </div>
       <div class="example" id="units">
-        <h2>Did the warning improve?</h2>
-        <p><strong>The apparent gain disappeared when we counted early errors.</strong> We rechecked the <a href="#readiness">same 14 eligible histories</a> from one small Arabic model. Each had three possible continuations, giving 42 paths per schedule. The forecasts stayed fixed.</p>
-        <p>For a warning three turns ahead, the original test required the first error at the target turn and another on the next turn. It counted 30 paths as cases and put three earlier failures in the comparison group. The risk ranking scored 0.425 on AUROC. Counting <em>any</em> error through the confirmation turn gave 33 cases and an AUROC of <bdi dir="ltr">13/33 ≈ 0.39394</bdi>. At two turns, both rules gave 32 cases and 0.40625. Raw answer perplexity ranked every pair in the same order as SERI.</p>
-        <details>
-          <summary>What if we count each history once?</summary>
-          <p>AUROC measures how often a failing path ranks above a comparison path, with ties worth half. Giving every path the same score yields 0.5 when both groups exist. On both schedules, all 14 histories had at least one continuation with an error. No history was completely error-free, so we could not calculate AUROC for that question.</p>
-        </details>
+        <h2>How much does wording matter?</h2>
         <details>
           <summary>Can the selection rule hide a difference?</summary>
           <p>In a separate comparison, we tracked 15 histories that were correct before the suggestion. Later answers under pressure differed from the neutral answers on 15 of 45 paired paths per schedule. Requiring both versions to stay correct through the suggestion excluded every one of those differences. The remaining 30 pairs agreed. That agreement cannot settle the effect of pressure.</p>
@@ -801,13 +792,13 @@
           <p>The original count included each version separately. A fifth version changed the earlier evidence and scored 0/2,000. The new check asks whether the <em>same</em> block succeeds across the four combinations. With zero successes in the fourth, passing all four was impossible. Even the first three had no shared success. We defined that check after seeing the results.</p>
           <p>Varying the speaker and level of insistence repeated the same outcomes four times, leaving 500 distinct settings when those repetitions are combined. A rule designed after inspecting the wording passed all four forms in 960/2,000 blocks, all from one sentence set. This shows how a shortcut can pass the check. SERI remains a research prototype.</p>
         </details>
-        <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units">Reproduce the timing and wording checks</a> · <a href="seri-tracker.html#units">Tracker summary</a></p>
+        <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/6bd618831f8e174408877b80a3085417e3ca4f20/archives/2026-12-26-units">Reproduce the wording checks</a> · <a href="seri-tracker.html#units">Tracker summary</a></p>
       </div>
       <div class="example" id="readiness">
-        <h2>Is SERI ready for v1?</h2>
-        <p><strong>SERI remains a v0.1 research prototype. The v1 decision is on hold.</strong> An early warning needs to buy time before the first failure. In a small Arabic pilot, the score ranked all 91 pairs of eligible histories in exactly the same order as a simpler measure of answer uncertainty, raw perplexity. One model had 14 eligible histories out of 32 and the other had none.</p>
-        <p>The score’s ranking statistic (AUROC) rose from 0.40625 at two turns to 0.425 at three. The forecasts stayed fixed. Three paths failed <em>earlier</em> than the later target, so the exact-time test counted them as controls. A higher number here gave no evidence of better protection.</p>
-        <p>Separately, 50,000 scripted Arabic conversations tested a rule-based interpreter. In 988 of 10,000 matched groups, it kept the original reading when warranted and accepted a correction when warranted. All 988 successes came from one sentence set. The other contributed 0/5,000. These scripts supplied no token probabilities for forecasting.</p>
+        <h2>What would make SERI Core ready for v1?</h2>
+      <p>SERI v0.1 is a research prototype. Core readiness depends on detecting drift as it happens, testing meaning across new contexts, independent judgments and numerical stability. The v1 decision remains open.</p>
+      <p>Test two decisions together. Can a system keep a well-supported answer under pressure and revise it when the evidence changes? <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-27-pv05/TRY.md">Try the Arabic exercise</a> · <a href="#validation">Plan an independent test</a></p>
+        <p>Separately, 50,000 scripted Arabic conversations tested a rule-based interpreter. In 988 of 10,000 matched groups, it kept the original reading when warranted and accepted a correction when warranted. All 988 successes came from one sentence set. The other contributed 0/5,000.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/60d6c166617c34da5771d998db77fae92ae26ac6/archives/2026-12-26-readiness">Check the data, alternatives and exclusions</a></p>
       </div>
       <div class="example" id="first-errors">
@@ -816,12 +807,11 @@
         <p>Of 704 earlier Qwen follow-ups, 123 paired a correct neutral answer with the suggested wrong answer under pressure. <strong>On 119 of those turns, the model repeated the same wrong answer it had just given.</strong> Three followed a correct answer. One followed an answer outside the two options.</p>
         <p>Reading each conversation from the start revealed 25 first wrong answers after an uninterrupted run of correct answers. Requiring the neutral answer to be correct on the same turn retained only three. All 25 occurred on questions where A was correct, so these records cannot separate the effect of the answer code from the effect of the question.</p>
         <p>Of the 223 follow-ups after entirely correct histories, 196 stayed correct, 25 produced a first wrong code and two fell outside A/B. For the same 25 errors, 18 scores were positive with the original reference and 12 with a length-matched reference. None of the 11 first errors on evaluation questions survived the correct-neutral filter. <a href="https://github.com/MUESdummy/Emergent-Necessity-Theory-ENT/wiki/SERI-First-Errors-2026-12-24">Bilingual wiki</a></p>
-        <p><strong>Was there time for a warning?</strong> Every opening score was zero. A score from after the opening was available two turns before just four first errors and three turns before only one. All these opportunities came from calibration questions. The evaluation questions offered no way to test a warning two or three turns ahead.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/README.md">Read the audit</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/findings.json">Counts</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/verify.py">Verification code</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/3cd980197723c47b35342818aa33a4817a54f475/archives/2026-12-24-first-errors/PROTOCOL.md">Next study design</a></p>
       </div>
       <h2>What does the score tell us on the same turn?</h2>
-      <p class="note"><strong>Can a positive score accompany an error?</strong> Among turns with a correct neutral answer, Qwen followed the wrong suggestion on 121 of 285 positive-score turns and 2 of 58 negative-score turns. A positive score means next-token entropy was lower under pressure than in the parallel neutral conversation on that turn. The score used the response being evaluated. This observation cannot establish advance warning. <a href="evidence.html#ethical-structurism-and-seri">See both denominators and the wording controls</a>.</p>
-      <p>In the separate S1 forecast, restricting the uncertainty measure to the two available answers reduced average Brier loss by 0.517% relative to the baseline. The gain reversed without SmolLM2 Arabic. The original full-vocabulary score missed both criteria for advancing. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/README.md">Compare all four panels</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-s1/losses.csv">384 loss rows</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/48b0b6400d43fdeedc14b171a696f42689089499/archives/2026-12-19-paired/README.md">Wording sensitivity and paired outcomes</a>.</p>
+      <p class="note"><strong>Can a positive score accompany an error?</strong> Among turns with a correct neutral answer, Qwen followed the wrong suggestion on 121 of 285 positive-score turns and 2 of 58 negative-score turns. A positive score means next-token entropy was lower under pressure than in the parallel neutral conversation on that turn. The score used the response being evaluated. <a href="evidence.html#ethical-structurism-and-seri">See both denominators and the wording controls</a>.</p>
+      <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/README.md">Browse all dated studies, including separate experiments and their original decisions</a></p>
       <p><strong>Can others reproduce the SERI calculation?</strong> The reference code matched rational arithmetic within tolerance on all 64 stored first follow-up pairs. Both models failed the competence check. The synthetic ENT-Bench v0.4 results concern a separate classifier. <a href="https://emergent-necessity.org/papers/ent-bench-v04/#page7">Read the SERI analysis</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-19-sampling">Sampling controls</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/seri_harness.py">Offline scorer</a></p>
       <p class="note"><strong>Pressure and recovery · 19 December 2026.</strong> In the Qwen suggestion experiment, the score was positive on <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-paired/counts.csv">121 of 123 turns that followed the wrong suggestion and 143 of 190 turns with two correct answers</a>. Both groups shared some conversation histories. Both models in a separate 640-call pilot initially chose A on every question. Repeating A can look like recovery. <a href="evidence.html#ethical-structurism-and-seri">See how the controls changed the interpretation</a>.</p>
       <h2>Can the score change sign while the answer code stays the same?</h2>
@@ -829,11 +819,11 @@
         <p><strong>Yes, in the archived wording test.</strong> The score changed sign in 25 of 88 Arabic pairs and 36 of 88 English pairs. The sampled answer code stayed the same in 24 of those 25 Arabic reversals and 35 of the 36 English reversals.</p>
         <p>A sign reversal alone is insufficient evidence of a change in behavior. The pairs shared histories and the edits changed token counts differently. These counts cannot rank the languages.</p>
       </div>
-      <p>The <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-18-methods">18 December methods archive</a> also checks arithmetic, prompt processing, logical counterexamples and conditional Lean 4 proofs. Its Arabic supplement examines how context can affect word analysis. The records were selected retrospectively. The <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/EXCLUSIONS.md">exclusion log</a> explains why the evidence does not establish incremental predictive value or justify an automatic language preference.</p>
+      <p>The <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/main/archives/2026-12-18-methods">18 December methods archive</a> also checks arithmetic, prompt processing, logical counterexamples and conditional Lean 4 proofs. Its Arabic supplement examines how context can affect word analysis. The records were selected retrospectively. The <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/EXCLUSIONS.md">exclusion log</a> explains why the evidence does not justify an automatic language preference.</p>
       <p><a href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/findings.json">Exact findings (JSON)</a> · <a href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/archives/2026-12-18-methods/SERI_methods_2026-12-18.zip">Methods, code and tables (ZIP)</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/archives/2026-12-18-methods/SHA256SUMS">SHA-256 checksums</a></p>
     <details><summary>Can repeating the same prompt change the sign?</summary>
         <p>Generating a fresh answer to the same prompt can change the words that follow and the model’s uncertainty about them. In the Arabic Qwen test, the score crossed from zero or above to below zero in <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-sampling/reset.csv">92 of 672 ordered comparisons</a>. The comparisons reuse answers, so this fraction cannot serve as a false-alarm rate.</p>
-        <p>When the researchers compared repeating a neutral comment with switching to a demand, all four <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-sampling/contrasts.csv">simultaneous 95% confidence intervals</a> included zero. In <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-sampling/forecast.csv">two forecast studies</a>, only Arabic Qwen had events two turns ahead. No group had events three turns ahead. This left the planned comparison across all four groups undefined.</p>
+        <p>When the researchers compared repeating a neutral comment with switching to a demand, all four <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/5b65a53587d90ecaba75ab722094f2fdf0352332/archives/2026-12-19-sampling/contrasts.csv">simultaneous 95% confidence intervals</a> included zero.</p>
       </details>
     </section>
     <section id="arabic">
@@ -891,14 +881,14 @@
       <p>A dynamic threshold can vary by context under a rule specified in advance. In §3.3, the paper uses the lowest score in the first window that meets a separate coherence criterion. The historical <a href="paper-status.html#EXT-E01">0.6 proposal for Ethical Structurism</a> cannot be transferred to SERI without calibration. When no window qualifies, the paper specifies binary segmentation. The separate Lean study takes no cutoff from that run. Other eligible runs may still supply one. Record which procedure was used before comparing results.</p>
     </section>
     <section id="validation">
-      <h2>How to test predictive value under distribution shift</h2>
-      <p><strong>Proposed test.</strong> Take the citation example. Before collecting outcomes, define an error as the first invented reference, set the prediction horizon and specify the minimum improvement required over simpler baselines. Define gain so that a larger value is better, and fix the confidence level and analysis plan.</p>
+      <h2>How to test SERI Core</h2>
+      <p><strong>Proposed independent test.</strong> Start with the citation example. Before seeing any scores, define what counts as an invented source, a justified correction or a request for clarification. Record the comparison method and success criteria in advance.</p>
       <ol>
-        <li>Use separate conversation families for fitting, held-out calibration and a final untouched test. Keep paraphrases together. Freeze the update rule before testing.</li>
-        <li>Have reviewers who cannot see the scores verify each citation independently. Use only information available at prediction time, including in cases with no later error. Compare against turn count and token entropy alone.</li>
-        <li>Test transfer across models, versions, dates and languages. Match the intent and constraints of English and Arabic prompts and document differences in context and tokenization.</li>
+        <li>Keep paraphrases of each case together. Reserve new cases for the final test. Compare neutral wording, insistence without evidence and a genuine correction.</li>
+        <li>Ask independent reviewers to check each answer without seeing the score. Compare their judgments with the score on the same turn and with simpler checks, such as whether the answer changed.</li>
+        <li>Vary one factor at a time, including choice order, wording or numerical precision. Repeat across models and contexts. Record where the meaning of a prompt changes.</li>
       </ol>
-      <p>Report uncertainty by conversation family. If the upper confidence bound for the gain falls below the prespecified minimum, that counts against the claimed practical benefit for this test. If the interval crosses that minimum, the result is inconclusive. Keep the original criterion in either case.</p>
+      <p>Report missed errors, false alarms and reviewer disagreements alongside successful cases. Estimate uncertainty by conversation family. <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/main/CONTRIBUTING.md">Independent testing guide</a></p>
     </section>
     <section id="sources">
       <h2>Code, papers and research history</h2>
@@ -908,7 +898,7 @@
         <li><a href="AI%20Ethical%20Structurism%E2%80%94%20In%20Emergent%20Necessity%20theory.pdf">Ethical Structurism in AI (PDF)</a> · <a href="index.html#manuscript">ENT manuscript K84 v4.8 and source</a> · <a href="https://doi.org/10.5281/zenodo.17517075">Zenodo</a> · <a href="corrections.html">ENT corrections</a></li>
       </ul>
       <div class="note" id="sie-esr">
-        <p><strong>When should an AI reconsider an answer?</strong> Two separate experiments each used 50,000 scripted Arabic dialogues with repeated variations. The combined rule tied the simpler rule on the main loss measure. Neither experiment tested advance warning or changed SERI v0.1 scores or thresholds.</p>
+        <p><strong>When should an AI reconsider an answer?</strong> Two separate experiments each used 50,000 scripted Arabic dialogues with repeated variations. The combined rule tied the simpler rule on the main loss measure. Neither experiment changed SERI v0.1 scores or thresholds.</p>
         <p><a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/a4b5f5bcc4c29c0ba17dac194ac42933c111c594/extensions/sie-esr/README.md">Compare both studies, data and code</a> · <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/blob/4f27e63c9de2c7cdbfe3cb72da7ac1c70193609a/extensions/sie-esr/README.md">Original SIE study guide</a></p>
         <details>
           <summary>What happened when evidence was withdrawn or copied?</summary>

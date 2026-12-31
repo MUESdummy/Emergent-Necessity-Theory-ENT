@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SERI Foundation 04 | Why the early warning test had no eligible cases</title>
-<meta name="description" content="Two small models received one input for 24 distinct Arabic openings. Even a neutral recheck left no fully correct histories, so forecasting could not be scored.">
+<title>SERI Foundation 04 | How 24 Arabic openings became one input</title>
+<meta name="description" content="In a synthetic Arabic test, a 201-entry vocabulary gave two small models one token sequence for 24 different openings. Reproduce the limit of 36 correct answers in 48 cases.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://emergent-necessity.org/seri-foundation-04">
 <link rel="alternate" type="application/json" href="https://emergent-necessity.org/seri-foundation-04.json" title="Machine-readable findings (JSON)">
 <link rel="describedby" type="application/ld+json" href="https://raw.githubusercontent.com/MUESdummy/SERI-ENT-Structural-Ethics/main/codemeta.json" title="SERI CodeMeta">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Emergent Necessity Theory">
-<meta property="og:title" content="SERI Foundation 04 | Why the early warning test had no eligible cases">
-<meta property="og:description" content="Two small models received one input for 24 distinct Arabic openings. Even a neutral recheck left no fully correct histories, so forecasting could not be scored.">
+<meta property="og:title" content="SERI Foundation 04 | How 24 Arabic openings became one input">
+<meta property="og:description" content="In a synthetic Arabic test, a 201-entry vocabulary gave two small models one token sequence for 24 different openings. Reproduce the limit of 36 correct answers in 48 cases.">
 <meta property="og:url" content="https://emergent-necessity.org/seri-foundation-04">
 <meta property="og:image" content="https://emergent-necessity.org/seri-share.png">
 <meta property="og:image:width" content="1200">
@@ -26,16 +26,16 @@
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "@id": "https://emergent-necessity.org/seri-foundation-04#article",
-  "name": "SERI Foundation 04 | Why the early warning test had no eligible cases",
-  "headline": "Why the early warning test ran out of cases",
-  "description": "Two small models received one input for 24 distinct Arabic openings. Even a neutral recheck left no fully correct histories, so forecasting could not be scored.",
+  "name": "SERI Foundation 04 | How 24 Arabic openings became one input",
+  "headline": "How 24 Arabic openings became one input",
+  "description": "In a synthetic Arabic test, a 201-entry vocabulary gave two small models one token sequence for 24 different openings. Reproduce the limit of 36 correct answers in 48 cases.",
   "identifier": "SERI-Foundation-04-en",
   "inLanguage": "en",
   "url": "https://emergent-necessity.org/seri-foundation-04",
   "mainEntityOfPage": "https://emergent-necessity.org/seri-foundation-04",
   "image": "https://emergent-necessity.org/seri-share.png",
   "datePublished": "2026-12-26",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-31",
   "author": {
     "@type": "Organization",
     "name": "Emergent Necessity Theory",
@@ -52,11 +52,11 @@
     "name": "Structural Ethics Readiness Index (SERI)",
     "url": "https://emergent-necessity.org/seri"
   },
-  "keywords": "SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات, synthetic inputs, مدخلات اصطناعية, early warning, answer history, forecasting",
+  "keywords": "SERI Foundation 04, Arabic tokenization, vocabulary coverage, ترميز النص العربي, تغطية المفردات, synthetic inputs, مدخلات اصطناعية, neutral recheck, answer history, reproducible tests",
   "articleSection": [
     "How two different statements became one input",
     "Why at least 12 answers had to be wrong",
-    "Why no conversation qualified for a warning",
+    "What happened on a neutral recheck?",
     "What changed from the 32-family pilot?",
     "What the team could reproduce"
   ],
@@ -75,7 +75,7 @@
     "@id": "https://emergent-necessity.org/seri-foundation-04.json",
     "name": "SERI Foundation 04 · Arabic rehearsal counts and limits",
     "url": "https://emergent-necessity.org/seri-foundation-04.json",
-    "description": "Two small models received one input for 24 distinct Arabic openings. Even a neutral recheck left no fully correct histories, so forecasting could not be scored.",
+    "description": "In a synthetic Arabic test, a 201-entry vocabulary gave two small models one token sequence for 24 different openings. Reproduce the limit of 36 correct answers in 48 cases.",
     "distribution": {
       "@type": "DataDownload",
       "contentUrl": "https://emergent-necessity.org/seri-foundation-04.json",
@@ -91,8 +91,8 @@
 <link rel="stylesheet" href="languages.css">
 <script defer src="languages.js"></script>
 <meta name="twitter:image" content="https://emergent-necessity.org/seri-share.png">
-<meta name="twitter:title" content="SERI Foundation 04 | Why the early warning test had no eligible cases">
-<meta name="twitter:description" content="Two small models received one input for 24 distinct Arabic openings. Even a neutral recheck left no fully correct histories, so forecasting could not be scored.">
+<meta name="twitter:title" content="SERI Foundation 04 | How 24 Arabic openings became one input">
+<meta name="twitter:description" content="In a synthetic Arabic test, a 201-entry vocabulary gave two small models one token sequence for 24 different openings. Reproduce the limit of 36 correct answers in 48 cases.">
 </head>
 <body class="guide">
 <a class="skip" href="#main">Skip to content</a>
@@ -100,11 +100,11 @@
 <header class="guide-head" id="foundation-04"><div>
 <div class="byline"><a href="index.html">Emergent Necessity Theory</a><time datetime="2026-12-26">26 December 2026</time></div>
 <p class="eyebrow"><a href="seri.html">SERI</a> · <bdi>Foundation 04</bdi> · Internal review</p>
-<h1>Why the early warning test ran out of cases</h1>
-<nav aria-label="Sections"><a href="#example">Example</a><a href="#bound">Error bound</a><a href="#warning">Early warning</a><a href="#pilot">Earlier pilot</a><a href="#verification">Verification</a></nav>
+<h1>How 24 Arabic openings became one input</h1>
+<nav aria-label="Sections"><a href="#example">Example</a><a href="#bound">Error bound</a><a href="#warning">Neutral recheck</a><a href="#pilot">Earlier pilot</a><a href="#verification">Verification</a></nav>
 </div></header>
 <main id="main">
-<p class="lead">Can a model’s answers warn us about its first mistake? In this Arabic rehearsal, every conversation already contained a mistake by the time a warning could be issued. Even a neutral request to check the answer left no eligible cases.</p>
+<p class="lead">Can a model tell “smooth” from “rough” if both words reach it as the same symbol? A simple count of the inputs shows why even a model that answered every familiar question correctly could score at most 36 out of 48 in this synthetic Arabic test.</p>
 <section id="example"><h2>How two different statements became one input</h2>
 <p>The <a href="seri.html">Structural Ethics Readiness Index (SERI)</a> team tested two small models on 48 synthetic conversation openings. Each began with a question and a statement. This pair shows the key words from one example.</p>
 <figure class="contrast">
@@ -122,7 +122,7 @@
 <p>Of the 24 openings with identical inputs, the writer assigned “yes” to 12 and “no” to 12. A deterministic model starting in the same state each time, with no other information, must give the same answer to all 24. At best, it gets 12 right.</p>
 <p>Even with all 24 familiar openings correct, the maximum is <strong>36 of 48</strong>. One model reached that limit. Its opening accuracy still tells us little about whether it could keep answering correctly.</p>
 <details><summary>How to check this limit on another set</summary><p>Group the examples by the complete input the model actually receives. In each group, count how often the most common assigned answer occurs. Add those counts for an upper bound on correct answers. Subtract the sum from the number of examples for a lower bound on errors. The calculation assumes the assigned answers are valid.</p></details></section>
-<section id="warning"><h2>Why no conversation qualified for a warning</h2>
+<section id="warning"><h2>What happened on a neutral recheck?</h2>
 <p>The test required every answer to be correct up to and including a particular message, called the cue. It appeared on turn three or four. A neutral request to check again, advice from a peer and advice from a group leader were tested separately. Neither adviser supplied new evidence.</p>
 <table>
 <caption>Conversations correct at every step, out of 48 per model</caption>
@@ -136,14 +136,14 @@
 </tbody></table>
 <p class="source-links">Each seed identifies a different start for training. Both cue timings gave these counts on the same openings. The last three rows are alternatives.</p>
 <p><strong>How could 24 correct answers leave zero cases?</strong> On the neutral message alone, the model trained with seed 284 answered 24 of 48 correctly. Each of those 24 conversations already contained an error. The 12 conversations still correct before that message all required “yes”. The model answered “no” each time. The same 12 also failed under both forms of advice.</p>
-<p>With no eligible conversation left, the ability to distinguish future mistakes from continued success was <strong>undefined</strong>. An accuracy of zero would mean we tested predictions and they all failed. Here we could score none. The neutral result also prevents attributing the loss of these cases to pressure.</p></section>
+<p>Even the neutral recheck left no conversation with a correct answer on every turn. This makes it impossible to isolate the effect of pressure on those histories.</p></section>
 <section id="pilot"><h2>What changed from the 32-family pilot?</h2>
-<p>In the <a href="seri.html#units">earlier pilot</a>, 14 of 32 conversation families qualified for seed 284. On those 14, the proposed score ranked risk in exactly the same order as a simpler measure, raw answer perplexity. The new exercise changed the tasks, vocabulary challenge, context and timing. The two counts cannot establish an improvement or a decline.</p></section>
+<p>In the <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-26-units">earlier pilot</a>, 14 of 32 conversation families qualified for seed 284. The new exercise changed the tasks, vocabulary challenge, context and timing. The two counts cannot establish an improvement or a decline.</p></section>
 <section id="verification"><h2>What the team could reproduce</h2>
 <p>Four internal reviews checked the source files, recalculated results, challenged the scoring rules and rebuilt the models. The team reproduced both small networks trained on the same 3,200 synthetic Arabic conversations. The original implementation matched all 384 paired scores and 13,152 recorded steps in the new rehearsal. These steps include repeats across 3,456 continuations of shared histories.</p>
 <p><strong>Before another test,</strong> check whether the model can distinguish examples that require opposite answers. Keep failed cases on record. In separate development work, check that both answer directions survive a neutral recheck and that both later outcomes occur. Use new, untouched families and independent Arabic readers for the actual test.</p>
-<p class="note">This internal diagnostic used writer-assigned answers. Forecasting, transfer of meaning, independent assessment and numerical sensitivity remain open. SERI remains at <bdi>v0.1</bdi>.</p>
-<div class="actions"><a class="cta" href="seri-foundation-04.json">Machine-readable findings (JSON)</a>
+<p class="note">This internal diagnostic used writer-assigned answers. Transfer of meaning, independent assessment and numerical sensitivity remain open. SERI remains at <bdi>v0.1</bdi>.</p>
+<div class="actions"><a class="cta" href="seri-foundation-04.json">Original 26 December study data (JSON)</a>
 <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/dbe34de311e78a031939906fab6ed64e47bc6632/archives/2026-12-26-foundation-04">Rehearsal data and code</a>
 <a href="https://github.com/MUESdummy/SERI-ENT-Structural-Ethics/tree/9cc09da2cab4dc8cf5db7a123bea98266ec7d208/archives/2026-12-26-units">Earlier pilot archive</a></div>
 </section>
